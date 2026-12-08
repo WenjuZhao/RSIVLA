@@ -1,0 +1,35 @@
+{
+  "task": [],
+  "action": [
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was segmentation and returned no usable target mask. Retrying segmentation after an initial failure with a low confidence score can yield a usable localization for subsequent actions.",
+      "next_check": "Verify that a subsequent localization attempt produces a higher confidence score than the failed attempt."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was a failed grasp with measured ascent below its lift threshold. A grasp attempt that exhausts its maximum chunk budget without achieving the required lift height indicates a failed acquisition, even if the gripper closed.",
+      "next_check": "Verify that the end-effector ascends above the defined lift threshold after the gripper closure phase."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was a failed grasp whose ascent or lift threshold is unavailable. A grasp attempt that exhausts its maximum chunk budget without closing the gripper below the threshold indicates a failed contact or slip, not a successful hold.",
+      "next_check": "Verify that the gripper opening decreases significantly during the descent phase before attempting lift."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was a grasp reporting success. The accumulated descriptions do not establish a single reliable next action. Use the observation check.",
+      "next_check": "Check the object's motion relative to the gripper against the reported grasp result."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was move. When a move command exhausts its step budget without reaching the commanded tolerance, the robot should verify its current position relative to the target before attempting subsequent actions.",
+      "next_check": "Check if the final distance from the target exceeds the commanded tolerance after a move command terminates."
+    }
+  ]
+}

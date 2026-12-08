@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 68,
+  "input_sha256": "5277e76db01ac22ebf95317520a7f6a027c311a9d0bbbc2c936bedf568a7a98a",
+  "prior_count": {
+    "task": 100,
+    "action": 100
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_7_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_7_4/arm-5/attempt-0001/cell",
+      "run_id": "93785feb-e3b8-4816-ae22-db59e3b9a71b",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "38ae07ae95bc904a77574eb5fa5af89c50fb2980540347958141f260ecaa5c0c",
+          "index": 1,
+          "seed": 1007077104,
+          "request_sha256": "5023770c1cb6ca5ad05eac258916241f236a0515a2418e3c910d6a1282ce7fca",
+          "response_sha256": "2addd5e4d744921054698ccb4f4b59921c4b6578f4a884f1467b33a6f0e012a6",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "910eb595ab320246826a642ddece343e2235d1bb268f9f7e13dc2af4d4fde0a3",
+          "index": 2,
+          "seed": 1899844984,
+          "request_sha256": "3cd1f08912d586390575ef974b7360084100ab4629acbf964a35d1a63c726d30",
+          "response_sha256": "aa360af96bdcccd27b25a462278212b33ebfb6a7de35ff4d9b21def7c708e0be",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_7_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_7_4/arm-5/attempt-0001/cell",
+      "run_id": "10e566dc-63fa-4c19-ad0d-3e5a0a9fa784",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "cacb0cb5ae7e8c2303a7575b0b65b6b13cce88fb5ea8b775a86b8755ec6ba1dd",
+          "index": 1,
+          "seed": 618864055,
+          "request_sha256": "1b45b011bc2ecced1a62f5e4b4e033ed15b38b89a20557043c0403bd3b289243",
+          "response_sha256": "63c661436d574c1225bd5cfbaf35a6b67c0f8998fe8213c154ffcf1c19f03452",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "673a5d162a81c70b07994a3fcc015524e1fc12815de2541c89d4712bab4833c5",
+          "index": 2,
+          "seed": 1182768423,
+          "request_sha256": "93caff0bf26961a694f026b05537df1be6975f5b9c530713799fe23c01debc2e",
+          "response_sha256": "09e0486dd6fe7bee4e7d3d7dde1b6d68c0c14a4f668e76490afab68bb6602e44",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, alternating between re-localization and repositioning is more effective than repeated grasping from the same pose.",
+        "next_check": "Observe whether the agent re-localizes the target after a failed grasp before attempting another grasp."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial localization and grasp attempts are followed by a long repositioning phase, verify that the repositioning is driven by specific grasp feedback rather than generic scene re-scanning.",
+        "next_check": "Observe whether the repositioning actions directly reference the previous grasp attempt's failure mode or result."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports failure due to insufficient lift height indicates the object was not securely held, requiring a re-grasp attempt rather than proceeding to transport.",
+        "next_check": "Verify that the lift height exceeds the success threshold before initiating the transport move."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp primitive can report success with a final gripper opening that exceeds the closure threshold, so verify object retention via post-lift observation rather than relying on the primitive's success flag alone.",
+        "next_check": "After the lift, confirm the object remains in the gripper by checking for a visible object mask or a change in end-effector load before initiating transport."
+      }
+    ]
+  }
+}

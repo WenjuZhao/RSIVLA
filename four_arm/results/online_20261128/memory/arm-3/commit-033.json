@@ -1,0 +1,44 @@
+{
+  "wave": 33,
+  "arm": 3,
+  "input_sha256": "9ce861ae1ccc16419bff5168adafa850cb326896dbbe6499ed96f31c0ad69949",
+  "prior_count": 49,
+  "sources": [
+    {
+      "cell": "libero_object_task_2_6/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_2_6/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "74da7774-a98d-4fda-a803-fd4556401cfb",
+      "status": "ok",
+      "reflection_sha256": "d623996a479867cf8e051e8f278f9b3edbb7012b697d669ad4e9ee450d157f39",
+      "request_sha256": "7fa7da4d2cc215a23c8f64b7c547753646630483232744c7a32bd867e97d2f95",
+      "response_sha256": "879643c2ee935d1b6a039f081647ecdbea78821d8242261a804f0385bd465be2",
+      "seed": 1101698147
+    },
+    {
+      "cell": "libero_object_swap_2_6/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_2_6/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "fa12c4d4-09f7-405b-80b4-379d6316769b",
+      "status": "ok",
+      "reflection_sha256": "035cbe0583c7ad152d5531947d9c3af76fde306de5f9c2c6b00fe3da1950e54a",
+      "request_sha256": "c5792488c7617e32ed382a89feb5e6f970ea2c27ec34e58c830de3a609ccb212",
+      "response_sha256": "2558b5dedc50f603f577b94608cef977b96aebe0641dca5b5c230c526f4b12d0",
+      "seed": 1479242174
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick-and-place sequence.",
+      "next_check": "Verify that multiple localization calls precede the first grasp attempt in future episodes."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing reference records before localizing the target can delay the transition to active scene inspection.",
+      "next_check": "Observe whether the agent proceeds to camera-based localization after the first reference review without additional record checks."
+    }
+  ]
+}

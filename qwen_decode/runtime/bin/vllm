@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -euo pipefail
+args=()
+replaced=0
+for arg in "$@"; do
+    if [[ "$arg" == --enforce-eager ]]; then
+        args+=(--compilation-config '{"mode":0,"cudagraph_mode":"FULL_DECODE_ONLY","cudagraph_capture_sizes":[1]}')
+        ((replaced+=1))
+    else
+        args+=("$arg")
+    fi
+done
+[[ "$replaced" == 1 ]] || { echo 'Expected one --enforce-eager in the frozen launcher' >&2; exit 2; }
+export QWEN_RUNTIME="$RSIVLA_QWEN_REAL_RUNTIME"
+export PATH="$QWEN_RUNTIME/bin:${PATH#*:}"
+exec "$QWEN_RUNTIME/bin/vllm" "${args[@]}"

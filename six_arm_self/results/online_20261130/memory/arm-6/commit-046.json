@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 46,
+  "input_sha256": "1485716799a18c6a89f58267720ead1f2f252204e157b5440ef0146193037061",
+  "prior_count": {
+    "task": 65,
+    "action": 65
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_5_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_5_7/arm-6/attempt-0002/cell",
+      "run_id": "2abe291c-f5d1-49ab-b834-bca9c3045235",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "9cd09592a41dc40622d6cc8483b8842abe52c7bfc1e747bfb7a6390521de0007",
+          "index": 1,
+          "seed": 1340921979,
+          "request_sha256": "5c7c8fb97d2b259ab404a2aad838366c8c185c5f0a4a34d1492c701072aba52a",
+          "response_sha256": "4408be8f6fa827875e0c1dd1fbc12729af893cfc8f805a63e12b9eac67af57d9",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "1b7ff9ed6ddd99b71268dabfef8c988a0a13d704146ccfcffa352384d5aaf5e7",
+          "index": 2,
+          "seed": 2076059638,
+          "request_sha256": "ea3f0a86bc24ea78419d9ace1f3253591a77e2fb6e98ad169245141fc81003f9",
+          "response_sha256": "ad56b7c56c2bd0059cb6731652e57494c923faed5aa92a12e5d26d80d0cf29a5",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_5_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_5_7/arm-6/attempt-0001/cell",
+      "run_id": "1dff7583-6d1b-4065-aa5e-ddac7c81b238",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "72fd1840fff294625508e9cce3052c3d307b030491d9f7e3cc98973b06943b64",
+          "index": 1,
+          "seed": 1297547098,
+          "request_sha256": "3ca014fe8e47dca0eede7a899d8d3a01ddf82b6efd81b554d193b476da65e57e",
+          "response_sha256": "25545819d2835af56e3c0895881eb7e1b2daf3102b2cbbf4a17d77ff0bf81024",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "7462f13eaf230ffab6d9885d3ef5ec8667038c78e90f9a63655d97bfe8463f0d",
+          "index": 2,
+          "seed": 2036366265,
+          "request_sha256": "46c17449f1be22b70e7ad87e0ae31f67bc0a4404b1939a58043656ea5aedf457",
+          "response_sha256": "827b968855045f115087381adfa0667af76ada0c82f94bdaaf93a5e373c79a30",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When a grasp sequence stalls after multiple repositioning attempts, verify the object's state before continuing to manipulate it.",
+        "next_check": "Confirm whether the object is securely held or has shifted position before initiating the next movement."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When an initial grasp attempt is followed by grip adjustment and repositioning, the planner should verify object stability before committing to a second grasp attempt.",
+        "next_check": "Observe whether the object remains stationary after the first repositioning step before initiating the next grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports failure despite significant end-effector ascent may indicate a slip or loss of contact rather than a successful lift.",
+        "next_check": "Verify that the object's position in the camera frame moves consistently with the end-effector during the ascent phase."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that exhausts its maximum chunk budget without achieving the required lift height indicates a failed acquisition, even if the gripper closed.",
+        "next_check": "Verify that the end-effector ascends above the lift threshold after the gripper closes to confirm object possession."
+      }
+    ]
+  }
+}

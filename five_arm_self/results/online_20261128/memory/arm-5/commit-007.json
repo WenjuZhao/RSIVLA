@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 7,
+  "input_sha256": "2e57ab6daece3521f584b28818610d16db78420a8bc8a4025d7d3c96e06d1fa0",
+  "prior_count": {
+    "task": 9,
+    "action": 9
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_6_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_6_3/arm-5/attempt-0001/cell",
+      "run_id": "f8471a94-e331-424b-bd21-d9a96993c6c1",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "4fdfe4f6edd3cff0f3d08aa78245a827666850e2bbccbce88a3fca00fadb35f5",
+          "index": 1,
+          "seed": 1329109857,
+          "request_sha256": "2f0c217ad18f188b6da6e5aa7366d4cd6d57877f3c193e7e03b132dbb0e49e2b",
+          "response_sha256": "d72821f983262ded388e7a61d5829df17743bda4000bff5b6cc6eda1a642096c",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "1be8247bd73653dd7e898310a42bc56806272332fc63fa70f44e934931f94d5f",
+          "index": 2,
+          "seed": 1279162318,
+          "request_sha256": "9bd41c4346b5eeaac7e3ca46a9fcb2a2cbf91f430b9a2ef71fb2855487b31d07",
+          "response_sha256": "4406dad86ed31f2089115a49112fa32d732b16cd1019bd38df712f93fac51df2",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_6_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_6_3/arm-5/attempt-0001/cell",
+      "run_id": "8e79cf50-7456-4392-859f-9f9353b1326c",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "73cf23e882d4427ffdf9ac5a50a34eb8d15df68cb8781ee23b3623c8cfd7dc14",
+          "index": 1,
+          "seed": 686046819,
+          "request_sha256": "09f1e47eda8cf799c1309735d1767ec051eddea093f2adc3341b266848d78ca5",
+          "response_sha256": "e758756ad12659b6fd8fda7de164b6e62cd1bdf6df0c686ecb36dfbf838addc4",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "27ed366f61fa9dadc86dcfeac580992f02ba228b2d52b4abe371a17654075ef6",
+          "index": 2,
+          "seed": 1504801717,
+          "request_sha256": "d1c2a0f6b5cd1305a0cd432c9b231363ddd8e9087c8eda63f29c68b3c81f1320",
+          "response_sha256": "f6cb2e394690028d00a6434c38bc09f042b420892057fb4112a7b2bdad0d9a38",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before a single grasp attempt allowed the task to complete without replanning.",
+        "next_check": "Observe whether the robot maintains a stable localization phase before initiating the first physical interaction."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When an initial grasp attempt is followed by repositioning and a subsequent successful grasp, the repositioning phase serves as a necessary corrective step rather than a failure of the initial approach.",
+        "next_check": "Observe whether the object is secured in the gripper after the repositioning phase concludes."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "failure",
+        "lesson": "Repeated back-projection errors indicate that initial localization attempts may fail due to transient sensor or calibration issues, requiring persistence or alternative localization strategies.",
+        "next_check": "Verify if subsequent back-projection attempts succeed after initial failures to confirm transient vs. persistent localization issues."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that fails to complete descent and reports failure should trigger an immediate re-localization and approach adjustment rather than continuing with the same trajectory.",
+        "next_check": "Verify that the end-effector has completed its descent phase and that the primitive success flag is true before proceeding to the next action."
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 63,
+  "input_sha256": "6d8ce25c78902153e44ea84e96d079c6140e5662a52d8961812638d4d82224f1",
+  "prior_count": {
+    "task": 89,
+    "action": 89
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_2_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_2_4/arm-6/attempt-0001/cell",
+      "run_id": "02c8d435-0a35-43d6-af31-bb73ba6d7671",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "9b0773d48ac21c84a64df7c0265ec3493bd1833e1a1b32de3b9a7ff0fb571e66",
+          "index": 1,
+          "seed": 924357714,
+          "request_sha256": "14b25e62be743d9afbff1e29595ffa14f68577cbac104030da2b2bf5aac3d6f0",
+          "response_sha256": "56302650fb9d5babb6572628bc28f972b8ea2eaac02ef0eda4a7720a85d0fde4",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "72ae2cdd55b786fe3a4656cb0a740e1cd89244f564ed40f2472efe252844b361",
+          "index": 2,
+          "seed": 1794362798,
+          "request_sha256": "a91667324f05e2834571399066c5ff6127467e63f8539a843f0728613f18d453",
+          "response_sha256": "16000265889eee253c852add61f8f25a7a333dac8c1c81a2fbedc814df2adba3",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_2_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_2_4/arm-6/attempt-0001/cell",
+      "run_id": "41f9ba00-855e-421f-8250-45327b7e5275",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "628d9261d62cc246a6261e88e378891ac61a4acb386f2826ec29989d78c41d9c",
+          "index": 1,
+          "seed": 331775701,
+          "request_sha256": "197bc26055c433747ed08b3d88bf7b878cff7436d813f8fda68807dae4bc58bf",
+          "response_sha256": "4591bb2706d1f36ebb040169a2a1a1a460c552ea664947d0aadb4458223d96e1",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "064ac3b397c431b0e9b1914138e4c88565090100aaf4de7d7f2b0fa2f76ad2c5",
+          "index": 2,
+          "seed": 1855659023,
+          "request_sha256": "3f7d31b4fb5164861eb17cf65c4e34949f6c1518f4f809455698ba7bde92cfa4",
+          "response_sha256": "5bed484f8f6e14fc321b2f05094a9aba31b289c72dad9d8f07898e89dbb9fbb0",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before a single grasp attempt supported successful object acquisition.",
+        "next_check": "Verify that the object remains visible and stable in the camera feed immediately before initiating the grasp."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive reference review before localization can delay the first physical attempt, but proceeding to camera-based localization and grasping after sufficient context is a viable path to success.",
+        "next_check": "Observe whether the robot transitions from reference review to scene localization within a reasonable number of steps before attempting the first grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive that reports failure and shows no descent completion may still result in a successful episode if the object is secured by subsequent actions or initial conditions.",
+        "next_check": "Verify object possession by checking for a stable lift or change in object position relative to the gripper after the grasp attempt."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that exhausts its maximum chunks without achieving the required lift height indicates a failed acquisition, even if the gripper closes.",
+        "next_check": "Verify that the end-effector ascends above the lift threshold after the gripper closes to confirm object possession."
+      }
+    ]
+  }
+}

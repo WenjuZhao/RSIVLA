@@ -1,0 +1,44 @@
+{
+  "wave": 49,
+  "arm": 4,
+  "input_sha256": "51dedeffc74a2ddbb015472cd9ab0635d141331776c8c04a6d40f9b1d9917954",
+  "prior_count": 77,
+  "sources": [
+    {
+      "cell": "libero_object_task_8_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_8_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "0cbef03c-5885-49f8-9376-bc94821b273a",
+      "status": "ok",
+      "reflection_sha256": "cf6b698acd06b3afbb6e198edfcf69c8e8db8b58ddd1979e6c41ff30b7f7e813",
+      "request_sha256": "0de433d759ae6c6c090c038171037555775e6e067edd0c427f48e649de6c3727",
+      "response_sha256": "787f6cb2e294fb24d2be356c5a99fd1a5d893d4a7608c469474ec7f8dbede344",
+      "seed": 96790204
+    },
+    {
+      "cell": "libero_object_swap_8_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_8_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "ad125626-c9ab-4f19-a7df-2c061cc1bd1c",
+      "status": "ok",
+      "reflection_sha256": "1be6b04c8f4c204d515b0ba790ff300f8338c1036dd9ae21f06824c4dcbf61ba",
+      "request_sha256": "7291711c37c4c7f07d1da99e505ad0b681106b9ccf52c3c9048c74bed1ae8d48",
+      "response_sha256": "cd12b017c255c6d1377d3aa1c3bd7295745a2f9c642d24111f3f672930e8ec6d",
+      "seed": 2021792553
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive report of failure combined with a completed ascent does not confirm whether the object was actually secured or dropped.",
+      "next_check": "Verify object possession by checking if the object's position moves with the end-effector during the lift phase."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a navigation move exhausts its maximum step budget without reaching the target distance, the subsequent action should verify the current position rather than continuing the same trajectory.",
+      "next_check": "Check if the final distance after a maxed-out move is significantly larger than the target threshold."
+    }
+  ]
+}

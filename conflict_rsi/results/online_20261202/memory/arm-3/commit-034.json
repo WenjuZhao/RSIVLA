@@ -1,0 +1,264 @@
+{
+  "arm": 3,
+  "wave": 34,
+  "input_sha256": "31f3fe3d6a366a96aa8f98946cff806756239f5c3f45d76bc309bd1632c9c911",
+  "prior_active_count": 6,
+  "prior_raw_count": 48,
+  "sources": [
+    {
+      "cell": "libero_object_task_3_6/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_task_3_6/arm-3/attempt-0001/cell",
+      "run_id": "203b52e9-72c4-4bc4-8d96-f0e3be27da00",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "1e9912a106dcbca60a1453bfddf15d4cff5b2bea35d554e2937e89d027c32695",
+      "request_sha256": "0c75a3620ba968d8603dd56810b8bac8feff92af8eaaa43e3ae97dd5f3b1dd06",
+      "response_sha256": "fc7a5104c9e3db7b9cbf50f89ab2f39fa82127d7ea46f98d999a03329ea664bd",
+      "seed": 852415100,
+      "raw_id": 49
+    },
+    {
+      "cell": "libero_object_swap_3_6/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_swap_3_6/arm-3/attempt-0001/cell",
+      "run_id": "5b190b32-7a6b-4e3e-8972-61a8e24bc016",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "734bdd1c0c9dc6f96c594416051e0e2d46e94c9d346096e586bf91351b62ce3b",
+      "request_sha256": "3b1fd253c2d278d7bba69ce1c0fc0d7530a022688ce798bcf778301bd6586b1a",
+      "response_sha256": "b23079d92975699634057b5e3e3cff997d0bd9a70b4901d39fb79ac6a8f35156",
+      "seed": 541387687,
+      "raw_id": 50
+    }
+  ],
+  "raw_lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extending the review of reference records before localizing the target helped establish a stable plan that led to a successful grasp.",
+      "next_check": "Observe whether the agent pauses to consolidate reference information before initiating the first localization attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before localization helped establish a stable plan for the pick-and-place task.",
+      "next_check": "Verify that the object's location and orientation are confirmed before initiating the first grasp attempt."
+    }
+  ],
+  "resolution": {
+    "raw_count": 50,
+    "effective_count": 6,
+    "withheld_ids": [
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      15,
+      16,
+      19,
+      22,
+      24,
+      29,
+      31,
+      32,
+      33,
+      36,
+      37,
+      38,
+      43,
+      47
+    ],
+    "groups": [
+      {
+        "context": "release",
+        "condition": "the last physical attempt was a release and placement is unresolved",
+        "source_ids": [
+          9,
+          16,
+          37
+        ],
+        "disposition": "verify",
+        "representative_id": null,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": [
+          9,
+          16,
+          37
+        ]
+      },
+      {
+        "context": "references",
+        "condition": "no physical attempt has occurred and the requested object's identity is unclear",
+        "source_ids": [
+          2,
+          4,
+          6,
+          11,
+          12,
+          14,
+          20,
+          21,
+          26,
+          27,
+          28,
+          32,
+          35,
+          42,
+          48,
+          49,
+          50
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "review": [
+            2,
+            6,
+            27,
+            35,
+            42,
+            49,
+            50
+          ],
+          "inspect_scene": [
+            12,
+            14,
+            20,
+            21,
+            26,
+            28,
+            48
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          4,
+          11,
+          32
+        ]
+      },
+      {
+        "context": "initial",
+        "condition": "before the first physical attempt, with the requested object's identity established",
+        "source_ids": [
+          1,
+          3,
+          5,
+          13,
+          17,
+          22,
+          23,
+          24,
+          34,
+          39,
+          45,
+          46,
+          47
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "visual": [
+            1,
+            13,
+            17,
+            23,
+            34,
+            39,
+            45,
+            46
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          3,
+          5,
+          22,
+          24,
+          47
+        ]
+      },
+      {
+        "context": "retry_grasp",
+        "condition": "the most recent physical action was a grasp reporting failure",
+        "source_ids": [
+          7,
+          10,
+          15,
+          19,
+          25,
+          29,
+          31,
+          33,
+          36,
+          41,
+          44
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "inspect": [
+            7,
+            44
+          ],
+          "reposition": [
+            25,
+            41
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          10,
+          15,
+          19,
+          29,
+          31,
+          33,
+          36
+        ]
+      },
+      {
+        "context": "held",
+        "condition": "the most recent physical action was a grasp reporting success",
+        "source_ids": [
+          18,
+          30,
+          40,
+          43
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "confirm": [
+            18,
+            30,
+            40
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          43
+        ]
+      },
+      {
+        "context": "task_other",
+        "condition": "none of the more specific active task contexts applies",
+        "source_ids": [
+          8,
+          38
+        ],
+        "disposition": "verify",
+        "representative_id": null,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": [
+          8,
+          38
+        ]
+      }
+    ]
+  }
+}

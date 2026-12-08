@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 77,
+  "input_sha256": "8e0b7af40aecde00d93987508f0272a0c3e2df3beaebec78c6d9bf74efe3ef9b",
+  "prior_count": {
+    "task": 111,
+    "action": 111
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_6_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_6_5/arm-5/attempt-0001/cell",
+      "run_id": "9ed55c58-f52f-4d31-9556-d9b0440acad8",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "111ca45b67f8f47056c856f84cb5c0e322cfc0d96d9ccbd8cc94676cb258560b",
+          "index": 1,
+          "seed": 1081193167,
+          "request_sha256": "aa9e9de445de239a5973a68bee6d242cf7fee5de2491880edea7b6fefbac4ae6",
+          "response_sha256": "6bf5d2e8cfb1108d6e15282c42ffe74a71f906d541317a6458f16283d6a34677",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "1265087a223feb127df43e8719d997a249b0a8122b3a5d52ed3a5709954fde6c",
+          "index": 2,
+          "seed": 625718472,
+          "request_sha256": "9271ee984054fc3c27478bae48df2e18fcdd49bf34ff4ef00ff78fb951dcd8ff",
+          "response_sha256": "fbf063c25bd9c3ad0e279e853189b2d8fbd3610a3d4d4d3a4a3f71c53ddde794",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_6_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_6_5/arm-5/attempt-0001/cell",
+      "run_id": "406a76cb-f9d6-4676-908d-ca2dcc2710d5",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "74736e5d5663f2a1ed35171354c0ac6b9ccfad662ceb147375f52f26aad9a077",
+          "index": 1,
+          "seed": 383356035,
+          "request_sha256": "55c689cb66110d0070a77bc22ae83d864cf179edba92748d1ca86f71f4dddcd9",
+          "response_sha256": "6e05ac18b55901b533231eab42a4352a7371273975c29c52b8b418392b07f95b",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "7924bdb07fba089c9804ec8c45317de587244ab3ab9bf9fe4ea365d350eb2a4c",
+          "index": 2,
+          "seed": 906592138,
+          "request_sha256": "7d88cd486b5a4e8461cab2d7d0e534137cfe33c8c2405571d3370def1e87b897",
+          "response_sha256": "a3b10ff29ee00e273299e54899d6c22fafe7b4b87db16ebd348dfb9858c01611",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly reviewing reference records before localizing and acting can delay progress if the scene is already sufficiently understood.",
+        "next_check": "Observe whether the agent proceeds to localization after a single reference review when the target is visible."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extending the initial reference review phase before scene inspection helped establish a stable plan for the pick-and-place sequence.",
+        "next_check": "Observe whether the agent commits to a single grasp strategy after the reference review phase without returning to earlier review steps."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "Prioritize segmentation attempts that yield higher confidence scores to ensure reliable target localization before contact.",
+        "next_check": "Verify that the selected segmentation mask has a confidence score significantly higher than previous attempts before proceeding to contact."
+      },
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "A move command that exhausts its step budget without meeting the commanded tolerance indicates a local navigation or control failure that should be flagged before proceeding.",
+        "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating the next action."
+      }
+    ]
+  }
+}

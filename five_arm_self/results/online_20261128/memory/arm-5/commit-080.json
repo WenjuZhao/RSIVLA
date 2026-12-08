@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 80,
+  "input_sha256": "baf4a87886be8ca62d79be6a4cd8475e48aa7c45a5b6f6ffa1b6dd94e7a84697",
+  "prior_count": {
+    "task": 116,
+    "action": 116
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_9_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_9_5/arm-5/attempt-0001/cell",
+      "run_id": "9ce18600-04d4-4334-9843-cdff4128f303",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "4960e70f296f38f5b839636c016be3885fd83eba0b937c386d78f1936b567ae3",
+          "index": 1,
+          "seed": 1906467324,
+          "request_sha256": "62d3fd925a8c714b21603001438dfb76d4825d5df7957989cdd2238937c17ca1",
+          "response_sha256": "b9f944713d769847f6e7189a39e13053f07dd33e30b792d9a5d1142b720c7706",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "d25295fe1f6a141b61c4eb2a17b93d602757823f5629e85402c0ff1aa40d5779",
+          "index": 2,
+          "seed": 2113717992,
+          "request_sha256": "b69dc24221d9df0e8f1399631c6b8d77e053287953daa9e8475a842e94ecee41",
+          "response_sha256": "980a72029c98ea490f26bd591ff464901b4f88bf3ac06408a916686c5e6b3915",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_9_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_9_5/arm-5/attempt-0001/cell",
+      "run_id": "7721ac16-2eb8-42b3-a96d-a6f7f88f6e88",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "dfa828480764b09b7ba52ae762585f25cc62604335c19ffe8966624a66539daa",
+          "index": 1,
+          "seed": 669823580,
+          "request_sha256": "eba737cb0899a7147618a96aa83d5c316bcbc0d502f5f809baafafa0a9cfc0b7",
+          "response_sha256": "a81afa2fa411892b3ea1a7e09f4f6ce6862e7521bf2bfef16b7f660672bce8db",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "677f8529945cf183344babdff4a8d0b44d3f60207cad9b3e0f42cc3d3d9278b7",
+          "index": 2,
+          "seed": 258546779,
+          "request_sha256": "46b0dd5ffc73f9aa3114170041b27189deb7156d664619327f8fef8cdee33bbd",
+          "response_sha256": "c2f677f090033bef843f023e494eb91ae995b6d248d12c54f545e5b0d2d2f136",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive reference review before localization can be effective if it precedes a successful camera-based localization and grasp.",
+        "next_check": "Verify that the final grasp attempt occurred only after a distinct localization phase following the reference reviews."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and scene inspection before localization can be a viable strategy for complex pick-and-place tasks.",
+        "next_check": "Observe whether the robot successfully localizes the target object after the initial review and inspection phases."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A reported grasp success with high lift and closed gripper does not confirm object possession if the descent phase was not completed.",
+        "next_check": "Verify that the gripper fully descended to the target surface before closing to ensure contact was made."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp primitive reporting success with a stable, closed gripper opening and sufficient lift height indicates a secure hold, but this should be verified by observing the object's position relative to the end-effector before proceeding.",
+        "next_check": "Confirm the object remains attached to the gripper during the initial ascent phase before initiating the transport move."
+      }
+    ]
+  }
+}

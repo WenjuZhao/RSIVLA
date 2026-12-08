@@ -1,0 +1,47 @@
+{
+  "arm": 6,
+  "wave": 91,
+  "input_sha256": "6c1f57c24f694e87f8286e2bbddc0dd1abb6255c2d296c7513f0260f9b0a8bb7",
+  "prior_count": {
+    "task": 124,
+    "action": 124
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_0_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_0_7/arm-6/attempt-0002/cell",
+      "run_id": "a003bf99-aa75-4479-8804-41d2099f8be0",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_0_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_0_7/arm-6/attempt-0003/cell",
+      "run_id": null,
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [],
+    "action": []
+  }
+}

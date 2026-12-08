@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 76,
+  "input_sha256": "c568ea60b5daf7e13d7369a77b33b8f271e46eea766342e0ef9d673746a72d26",
+  "prior_count": {
+    "task": 108,
+    "action": 108
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_5_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_5_5/arm-6/attempt-0001/cell",
+      "run_id": "bf65ce18-b23c-4f95-814f-633eb5d30645",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "2146fa89379e40a9bd2a9ffab76c2b7a6f18108694d223da3464cac1c50a0e17",
+          "index": 1,
+          "seed": 1671095149,
+          "request_sha256": "497b7ed3a62bb013c18881f8174ff7571e365c8af3989e323e0a7c7cf5aa4380",
+          "response_sha256": "99d8dc975eaf08a9520857293e88f9cd09d3610d95173dff8d967484218333f5",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "c269c77f8657c16a96a3c375216fc6675bfa259aee8b5b67084e57231d8e0b7b",
+          "index": 2,
+          "seed": 351623432,
+          "request_sha256": "12e7d5b5ec92a92df4d5b50bdc91e4db8a08df97c072734f3f8d9e18da95c7fb",
+          "response_sha256": "eabb718e41f8aa38138c3938ac8ffa2b6513bbc4dd61dad9b088daacbb0ed891",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_5_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_5_5/arm-6/attempt-0001/cell",
+      "run_id": "55f88388-a22a-4722-9c28-6cd52ce4ea3d",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "a6303c4acd11937862454d4b2ebd259f622db49011fa9b3c36ef9758a6cd0ca7",
+          "index": 1,
+          "seed": 973924076,
+          "request_sha256": "9542f51d397986946ad2c939e44eedf21b33d44118d97f5b90c649e4dff7ac2a",
+          "response_sha256": "a7b357d772526404cd7a98477c7364e4a57f5ce1b475eb96ea3c03da276708ef",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "863ab62d0a64d08f6eb98029850fce0750e5ac9950e603c60da94106604f30eb",
+          "index": 2,
+          "seed": 924607287,
+          "request_sha256": "33f20d60d84de9f6b1a3a71863930f1ca248c1184a0d55c5cf590e9b17d02738",
+          "response_sha256": "7f5af207d75e37a4f02b021a9cc9955c464888256cf7e8ddcc53567c9c73d216",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When a grasp is secured but the subsequent release or placement fails, prioritize repositioning the held object over immediately re-grasping it.",
+        "next_check": "Observe whether the robot moves the held object to a new location before attempting another grasp."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extending the review of reference records before attempting a grasp can help confirm the target's location when initial localization is ambiguous.",
+        "next_check": "Observe whether the robot pauses to re-verify the target's position after a failed or uncertain initial localization before attempting the next physical action."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a move command exhausts its step limit without reaching the commanded tolerance, the end-effector is likely not positioned for the subsequent release, risking a failed drop.",
+        "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating a release action."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A primitive reported failure during grasp does not necessarily indicate a failed pick if the subsequent release and goal completion succeed.",
+        "next_check": "Verify object possession by observing the object's position relative to the gripper after ascent, rather than relying solely on the primitive success flag."
+      }
+    ]
+  }
+}

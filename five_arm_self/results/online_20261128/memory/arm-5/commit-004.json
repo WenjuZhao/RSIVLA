@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 4,
+  "input_sha256": "b13d88958d9af4f21ac8eb41bac6a6577876cec3e67528689a4a7fa70effb6c6",
+  "prior_count": {
+    "task": 4,
+    "action": 4
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_3_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_3_3/arm-5/attempt-0001/cell",
+      "run_id": "474f09d2-e9b3-43ed-a55b-24df677ded68",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "481099d1c279b699c602e65140ac1575de4e6da0e5d804bfe138074caef0c863",
+          "index": 1,
+          "seed": 1527238787,
+          "request_sha256": "8317b352833ab505c94eeab54764febc3b1fa7c58c808ca82a2da62979f94c89",
+          "response_sha256": "2359bd802ff0e1b1cf0b287823d7e9ab2a88aaef786f139330839b71b2b5e7f3",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "fb67e92cadb615a8fd13c06cfc878b56c6a41e83f94e6803e3292b369a985047",
+          "index": 2,
+          "seed": 1079647892,
+          "request_sha256": "fcf3161807e0f10771b3f36751255a10775201924b8837dac3382d43964781c0",
+          "response_sha256": "68576050eb5b1d5c9e72e64397962644eaf0a9f8906486a97eb51e1ce821f44c",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_3_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_3_3/arm-5/attempt-0001/cell",
+      "run_id": "dfab3e4d-c7db-4f0c-a5bd-11bf3669bef6",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "7a2c2fc6285a5668b61b17ad104273b6a17ed27e0bcb7c943fde4c3e582f97f0",
+          "index": 1,
+          "seed": 88997853,
+          "request_sha256": "e4a1718bb21e664467e9977f053b930b2e04b212826dff8c458fec25441b4d94",
+          "response_sha256": "1009446c9a089ee06825cc049cd73a0793c76ede124ada8fc6e0124bff55ad0d",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "6f188dab444587b18e023cf70291eeebb7afe656db8da1b7abde938db65f21cf",
+          "index": 2,
+          "seed": 1342520227,
+          "request_sha256": "9df7f1bf64fa224433db54c488f3e5351a99a6bebf1aeffdff5427dd1f486fa5",
+          "response_sha256": "5cc22a1bf95d1e0c214f295f791a998792fea5974ca99261f7660c652c7b7425",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization immediately preceding a grasp attempt supports successful object acquisition.",
+        "next_check": "Verify that the final localization phase directly precedes the grasp attempt without intervening repositioning."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before grasping and after grip adjustment supports successful placement when the target is not immediately stable.",
+        "next_check": "Observe whether the robot maintains visual tracking of the target through the grasp and release sequence without losing the object from view."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports failure and fails to complete descent should not be followed by a release action.",
+        "next_check": "Verify the primitive success flag and descent completion status before initiating a release."
+      },
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "A motion command that exhausts its step budget without reducing distance indicates a failed approach or collision, requiring a re-localization or strategy change before retrying.",
+        "next_check": "Verify if the end-effector distance to the target decreased during the move or if the robot stalled against an obstacle."
+      }
+    ]
+  }
+}

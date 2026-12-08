@@ -1,0 +1,35 @@
+{
+  "wave": 54,
+  "arm": 4,
+  "input_sha256": "0c872390605a1bb522b81fa0e7c47d9f9e81b1c5ac0ba41f9048a2f1eb2f1a8a",
+  "prior_count": 83,
+  "sources": [
+    {
+      "cell": "libero_object_lan_3_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_3_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "a5ba9000-3784-4188-8466-e7138862256d",
+      "status": "ok",
+      "reflection_sha256": "cce24180b3775e9ecd4cd43ee044af918dc229db230185a40b3d9fae5bb19bd5",
+      "request_sha256": "85d66793ac5e3f05dbf277bfd3d8a651cd71a4626c5bcc9393d8399e55a46abe",
+      "response_sha256": "bac765740142e9c7caddcd0c2acad28c33901474f11ce415ecb8f73c899aebf5",
+      "seed": 145050473
+    },
+    {
+      "cell": "libero_object_object_3_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_3_3/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "f0bcc7b9-94ac-4649-8520-24afc4160b2d",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "localize",
+      "assessment": "failure",
+      "lesson": "A failed segmentation attempt with a low confidence score indicates the target is not reliably visible from the current viewpoint.",
+      "next_check": "Verify if the target is occluded or out of frame before attempting further localization."
+    }
+  ]
+}

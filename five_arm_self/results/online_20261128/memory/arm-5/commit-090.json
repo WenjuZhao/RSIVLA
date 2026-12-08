@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 90,
+  "input_sha256": "894de7c4c022b0eab1d6c93aa63640303d6b330b498926416852600db5242799",
+  "prior_count": {
+    "task": 128,
+    "action": 128
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_9_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_9_6/arm-5/attempt-0002/cell",
+      "run_id": null,
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_9_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_9_6/arm-5/attempt-0001/cell",
+      "run_id": "21f6ed0c-7133-4103-a6b8-1d753a9b6bb5",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "81fac408beab5834cdb8cca2142c1c948f1c094ac022d26fc0d6e0efd0fcaceb",
+          "index": 1,
+          "seed": 1028770549,
+          "request_sha256": "803c67b15a7a22d710b2909b43a0f7dd859c34997f930e218abdf88c0c3d2409",
+          "response_sha256": "7a47076762a7e878c74e1c60342b666eab12afd8601b53f9a61c74f59eede5e5",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "973beb9356f5b5a77d18bfd3e0fc19b587aa300c466c33b6635a99f3566ff34e",
+          "index": 2,
+          "seed": 1163109759,
+          "request_sha256": "32e77cba37a3746748c53f6e3723ecc8d1d44f362f5a98144c789ab1cc91dbbe",
+          "response_sha256": "a6ed0f83f937cd82c8a08c2cb6fa5e0444400971247e5ef737081791e77922a4",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, alternating between re-localization and repositioning is more effective than repeating the same grasp motion.",
+        "next_check": "Observe if the robot pauses to re-localize the target after a failed grasp before attempting again."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "Repeated grasp attempts that fail to close the gripper or lift the object indicate a misalignment or incorrect approach angle rather than a simple execution error.",
+        "next_check": "Verify the end-effector is centered over the target and the gripper is fully open before initiating the next grasp attempt."
+      }
+    ]
+  }
+}

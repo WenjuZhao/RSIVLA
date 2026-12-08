@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 7,
+  "input_sha256": "fa6a5928ec983c55bb4c2ea6e69139e0b791f2e4a54e6dd63de2224f4b32aeda",
+  "prior_count": {
+    "task": 10,
+    "action": 10
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_6_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_6_3/arm-6/attempt-0001/cell",
+      "run_id": "eda21c00-1e70-4743-b1e0-941ae8bdfbdb",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "36d51522c92ab52867c2226324f5c5e7fc076740902a9f7776bed8eaf01942d8",
+          "index": 1,
+          "seed": 1329109857,
+          "request_sha256": "ad118b9805d10cc31203f3e23896a0a81afba94b30b1b43b4c4bf628f9ccf235",
+          "response_sha256": "e4ad79ee2da0f4644ea1c890f6f4c8832648a3a4982256f06f71c4c7adb72ff4",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "49adbd3613d7413e7d44ff580dd1a2d1c2ebfe8b1046db22c34a6bba22c15ddb",
+          "index": 2,
+          "seed": 1279162318,
+          "request_sha256": "406b8ab7cb1c3cad5558aa34742713c1c27082975c7d20367226f70aec6829c7",
+          "response_sha256": "49f8653f5c8fbc4cbf586ac230d3c297972dccf509040d043b042bdbf853e566",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_6_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_6_3/arm-6/attempt-0001/cell",
+      "run_id": "3d58ecce-920f-4c64-88d7-e59ae3104016",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization before the first grasp attempt helped establish a stable reference for subsequent grip adjustments and repositioning.",
+        "next_check": "Verify that the object's position is confirmed from multiple camera angles before initiating the first grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a move command exhausts its maximum step budget without reaching the commanded tolerance, the end-effector is likely not at the intended target, so subsequent actions should be re-planned or verified rather than assumed successful.",
+        "next_check": "After a move that uses all available steps, check the final distance to the target against the commanded tolerance before proceeding."
+      }
+    ]
+  }
+}

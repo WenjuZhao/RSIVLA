@@ -1,0 +1,35 @@
+{
+  "wave": 5,
+  "arm": 4,
+  "input_sha256": "61e06c7dce839cdae9d4e6aeaf474426928ff6dd564a6025596b300bd9757381",
+  "prior_count": 7,
+  "sources": [
+    {
+      "cell": "libero_object_task_4_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_4_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "0cecb911-30ff-4ca6-ae16-1de1fa184b72",
+      "status": "ok",
+      "reflection_sha256": "a1c685f6bbc2bf3854cddeb8511dc3e963a3cca9ce5828e081b148a478d5a752",
+      "request_sha256": "6f108b5b6708ee3c2b1fcf7be1599c3dfc412a695130fde8f7ef8318daf3bd7f",
+      "response_sha256": "cc366540665b34e13bdab4a3a55f30f77eb47aa497c13188f139fa56e9f4a828",
+      "seed": 1267484151
+    },
+    {
+      "cell": "libero_object_swap_4_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_4_3/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "c99c3c9e-6d8d-4e19-b630-89050fbea78a",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move action exhausts its step budget without reaching the commanded tolerance, the subsequent release may occur at an incorrect position, risking object displacement.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating a release action."
+    }
+  ]
+}

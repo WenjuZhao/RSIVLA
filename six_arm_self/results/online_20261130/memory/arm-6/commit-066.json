@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 66,
+  "input_sha256": "833f4fcd8614cd08d6161f3a26dc5ca49b1f990f59398c6bd3931819841b17cd",
+  "prior_count": {
+    "task": 94,
+    "action": 94
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_5_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_5_4/arm-6/attempt-0001/cell",
+      "run_id": "3d9353ec-8281-4a53-b022-958473fe2639",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_5_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_5_4/arm-6/attempt-0001/cell",
+      "run_id": "3fddda2b-0f91-48cc-85a4-014c4ab2e599",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "5f7374b81cc346041b4408170ebec36bae99845777eafd336f34e7566e67d3da",
+          "index": 1,
+          "seed": 1111994754,
+          "request_sha256": "9dddc76379532776f9c52dcbba3ddcb991ad3ae36b0be8fc3845a641fc23df05",
+          "response_sha256": "138c63bf78fe50c2899068ca33bb01166e5d50ee8af1e8914c2b4380f0769f12",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "32fe69d0492ae7a299b3ddb8b42f636af7fa3efdb2225e13c18d099f6de4ca18",
+          "index": 2,
+          "seed": 409263741,
+          "request_sha256": "0c7824d2e2e979e63d497bf8541d5662e61a2047d831ae73652861c1c2a619e3",
+          "response_sha256": "481f32eb118dfc4d02ff7550b0e478c4d8b8562014544394ade3878d0fac74aa",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, alternating between repositioning and re-localizing from the camera before retrying the grasp is an effective strategy for eventually securing the object.",
+        "next_check": "Observe if the robot successfully grasps the object after a cycle of repositioning and re-localizing following a failed grasp attempt."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "Repeated grasp attempts that fail to achieve sufficient lift height indicate the object was not securely held, requiring a re-evaluation of the grasp approach rather than immediate transport.",
+        "next_check": "Verify that the end-effector achieves a stable lift height above the threshold before initiating a move to the target location."
+      }
+    ]
+  }
+}

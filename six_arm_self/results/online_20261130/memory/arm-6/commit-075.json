@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 75,
+  "input_sha256": "b1c5f27eabdc2b9338d0e3c6e586c32549359a1ea19edf86bef7cbec35fea3ee",
+  "prior_count": {
+    "task": 107,
+    "action": 107
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_4_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_4_5/arm-6/attempt-0001/cell",
+      "run_id": "8a018013-9523-4ac0-a14f-e204ffe36650",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "8a5dadb999ab1ce99aef3a1e546fff4d6345f8c5a989792e6a5f9a823e1c1004",
+          "index": 1,
+          "seed": 422310651,
+          "request_sha256": "7d6ad98138a55a99e33cd6bf8b083047ae3a79ddf884fed3e5bfbd418bdf2d50",
+          "response_sha256": "85d8a228d1e1f7d74309e0d7ffe9734ec21c83048476760931bb0b8252654c48",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "3b0f2e83e13bb26a028c311cb0c660deb83217b1aef98ac3ced79068904e2b20",
+          "index": 2,
+          "seed": 2046133454,
+          "request_sha256": "54f2deab4d27395583173a4a22d3bcdfda287c67e02cfccc4f142bb47dbad233",
+          "response_sha256": "23be520509fe4c13ef0ba305f4d9f075db1fc52f2a2b42372a248ff5a2919339",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_4_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_4_5/arm-6/attempt-0001/cell",
+      "run_id": "e0d61aeb-6bec-4e69-b774-e41a8713b0c7",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, interleaving scene inspection and re-localization before retrying the grasp helps recover from misalignment.",
+        "next_check": "Observe whether the agent pauses to re-localize the target after a failed grasp before attempting again."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "Repeated grasp attempts that fail to achieve sufficient lift height or maintain a closed gripper state indicate a need to re-evaluate approach alignment before retrying.",
+        "next_check": "Verify that the end-effector is centered over the target and that the gripper fully closes before initiating the lift phase."
+      }
+    ]
+  }
+}

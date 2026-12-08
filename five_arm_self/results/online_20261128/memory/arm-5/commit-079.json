@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 79,
+  "input_sha256": "05ff5b97999f560d9a41ee4e60a9a9844046b17456ec202e9f712a821fddccef",
+  "prior_count": {
+    "task": 114,
+    "action": 114
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_8_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_8_5/arm-5/attempt-0001/cell",
+      "run_id": "3457009e-6473-4fcd-afa9-c7e7e00c14d4",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "1a353a746be8dd6f405af7be74da1a8ddf105c9fea27f6cdcc292affa66dc06b",
+          "index": 1,
+          "seed": 1675291465,
+          "request_sha256": "4510bd2688b76ca4efe7fe4029d502403e9c9e3dbb1ddd1d8a8f5384a09655a5",
+          "response_sha256": "503db50494f803eed4b4d6cc6fbadb456035a35170b424d1b82003c1bb5a7387",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "ba00759952aa6c0c1975bc213248b48003d047a4c84019ad8b76ab4057e6d0e7",
+          "index": 2,
+          "seed": 569283539,
+          "request_sha256": "6d82c53ab9df64912b3584142f4f272971d12d0efd6a5cabd6ade616a6363288",
+          "response_sha256": "fab9715f6d39d154322fd7c2d0459870495177c0ee1d992e2d631e25d11fa5b3",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_8_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_8_5/arm-5/attempt-0001/cell",
+      "run_id": "14ffbd26-dc66-47e0-841b-7208987ffb3f",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "012dac7e7facb1aa1d213537fb6027fc678f20b0b69fe57bd4946e56ba4fab46",
+          "index": 1,
+          "seed": 1178694689,
+          "request_sha256": "8b214ed77245effdbfd3177ca6542bfb994aa73f9302e76e2e97eaffa9ec85dc",
+          "response_sha256": "33ded67d361b5c2b3f998606863082a57aa85f189f4e0b17525b5ac8dca389ee",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "6ab78933ce572d2fff8ea67123fa596d37e48590cef25e86044594c8fbf3a6a0",
+          "index": 2,
+          "seed": 1060364442,
+          "request_sha256": "2a82ea26e5e374b12f289b5eba546b99ad0b9656ee61d78801d97d4acab2bfd0",
+          "response_sha256": "973bb567f78ee3d4132b02a52514a4bb464c3f43541c1d089e58bab31f13f3db",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization phases before physical interaction helped stabilize the approach for a successful grasp.",
+        "next_check": "Observe whether the robot maintains a consistent localization phase duration before initiating the first grasp attempt."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and localization before the first grasp attempt supported a successful outcome.",
+        "next_check": "Observe whether the robot completes a stable localization phase before initiating the first physical interaction."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "failure",
+        "lesson": "Segmentation failures with low confidence scores should trigger a fallback to alternative localization methods rather than immediate retry.",
+        "next_check": "Verify if back-projection or manual observation was used to recover localization after segmentation failure."
+      },
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "Prioritize segmentation attempts that yield high confidence scores to ensure reliable target localization before grasping.",
+        "next_check": "Verify that the segmentation mask score exceeds a high confidence threshold before proceeding to back-projection."
+      }
+    ]
+  }
+}

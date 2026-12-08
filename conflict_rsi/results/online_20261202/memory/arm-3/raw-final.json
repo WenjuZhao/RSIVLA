@@ -1,0 +1,706 @@
+{
+  "task": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before and between grasp attempts supports successful manipulation when initial positioning is uncertain.",
+      "next_check": "Observe whether the agent re-localizes from camera after a failed grasp before attempting again."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before physical interaction supports successful localization and grasp planning.",
+      "next_check": "Verify that the object is clearly identified and its location confirmed before initiating the first approach."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization followed by a single grasp attempt and subsequent repositioning indicates that precise alignment is a critical prerequisite for successful manipulation.",
+      "next_check": "Verify if the object remains stable and visible after the repositioning phase before attempting the next grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained reference review followed by camera-based localization enabled successful object acquisition without replanning.",
+      "next_check": "Observe whether the agent transitions from reference review to localization without returning to earlier inspection phases."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a release attempt is followed by multiple repositioning actions, verify the object's final state before concluding the task is complete.",
+      "next_check": "Confirm the object is stationary and within the target region after the final repositioning sequence."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before physical interaction supports successful localization and grasping.",
+      "next_check": "Verify that the object is clearly identified and localized before initiating any physical approach."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, alternating between re-localization and contact-based manipulation can eventually secure the object.",
+      "next_check": "Observe whether the object is lifted or moved after a contact skill following a failed grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "failure",
+      "lesson": "Prolonged localization without a subsequent successful grasp indicates the visual estimate was insufficient for execution, requiring a strategy shift rather than repeated attempts.",
+      "next_check": "Verify if the grasp attempt resulted in object displacement or contact before concluding failure."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization before grasping can be interrupted by a failed grasp, requiring a return to repositioning rather than immediate release.",
+      "next_check": "Observe whether the agent re-enters a localization or repositioning phase after a grasp attempt fails before attempting release."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When an initial grasp attempt is followed by repositioning and a second grasp attempt, the planner should verify that the repositioning actually changed the approach geometry before committing to the next grasp.",
+      "next_check": "Confirm that the robot's end-effector pose differs measurably from the pre-repositioning pose before the subsequent grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained reference review followed by camera-based localization enabled successful execution without replanning.",
+      "next_check": "Observe whether the agent transitions from reference review to localization before attempting physical interaction."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly alternating between searching for a reference and reviewing records before inspecting the scene can delay localization without adding new information.",
+      "next_check": "Observe whether the agent transitions to direct scene inspection after the first failed reference lookup."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before physical approach enabled a successful grasp sequence.",
+      "next_check": "Verify that localization calls precede the first physical approach in the action log."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review before scene inspection can delay localization but may be necessary if the goal object is not immediately visible.",
+      "next_check": "Observe whether the first scene inspection occurs after multiple reference reviews or immediately after the first review."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, alternating between direct grasping and contact-based manipulation can eventually secure the object.",
+      "next_check": "Observe whether the object is lifted or moved after a contact skill following a failed grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained visual localization before the second grasp attempt helped recover from the initial placement failure.",
+      "next_check": "Observe whether the robot pauses to re-localize the target after a failed release before attempting a new grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt supported successful execution of the pick-and-place goal.",
+      "next_check": "Verify that the object is clearly visible and tracked in the camera feed before initiating the grasp motion."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp attempt is followed by a long repositioning phase before release, verify that the object is actually secured before committing to the transport phase.",
+      "next_check": "Confirm the object remains in the gripper after the repositioning phase concludes and before the release attempt begins."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, returning to camera-based localization before repositioning helps refine the target pose for a second attempt.",
+      "next_check": "Observe whether the robot re-localizes the target after a failed grasp before attempting to move or re-grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive reference review before localization can delay the transition to active scene inspection and camera-based positioning.",
+      "next_check": "Observe whether the agent initiates camera-based localization after a limited number of reference review calls rather than after a prolonged sequence."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive reference review before localization can delay the transition to physical interaction, but proceeding to grasp once the target is localized maintains task progress.",
+      "next_check": "Observe whether the agent initiates physical approach actions immediately after the first successful localization of the target object."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization effort before the first grasp attempt helped secure a successful outcome despite later repositioning.",
+      "next_check": "Observe whether the robot completes a stable grasp after a multi-step localization phase without immediate failure."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt helped establish a stable target position, reducing the need for extensive post-grasp correction.",
+      "next_check": "Observe whether the number of localization calls before the first grasp correlates with the number of subsequent grasp attempts required to secure the object."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization effort preceding a single grasp attempt allowed the system to recover from initial placement errors through repositioning rather than abandoning the task.",
+      "next_check": "Observe whether the robot adjusts its approach trajectory after the first failed grasp attempt instead of repeating the identical motion."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repositioning and grip adjustments rather than abandoning the target leads to eventual success.",
+      "next_check": "Observe whether the agent continues to refine its approach after the first two failed grasp attempts."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive reference review before localization can delay the transition to active scene inspection.",
+      "next_check": "Observe whether the agent initiates camera-based localization after a limited number of reference reviews."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before the first physical attempt helped establish a stable plan for the pick-and-place task.",
+      "next_check": "Observe whether the robot completes a sufficient number of reference and inspection calls before initiating the first grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing reference records before inspecting the scene can delay localization and action initiation.",
+      "next_check": "Observe whether the agent transitions to scene inspection or localization after the first reference review."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repeated grasp cycles combined with repositioning can eventually secure the object.",
+      "next_check": "Observe if the object remains in the gripper after the final grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp attempt is followed by a long repositioning phase before release, verify the object's secure hold before committing to the transport path.",
+      "next_check": "Observe if the object remains attached to the end-effector during the initial movement away from the source location."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When repeated repositioning fails to secure a grasp, explicitly switching to grip adjustment can resolve the hold.",
+      "next_check": "Observe if the object remains attached after the grip adjustment phase."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Returning to reference review after initial scene inspection helped confirm target identity before attempting contact.",
+      "next_check": "Verify that the target object is visually confirmed in the camera feed before initiating the pick action."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained visual localization before the first grasp attempt provided the necessary stability to recover from an initial grip failure and complete the task.",
+      "next_check": "Verify that the object remains visually tracked and stable before committing to a grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before a single grasp attempt supported successful completion of the pick-and-place task.",
+      "next_check": "Observe whether the robot maintains a stable visual lock on the target object immediately prior to initiating the grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained reference review before camera localization helped establish a stable target prior for the subsequent approach.",
+      "next_check": "Observe whether the number of reference review calls precedes the first camera localization phase."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before physical repositioning enabled a successful grasp sequence.",
+      "next_check": "Verify that the object remains visible and stable in the camera feed before initiating the approach motion."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp is secured but placement fails, prioritize repositioning the held object toward the target before attempting release or contact skills.",
+      "next_check": "Verify that the object is aligned with the target region before executing the release action."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization immediately preceding a grasp attempt supports successful object acquisition.",
+      "next_check": "Verify that the final localization phase directly precedes the first grasp attempt without intervening repositioning."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp or release attempt is followed by a return to camera-based localization, treat the localization as a verification step before committing to the next physical action.",
+      "next_check": "Observe whether the robot pauses to re-localize the target after a failed or uncertain manipulation attempt before moving again."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp attempt is followed by multiple repositioning steps before a release, verify that the object is actually secured before committing to the transport phase.",
+      "next_check": "Confirm the object remains attached to the end-effector during the first movement after the release attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, interleaving fresh camera localization with repositioning before retrying the grasp helps recover alignment without abandoning the task.",
+      "next_check": "Observe whether a new localization step occurs between a failed grasp and the subsequent successful grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before localization helped establish a stable plan for the pick-and-place task.",
+      "next_check": "Verify that the object's location and orientation are confirmed before initiating the first grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Returning to camera-based localization after a grasp attempt and subsequent repositioning helped align the release with the target.",
+      "next_check": "Observe whether the object is visually centered in the camera frame before executing the release."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, alternating between re-localization and repositioning is more effective than repeating the same grasp motion.",
+      "next_check": "Observe if the robot re-localizes the target after a failed grasp before attempting another grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt provided the necessary spatial context to execute a successful pick despite subsequent repositioning.",
+      "next_check": "Verify that the object's position is confirmed via visual feedback before initiating the first physical grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick despite multiple inspection cycles.",
+      "next_check": "Observe whether the robot maintains a stable localization phase immediately preceding the grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained visual localization before the first grasp attempt provided a stable basis for subsequent manipulation, reducing the need for extensive post-grasp corrections.",
+      "next_check": "Observe whether the number of repositioning steps after the initial grasp decreases when a longer localization phase precedes it."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing reference records before localizing the target can delay progress if the scene is already visible.",
+      "next_check": "Observe whether the agent proceeds to scene inspection after the first reference review without additional record checks."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extending the review of reference records before localizing the target helped establish a stable plan that led to a successful grasp.",
+      "next_check": "Observe whether the agent pauses to consolidate reference information before initiating the first localization attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before localization helped establish a stable plan for the pick-and-place task.",
+      "next_check": "Verify that the object's location and orientation are confirmed before initiating the first grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp is secured but the release fails, prioritize repositioning the object relative to the target before attempting another release rather than immediately adjusting the grip.",
+      "next_check": "Observe if the object is aligned with the target opening before the next release attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Re-localizing the target from the camera after a grasp attempt or repositioning helps maintain alignment for the next physical action.",
+      "next_check": "Verify that the target is centered in the camera view before initiating the next grasp or release."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When repeated repositioning fails to secure a grasp, switching to a contact-based manipulation skill can resolve the stall.",
+      "next_check": "Observe whether the object is displaced or secured after the contact skill is executed."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before and after grasp attempts supports successful manipulation when initial positioning is uncertain.",
+      "next_check": "Observe whether the robot re-localizes from camera after a failed or adjusted grasp before attempting release."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive reference review before localization can delay the first physical attempt, but proceeding to grasp after sufficient scene inspection supports goal completion.",
+      "next_check": "Observe whether the first grasp attempt occurs after a bounded number of inspection calls rather than after unbounded reference review."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization effort followed by a single grasp attempt and subsequent repositioning indicates that precise alignment is a critical prerequisite for successful manipulation.",
+      "next_check": "Verify if the object's position relative to the gripper changed significantly between the localization phase and the grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained reference review followed by camera-based localization enabled successful execution without replanning.",
+      "next_check": "Observe whether the agent transitions from reference review to localization before initiating physical interaction."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive reference review before localization can delay the transition to physical interaction, but proceeding to grasp after sufficient scene inspection supports goal completion.",
+      "next_check": "Observe whether the agent initiates physical approach actions after a defined number of reference review calls."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick-and-place sequence.",
+      "next_check": "Verify that the object is clearly visible and stable in the camera feed before initiating the grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing reference records before localizing from the camera helped align the plan with the target before attempting the grasp.",
+      "next_check": "Observe whether the robot confirms the target's identity and location via reference review before initiating the first grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization followed by a single grasp attempt and immediate repositioning indicates that precise visual alignment is a prerequisite for successful manipulation in this task.",
+      "next_check": "Verify if the object's position relative to the gripper changed significantly between the final localization and the grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Alternating between reference review and camera-based localization before attempting contact helped maintain spatial certainty for the final action.",
+      "next_check": "Verify that the object's position is confirmed by visual feedback immediately before initiating the contact skill."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Re-localizing the target from camera after a grasp attempt and before the next manipulation step helped maintain alignment for the final placement.",
+      "next_check": "Verify that the target is re-centered in the camera view after any failed or partial grasp before attempting the next action."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene localization before the first physical attempt supported a successful outcome.",
+      "next_check": "Verify that the target object is clearly identified and localized before initiating the first grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive reference review and camera localization before the first grasp attempt supported a successful outcome.",
+      "next_check": "Observe whether the robot completes a localization phase before initiating the first grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt established a stable reference that allowed subsequent repositioning to correct minor alignment errors without losing track of the target.",
+      "next_check": "Verify that the object remains visible and centered in the camera feed immediately before initiating the first grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera localization before a single grasp attempt allowed the initial grip adjustment to succeed without replanning.",
+      "next_check": "Observe whether the grasp attempt follows a stable localization phase or occurs after repeated failed localizations."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When grasp attempts repeatedly fail, sustained camera-based localization before the next approach is more effective than immediate repositioning.",
+      "next_check": "Observe whether the robot pauses to re-localize the target from multiple angles before attempting a new grasp after a failure."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and camera localization before the first grasp attempt supported a successful outcome.",
+      "next_check": "Verify that sufficient scene localization occurred before the first physical interaction."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with iterative repositioning and grip adjustments rather than abandoning the target can lead to eventual success.",
+      "next_check": "Observe whether the robot continues to refine its grasp strategy after the first two failed attempts."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repeated grasp-reposition cycles without changing the approach strategy can still lead to success if the object is eventually secured.",
+      "next_check": "Observe whether the object is lifted or moved after a sequence of repeated grasp attempts."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing reference information before localizing the target can delay the transition to physical action.",
+      "next_check": "Observe whether the agent proceeds to camera-based localization after a limited number of reference reviews."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp-release cycle fails to secure the object, returning to scene inspection and re-localization before the next attempt is a more effective recovery strategy than immediately retrying the grasp.",
+      "next_check": "Observe whether the agent pauses to re-localize the target after a failed release before initiating the next grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When an initial grasp attempt is followed by a return to camera localization before a second attempt, the planner should verify that the re-localization actually updated the target pose before retrying the grasp.",
+      "next_check": "Confirm that the second grasp attempt used a different or refined target position than the first."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing reference records before localizing the target can delay the transition to active scene inspection.",
+      "next_check": "Observe whether the agent proceeds to camera-based localization after the first reference review cycle."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Investing multiple initial steps in reviewing references and looking for context before physical interaction helped establish a stable plan for the subsequent manipulation sequence.",
+      "next_check": "Observe whether the agent pauses to gather scene context before initiating the first physical grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp attempt is followed by multiple repositioning steps before a release, verify that the object is actually secured before committing to the transport phase.",
+      "next_check": "Observe whether the object moves with the end-effector during the repositioning steps following a grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization before the first grasp attempt helped establish a stable reference for subsequent manipulation.",
+      "next_check": "Observe whether the robot maintains a consistent visual lock on the target before initiating the first grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization attempts preceding a grasp attempt can lead to successful manipulation even if initial grip adjustments are required.",
+      "next_check": "Observe whether the object is securely held after the first grasp attempt before proceeding to repositioning."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When an initial grasp attempt fails, persisting with repositioning and retrying the grasp is a viable strategy if the object remains accessible.",
+      "next_check": "Observe whether the object is still within the workspace and not obstructed after the first failed grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before and after a grasp attempt supports successful manipulation when initial positioning is uncertain.",
+      "next_check": "Observe whether the robot re-localizes from camera after a grasp attempt before proceeding to release."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt established a stable reference that supported subsequent repositioning and successful release.",
+      "next_check": "Verify that the object's position is confirmed via visual feedback before initiating the first physical interaction."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt provided the necessary spatial context to execute a successful manipulation sequence.",
+      "next_check": "Verify that the object's position is confirmed via visual feedback before initiating the first physical contact."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp attempt fails, immediately re-localize the target before repositioning to ensure the new approach aligns with the object's current state.",
+      "next_check": "Verify that a localization step occurs between a failed grasp and the subsequent repositioning."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repositioning and repeated grasp cycles is more effective than abandoning the task early.",
+      "next_check": "Observe whether the robot continues to adjust its position and retry grasping after the first failure."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp attempt is followed by repeated repositioning and localization, verify the object's current state before committing to a new grasp strategy.",
+      "next_check": "Confirm the object is still in the expected location and orientation after repositioning."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before a single grasp attempt allowed the task to complete without replanning.",
+      "next_check": "Verify that the localization phase concludes with a stable target estimate before initiating the grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before a single grasp attempt allowed the robot to recover from an initial failure and complete the task.",
+      "next_check": "Observe whether the robot re-localizes the target after a failed grasp before attempting again."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp or placement attempt stalls, extending the repositioning phase before switching to a different contact skill can resolve the issue without abandoning the current approach.",
+      "next_check": "Observe whether the robot completes the task after a prolonged repositioning phase following a failed grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Consolidating reference review before transitioning to camera-based localization and a single grasp attempt supports efficient task completion.",
+      "next_check": "Observe whether the agent completes reference review before initiating localization and grasp without intermediate replanning."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before physical interaction helped establish a stable plan for the task.",
+      "next_check": "Verify that the initial planning phase includes both reference review and scene inspection before any physical action is taken."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Interleaving reference review with camera-based localization before physical interaction helped maintain spatial certainty during the approach.",
+      "next_check": "Observe whether the agent pauses to re-verify target location after any significant change in camera viewpoint before attempting a grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive reference review before localization can delay the first physical attempt, but proceeding to camera-based localization after establishing context supports successful grasping.",
+      "next_check": "Observe whether the first grasp attempt occurs after a distinct shift from reference review to active scene localization."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Localizing the target immediately before the first grasp attempt, followed by a single grip adjustment, supported a successful lift without requiring repeated re-localization.",
+      "next_check": "Observe whether the object remains stably grasped after the initial grip adjustment before proceeding to repositioning."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extending reference review before camera localization helped maintain a stable plan for a successful pick-and-place.",
+      "next_check": "Observe whether the agent proceeds to localization only after reference review is complete."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt provided the necessary spatial context to recover from an initial release failure.",
+      "next_check": "Verify that the object remains visible and tracked in the camera feed immediately before initiating a grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repositioning and repeated grasp attempts rather than abandoning the task can lead to eventual success.",
+      "next_check": "Observe whether the robot continues to adjust its approach after a failed grasp or prematurely stops."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization and repositioning phases indicate that precise alignment required iterative refinement rather than a single attempt.",
+      "next_check": "Observe whether the robot pauses to verify alignment before committing to a grasp or release."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp attempt fails, prioritize re-localizing the target from the camera before attempting a second grasp rather than immediately repositioning the arm blindly.",
+      "next_check": "Verify that a camera-based localization step occurs between the first failed grasp and the second grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt provided the necessary spatial context to initiate a successful manipulation sequence.",
+      "next_check": "Verify that the object's position is confirmed via visual feedback before initiating the first physical grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick despite subsequent grip adjustments.",
+      "next_check": "Observe whether the robot maintains a stable visual lock on the target object immediately before initiating the grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before and after grasp attempts supports successful manipulation of small objects.",
+      "next_check": "Verify that localization phases occur both before initial approach and after any failed grasp or repositioning."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before physical interaction helped establish a stable plan for the pick-and-place task.",
+      "next_check": "Verify that the object's location and orientation are confirmed via visual inspection before initiating the first grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Alternating between reference review and active scene localization before attempting a grasp helped confirm target identity and position without unnecessary physical interaction.",
+      "next_check": "Observe whether the agent pauses to verify target location via camera or reference before initiating the first physical approach."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repeated grasp cycles rather than abandoning the task can lead to eventual success.",
+      "next_check": "Observe whether the robot continues attempting grasps after the first failure or stops prematurely."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained reference review before localization helped align the final grasp with the goal object.",
+      "next_check": "Verify that the object identified after reference review matches the target description before moving to grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, returning to camera-based localization before re-attempting the grasp helps refine the target position.",
+      "next_check": "Observe whether the robot re-localizes the target after a failed grasp before trying again."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick-and-place sequence.",
+      "next_check": "Verify that the object remains visually tracked immediately before the grasp command is issued."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, alternating between camera localization and repositioning before retrying the grasp improves success rates.",
+      "next_check": "Observe if the robot pauses to re-localize the target after a failed grasp before attempting again."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp attempt is followed by repositioning and then a second grasp attempt, the planner should verify the object's new pose before committing to a third attempt.",
+      "next_check": "Confirm the object is visible and stable in the camera view before initiating the next grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before the first grasp attempt supported successful localization and execution.",
+      "next_check": "Verify that sufficient scene context is gathered before initiating the first physical interaction."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before physical repositioning helped maintain spatial awareness during the approach phase.",
+      "next_check": "Observe whether the robot continues to verify object location via camera before each repositioning step."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization and repositioning phases were necessary to stabilize the grasp before release.",
+      "next_check": "Observe whether the object remains stable in the gripper after the repositioning phase concludes."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, interleaving repositioning and grip adjustments before retrying the grasp is more effective than repeating the same grasp motion.",
+      "next_check": "Observe whether the robot changes its approach angle or grip width after a failed grasp before attempting again."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repositioning and grip adjustments rather than abandoning the task leads to eventual success.",
+      "next_check": "Observe whether the robot continues to refine its approach after the first two failed grasp attempts."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before physical action supports successful localization and grasp execution.",
+      "next_check": "Verify that the number of reference review and inspection phases precedes the first physical action attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before localization helped establish a stable plan for the pick-and-place task.",
+      "next_check": "Observe whether the robot proceeds to localization without further reference review after the initial inspection phase."
+    }
+  ]
+}

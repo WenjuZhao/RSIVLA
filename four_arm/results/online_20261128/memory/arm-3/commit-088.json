@@ -1,0 +1,35 @@
+{
+  "wave": 88,
+  "arm": 3,
+  "input_sha256": "9cbd4f9d0b31589f9fa0546a2041d2792082ec32aa16cfd668d5849fac9665bc",
+  "prior_count": 129,
+  "sources": [
+    {
+      "cell": "libero_object_lan_7_6/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_7_6/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "18b0acca-49f1-46d6-95b3-4fc2638ad82d",
+      "status": "ok",
+      "reflection_sha256": "e4088639160f4028c78bff03507fcf4cc9dffca4682fc16323ee6c05b6871b55",
+      "request_sha256": "b52a693c914416f510d2b7dd969d5a551c79a41e8c8466a6b5934fd1db20c751",
+      "response_sha256": "356d808c48aa2b666f8676ce6aed6fcd86d58a8b641503a3b158c63ba66b7893",
+      "seed": 1933926660
+    },
+    {
+      "cell": "libero_object_object_7_6/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_7_6/arm-3/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "6bed9cef-cb6f-437a-b285-4b6f32baaffa",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing reference records before localizing the target can delay the transition to physical action.",
+      "next_check": "Observe whether the agent proceeds to scene inspection or localization after the second reference review."
+    }
+  ]
+}

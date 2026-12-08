@@ -1,0 +1,44 @@
+{
+  "wave": 4,
+  "arm": 4,
+  "input_sha256": "d02102d0cafb4d96bbe2ee0eb7bfb02504650f1e255e374f373d244361136f7c",
+  "prior_count": 5,
+  "sources": [
+    {
+      "cell": "libero_object_task_3_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_3_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "99bd02bf-f4b9-404d-95c3-0f3c606ac428",
+      "status": "ok",
+      "reflection_sha256": "29b8bdea3a06a4493bdaa149a7fb92148b9c636751756e17358163cfc615b17c",
+      "request_sha256": "7435f7449d2243fa4ffee231b2a256e6c828a56f506bd86e21537cebebe5d44e",
+      "response_sha256": "7d6ef0763cda0b6c61479b6312648fa661ebd35173a35c5fbffb30215d1ec62a",
+      "seed": 1527238787
+    },
+    {
+      "cell": "libero_object_swap_3_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_3_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "27850402-60c5-4b98-b152-183c25d68a51",
+      "status": "ok",
+      "reflection_sha256": "e34a20376fa0c9dd8795e2699b80d801cc1560c4283636a0f9b81f7a1136c5be",
+      "request_sha256": "afaa7de088005b374550edb5942145d0c9a1ca3ed7d40e08fc316e791df1dfe1",
+      "response_sha256": "adaa567f539587f3b6d3857a56a3e78bbfd3ed7a38e9a0e096b92004189f4a3a",
+      "seed": 88997853
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure and shows no descent completion may still result in possession if the object is later released at the target, so verify possession via post-grasp lift or visual confirmation rather than relying solely on primitive success flags.",
+      "next_check": "Check if the object moves with the end-effector during the ascent phase after the grasp attempt."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move that exhausts its step budget without reaching the target distance indicates a failed approach, requiring a re-localization or strategy change before attempting the next action.",
+      "next_check": "Verify that the final distance to the target is within the acceptable tolerance before proceeding to the next step."
+    }
+  ]
+}

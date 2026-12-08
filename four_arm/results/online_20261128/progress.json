@@ -1,0 +1,43 @@
+{
+  "status": "complete",
+  "detail": "",
+  "planned": 800,
+  "assessed": 800,
+  "scored": 637,
+  "session_started_at": "2026-11-29T03:49:14+00:00",
+  "updated_at": "2026-11-29T23:53:51+00:00",
+  "by_arm": {
+    "1": {
+      "success": 169,
+      "failure": 31,
+      "inconclusive": 0
+    },
+    "2": {
+      "success": 137,
+      "failure": 5,
+      "inconclusive": 58
+    },
+    "3": {
+      "success": 146,
+      "failure": 3,
+      "inconclusive": 51
+    },
+    "4": {
+      "success": 140,
+      "failure": 6,
+      "inconclusive": 54
+    }
+  },
+  "memory": {
+    "task": {
+      "committed_waves": 100,
+      "committed_lessons": 149
+    },
+    "action": {
+      "committed_waves": 100,
+      "committed_lessons": 146
+    }
+  },
+  "active": {},
+  "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes"
+}

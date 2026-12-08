@@ -1,0 +1,35 @@
+{
+  "wave": 91,
+  "arm": 3,
+  "input_sha256": "215c49b163043672ed2c47ee14512266dfefdbd054cfcea0d537992e1790dc70",
+  "prior_count": 134,
+  "sources": [
+    {
+      "cell": "libero_object_lan_0_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_0_7/arm-3/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "b253042c-e18d-4970-acdd-fdb17a9eeaee",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    },
+    {
+      "cell": "libero_object_object_0_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_0_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "7fb74aea-fd40-46fe-b40d-08de3fdb7c3c",
+      "status": "ok",
+      "reflection_sha256": "6f78524dece15f64bd5345a58c6797901ca52a9ddc34edeb9b15ec563a71c990",
+      "request_sha256": "4ea3bdea5b9e4765e12f53e8e5effb86b2a933c7dab3f2e8db3b0dadc83ec20d",
+      "response_sha256": "1236dcf739208a5a706793226bf5572e7cda21a121ea3daea9489f56b8e5e899",
+      "seed": 985740397
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt helped establish a stable target position for the subsequent manipulation.",
+      "next_check": "Verify that the target's visual position remains consistent across multiple localization calls before initiating the first grasp."
+    }
+  ]
+}

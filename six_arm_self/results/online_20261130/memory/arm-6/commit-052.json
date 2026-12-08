@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 52,
+  "input_sha256": "f6e0b92bcb53911399cc6ddc07ac7a7954f6ab4e31769d244feda1eb7c45dc13",
+  "prior_count": {
+    "task": 70,
+    "action": 70
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_1_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_1_3/arm-6/attempt-0001/cell",
+      "run_id": "45d09f04-e61c-4270-b2ae-7dc61fa14317",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "539181dcd0dfaa9e59d283d2809087096b253a9215b401a26f2ca43d7772728e",
+          "index": 1,
+          "seed": 1879984314,
+          "request_sha256": "f3624e2ebe20b2b19e1c9a78325835d8d26dbd61d43405f41ef1e44f3b3dca4e",
+          "response_sha256": "911a3f2ade80cdaf18e246cb845563b6bfe049b3a80bb3a27e7421fd60bc71da",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "c855cfec0c8be4abdf423926ab92cafc8676730d9b1d923a31407e843c6491d8",
+          "index": 2,
+          "seed": 1730123041,
+          "request_sha256": "3c24ed92bae04017846f468c07a1dfdb80a6685a68bde86317831e139bf91b1b",
+          "response_sha256": "f93f6796582a6804e6075a678a893f591835872f693c0d29ba1a46822f883106",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_1_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_1_3/arm-6/attempt-0002/cell",
+      "run_id": "0038fab5-08db-4ca1-9938-2c6eeb9f740a",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "e8eef03c55cb383ee9437b42aaf54d586f063e71c46fd7963141a18dd16f149e",
+          "index": 1,
+          "seed": 1536606343,
+          "request_sha256": "cb86de7abbc763b1fc50a60027007016f310efe468f14d2732701a73c0c3718f",
+          "response_sha256": "2b20cb48ac2c953641f36fb268916f75cb61db5f043f1ba59cb8e4a5735d1f78",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "17e3ce8bbfd69daa0a1a5fbb7577266350800da1729f266fcd30db7e995a5451",
+          "index": 2,
+          "seed": 47183018,
+          "request_sha256": "46491f23f1976db50421c3e05fc9225ce6aee5ee95779c7b9fe543024edb631b",
+          "response_sha256": "9178020214e9e5a8657340c8cbe29cc4d1ed19a7a3b668c536d47d08fb800f56",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and scene inspection before physical interaction helped establish a stable plan for the subsequent grasp sequence.",
+        "next_check": "Verify that the initial planning phase concludes with a clear target identification before any movement commands are issued."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick despite multiple repositioning steps afterward.",
+        "next_check": "Observe whether the robot completes a grasp attempt after a sequence of consecutive localization calls without intervening scene inspection."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "A move command that terminates before reaching the commanded tolerance indicates a failed approach, requiring a re-localization or alternative path before attempting the next action.",
+        "next_check": "Verify that the final distance is within the commanded tolerance before proceeding to the next step."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp primitive can report success based on lift height and gripper closure, but this does not guarantee the object is securely held if the gripper opening remains wide relative to the object size.",
+        "next_check": "Verify that the gripper opening significantly reduces after closure to match the expected object dimensions before lifting."
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "wave": 5,
+  "arm": 3,
+  "input_sha256": "9da9f8a7d4c3debb9d34da423768879c04f2705241756452b0fab05118455d68",
+  "prior_count": 7,
+  "sources": [
+    {
+      "cell": "libero_object_task_4_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_4_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "63f4dc13-ee68-4b8c-b3c9-fdf6eb904d33",
+      "status": "ok",
+      "reflection_sha256": "c61a2fc8491dbebab62b9bdbd76894f4abf07e7c7326a521dc939f2203c080e7",
+      "request_sha256": "02bed94296c1a68d682b71dd9be18e0b122e0ba8b4c1ece3c589903fab601263",
+      "response_sha256": "abc0246effb4e29dc3cebe166eef92716146f39713edbacab986af26809e4147",
+      "seed": 1267484151
+    },
+    {
+      "cell": "libero_object_swap_4_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_4_3/arm-3/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "977dbe97-b8b4-47c1-be0d-2fbfa2e00150",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before a single grasp attempt supported a successful pick-and-place sequence.",
+      "next_check": "Verify that the object remains visible and stable in the camera feed immediately before initiating the grasp."
+    }
+  ]
+}

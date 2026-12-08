@@ -1,0 +1,154 @@
+(APIServer pid=1901796) INFO 11-23 11:51:28 [utils.py:299] 
+(APIServer pid=1901796) INFO 11-23 11:51:28 [utils.py:299]        █     █     █▄   ▄█
+(APIServer pid=1901796) INFO 11-23 11:51:28 [utils.py:299]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.19.1
+(APIServer pid=1901796) INFO 11-23 11:51:28 [utils.py:299]   █▄█▀ █     █     █     █  model   /disk1/wjzh/LLMDM/models/Qwen3.8-27B
+(APIServer pid=1901796) INFO 11-23 11:51:28 [utils.py:299]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(APIServer pid=1901796) INFO 11-23 11:51:28 [utils.py:299] 
+(APIServer pid=1901796) INFO 11-23 11:51:28 [utils.py:233] non-default args: {'model_tag': '/disk1/wjzh/LLMDM/models/Qwen3.8-27B', 'enable_auto_tool_choice': True, 'tool_call_parser': 'qwen3_coder', 'host': '127.0.0.1', 'port': 43281, 'model': '/disk1/wjzh/LLMDM/models/Qwen3.8-27B', 'dtype': 'bfloat16', 'max_model_len': 65536, 'enforce_eager': True, 'served_model_name': ['Qwen3.8-27B'], 'reasoning_parser': 'qwen3', 'gpu_memory_utilization': 0.76, 'enable_prefix_caching': True, 'limit_mm_per_prompt': {'image': 8, 'video': 0}, 'max_num_batched_tokens': 2048, 'max_num_seqs': 1}
+(APIServer pid=1901796) INFO 11-23 11:51:28 [model.py:549] Resolved architecture: Qwen3_5ForConditionalGeneration
+(APIServer pid=1901796) INFO 11-23 11:51:28 [model.py:1678] Using max model len 65536
+(APIServer pid=1901796) WARNING 11-23 11:51:28 [config.py:441] Mamba cache mode is set to 'align' for Qwen3_5ForConditionalGeneration by default when prefix caching is enabled
+(APIServer pid=1901796) INFO 11-23 11:51:28 [config.py:461] Warning: Prefix caching in Mamba cache 'align' mode is currently enabled. Its support for Mamba layers is experimental. Please report any issues you may observe.
+(APIServer pid=1901796) [transformers] `Qwen2VLImageProcessorFast` is deprecated. The `Fast` suffix for image processors has been removed; use `Qwen2VLImageProcessor` instead.
+(APIServer pid=1901796) INFO 11-23 11:51:28 [config.py:281] Setting attention block size to 784 tokens to ensure that attention page size is >= mamba page size.
+(APIServer pid=1901796) INFO 11-23 11:51:28 [config.py:312] Padding mamba page size by 0.13% to ensure that mamba page size and attention page size are exactly equal.
+(APIServer pid=1901796) INFO 11-23 11:51:28 [vllm.py:790] Asynchronous scheduling is enabled.
+(APIServer pid=1901796) WARNING 11-23 11:51:28 [vllm.py:848] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none
+(APIServer pid=1901796) WARNING 11-23 11:51:28 [vllm.py:859] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.
+(APIServer pid=1901796) INFO 11-23 11:51:28 [vllm.py:1025] Cudagraph is disabled under eager mode
+(APIServer pid=1901796) INFO 11-23 11:51:28 [compilation.py:292] Enabled custom fusions: norm_quant, act_quant
+(APIServer pid=1901796) [transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+(EngineCore pid=1903771) INFO 11-23 11:51:43 [core.py:105] Initializing a V1 LLM engine (v0.19.1) with config: model='/disk1/wjzh/LLMDM/models/Qwen3.8-27B', speculative_config=None, tokenizer='/disk1/wjzh/LLMDM/models/Qwen3.8-27B', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=65536, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='qwen3', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False), seed=0, served_model_name=Qwen3.8-27B, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.NONE: 0>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_images_per_batch': 0, 'compile_sizes': [], 'compile_ranges_endpoints': [2048], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.NONE: 0>, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': True, 'static_all_moe_layers': []}
+(EngineCore pid=1903771) [transformers] `Qwen2VLImageProcessorFast` is deprecated. The `Fast` suffix for image processors has been removed; use `Qwen2VLImageProcessor` instead.
+(EngineCore pid=1903771) INFO 11-23 11:51:44 [parallel_state.py:1400] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://172.28.177.189:36117 backend=nccl
+(EngineCore pid=1903771) INFO 11-23 11:51:44 [parallel_state.py:1716] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108] EngineCore failed to start.
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108] Traceback (most recent call last):
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 1082, in run_engine_core
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]     return func(*args, **kwargs)
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 848, in __init__
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]     super().__init__(
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 114, in __init__
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]     self.model_executor = executor_class(vllm_config)
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]     return func(*args, **kwargs)
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/executor/abstract.py", line 103, in __init__
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]     self._init_executor()
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/executor/uniproc_executor.py", line 47, in _init_executor
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]     self.driver_worker.init_device()
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/worker/worker_base.py", line 312, in init_device
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]     self.worker.init_device()  # type: ignore
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]     ^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]     return func(*args, **kwargs)
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/worker/gpu_worker.py", line 283, in init_device
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]     self.requested_memory = request_memory(init_snapshot, self.cache_config)
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/worker/utils.py", line 413, in request_memory
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108]     raise ValueError(
+(EngineCore pid=1903771) ERROR 11-23 11:51:45 [core.py:1108] ValueError: Free memory on device cuda:0 (26.73/79.25 GiB) on startup is less than desired GPU memory utilization (0.76, 60.23 GiB). Decrease GPU memory utilization or reduce GPU memory used by other processes.
+(EngineCore pid=1903771) Process EngineCore:
+(EngineCore pid=1903771) Traceback (most recent call last):
+(EngineCore pid=1903771)   File "/home/wjzh/project/VLA_Tra/.venvs/motionvla-pi0/lib/python3.11/multiprocessing/process.py", line 314, in _bootstrap
+(EngineCore pid=1903771)     self.run()
+(EngineCore pid=1903771)   File "/home/wjzh/project/VLA_Tra/.venvs/motionvla-pi0/lib/python3.11/multiprocessing/process.py", line 108, in run
+(EngineCore pid=1903771)     self._target(*self._args, **self._kwargs)
+(EngineCore pid=1903771)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 1112, in run_engine_core
+(EngineCore pid=1903771)     raise e
+(EngineCore pid=1903771)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 1082, in run_engine_core
+(EngineCore pid=1903771)     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+(EngineCore pid=1903771)                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=1903771)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=1903771)     return func(*args, **kwargs)
+(EngineCore pid=1903771)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=1903771)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 848, in __init__
+(EngineCore pid=1903771)     super().__init__(
+(EngineCore pid=1903771)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/engine/core.py", line 114, in __init__
+(EngineCore pid=1903771)     self.model_executor = executor_class(vllm_config)
+(EngineCore pid=1903771)                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=1903771)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=1903771)     return func(*args, **kwargs)
+(EngineCore pid=1903771)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=1903771)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/executor/abstract.py", line 103, in __init__
+(EngineCore pid=1903771)     self._init_executor()
+(EngineCore pid=1903771)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/executor/uniproc_executor.py", line 47, in _init_executor
+(EngineCore pid=1903771)     self.driver_worker.init_device()
+(EngineCore pid=1903771)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/worker/worker_base.py", line 312, in init_device
+(EngineCore pid=1903771)     self.worker.init_device()  # type: ignore
+(EngineCore pid=1903771)     ^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=1903771)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=1903771)     return func(*args, **kwargs)
+(EngineCore pid=1903771)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=1903771)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/worker/gpu_worker.py", line 283, in init_device
+(EngineCore pid=1903771)     self.requested_memory = request_memory(init_snapshot, self.cache_config)
+(EngineCore pid=1903771)                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=1903771)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/worker/utils.py", line 413, in request_memory
+(EngineCore pid=1903771)     raise ValueError(
+(EngineCore pid=1903771) ValueError: Free memory on device cuda:0 (26.73/79.25 GiB) on startup is less than desired GPU memory utilization (0.76, 60.23 GiB). Decrease GPU memory utilization or reduce GPU memory used by other processes.
+[rank0]:[W1123 11:51:45.349318953 ProcessGroupNCCL.cpp:1553] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+(APIServer pid=1901796) Traceback (most recent call last):
+(APIServer pid=1901796)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/bin/vllm", line 10, in <module>
+(APIServer pid=1901796)     sys.exit(main())
+(APIServer pid=1901796)              ^^^^^^
+(APIServer pid=1901796)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/entrypoints/cli/main.py", line 75, in main
+(APIServer pid=1901796)     args.dispatch_function(args)
+(APIServer pid=1901796)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/entrypoints/cli/serve.py", line 122, in cmd
+(APIServer pid=1901796)     uvloop.run(run_server(args))
+(APIServer pid=1901796)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/uvloop/__init__.py", line 92, in run
+(APIServer pid=1901796)     return runner.run(wrapper())
+(APIServer pid=1901796)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1901796)   File "/home/wjzh/project/VLA_Tra/.venvs/motionvla-pi0/lib/python3.11/asyncio/runners.py", line 118, in run
+(APIServer pid=1901796)     return self._loop.run_until_complete(task)
+(APIServer pid=1901796)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1901796)   File "uvloop/loop.pyx", line 1515, in uvloop.loop.Loop.run_until_complete
+(APIServer pid=1901796)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/uvloop/__init__.py", line 48, in wrapper
+(APIServer pid=1901796)     return await main
+(APIServer pid=1901796)            ^^^^^^^^^^
+(APIServer pid=1901796)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/entrypoints/openai/api_server.py", line 672, in run_server
+(APIServer pid=1901796)     await run_server_worker(listen_address, sock, args, **uvicorn_kwargs)
+(APIServer pid=1901796)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/entrypoints/openai/api_server.py", line 686, in run_server_worker
+(APIServer pid=1901796)     async with build_async_engine_client(
+(APIServer pid=1901796)   File "/home/wjzh/project/VLA_Tra/.venvs/motionvla-pi0/lib/python3.11/contextlib.py", line 210, in __aenter__
+(APIServer pid=1901796)     return await anext(self.gen)
+(APIServer pid=1901796)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1901796)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/entrypoints/openai/api_server.py", line 100, in build_async_engine_client
+(APIServer pid=1901796)     async with build_async_engine_client_from_engine_args(
+(APIServer pid=1901796)   File "/home/wjzh/project/VLA_Tra/.venvs/motionvla-pi0/lib/python3.11/contextlib.py", line 210, in __aenter__
+(APIServer pid=1901796)     return await anext(self.gen)
+(APIServer pid=1901796)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1901796)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/entrypoints/openai/api_server.py", line 136, in build_async_engine_client_from_engine_args
+(APIServer pid=1901796)     async_llm = AsyncLLM.from_vllm_config(
+(APIServer pid=1901796)                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1901796)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/engine/async_llm.py", line 225, in from_vllm_config
+(APIServer pid=1901796)     return cls(
+(APIServer pid=1901796)            ^^^^
+(APIServer pid=1901796)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/engine/async_llm.py", line 154, in __init__
+(APIServer pid=1901796)     self.engine_core = EngineCoreClient.make_async_mp_client(
+(APIServer pid=1901796)                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1901796)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=1901796)     return func(*args, **kwargs)
+(APIServer pid=1901796)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1901796)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/engine/core_client.py", line 130, in make_async_mp_client
+(APIServer pid=1901796)     return AsyncMPClient(*client_args)
+(APIServer pid=1901796)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1901796)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=1901796)     return func(*args, **kwargs)
+(APIServer pid=1901796)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1901796)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/engine/core_client.py", line 887, in __init__
+(APIServer pid=1901796)     super().__init__(
+(APIServer pid=1901796)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/engine/core_client.py", line 535, in __init__
+(APIServer pid=1901796)     with launch_core_engines(
+(APIServer pid=1901796)   File "/home/wjzh/project/VLA_Tra/.venvs/motionvla-pi0/lib/python3.11/contextlib.py", line 144, in __exit__
+(APIServer pid=1901796)     next(self.gen)
+(APIServer pid=1901796)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/engine/utils.py", line 998, in launch_core_engines
+(APIServer pid=1901796)     wait_for_engine_startup(
+(APIServer pid=1901796)   File "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191/lib/python3.11/site-packages/vllm/v1/engine/utils.py", line 1057, in wait_for_engine_startup
+(APIServer pid=1901796)     raise RuntimeError(
+(APIServer pid=1901796) RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}

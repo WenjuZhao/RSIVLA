@@ -1,0 +1,44 @@
+{
+  "wave": 96,
+  "arm": 4,
+  "input_sha256": "817a10ed8b74a5563b5d04b446e439951ae0be55b7fe4c8c820d0fa8401186bf",
+  "prior_count": 140,
+  "sources": [
+    {
+      "cell": "libero_object_lan_5_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_5_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "5a10de6b-12e1-43e2-8542-a985437ee1c7",
+      "status": "ok",
+      "reflection_sha256": "c1f45ae222d1f3e0fb1f8155ceaeacfe2b6c6de5ecc96c4f7697193e46286c7b",
+      "request_sha256": "8b0688af176777ed32daca3485b36742f10176b25bcaf60408f5d7749f567a93",
+      "response_sha256": "7402b18d437808baddaceec6f33a6ab42b111dffde19d34519251de0280e2124",
+      "seed": 1991950674
+    },
+    {
+      "cell": "libero_object_object_5_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_5_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "386d28bc-292a-4f8a-8627-dd9a0989102f",
+      "status": "ok",
+      "reflection_sha256": "7d9bae3ae18512a4d6a880dd7d8e666a9bd6d50b9fcad5b895c909393b583616",
+      "request_sha256": "fdf340c2d0c5c4f010d1053ff04493cff2506a25913d327d03f2d46231063742",
+      "response_sha256": "66e361e176ecbe6c3ed8e2abae80c8dfbdb06e55d967436f0dcdfc82f4f3ff26",
+      "seed": 462405801
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move command exhausts its step budget without reaching the commanded tolerance, the end-effector is likely not positioned for the subsequent action.",
+      "next_check": "Verify the final distance to the target is within the commanded tolerance before initiating the next primitive."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive reported failure with a low final gripper opening does not confirm a failed grasp if the object is later released successfully.",
+      "next_check": "Verify object possession by observing the object move with the end-effector during ascent before trusting the primitive success flag."
+    }
+  ]
+}

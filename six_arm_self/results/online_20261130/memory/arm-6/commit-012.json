@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 12,
+  "input_sha256": "fc3e0eeb896814f55c1e75a96f8bffc3a7652adfe6f21a038708b8a6f10b28c3",
+  "prior_count": {
+    "task": 16,
+    "action": 16
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_1_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_1_4/arm-6/attempt-0001/cell",
+      "run_id": "0c2e2e1f-2f8f-43ef-a75c-8e4a793ad9b8",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "9a1365ecdef8439e5b30b9fe62e151339b86436199399f2338bf0830dcbb6a0f",
+          "index": 1,
+          "seed": 1671517060,
+          "request_sha256": "a120bfc1f2f6b52eba6a7d7ed1a9ac63b958fa42a554a4513faeaf318a6bc1ec",
+          "response_sha256": "67ec3831895add507d93243f08c5d3e1ee1f48a50356b331b82f710ae8158486",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "5143920b78826c93b8137ad9aa38e0c03cb48159de86acd5fa25f2b82ab4852f",
+          "index": 2,
+          "seed": 922649988,
+          "request_sha256": "d490c3e44e598afcf373a46a4a8b17c4ce85a92cfc6c112566347c32e106c98f",
+          "response_sha256": "9093a3fa571abaca7b1c8785372f01b612df6e110d6f84f1f93e1e31a8aa3cf3",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_1_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_1_4/arm-6/attempt-0001/cell",
+      "run_id": "f196cf89-7453-4a18-a3a2-b66e38188b16",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "a6f64f9b69a4cff1d5f01da8ed0f7d30cca2155a11b1c4f9c1145c529a7d11fb",
+          "index": 1,
+          "seed": 1612853080,
+          "request_sha256": "4ef4bfe7e5fc9d38a72d38f957fce94ea39fe89106a75ca513845cc23bcdd4b5",
+          "response_sha256": "664c8b2f2948d586d5f6b5b6ac095752f1f2f958cc7e7bd9c37c294fdd8cfa10",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "fc5c76fa0ac75270636a5aa4d9610f3a4364ae07b111a924c586af9640990e4e",
+          "index": 2,
+          "seed": 1908535276,
+          "request_sha256": "1d2199536f90b4b5f8015bcd13c929cd61d89ce7249c0ec18f622e2309180d45",
+          "response_sha256": "b4ca07fe9aa961cc1dfa7550ad77976b7db2e5ae7b5b9d0b390f46d7138a6baa",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization attempts before the first grasp attempt helped establish a stable reference for the subsequent repositioning and successful grasp.",
+        "next_check": "Observe whether multiple localization calls precede the first grasp attempt in a similar pick-and-place task."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization followed by iterative repositioning after a grasp attempt is a viable strategy for completing pick-and-place tasks.",
+        "next_check": "Observe whether the robot transitions from localization to repositioning after the first grasp attempt without abandoning the task."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp attempt that fails to exceed the lift threshold may indicate insufficient contact or an unstable object, requiring a re-localization before retrying.",
+        "next_check": "Verify if the object moved or shifted after the failed lift attempt."
+      },
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "Retrying segmentation after an initial failure with a low confidence score can yield a usable localization for subsequent actions.",
+        "next_check": "Verify that a subsequent localization attempt produces a higher confidence score and a valid mask before proceeding to motion planning."
+      }
+    ]
+  }
+}

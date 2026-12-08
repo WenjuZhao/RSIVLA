@@ -1,0 +1,35 @@
+{
+  "wave": 45,
+  "arm": 3,
+  "input_sha256": "e87308536eac52d24a5bc7a71f42f419d28471680770e508eaaffca3d84467f9",
+  "prior_count": 67,
+  "sources": [
+    {
+      "cell": "libero_object_task_4_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_4_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "9bd34bb3-73d4-4fb2-875a-226a28bea778",
+      "status": "ok",
+      "reflection_sha256": "1a72a51b07f3fa475e315d06efcf608e3870029b47cb99f1d3e35933568d0555",
+      "request_sha256": "0849adf7af9d93b20c89543d627ad5eff7adeef43ffeeeaa855e17bdfe3c16a5",
+      "response_sha256": "26492d75d4320e190aba183087fd45f1f2ade6871a8812c3f0b4b22525b8b293",
+      "seed": 800574172
+    },
+    {
+      "cell": "libero_object_swap_4_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_4_7/arm-3/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "99663051-8d06-4eaf-9bbc-9345c0796901",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection preceded successful localization, suggesting that establishing a stable visual context before attempting manipulation is a robust planning strategy.",
+      "next_check": "Observe whether the agent pauses to verify scene layout before initiating the first physical movement."
+    }
+  ]
+}

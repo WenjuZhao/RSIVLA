@@ -1,0 +1,44 @@
+{
+  "wave": 89,
+  "arm": 3,
+  "input_sha256": "738a6e6bc986663e46ade909e7ed0aff2ad13c06c53699a40ab7bffcf05b2993",
+  "prior_count": 130,
+  "sources": [
+    {
+      "cell": "libero_object_lan_8_6/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_8_6/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "87643a7e-f2a4-4bb7-aa43-c62759a49682",
+      "status": "ok",
+      "reflection_sha256": "d76a97919830e58d2ae53e88d371493a4e9ff320084939e21a544b26d8691de6",
+      "request_sha256": "13d2e4f0e8b62530b7da81ee28c46a58430317dc427f5b2114a8e616cee23da8",
+      "response_sha256": "842b612d738facc4d61a8babc6007d511a9fe2f80b1f0feee78a8929b144451b",
+      "seed": 1562893746
+    },
+    {
+      "cell": "libero_object_object_8_6/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_8_6/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "9c89b1b9-15dc-45b5-8901-18ca8495283d",
+      "status": "ok",
+      "reflection_sha256": "428b294d0d0539d66591a19c00e3adbcbb80a0df2647e12cdc5ecbb7dc15d0c0",
+      "request_sha256": "28181306720378e41340bc455f177b49d7e9e98af2b032844ae636e807a4f29e",
+      "response_sha256": "42473048909f1eab2369706eb18d120ae2f5787f2e44da7746e427f193d8fdac",
+      "seed": 619130339
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly consulting reference records before localizing the target can delay the transition to physical interaction.",
+      "next_check": "Observe whether the agent proceeds to camera-based localization after the first reference review."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extending the initial reference review phase before scene inspection helped establish a stable target identity before physical interaction.",
+      "next_check": "Observe whether the agent commits to a single target identity before initiating the first physical approach."
+    }
+  ]
+}

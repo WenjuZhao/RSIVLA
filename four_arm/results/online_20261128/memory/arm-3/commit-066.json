@@ -1,0 +1,35 @@
+{
+  "wave": 66,
+  "arm": 3,
+  "input_sha256": "3baa8592bd977964ea1f19606828f92fc29189fc1d26a8d515c948928dc983e9",
+  "prior_count": 97,
+  "sources": [
+    {
+      "cell": "libero_object_lan_5_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_5_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "25e5c18d-a942-4fce-a6af-7046a4a46059",
+      "status": "ok",
+      "reflection_sha256": "92746d7cfb4ef7d5fc0ccb87db8099dcf3ddb3a935132e8bd8b3fbdf0ef684be",
+      "request_sha256": "ce50059a182e0a4b704ff795125d54ca94f12ff80000ab3508d13f3f97d663b7",
+      "response_sha256": "f37ee6372bdec6503f208427c231a644c76b8b6991bc89b41261f8577404239b",
+      "seed": 334380720
+    },
+    {
+      "cell": "libero_object_object_5_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_5_4/arm-3/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "6fca563c-8e32-4918-a000-7c623cd28c0a",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before localization helped establish a stable plan for the pick-and-place task.",
+      "next_check": "Verify that the object and target locations are clearly identified before initiating the first physical approach."
+    }
+  ]
+}

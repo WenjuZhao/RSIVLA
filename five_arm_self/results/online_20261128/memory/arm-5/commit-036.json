@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 36,
+  "input_sha256": "c00d4c5c20ac6d564f0f000d10946f32cee4c5c8bb1b8340cbf9a749fc86871d",
+  "prior_count": {
+    "task": 55,
+    "action": 55
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_5_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_5_6/arm-5/attempt-0001/cell",
+      "run_id": "4b0fdfcd-c5c6-4dd7-a680-145ab2608310",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "7663b19a4dbe1486ea44ee91fed25521a9eee064b8bb4fd9ef866325a84cf0a3",
+          "index": 1,
+          "seed": 494795796,
+          "request_sha256": "1f8e8d7c8310254f5fa9e9075d4ab38aab83004cd57fa75b031deaf7b3885139",
+          "response_sha256": "223994375b85a55499689a7c0c409e87c0e1b0cbf76f3256756339d3dd696afb",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "38ce13760b0fe469260ef96debeb937584b4c06e529f7cc1fd0e46da3873aabd",
+          "index": 2,
+          "seed": 474178369,
+          "request_sha256": "79e0671403a379cf61604b71c92f5c0295abfa2e22614ddac45c77a41f700eb0",
+          "response_sha256": "97aed3436febb30d01846b0267bcc796fa9958b44c090776c29006f3049a8d6f",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_5_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_5_6/arm-5/attempt-0001/cell",
+      "run_id": "72266865-4481-4d4d-8cfe-babe5bdd4d84",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "db4f69992c5b86eea3d5c3eba981fde0a08a95f58f22aee8039c42d48b9721de",
+          "index": 1,
+          "seed": 471979169,
+          "request_sha256": "9b97b48098ca8388e7ed357654e7fc2ad1a8a8715563ea57a4f98b3bd53f29d1",
+          "response_sha256": "982b4e0932785bec8ba30fa34bf531b31e04c0ba052976c5753e37754dfead43",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "a76483278e5e8e89940c32889a548070cd67002c231a7b5197166d95ed58cf65",
+          "index": 2,
+          "seed": 1896362419,
+          "request_sha256": "bcbee7d6761336d78d8c4cf57f9c852a1d0a32cff534849386d169261f57bd21",
+          "response_sha256": "1b8a19227446dde43462e97e1ae4bf72f63e562f8df9451d903d6580e4718603",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Prioritizing reference review and scene inspection before physical interaction establishes a stable context for subsequent localization and grasping.",
+        "next_check": "Verify that the initial planning phase includes explicit reference or scene inspection steps before any movement commands are issued."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly reviewing references before inspecting the scene can delay localization without adding necessary context.",
+        "next_check": "Observe whether the agent transitions to scene inspection after a single reference review cycle."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive reporting success with minimal lift and incomplete descent indicates a failed or unstable interaction rather than a secure hold.",
+        "next_check": "Verify that the end-effector achieves a significant vertical lift and completes the full descent phase before accepting a grasp as successful."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive that reports failure and shows no descent completion may still result in a successful episode if subsequent moves maintain a consistent, reduced gripper opening.",
+        "next_check": "Verify whether the object's position changes relative to the gripper during the ascent phase to confirm possession."
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "status": "paused",
+  "detail": "SystemExit: 143",
+  "updated_at": "2026-11-28T09:01:45+00:00",
+  "session_started_at": "2026-11-28T08:51:19+00:00",
+  "planned": 800,
+  "assessed": 2,
+  "scored": 2,
+  "by_arm": {
+    "1": {
+      "success": 1,
+      "failure": 0,
+      "inconclusive": 0
+    },
+    "2": {
+      "success": 0,
+      "failure": 0,
+      "inconclusive": 0
+    },
+    "3": {
+      "success": 1,
+      "failure": 0,
+      "inconclusive": 0
+    },
+    "4": {
+      "success": 0,
+      "failure": 0,
+      "inconclusive": 0
+    }
+  },
+  "unscored_after_retries": [],
+  "active": {},
+  "archive": "/shared/ssd/wjzh/RSIVLA/four_arm_20261128_seed20261128/episodes"
+}

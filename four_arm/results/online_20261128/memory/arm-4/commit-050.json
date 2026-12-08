@@ -1,0 +1,44 @@
+{
+  "wave": 50,
+  "arm": 4,
+  "input_sha256": "a9b0bb72b157fd470e532299a3e0967b96b1a33826d542a324fcfe0acd75428e",
+  "prior_count": 79,
+  "sources": [
+    {
+      "cell": "libero_object_task_9_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_9_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "d8ba36e7-101e-4bf9-a662-cbc28c9f998c",
+      "status": "ok",
+      "reflection_sha256": "2c75240b955deb2955a06e053872ab21a3fb390b5dc09cbcb9aea6f5fa25801b",
+      "request_sha256": "daa839f638590085bc2a123358e045fd5582a13c752285f837d5511bae07ff6a",
+      "response_sha256": "ca3e5a2c91b75591e78c08ecdba17fb64d0c7944792caab91b19eb13089039ab",
+      "seed": 1524235668
+    },
+    {
+      "cell": "libero_object_swap_9_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_9_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "7ccc7ca2-b4fa-4af6-b6ac-8a5d382994d8",
+      "status": "ok",
+      "reflection_sha256": "884995ff1df9d55218ee879d8757f1d2fbfb8f0b7af081a927896bf28ef85215",
+      "request_sha256": "9407a0ae216b151debff6e1ecbf6683429e965d3b9314f57d8448a09a5384d00",
+      "response_sha256": "3a8b0666f072be998abe24488c8d67df85fda749b121efc0d62f25643b131ba8",
+      "seed": 1245263051
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a positioning move exhausts its step budget without reaching the commanded tolerance, the subsequent grasp attempt is likely to fail due to misalignment.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating a grasp primitive."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "Repeated grasp attempts that fail to lift the object indicate the initial approach or grip position is insufficient, requiring a re-localization and new approach rather than immediate retry.",
+      "next_check": "Verify that the end-effector is centered over the target and that the gripper closes fully before attempting a lift."
+    }
+  ]
+}

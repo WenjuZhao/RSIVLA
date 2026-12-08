@@ -1,0 +1,35 @@
+{
+  "wave": 65,
+  "arm": 4,
+  "input_sha256": "f3dda1e14a5659eade22e16c0264aed4d954265b6f3180cf1e32cbb9f342d454",
+  "prior_count": 98,
+  "sources": [
+    {
+      "cell": "libero_object_lan_4_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_4_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "c1668087-18a6-41bc-8fe9-7dcd531d6c9b",
+      "status": "ok",
+      "reflection_sha256": "65fd94bef0db20ac4d6d4142523d098051648ceede54072303e5949f4901149a",
+      "request_sha256": "3d01f295c60dd53414551d16851397def1bed28d18812eb2038134327312d71f",
+      "response_sha256": "6fe0fb47c229bf535d3d3e49dad27afac9bd23788e98c4f683d132b781736549",
+      "seed": 2143938565
+    },
+    {
+      "cell": "libero_object_object_4_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_4_4/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "e84bb0d9-df6b-4359-866d-4597c493940f",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive report of failure during a grasp does not necessarily indicate that the object was not lifted, as the episode still reached the native goal.",
+      "next_check": "Verify if the object's position changed relative to the end-effector after the grasp attempt despite the failure flag."
+    }
+  ]
+}

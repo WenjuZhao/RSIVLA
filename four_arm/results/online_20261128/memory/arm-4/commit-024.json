@@ -1,0 +1,35 @@
+{
+  "wave": 24,
+  "arm": 4,
+  "input_sha256": "d4ab95272159811d92b4650994d7e4272c2e38d6efaa7174916760625f17ea8b",
+  "prior_count": 38,
+  "sources": [
+    {
+      "cell": "libero_object_task_3_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_3_5/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "9a4f6bf0-296e-4d2b-b6fc-bfff91e51b0e",
+      "status": "ok",
+      "reflection_sha256": "18c248e777b9a93bd20118a24cd41aa7fa3b8fd48ece1ac9b8363c731f160d46",
+      "request_sha256": "dfa782192c315b126c1f45341ea37ceba561dfee5f18cd042452e95d99c70d53",
+      "response_sha256": "c4aa1601dfb8e09ff7f367ff744adcf9be2e3606692710a8c793fdd8ef5531c0",
+      "seed": 1634489326
+    },
+    {
+      "cell": "libero_object_swap_3_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_3_5/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "92495d32-f6d8-45af-8fa7-0ce54b6ebb96",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move that exhausts its step budget without meeting the commanded tolerance indicates a local navigation or alignment failure that should be detected before proceeding to release.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating the release action."
+    }
+  ]
+}

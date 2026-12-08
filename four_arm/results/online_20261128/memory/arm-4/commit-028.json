@@ -1,0 +1,35 @@
+{
+  "wave": 28,
+  "arm": 4,
+  "input_sha256": "a25cdee0f2c2b9dadb212a281d39421b1c53a69fb2f5a7f8829079f6283dbabf",
+  "prior_count": 44,
+  "sources": [
+    {
+      "cell": "libero_object_task_7_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_7_5/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "a7ee941f-ea2e-4f5a-9d4a-1b93bb358371",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    },
+    {
+      "cell": "libero_object_swap_7_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_7_5/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "94ab7e2d-aa77-4102-8380-da62f331f08d",
+      "status": "ok",
+      "reflection_sha256": "d8d1184c0f30ad054cc7dcf1ac618e86c51b34724b9fef4f6c08eeb116649bc9",
+      "request_sha256": "070bafd40e11ac83eba9278634ea8a99261ea977fd6a35a54df2fa572f2cacfc",
+      "response_sha256": "b1a804a5da338141d980eef7f6060cb4c5653f3efe5f018a62b7be857a6a42f3",
+      "seed": 996004645
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive reported failure with incomplete descent and high peak lift does not confirm object possession, especially when the episode outcome is success.",
+      "next_check": "Verify object presence in the gripper via a post-lift visual observation before proceeding to placement."
+    }
+  ]
+}

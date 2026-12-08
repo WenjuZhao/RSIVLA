@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 14,
+  "input_sha256": "2b44811275c6ac10bf000ce3d141a6670823f8b72a2c98d9e8f28d416721d315",
+  "prior_count": {
+    "task": 21,
+    "action": 21
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_3_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_3_4/arm-5/attempt-0001/cell",
+      "run_id": "3b6c015d-32bd-460f-93e0-d17b09d0f5c9",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "a8a0615575cd3f7d15a9c555fd7c8f0d34a4b8144c6c5d26976724dcfe171a14",
+          "index": 1,
+          "seed": 1962619976,
+          "request_sha256": "3dee66374bf29afb14287a39e5b843009b553d03320c86b59280a29a5e616111",
+          "response_sha256": "9e824d13798a91937102231650a5829e6d8662662adafa11277f383efd14f420",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "c714701b4f3c507f8fabb96e5a9f1ec81bd2803d11948019c85db04e3c387b80",
+          "index": 2,
+          "seed": 66570203,
+          "request_sha256": "00d335feb6b5328dd05b9c56f01123d70dd6a223487fda6d68de3f3ee2ce1737",
+          "response_sha256": "3c8de287e9390fa8f605ee15c44c288cdfac8d57f1f88fe40abbaf8995e1d96e",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_3_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_3_4/arm-5/attempt-0001/cell",
+      "run_id": "a24176fa-00d0-48d6-bca0-be6a06d0f8c2",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "e70c2f30e61676224eb63efbc9173c457707aec6bd29fb8cea81b35391704e5d",
+          "index": 1,
+          "seed": 883805490,
+          "request_sha256": "3d43493c98ba4d3b98ad36379f1b62724b67180d870294eb344478664ea35b90",
+          "response_sha256": "91d399357ad6d16b518dfa05b50a70a72a8ff50680e618a70635a3df801f77c3",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "7de2eadba9da911d1df9512762b6c34621b321e955d4a6407bc1f545651ba5bb",
+          "index": 2,
+          "seed": 1749880633,
+          "request_sha256": "3544a75b8160027084ae586147734401952acba06a61a47a4481b45d3228d3b7",
+          "response_sha256": "c82cae19f9a4ac5f24804515b7e1fdace0c3c2b886553dc5bb09dd2c2446d1fc",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive reference review followed by sustained camera-based localization enabled successful execution without replanning.",
+        "next_check": "Observe whether the agent transitions from reference review to active localization before attempting physical interaction."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Interleaving repeated camera localization with repositioning phases allowed the agent to refine its grasp strategy after initial attempts.",
+        "next_check": "Observe whether the agent pauses to re-localize the target after a failed or uncertain grasp attempt before retrying."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "When segmentation fails, immediately switch to back-projection to maintain localization availability.",
+        "next_check": "Verify that back-projection returns a valid localization after a segmentation failure."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports failure and indicates descent was not completed should be treated as a failed attempt, even if the end-effector ascends significantly.",
+        "next_check": "Verify the primitive's success flag and descent completion status before assuming the object is held."
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 82,
+  "input_sha256": "3d0d47532f77f88d8cb7a328c71f6048f1a1f9eae347df2e37dd18a083049170",
+  "prior_count": {
+    "task": 117,
+    "action": 117
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_1_6/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_1_6/arm-6/attempt-0001/cell",
+      "run_id": "792f973c-2117-44ef-a170-c54b00e0e513",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_1_6/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_1_6/arm-6/attempt-0001/cell",
+      "run_id": "ec5f431c-5511-4224-966a-bb1d62bacbf0",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "18335e4a9c162cdd6513a6cb23572c87a9cc1bcb205f5b22a54379d283a3a40f",
+          "index": 1,
+          "seed": 123462312,
+          "request_sha256": "ddc6390c73f739fe31de7e8ae22d5c1fec984673191518d3cdcf9ed442534fd8",
+          "response_sha256": "cb23b182eef6f1f570e042e95973024e102a1c9104569ad19019eec37c898079",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "48510051d236616789de51848bf02724a7188f2539d6be4f1180e0a8b23cec00",
+          "index": 2,
+          "seed": 1746073467,
+          "request_sha256": "5f3cde523ae1e32ac703a77b56eb840c1ed7334ac2005d0ef644b5d0fc4ea94a",
+          "response_sha256": "3d5f51e583420df86c30c8ca3fb502d6cee90c32ce429111f172773b6f0c6481",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly reviewing reference records before inspecting the scene can delay localization without adding necessary context.",
+        "next_check": "Observe whether the agent transitions to scene inspection after a single reference review rather than cycling through multiple reviews."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "Retrying segmentation after an initial low-confidence failure can yield a high-confidence localization.",
+        "next_check": "Verify that a subsequent segmentation attempt produces a high mask score before proceeding to back-projection."
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 97,
+  "input_sha256": "ec229118abd07edc246deb713055199dbc734b491d3b3ef89e3d12dea67621b1",
+  "prior_count": {
+    "task": 130,
+    "action": 130
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_6_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_6_7/arm-6/attempt-0001/cell",
+      "run_id": "6b03d5c8-02d8-4c9c-b107-9b0b492f06f1",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "b3b1d5b0ca188a105628a1d3e4341c0e44d553cdcfc2bf3a93a1476c89a4cc9d",
+          "index": 1,
+          "seed": 13103467,
+          "request_sha256": "ee3c204ef40bb446a41e65bdd29d5730c0b6ba119454cc70c94b9ad223c08774",
+          "response_sha256": "7792b36e6e669b97abe82a60d29e0d95409e091671cc3c7d8f010a420e2b2b6b",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "dc5b55cda3ad0a6e2ea2e0b630c443ad2b37f61a837a91325de4e4787336b6cf",
+          "index": 2,
+          "seed": 1818160862,
+          "request_sha256": "cac3b478d83d30104fd41c78c2978d3337a5bea371eec49de6b84db971a99536",
+          "response_sha256": "0f2f2927618e522ab1406e3c5a3e59efb13ccdaa23608ba682484c8ea4b222df",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_6_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_6_7/arm-6/attempt-0001/cell",
+      "run_id": "0a283791-119c-4ba2-98c0-2541953b16a8",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "c7d20fb71b37f807f251ba1812ef21a83693a19104e44e53904238c95e97400e",
+          "index": 1,
+          "seed": 1671928243,
+          "request_sha256": "8e7f64bd3890d6821250ea2c298ef59156ce46ea8e1a70d72f632b9f33297f9d",
+          "response_sha256": "3fe825603a11151b7fba41c32ef2c58538da8d6866265b2947803c3d424a4e8b",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "cf6aa15771215937422c838046c604c2ae3e5018eef2f97d411e6e960e13a320",
+          "index": 2,
+          "seed": 1055353657,
+          "request_sha256": "591105bd1cc8c14dc212793aaaded32e9e87b016d3457b8f1ca8ea9517187015",
+          "response_sha256": "f36142fef313c2048d44f758d6475531072011046a2b1c703bdf24926d8af0fa",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization attempts preceding a grasp attempt can lead to successful manipulation even if initial repositioning is required.",
+        "next_check": "Observe whether the object is securely held after the repositioning phase following a grasp attempt."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before the first grasp attempt helped establish a stable reference for subsequent grip adjustments.",
+        "next_check": "Observe whether the robot maintains a consistent visual lock on the target before initiating the first physical contact."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "When semantic segmentation fails, immediately switch to geometric back-projection to establish a usable target pose.",
+        "next_check": "Verify that the fallback localization method returns a valid 3D coordinate before initiating motion."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that reports failure with zero lift and an open gripper indicates the object was not secured, requiring a re-localization and retry rather than proceeding.",
+        "next_check": "Verify that the gripper opening decreases below the closure threshold and the end-effector lifts above the lift threshold before moving to the next step."
+      }
+    ]
+  }
+}

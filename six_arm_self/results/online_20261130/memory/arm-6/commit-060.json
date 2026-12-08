@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 60,
+  "input_sha256": "7cb36140076dd33080c4391f5baab27432d9048c6ddc443219ef14cfa565aba7",
+  "prior_count": {
+    "task": 85,
+    "action": 85
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_9_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_9_3/arm-6/attempt-0001/cell",
+      "run_id": "9c3e65a5-5f95-4b15-8ee5-aa3255a91993",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "e8419e09c67005ffa6a5be99c636410ca2a67c78c5a06ed77226313ed98a86c9",
+          "index": 1,
+          "seed": 1722160333,
+          "request_sha256": "5ba2cd18acf73cb77a9d8494995c82af54c9de4f5acdf53111942166359cb650",
+          "response_sha256": "e6bc78cc55bf867d2bc2bd35cfc034d206df458b47c3c2150b8d6759ada6678c",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "978f0118abead2c57666fae98635be51876dd6f8282b9fc95ba53b41e7638755",
+          "index": 2,
+          "seed": 176669975,
+          "request_sha256": "b8a85c4468cee4e0482fead643cc0fcde8d81ac0c16d3ac0f2d8f9e8f2d05cef",
+          "response_sha256": "27b4b32cf4f2f727f83b81d7554d96ece6f194dff2a19f8128ee97fd802ee6f9",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_9_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_9_3/arm-6/attempt-0001/cell",
+      "run_id": "907f242c-c2c0-476f-bf26-4e777791e155",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and scene inspection before physical interaction supports successful localization and grasping.",
+        "next_check": "Verify that the object is clearly identified and localized before initiating any physical approach."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A primitive success report and end-effector ascent do not confirm object possession if the gripper remains open and descent is incomplete.",
+        "next_check": "Verify that the gripper opening is below the closure threshold and that the object is no longer visible at the original location."
+      }
+    ]
+  }
+}

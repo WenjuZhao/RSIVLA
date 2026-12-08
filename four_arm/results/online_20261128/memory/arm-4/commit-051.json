@@ -1,0 +1,35 @@
+{
+  "wave": 51,
+  "arm": 4,
+  "input_sha256": "e45c3324b2ca5ba0c90aea944743ed33b43762375f7f67976c695cf0e7c6f622",
+  "prior_count": 81,
+  "sources": [
+    {
+      "cell": "libero_object_lan_0_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_0_3/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "6edc725a-caf9-48b1-b875-2f16d038d5fd",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    },
+    {
+      "cell": "libero_object_object_0_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_0_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "33ef41fe-664f-4e8d-b480-c0d5b76e775c",
+      "status": "ok",
+      "reflection_sha256": "fe6e912ff4fdc5e896d6f93acfabdb093acfa3397b7cce6535e22d1b85f08051",
+      "request_sha256": "81a91b63fab196e37366d2e883b7458492039bd28dd6f8d80a8025cdaca59fd5",
+      "response_sha256": "74dfa6ad51dac1f1af5cb3a12c27cba90b57b1c00125f6a1c511df973a2fe137",
+      "seed": 418948394
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that fails to close the gripper sufficiently before lifting indicates the object was not secured, requiring a re-approach rather than proceeding.",
+      "next_check": "Verify the gripper opening drops below the closure threshold before initiating the lift phase."
+    }
+  ]
+}

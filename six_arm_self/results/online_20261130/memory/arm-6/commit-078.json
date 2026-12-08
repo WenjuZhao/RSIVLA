@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 78,
+  "input_sha256": "c08a1d635c4319cc33cf20379f214e31bc44db288c8736b27d592a3af49e7b9b",
+  "prior_count": {
+    "task": 110,
+    "action": 110
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_7_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_7_5/arm-6/attempt-0001/cell",
+      "run_id": "949c6587-1eb8-4689-bbe2-e50c28c9b751",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "dae212c6de41df8239a33d58044911f8b44f769d2b9a179acc28ba81625eca4f",
+          "index": 1,
+          "seed": 1594275940,
+          "request_sha256": "4a3c3e569aebd7ad6043b257394b5ae5ea1c5a91aa5ecfee9d587519b87f1b70",
+          "response_sha256": "04c4887baff4324c0cdca6911cd0f7b3a427c7a344624a8f787d4dfcccdece8e",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "c4f3e72e53b57cf0b64235a96b8c9de2441de38926b218e9466c24affdc0e406",
+          "index": 2,
+          "seed": 665091295,
+          "request_sha256": "7e33b7757facdffd7200400a54b662189e03aa7695ca9cf229ed59bd3f287389",
+          "response_sha256": "aa62edf21fc49b2f5512305a7b9a9e4dd57242c866ffff54e85167c0b71c9b0b",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_7_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_7_5/arm-6/attempt-0001/cell",
+      "run_id": "7783dd30-c713-456d-9e30-3235179faf77",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "ef6a733d59412b6d17c8f331138c1da1de42aaa120e8434ccd21352e2a025d52",
+          "index": 1,
+          "seed": 407626903,
+          "request_sha256": "81610f01e14091fd377732d09afb0568248e783525fdf6f68a357a3904b6983a",
+          "response_sha256": "d56958b1eaf2966014f058d2fe0c4b635f304053015b6d79db2250fb95c5272a",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "a5c7ac63ca1aaf5095076fb533ceb5125489b0986e7811452f4e624a319514b6",
+          "index": 2,
+          "seed": 280949071,
+          "request_sha256": "f0aa67d2dab7160e5eb13ae6a0dc2ed6e0b82af27cdcc9b33a26951f838ab584",
+          "response_sha256": "a66d03049d9466dbfd5c31fa03e5f046f82bfe079a1229395f3580b8d33b9110",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When a grasp attempt is followed by a long sequence of repositioning, the planner should verify that the object is still secured before proceeding to the next major task phase.",
+        "next_check": "Confirm the object remains in the gripper after the repositioning sequence concludes."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extending the initial reference review phase before scene inspection helped establish a stable plan for the subsequent manipulation steps.",
+        "next_check": "Observe whether the robot commits to a single manipulation strategy after the initial review without frequent replanning."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a move command exhausts its step limit while remaining significantly outside the commanded tolerance, the end-effector has not reached the intended target location.",
+        "next_check": "Verify that the final distance metric is within the commanded tolerance before proceeding to the next action."
+      },
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a move action exhausts its step budget without reaching the commanded tolerance, the subsequent positioning is unreliable and may require re-localization or a different approach vector.",
+        "next_check": "Verify if the end-effector distance to the target decreased monotonically during the move or if it stalled before the step limit was reached."
+      }
+    ]
+  }
+}

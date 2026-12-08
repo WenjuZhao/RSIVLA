@@ -1,0 +1,44 @@
+{
+  "wave": 70,
+  "arm": 4,
+  "input_sha256": "e91c3f53ea9ecdde1c5432da7fd01fbae368f403b27b238d0437eadfb8e081ae",
+  "prior_count": 106,
+  "sources": [
+    {
+      "cell": "libero_object_lan_9_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_9_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "d998502e-af26-45ee-99e1-e69a68d4e544",
+      "status": "ok",
+      "reflection_sha256": "20d96f82ab4b0f98f08bb4952d70dc04cff8f772cad57e89ec026a4649c5f8e1",
+      "request_sha256": "a0d893dde6c6271f9e0c30d84ffb1912a9706bfbaf8e6d10ceba9dfb24bd9580",
+      "response_sha256": "467d9cba93d1c8f47ee03781c073655dc76269232caff3c5f738fa1f1e7a8b14",
+      "seed": 482501482
+    },
+    {
+      "cell": "libero_object_object_9_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_9_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "34811e19-ed23-45c3-a1db-7827fbd78b92",
+      "status": "ok",
+      "reflection_sha256": "ce0f3118e04e018eda40aa512d1a7fe9bcfe171209be43597042d4df3dc062b3",
+      "request_sha256": "79467a46a4d36ff143aec76419207d1855f3f0ebfb9041fe11895a782d343b8f",
+      "response_sha256": "c2a425a92ab1248e475bf4912286586d18e34ee9938f8671bc79c69ba9067c83",
+      "seed": 2029646161
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive success report and end-effector ascent do not confirm object possession if the descent phase was not completed.",
+      "next_check": "Verify that the gripper fully closed around the target and that the object moved with the end-effector during the lift."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "When multiple segmentation attempts yield varying confidence scores, prioritize the highest-confidence mask for subsequent localization to ensure target identity accuracy.",
+      "next_check": "Verify that the selected mask corresponds to the intended object by comparing its spatial position with the initial observation."
+    }
+  ]
+}

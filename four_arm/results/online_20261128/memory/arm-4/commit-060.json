@@ -1,0 +1,44 @@
+{
+  "wave": 60,
+  "arm": 4,
+  "input_sha256": "77d0032e843431eb89104a9e49c5b2569ec6f1b0fdc40738107c8d31c51f5b50",
+  "prior_count": 90,
+  "sources": [
+    {
+      "cell": "libero_object_lan_9_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_9_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "238a915b-35e0-4813-9071-4be6fab7f6ad",
+      "status": "ok",
+      "reflection_sha256": "0c5773270f2a67447a605ecc36cc397ebdae58508f4974eeeaa9e804de8b02db",
+      "request_sha256": "8bfd3695fe479ecd2f911977f08629a1d66449d55f1c01720db4078d68702629",
+      "response_sha256": "699398b18318e0dc576136f1dd00df501ab16f76e84ce4a6c0a00ab9f5874e09",
+      "seed": 1722160333
+    },
+    {
+      "cell": "libero_object_object_9_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_9_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "17153108-e151-4584-9ef0-d384b067f82a",
+      "status": "ok",
+      "reflection_sha256": "eea30376458c9dba73c0bbb9b911cc1c4a6163b07a7c342c2925fccc7f85ad2f",
+      "request_sha256": "4810b62b4bbfd960c7efda2abca5e76ce19f47559ca431459306ec95e27c29d4",
+      "response_sha256": "8d9170904f2ef15e7f85ec903458e830292b2254020f09a91c4e3870eaaf7f46",
+      "seed": 1333195103
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive can report success and terminate with a significant lift even if the descent phase is not explicitly marked as complete, indicating the object was secured during the lifting motion.",
+      "next_check": "Verify that the end-effector height increases above the lift threshold before the primitive terminates."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A reported grasp success with high lift and closed gripper does not confirm object possession if the descent phase was not completed.",
+      "next_check": "Verify that the gripper fully descended to the target surface before closing to ensure contact was made."
+    }
+  ]
+}

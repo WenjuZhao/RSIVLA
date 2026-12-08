@@ -1,0 +1,47 @@
+{
+  "task": [],
+  "action": [
+    {
+      "action_class": "localize",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was segmentation and returned no usable target mask. Apply the first matching branch. If the intended object has an unambiguous target pixel in the current calibrated view, back-project that pixel. If a new view or a corrected target prompt supplies new localization evidence, retry segmentation with that evidence. Otherwise, use the observation check before acting.",
+      "next_check": "Check whether the requested object can be identified at an unambiguous pixel in the current calibrated view."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was a failed grasp with measured ascent at or above its lift threshold. Apply the first matching branch. If the target is visibly separated from the gripper, localize and regrasp it. If the target appears to move with the gripper, confirm it remains attached before choosing another grasp. Otherwise, use the observation check before acting.",
+      "next_check": "Check whether the target actually moved with the gripper after ascent."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was a failed grasp with measured ascent below its lift threshold. Apply the first matching branch. If the target remains free, localize it and revise the grasp approach. Otherwise, use the observation check before acting.",
+      "next_check": "Check the descent, measured lift and gripper opening."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was a failed grasp whose ascent or lift threshold is unavailable. Apply the first matching branch. If possession is unclear, inspect the object's movement relative to the gripper. Otherwise, use the observation check before acting.",
+      "next_check": "Check the actual grasp state before another physical action."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was a grasp reporting success. The accumulated descriptions do not establish a single reliable next action. Use the observation check.",
+      "next_check": "Check the object's motion relative to the gripper against the reported grasp result."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was a grasp and its success flag is unavailable. A grasp attempt that reaches the maximum chunk limit without achieving the lift threshold indicates a failed acquisition, requiring a re-localization and retry rather than proceeding.",
+      "next_check": "Verify that the end-effector lift height exceeds the success threshold before initiating the transport move."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was move. When a move action exhausts its step budget without reaching the commanded tolerance, the end-effector may be significantly displaced from the target, risking a failed release or drop.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating a release action."
+    }
+  ]
+}

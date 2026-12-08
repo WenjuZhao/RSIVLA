@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 53,
+  "input_sha256": "1c18deaea487ca86aaec1f3f966a93a227e405a09790f0afddf656010983fca7",
+  "prior_count": {
+    "task": 72,
+    "action": 72
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_2_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_2_3/arm-6/attempt-0001/cell",
+      "run_id": "269c291a-527d-41cb-8f53-578dcd0c55bd",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "78baadee37c5c18f6c5df740b17b13abe97f60e9438d054b0b4a80e53804a66c",
+          "index": 1,
+          "seed": 117236490,
+          "request_sha256": "e594cfa2cc52b1b4eb595b2621342749783cef953c890bd7cf0ecae170ec3795",
+          "response_sha256": "b475d6bcd903566c0082f166f59036d89380ec13017d71678a2fbb67b5e397e0",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "75a10e1434b1077bcb76d59fff046f391f729b0573c6173589b3a42b8e890be5",
+          "index": 2,
+          "seed": 908285512,
+          "request_sha256": "2cb907a262f00e48a7fdbf9aa08ed421bdd24c127799d296beaebed2c60a1e09",
+          "response_sha256": "82716227fd6e4d30ae63149a63f074bf7ac7da3e87439da2a539c40839960409",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_2_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_2_3/arm-6/attempt-0002/cell",
+      "run_id": null,
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly cycling between reviewing references and looking for references before inspecting the scene indicates a lack of a clear decision rule for when to stop gathering context and start acting.",
+        "next_check": "Observe whether the agent commits to a single information-gathering strategy before transitioning to scene inspection."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A high peak lift and closed gripper state confirm a successful grasp execution when the primitive reports success.",
+        "next_check": "Verify the object remains in the gripper during the subsequent transport phase."
+      }
+    ]
+  }
+}

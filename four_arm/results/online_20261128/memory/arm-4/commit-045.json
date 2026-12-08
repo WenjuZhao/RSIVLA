@@ -1,0 +1,35 @@
+{
+  "wave": 45,
+  "arm": 4,
+  "input_sha256": "923f490f7fe681219002991d8ac7f2f16ed250b415c5f47a8a086339b40a495f",
+  "prior_count": 72,
+  "sources": [
+    {
+      "cell": "libero_object_task_4_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_4_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "9a0c69d0-1c1b-4a93-9946-a538778158b1",
+      "status": "ok",
+      "reflection_sha256": "ff92851c375fef09a03e02c46ef4aa0282c0e6187f331759dd153703b012d6f4",
+      "request_sha256": "3e7e020bf0a8a8dd6e360c64234e72a08e17a7b76a399989cc12af271cf943a3",
+      "response_sha256": "0217d1c46e67af1991de3d62d8be172131c4a136fac6ff1257fcff6292781518",
+      "seed": 800574172
+    },
+    {
+      "cell": "libero_object_swap_4_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_4_7/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "0e2027b0-3dcd-4b5c-8d0c-ee593d7d9ddb",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports success without completing descent or achieving lift height indicates a failed interaction, not a successful hold.",
+      "next_check": "Verify that the end-effector descends to the target and lifts above the threshold before accepting a grasp as successful."
+    }
+  ]
+}

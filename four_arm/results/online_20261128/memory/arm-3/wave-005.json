@@ -1,0 +1,47 @@
+{
+  "task": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before and between grasp attempts supports successful manipulation when initial positioning is uncertain.",
+      "next_check": "Observe whether the agent re-localizes from camera after a failed grasp before attempting again."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp attempt is followed by repositioning and a subsequent grasp attempt, the planner should verify the object's new state before committing to a second grasp.",
+      "next_check": "Confirm the object is no longer in the gripper or has moved before initiating the next grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial localization is followed by a grasp attempt and subsequent repositioning, verify that the repositioning phase successfully aligns the object for release before proceeding.",
+      "next_check": "Confirm that the object is stable and correctly positioned for release after the repositioning phase."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before and after grasp attempts supports successful manipulation when initial contact is unstable.",
+      "next_check": "Verify that localization steps occur both before the first grasp and after any failed grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeated grasp attempts without a change in approach can be inefficient if the initial positioning is suboptimal.",
+      "next_check": "Observe whether the robot adjusts its approach angle or distance after a failed grasp before retrying."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "A single repositioning step between two grasp attempts can resolve alignment issues without requiring a full scene re-inspection.",
+      "next_check": "Observe whether the second grasp attempt succeeds after a minimal repositioning adjustment."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before and after grasp attempts supports successful manipulation when the target is not immediately accessible.",
+      "next_check": "Observe whether the robot maintains visual tracking of the target through the grasp and repositioning phases."
+    }
+  ],
+  "action": []
+}

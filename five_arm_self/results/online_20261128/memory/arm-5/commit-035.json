@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 35,
+  "input_sha256": "96377534bf4d1429c4fd9081533bd1fd71c05b7a0bc425a635b976bfd0a04d83",
+  "prior_count": {
+    "task": 53,
+    "action": 53
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_4_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_4_6/arm-5/attempt-0001/cell",
+      "run_id": "767f1ff8-9a24-4e82-ba76-a0193dabca3c",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "28a5a2403293efca901cea98d71bd2a16239f947522cddf18b5a70cce19b512e",
+          "index": 1,
+          "seed": 226259020,
+          "request_sha256": "d56a876fa67d86769864b27d98ef778e043299e8b4042bc1382c26ffc8987881",
+          "response_sha256": "eee4774a8ff58d73b353c9156d1eafcb1b48ff89dba1683b8228799deb693c2c",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "b6132e03045f5495ebba9711ed0430fed6d1634727d5902f7cc7c0925e61b927",
+          "index": 2,
+          "seed": 864061097,
+          "request_sha256": "ea4c0e590050ecb6f13a03da9fbdcc24f7bf196458b70720c35325c51548e66a",
+          "response_sha256": "1bac30c72c8c24c556560274d7bda725241d445627d6bd46b7c6b2822e63600e",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_4_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_4_6/arm-5/attempt-0001/cell",
+      "run_id": "af373f0a-dd5f-42cd-9173-98b2579bee00",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "f17d70128fbf1d8a667043d25f700841a49a81806c2c7cc4bbe7c4e95dccd0a1",
+          "index": 1,
+          "seed": 890742181,
+          "request_sha256": "ad1c446cd84dd9510ebca2a3a6399b2df8d62aa1c79e9e2f5da07da0f1d9b594",
+          "response_sha256": "2d7491bc0771c513556c04992fa2bdb96ac8a823de75eb4d45588c286f5ac7ec",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "1c36997c8d693ee9c71348e6e319715975e8a301224b24b4471efddab8607b14",
+          "index": 2,
+          "seed": 1707924287,
+          "request_sha256": "c3666a0e9a4d34ce52d2087dc2725f6da479ca2497b02dcb06140b33ec208ed6",
+          "response_sha256": "a191c3f09488c7cca0d7df488d939be18b0c60fe97ab7ad2da6ae1eb3a30791a",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained repositioning followed by a fresh grasp attempt can recover from earlier failed manipulations when the scene is re-localized.",
+        "next_check": "Verify that the object is securely held after the final grasp before attempting release."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, persisting with repositioning and repeated grasping rather than abandoning the task leads to eventual success.",
+        "next_check": "Observe whether the robot continues to adjust its position and retry grasping after the first two failures."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that exhausts its maximum chunk budget without completing the descent phase indicates a failed approach or occlusion, even if the end-effector ascends significantly.",
+        "next_check": "Verify that the descent phase completes before the chunk budget is exhausted during grasp attempts."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that fails to complete the descent phase cannot establish a secure hold, regardless of subsequent lift height.",
+        "next_check": "Verify that the descent phase completes before evaluating lift success."
+      }
+    ]
+  }
+}

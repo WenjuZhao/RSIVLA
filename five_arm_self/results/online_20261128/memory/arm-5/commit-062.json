@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 62,
+  "input_sha256": "2f453c03280e6047606fb59be61886df63d5dd7e5f42376f4d81888c67a4647b",
+  "prior_count": {
+    "task": 91,
+    "action": 91
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_1_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_1_4/arm-5/attempt-0001/cell",
+      "run_id": "8a9ffcee-1c7b-4d8e-ba39-4db5a19c93f4",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "dfc9f884112a07205f78419d8bba58942e73802ad6c4f877d24961d6758cd6d5",
+          "index": 1,
+          "seed": 143575457,
+          "request_sha256": "e16a258bcbaa8c01f5b7a8858c8a30f700323fe3c48b7eb1922becfd84ca2434",
+          "response_sha256": "d6eb02c203eb870580f6af8b926fdbec90c5c73f623e20d15b983ed3883cb37c",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "ef070c54db2e014fd181e61b139e26b1340c307abb375fcf7dfd803ef26bbaa3",
+          "index": 2,
+          "seed": 931604680,
+          "request_sha256": "c7887ec973f93397405343e53b6a810bc20feb84426b8b8cecedbcff64c0f376",
+          "response_sha256": "ba0202c5fda98b885cb39385b1a52e196ef2dbc1ecbdb4568aad7f5a43824314",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_1_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_1_4/arm-5/attempt-0001/cell",
+      "run_id": "c3e97dab-69c9-43e1-97e3-825a50f57ed6",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "dd2ce6e3dfe2c71e899f4534fa2dbc140697e61b19209ff7f934224e3386df01",
+          "index": 1,
+          "seed": 930592327,
+          "request_sha256": "bd90ce6dafc56e727234eda0ca6c843543ba656e49b1eb2067daeb96bcdd33c6",
+          "response_sha256": "5a5d45820c680d117301be0062f5374e8131b255d607d3c206b8f291e148c94d",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "6aa93e01eadb36dca08a6c7bcff12634746b80b902f1f91d9b5c6787f1161669",
+          "index": 2,
+          "seed": 1530362738,
+          "request_sha256": "0f7ac32738489bd60f6871aeaf3d98bbd1b5758d670e87889967d6f0268b1c1c",
+          "response_sha256": "41f2c9d7fd4193181790453a4881171904d07f7a725f58426c9ee7aa940386a7",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained reference review before localization helped align the subsequent grasp attempt with the target.",
+        "next_check": "Verify that the final grasp phase follows a distinct localization phase rather than immediate action after initial scene inspection."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive reference review before localization can delay the transition to physical interaction, but proceeding to grasp after sufficient scene inspection supports goal completion.",
+        "next_check": "Observe whether the agent initiates physical approach actions after a defined number of reference review calls."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp primitive can report success and terminate the episode even if the descent phase is not explicitly marked as complete, provided the lift and closure metrics meet the success criteria.",
+        "next_check": "Verify that the final gripper opening and peak lift values satisfy the success thresholds before accepting the primitive's success flag."
+      },
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "Retrying segmentation after an initial failure with a low confidence score can yield a usable localization for subsequent actions.",
+        "next_check": "Verify that the segmentation mask score exceeds a reliable threshold before proceeding to motion planning."
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "wave": 25,
+  "arm": 4,
+  "input_sha256": "46f7892ce9717112c20962e4f224e328820bd771b815a3fc948a6da621072af1",
+  "prior_count": 39,
+  "sources": [
+    {
+      "cell": "libero_object_task_4_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_4_5/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "c0dc1696-a5ab-474b-8726-8eefd88c03f4",
+      "status": "ok",
+      "reflection_sha256": "8ff70fc3e35d5859f6f63ebb9aba26424df58cef90266a9324a51570b5934462",
+      "request_sha256": "044e642ac242fad062ddc42d38642906fcb20bc5e0db51111b9d72489fa5885c",
+      "response_sha256": "2fa8c9cba8820abd5ed9f898ebc715cb5ee935681cf00228fa3898a755afff85",
+      "seed": 1330219013
+    },
+    {
+      "cell": "libero_object_swap_4_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_4_5/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "45b3f131-cceb-4094-8ae0-3f67d72472af",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without completing descent indicates a failure to reach the target, requiring a re-localization or approach adjustment before retrying.",
+      "next_check": "Verify that the end-effector reaches the intended contact height before initiating the closing motion."
+    }
+  ]
+}

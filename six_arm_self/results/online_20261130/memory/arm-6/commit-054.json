@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 54,
+  "input_sha256": "7161b95adaa60f9ed61c5b48f68931e028bf756655209f3734274275c9d29490",
+  "prior_count": {
+    "task": 73,
+    "action": 73
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_3_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_3_3/arm-6/attempt-0001/cell",
+      "run_id": "22f2a048-89fd-491e-b839-2c82fa827604",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "a0c7d19872cf0e9ab146ea8b8cc521e7c1d21688d4f7bf5b8d0cb54221df7998",
+          "index": 1,
+          "seed": 145050473,
+          "request_sha256": "28195e89a62be8eaf2fbc8b5a72faf43a357cb85ebea0b2c40b5e1de55471656",
+          "response_sha256": "b956ad5cada60043ed3d5e179e8096cc150ca6478fc2928b5c3b3cb76e6bf4ca",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "b1fd9871c635badf088a030bf575b9d33802916a780da21b5adc9138e6edc9b8",
+          "index": 2,
+          "seed": 660210968,
+          "request_sha256": "45a343b10a5f9357646aec2bbe140a6c96e5dc73de527d01708bf14014d370a5",
+          "response_sha256": "5d09d0fbb370058d31a61ea2ecbd9899fd0c59fa133567f095c58bfa59a5717b",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_3_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_3_3/arm-6/attempt-0001/cell",
+      "run_id": "6c2a5c37-d842-4bd0-9768-41b0270965e2",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "e8f8cf4a48f8dbf8511534260c9d88c226421a30c1f0a91c6797fbc12e24de08",
+          "index": 1,
+          "seed": 2042788725,
+          "request_sha256": "7be07f7c0a6a808f0d469db82b0a6f8df367d56b14cb4b66645a0cb73b521eed",
+          "response_sha256": "cd8f1a34da3d533de6e9e44007d9b28c375f06f099b9344829ecc3be819378e6",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "7bb22ca329821c7556cb7705b2241df51b55e30cb3d170049a20e6e6d7eee2e9",
+          "index": 2,
+          "seed": 1616570498,
+          "request_sha256": "9341c2fb14a222dadc6e46c0582b58093b4fbad9a36bbed61d10c18128e020f3",
+          "response_sha256": "0b740e3a8af6017963b8e1026a427927291ad4764947dbcb74d7ce98905f6086",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained visual localization before the first grasp attempt provided the necessary spatial context to execute a successful manipulation sequence.",
+        "next_check": "Verify that the object's position is confirmed via camera before initiating the first physical contact."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, persisting with repeated localization and repositioning cycles rather than abandoning the task leads to eventual success.",
+        "next_check": "Observe whether the agent continues to refine its approach after the first failed grasp attempt."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "failure",
+        "lesson": "A failed segmentation attempt with a low confidence score should trigger an immediate fallback to alternative localization methods rather than relying on subsequent back-projection alone.",
+        "next_check": "Verify if the system logs a specific error code or confidence threshold breach when segmentation fails, and confirm if a fallback localization strategy is automatically initiated."
+      },
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a move command exhausts its step budget without reaching the commanded tolerance, the subsequent grasp is likely to fail due to misalignment.",
+        "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating a grasp."
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "wave": 9,
+  "arm": 4,
+  "input_sha256": "18a5d52c8f4f2a472347284cc697e9133c03a0498be39ca150f73bbb3d31a988",
+  "prior_count": 13,
+  "sources": [
+    {
+      "cell": "libero_object_task_8_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_8_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "e86d651e-e5ff-4cee-ae9b-540f11889ea9",
+      "status": "ok",
+      "reflection_sha256": "d6ea923e07b66ad01f0160094c46c30c16a40ecbc25e4f0f9054a55b6c668abe",
+      "request_sha256": "01964a953d72d475a86d9416e408ae09bfe013d10b171107cd9f18646ad5a872",
+      "response_sha256": "5e54103b908518e48ac4578fe95bca94a6a266ec8c3b420595afce7b3ebc6708",
+      "seed": 1018876706
+    },
+    {
+      "cell": "libero_object_swap_8_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_8_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "c840b8e5-8e79-466d-9956-847409f4a573",
+      "status": "ok",
+      "reflection_sha256": "00eadd4563fb049484b14fe30f818798981936a25298c9c83c8cba0bc5fa8780",
+      "request_sha256": "d358b1d8fb17ad17709e7a03fe427b904869e1bd42dcdce05ced81853f56db5a",
+      "response_sha256": "65425758eabb5618566286cf4ead07419c129e58f9008e95e07de01eb9d8d858",
+      "seed": 1649148279
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "When a grasp primitive reports failure with minimal lift and incomplete descent, the object was likely not secured, requiring a re-localization and re-approach rather than immediate release.",
+      "next_check": "Verify that the gripper opening remains stable and the end-effector lifts above the threshold before attempting to move the object."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move command that exhausts its step budget without meeting the commanded tolerance indicates a localization or path-planning failure that should be flagged before proceeding.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating the next action."
+    }
+  ]
+}

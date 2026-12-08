@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 39,
+  "input_sha256": "4350716c20a67882d88aa43f7ebcb5803e90c148b30f26503e4ba4ce56e2c23a",
+  "prior_count": {
+    "task": 53,
+    "action": 53
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_8_6/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_8_6/arm-6/attempt-0001/cell",
+      "run_id": "771c7ddf-beb8-4f5c-898e-3c3ec0fbede7",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "8cb0a5152aa5f65277c7b4335df4e93e33a2408d87d8df137db6167cfc815a71",
+          "index": 1,
+          "seed": 1853958202,
+          "request_sha256": "82951a44cf7b9f296f26c2791d239a95535dd8a86ed0e83dbc3c1429d9d55e43",
+          "response_sha256": "d0866f844202d8a2e858001635455c112161a62f91678d700593037e83eb7d0c",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "a55dd17166b9e5e6e827569495187fa0aed5a9f78d5a2c27bd1911567730f624",
+          "index": 2,
+          "seed": 1256340821,
+          "request_sha256": "82765c8511a5af5dadde1a9c57a1198d1a3b84c414cb870137ca284b35da220a",
+          "response_sha256": "1a4db58364c8006948241001a239acd41130f9f2d292b98998e32a9b4af68ede",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_8_6/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_8_6/arm-6/attempt-0002/cell",
+      "run_id": "ea05da9d-6648-43a0-8bf6-fc1d8816f094",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "edf3442cd3db30b309e6a1e94cf65bff50bb091f3353151d83a7b7e36c792857",
+          "index": 1,
+          "seed": 675408417,
+          "request_sha256": "55e7c54a0d85e977e383e6fd4eca202cf600851596809ab54a370dbe6f09a968",
+          "response_sha256": "399c23d340f3223122ad74b1c7efb77701f07a31dfa639685434b237752a3755",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "0933add1f4deb22bfaa744e2b3357cb53ab2866b531a61e170b75a409b7a3c01",
+          "index": 2,
+          "seed": 1748536552,
+          "request_sha256": "bb13ddef99c3d485143facc3fbb1134683f46777ef26ab25d5c6d4d42007eee2",
+          "response_sha256": "e966b694078c738b2edcd77b37ac32df4caa02e40f938c0f18d9f1d38e183042",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and scene inspection before localization helped establish a stable plan for the pick-and-place task.",
+        "next_check": "Observe whether the robot proceeds to localization without repeated backtracking to reference review after the first grasp attempt."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly reviewing references before inspecting the scene can delay localization; prioritize direct scene inspection when initial reference checks yield no actionable position.",
+        "next_check": "Observe whether the agent transitions to scene inspection within two reference-review cycles."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a move command exhausts its step budget without reaching the commanded tolerance, the final distance indicates the target was not reached, requiring a re-localization or path adjustment before proceeding.",
+        "next_check": "Verify that the final distance is within the commanded tolerance before initiating the next action."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp primitive that reports success with a post-min ascent above the lift threshold indicates the object was likely secured, but this should be confirmed by observing the object's position relative to the gripper before proceeding.",
+        "next_check": "Verify the object is visually attached to the gripper during the ascent phase before initiating the transport move."
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "wave": 58,
+  "arm": 3,
+  "input_sha256": "91144c75a406410d14781430d1872dbff9f05e3d63c28e86033542c6a21c82b5",
+  "prior_count": 84,
+  "sources": [
+    {
+      "cell": "libero_object_lan_7_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_7_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "e0613481-2989-4a0b-9be8-b3292a9f01e6",
+      "status": "ok",
+      "reflection_sha256": "259d381356a46fee48c2247e8f3e69d6d6c88eaedb6a4b03efe67973dc77b554",
+      "request_sha256": "1ff0c582329fc42bfe43f42976c74af26e493e1789b3524a1e5ed411a37900c9",
+      "response_sha256": "724642e7d54d250680054127b194aa04a01a1387a5a75de2f62c3d468d9bd1d5",
+      "seed": 1261783867
+    },
+    {
+      "cell": "libero_object_object_7_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_7_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "ecd2894d-f814-43b1-847a-d7bf1b9a69c1",
+      "status": "ok",
+      "reflection_sha256": "92e3d5c8c0949d6acaeec6a6594969a3fa3fb4f5a911eca082d56ae3de3055a9",
+      "request_sha256": "a6105bb4cb222fffc022561cd1d676cf8d56d0f06876dcd9ba7858dd7b460d1c",
+      "response_sha256": "e8f8621476b8d892b8c758f9a16d41de45e98b5e6ec225055068e234715a9480",
+      "seed": 581142789
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp attempt is followed by a long sequence of repositioning actions, the planner should verify that the object is still secured before proceeding to the release phase.",
+      "next_check": "Confirm the object remains in the gripper after the repositioning sequence concludes."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When repeated repositioning and grasping cycles stall progress, shifting to a sustained localization and inspection phase can clarify the scene state before the next physical attempt.",
+      "next_check": "Observe whether the robot pauses physical manipulation to perform multiple consecutive camera-based localization or scene inspection steps after a failed grasp sequence."
+    }
+  ]
+}

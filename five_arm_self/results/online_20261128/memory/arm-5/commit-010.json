@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 10,
+  "input_sha256": "110ff1dd0e059a193a3027fdb2fa53980bac78982d9b0db563f0386068266fd4",
+  "prior_count": {
+    "task": 15,
+    "action": 15
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_9_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_9_3/arm-5/attempt-0001/cell",
+      "run_id": "3bf61cc2-f358-46f7-b6be-3538b01b68f5",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "24b90141539de30d959a3ce0b9cd1a5fa564e0aa30abe44f7c9dea44b86593a5",
+          "index": 1,
+          "seed": 227432034,
+          "request_sha256": "29d9d512f74d1cc6973dc95ec5ac4e72023c99040be27b35a0022411e3ee0803",
+          "response_sha256": "3bda0b39241c455fea9e8e25c68eeb60c0b1427043150d3a68aaa32046912794",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "43cd45e18d68d8e93e849f7914e3008008be0f6bca68b1ea033f94dfb3d18c20",
+          "index": 2,
+          "seed": 1885989549,
+          "request_sha256": "c10d6592d6fdeef660cac9dc96ab095a285aba0c8af9bd3999fa4650db5fae77",
+          "response_sha256": "e43d19edbd3ff3f7c9c5ba5c002549dbfeecc3e2c7d4a95b4ee6d22fff174a4c",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_9_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_9_3/arm-5/attempt-0001/cell",
+      "run_id": "5c5326b4-730c-4f35-9cc3-be9e8fcaefe5",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "a692b1f5d13f54c8740d291b9ae175d8b73ccdc4a33fddc50716c26ed747d764",
+          "index": 1,
+          "seed": 1066831251,
+          "request_sha256": "9f631c9be5d5528aed2f745e26773161b5f6ee52018d8ffe5d93ec8f4070dd62",
+          "response_sha256": "b5e6b5d2ead26e3297acaa21cc1c66cbfa0544a8d63a47cf5e09ffc237340772",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "8c42203b5e12c83b9f892e8c29821515d73cbd5dfaeaabf8bae9f43e755b3f04",
+          "index": 2,
+          "seed": 80433160,
+          "request_sha256": "8631c3c4c2f3fcac9c512d56d4f9dfa2c33c4636eaefe47003c88d0a4931ace7",
+          "response_sha256": "5be47fa0c35bb964cb05315c25414ee80b9af84206ac54cec71d446d67d19b99",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly alternating between reviewing references and looking for references before inspecting the scene indicates a lack of confidence in the initial plan or scene understanding.",
+        "next_check": "Observe if the agent commits to a single verification method (e.g., direct scene inspection) after the first reference check to reduce redundant planning cycles."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When a grasp is secured but the subsequent release or placement fails, prioritize re-localizing the target container before attempting further contact skills.",
+        "next_check": "Verify that the camera feed clearly identifies the target container's position before initiating the next approach."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a movement primitive exhausts its maximum step budget without reaching the target distance, the approach is likely obstructed or misaligned, requiring a re-localization or strategy change rather than continued execution.",
+        "next_check": "Verify if the final distance to the target decreased significantly during the move or if the robot stalled at a consistent distance."
+      },
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a movement primitive exhausts its maximum step budget without reaching the target distance, the subsequent action is likely to fail or require re-planning.",
+        "next_check": "Verify if the final distance after a maxed-out move step is within the acceptable tolerance for the next interaction."
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 56,
+  "input_sha256": "afa402fc8aa2a023e6c92fab2c5a6926c70e3de701f8331505741729fb274754",
+  "prior_count": {
+    "task": 77,
+    "action": 77
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_5_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_5_3/arm-6/attempt-0001/cell",
+      "run_id": "621b54bd-bb78-49e0-8b8b-dbb9212f5625",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "9f0500fcbf741f81530b5dd09731a4a12448af9a63e1d3aa77a7ffa5c2514176",
+          "index": 1,
+          "seed": 1891281743,
+          "request_sha256": "405bedc1e78ff5e65be58b85f5e2c40adbe4a990b4d5970f69ef68faae021a28",
+          "response_sha256": "18d40b46dcd338e8787f9477e5160b4e774fb799d666fd7830308331d24e5c94",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "5c9d57a1d5dfd812a2a8dfa734e58a0878dd549500769ebd292a41c886f4b240",
+          "index": 2,
+          "seed": 494852350,
+          "request_sha256": "2e59a454c29364679b9aaa9b69b6f22ed1951abddaa9e9697a6e06572d07744e",
+          "response_sha256": "546662969eb35e579f01e80dbadc340b6a394e695254599f8ecfa4218c1a1d7d",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_5_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_5_3/arm-6/attempt-0002/cell",
+      "run_id": "6f9d0e4e-caf2-4c57-b743-787e205649bd",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "7d9e21f0f56f9d73146443bb357a87e20f87d4173195f6b3c8bb1aa028f19410",
+          "index": 1,
+          "seed": 301694833,
+          "request_sha256": "92566b66d87666dc400f350a633f7a7ba68ef430a1facda296ff7ab2d1eb61e9",
+          "response_sha256": "c378fe54d86979bbafedfa82f48db3b5eba4350393daa686050f18d1424dcde6",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "17b6a6e6743b8a23538921ffdd51187847ad679a036d055f65797ef446b463ed",
+          "index": 2,
+          "seed": 1613038806,
+          "request_sha256": "31f235ccf6bc2f7fd2101cc4556756695a2a979f5e31589f694f6269d3542281",
+          "response_sha256": "c80b5352f9215072560a13b4fd68de41d5f4612eeaab67f9c411c0a3480aa3a0",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, persisting with repositioning and repeated grasp cycles is a viable strategy to eventually secure the object.",
+        "next_check": "Observe if the object is lifted after a sequence of repositioning and grasp attempts."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Localizing the target immediately before the grasp attempt, followed by a single grip adjustment, supported a successful pick without replanning.",
+        "next_check": "Observe whether the robot re-localizes the target after any failed grasp or grip adjustment before attempting the next physical action."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that reaches the maximum chunk limit without achieving the lift threshold indicates a failed acquisition, even if the gripper closes.",
+        "next_check": "Verify that the end-effector ascends above the lift threshold after the gripper closes to confirm possession."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive reporting failure despite significant lift and closed fingers may indicate a false negative in the success heuristic rather than a physical drop.",
+        "next_check": "Verify object possession via a subsequent visual confirmation or weight sensor reading before re-attempting the grasp."
+      }
+    ]
+  }
+}

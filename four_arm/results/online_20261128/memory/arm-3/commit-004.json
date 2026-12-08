@@ -1,0 +1,44 @@
+{
+  "wave": 4,
+  "arm": 3,
+  "input_sha256": "fd617e19c993f27fe2272db1c8d11290b354640125264b64375df9cfddc184be",
+  "prior_count": 5,
+  "sources": [
+    {
+      "cell": "libero_object_task_3_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_3_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "a0f0a423-e7b3-4e7e-b422-8b513fa43937",
+      "status": "ok",
+      "reflection_sha256": "11eb66e5ba8f448328976774e58d60bb3548b7dc93ea6ba42e2e704b0e0fe059",
+      "request_sha256": "af6148dd10097fc46790623827110b575218f3d7a44a59b777648c689e01d8d9",
+      "response_sha256": "8c5b01ee5f880ab8ca9d79405a2db2f96db6aa1c19498da6ce6f62c2c2526512",
+      "seed": 1527238787
+    },
+    {
+      "cell": "libero_object_swap_3_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_3_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "2a06cd0a-f228-42a2-bfe7-b36ddfe3a70a",
+      "status": "ok",
+      "reflection_sha256": "99e9b38345d057001cd6a21876fcb64ee1b9246f78d3b15c38f8a4ad312a858f",
+      "request_sha256": "9b216787d6b9f87265875cda6fedba1dae6f4e94169c7303b8983fd23967ecbd",
+      "response_sha256": "6a8d10aadb301e4107c5d625c1085be13238ffdcaf59439458e644a86aa0f65f",
+      "seed": 88997853
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "A single repositioning step between two grasp attempts can resolve alignment issues without requiring a full scene re-inspection.",
+      "next_check": "Observe whether the second grasp attempt succeeds after a minimal repositioning adjustment."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before and after grasp attempts supports successful manipulation when the target is not immediately accessible.",
+      "next_check": "Observe whether the robot maintains visual tracking of the target through the grasp and repositioning phases."
+    }
+  ]
+}

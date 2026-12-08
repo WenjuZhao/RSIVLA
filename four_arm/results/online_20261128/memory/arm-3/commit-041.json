@@ -1,0 +1,44 @@
+{
+  "wave": 41,
+  "arm": 3,
+  "input_sha256": "a64b641729f521bcd905100ee4de3e934fddc1de0c7bc8f452b9ae55f2e74783",
+  "prior_count": 59,
+  "sources": [
+    {
+      "cell": "libero_object_task_0_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_0_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "07f9edf7-206f-4d44-8509-2cae847f39be",
+      "status": "ok",
+      "reflection_sha256": "b172e7a7c2fa5fe7df561f396f6569bf47011c21666842fa7bfefe5c2ebf6b65",
+      "request_sha256": "cc51534cb8e1d9c59e5652e2be2a584baee5346481a43b5485e182a221e3c88f",
+      "response_sha256": "b634ba237aa5837e51e2f6fe94ac4cd784197316106782c6a34ce2424bfedf9e",
+      "seed": 1757537609
+    },
+    {
+      "cell": "libero_object_swap_0_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_0_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "84496d8e-48fe-4ccb-9f6a-b36953c65280",
+      "status": "ok",
+      "reflection_sha256": "a523b588e9e11adc087f132f895f2bf40fd829ae3b1b7ebde8565b20d889e1be",
+      "request_sha256": "da12466da9639f947ed52721af87a68fa6e82bdf32fb9a1540fa1a1bb7840f6e",
+      "response_sha256": "e67e5b804a6bc89cc33e1bff9bbb684e6ffa669bee0ba503700e7f64409ce87b",
+      "seed": 396503050
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before the first physical interaction established a stable plan that avoided mid-task replanning.",
+      "next_check": "Verify that the object's location and orientation are confirmed via camera before initiating the first grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt helped establish a stable reference for subsequent manipulation.",
+      "next_check": "Verify that the object's position is confirmed via visual feedback before initiating the first grasp."
+    }
+  ]
+}

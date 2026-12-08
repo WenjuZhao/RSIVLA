@@ -1,0 +1,44 @@
+{
+  "wave": 11,
+  "arm": 3,
+  "input_sha256": "7e126dc696de31f115c7d6fa79c83b479b2d9ffda3fead01ba176e6b9e187651",
+  "prior_count": 16,
+  "sources": [
+    {
+      "cell": "libero_object_task_0_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_0_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "15f7ae1a-2f0d-4427-b727-634ea54e381d",
+      "status": "ok",
+      "reflection_sha256": "4f130ea55652fcaf2d826386f2352682de96ee4de42073dabaf09812e18b9890",
+      "request_sha256": "b6516d4892d5f38e02b16949d8782425793ea5ec3daaccd40e736d66c20d5916",
+      "response_sha256": "f3be8be0dd26f83b3cf455003f51f43f12ca8d88eef7e1763a3043a23ebfa77b",
+      "seed": 1775721210
+    },
+    {
+      "cell": "libero_object_swap_0_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_0_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "af563b42-4ea5-49c3-8df8-1613e5f2461a",
+      "status": "ok",
+      "reflection_sha256": "e1a8fde2193dce48a2b3ba35a9103853ebe32811180db59934dc3f4721df66d5",
+      "request_sha256": "47cdcc740e22f88874ca13115dc624eb5f9002a4ac67f70966a4ca66c631eff9",
+      "response_sha256": "705d68c9eea8d42052787caf15c16028cc2bc9c8cae1b0acff7027a641fde74e",
+      "seed": 2049208766
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive reference review before localization can delay the transition to physical interaction, but proceeding to grasp after sufficient scene inspection supports goal completion.",
+      "next_check": "Observe whether the agent initiates physical approach actions after a defined number of reference review calls."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extending the initial reference review phase before scene inspection helped establish a stable target identity before physical interaction began.",
+      "next_check": "Observe whether the agent commits to a single target hypothesis before initiating any approach or grasp actions."
+    }
+  ]
+}

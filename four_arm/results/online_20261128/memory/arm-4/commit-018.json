@@ -1,0 +1,35 @@
+{
+  "wave": 18,
+  "arm": 4,
+  "input_sha256": "b26ce52d023d3c0db34c557d761dfa986b2b5c5b39d501c77104ba6ae724fd99",
+  "prior_count": 29,
+  "sources": [
+    {
+      "cell": "libero_object_task_7_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_7_4/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "0c9feb7a-05d9-4362-8092-9441c9dffdf6",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    },
+    {
+      "cell": "libero_object_swap_7_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_7_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "29b9befb-3288-4ba8-aea9-582c3a4d1b7b",
+      "status": "ok",
+      "reflection_sha256": "dc0084780c50013428bd97f5ad8d9d42115b683e55fe209ec7690fdac3113428",
+      "request_sha256": "e4e5559dbfc652c871c38feb12f9b21e08dc9404f86e260453bf39c029d3e475",
+      "response_sha256": "6222b28f0b3573005609cd51cdf4cef1b0847d08589a4254b0c98ca56267c713",
+      "seed": 441773110
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move command exhausts its step budget without reaching the commanded tolerance, the end-effector may be significantly displaced from the intended target, risking misplacement during subsequent release.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating a release action."
+    }
+  ]
+}

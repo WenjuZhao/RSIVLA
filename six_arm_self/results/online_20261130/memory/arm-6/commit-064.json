@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 64,
+  "input_sha256": "f88fe0bd11729a898f91962274090a7534d065e316644122fe6b0ad9e1807299",
+  "prior_count": {
+    "task": 91,
+    "action": 91
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_3_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_3_4/arm-6/attempt-0001/cell",
+      "run_id": "ff5280cc-9f0b-42fa-b05b-33e5c892319f",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "50c49c27af6658e6fca25504a383f06808f8d911b18cbda0e7b61ed84bc09df7",
+          "index": 1,
+          "seed": 2129873531,
+          "request_sha256": "927131589b4779d43d077cd5ce52c7f25a8ffb92123123e18b87873df0b11505",
+          "response_sha256": "4cda3fbe468cfd11fa512c8063e76b36ef0d25faafc77d44c868899de1562c25",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "b0b6e30c8af0f2e16343601c43e2ff1bb5b496a4f073a3a5e5ec67b9d3cde0d3",
+          "index": 2,
+          "seed": 322507267,
+          "request_sha256": "72a532b898ba2be8668653dcc8d4904476ac6d4975d6fe759a2460644c13b19a",
+          "response_sha256": "4a01f3493002e0fecae2f7b1b765bd99d7d245b5b47bcbbd36fd8056d3a8d33e",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_3_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_3_4/arm-6/attempt-0001/cell",
+      "run_id": "9480d932-6675-4505-aee7-c99d179f2789",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "201725b98e950aa563380a617eaad6802398bc3d873fcf79cfaee3e6779b77ee",
+          "index": 1,
+          "seed": 1068898928,
+          "request_sha256": "789951209a1ca2eef360891ecf5d7a5129061c382cc8a5ec968ba721aa97674e",
+          "response_sha256": "71681c1037d832bad662aaeea907c8c46caba577f387a3e10ff52bcc2c9f7ab6",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "2aa350585e468594e19233be42abe50e21f6e1793f4583814436f78c2912f69b",
+          "index": 2,
+          "seed": 504279228,
+          "request_sha256": "b4d60c7e51b4146037d5edf10be6b36d1d8f8c443f386973f980797d87a3f10f",
+          "response_sha256": "8c69faa238e0ce41ef5f8984b84d0850567896c0a714cc9ea858d445e2dd69c9",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly reviewing references before inspecting the scene can delay localization without adding necessary context.",
+        "next_check": "Observe whether the agent proceeds to scene inspection after a single reference check."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, persisting with repositioning and repeated localization is more effective than abandoning the current approach.",
+        "next_check": "Observe whether the robot continues to adjust its position and re-localize the target after a failed grasp attempt."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive that reports failure and indicates descent was not completed may still result in successful object transport if subsequent movement and release actions succeed.",
+        "next_check": "Verify object possession by observing the object's position relative to the gripper during the first movement step after the grasp attempt."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that fails to complete descent and achieves minimal lift indicates the object was not securely held, requiring a re-localization and re-approach rather than immediate release.",
+        "next_check": "Verify that the gripper has fully closed around the object and that the end-effector has lifted above the contact surface before initiating a move."
+      }
+    ]
+  }
+}

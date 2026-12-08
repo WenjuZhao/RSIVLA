@@ -1,0 +1,35 @@
+{
+  "wave": 99,
+  "arm": 4,
+  "input_sha256": "8522b29737472c903c67a3020ff5b45868150b25c8d9cffe542d8be46529f056",
+  "prior_count": 144,
+  "sources": [
+    {
+      "cell": "libero_object_lan_8_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_8_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "43661f65-908d-4d06-9a46-1861ed2734a9",
+      "status": "ok",
+      "reflection_sha256": "4d897f2c1f8bccce0ea79b3dcbffbf9849e6b6e152988a79ba825409cd2c9925",
+      "request_sha256": "e7df629754c98291215064c2e4a3190fdbdc71a9e7481ad6efd1a7068682d3b6",
+      "response_sha256": "fd6f72e4194985e4ff9c518a025f6a58cb476a0ac8420605b15bf8001d7780c3",
+      "seed": 475069125
+    },
+    {
+      "cell": "libero_object_object_8_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_8_7/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "c7ae0d2c-a5ca-48ea-9917-7a38ba41f231",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "When segmentation fails, persisting with repeated back-projection attempts until a high-confidence mask is obtained enables successful localization.",
+      "next_check": "Verify that a segmentation mask with a high confidence score is obtained before proceeding to grasp."
+    }
+  ]
+}

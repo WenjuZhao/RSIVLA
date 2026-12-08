@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 74,
+  "input_sha256": "f33536b71b741a236fa160cc895578d3b9b7eb64aeceace767dcd7c9f837d9f9",
+  "prior_count": {
+    "task": 106,
+    "action": 106
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_3_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_3_5/arm-6/attempt-0001/cell",
+      "run_id": "cc02bbe6-9d0e-4589-9577-43a5299b71b5",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_3_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_3_5/arm-6/attempt-0001/cell",
+      "run_id": "e63918bc-f20b-47e4-ac09-8794637c1407",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "2250d6c94eec954baf74110f1b924faf467ad674e9da4956eb8105295cc8e0e4",
+          "index": 1,
+          "seed": 2056538369,
+          "request_sha256": "6bb4da81434a992f120bfaf7970139af0ac50617605cea6933321a147c1d6041",
+          "response_sha256": "28b3a79c147bee9fe7ae5f4aacd0c53ede20e64ed3eacc93395a5e9bb907cbd7",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "2151913e61fb6d26a76762679f920d505be9dd50ad0f10e1565e1393f8f9456c",
+          "index": 2,
+          "seed": 652631121,
+          "request_sha256": "eca28bd810d44228b67c29ad000206415a0d947e2a82938a852406a54f8de925",
+          "response_sha256": "dcb2366dc4e9be55c08a7e5d71fb670856dd87388ae6bb2b48df971c34e632a3",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, persisting with repeated repositioning and localization cycles can eventually lead to a successful contact skill.",
+        "next_check": "Observe if the robot successfully transitions from repositioning to a successful grasp or contact after multiple attempts."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "failure",
+        "lesson": "Segmentation failures with low confidence scores should trigger a fallback to back-projection or manual observation rather than immediate retry.",
+        "next_check": "Verify if the system automatically switches to back-projection when segmentation confidence is below a reliable threshold."
+      }
+    ]
+  }
+}

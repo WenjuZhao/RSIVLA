@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 69,
+  "input_sha256": "22d4166bafbc244cb6b9c7f3986938e4876f5d96651de6f45604ee030d0d2f4f",
+  "prior_count": {
+    "task": 102,
+    "action": 102
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_8_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_8_4/arm-5/attempt-0001/cell",
+      "run_id": "a1f40221-61bf-415e-a624-32dc1d13069a",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "87b0f78676ee4d43b330373144e61ea4b61754273079ed437fbbc426728dd087",
+          "index": 1,
+          "seed": 1559767339,
+          "request_sha256": "27900e78bbff91965b84f95150a7d4f06e9f5e2cfa686a328dac64131e8c10ea",
+          "response_sha256": "7e863065fed52cb0006db75f03eba410c843611e48928f56bd66cbf86efa163e",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "fc09b707fd7193769df85b6bec318859aaf7508d211027967067d292e66dc5c3",
+          "index": 2,
+          "seed": 644492420,
+          "request_sha256": "bec7e69220fcba2777fe6d39ef2e6790f03e843d512d024a46211b820c1a2b43",
+          "response_sha256": "c7ff8af79d393357e91fdbfeda44c0b518d996ab5961a5d7df602929077ba73b",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_8_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_8_4/arm-5/attempt-0001/cell",
+      "run_id": "acaa1963-a92e-4e04-a0fb-986d8c126268",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "0764381102c374a7c7f5663b69ac79bfcb1fb0a9ad0c3e98916f123d46fd7405",
+          "index": 1,
+          "seed": 1606192505,
+          "request_sha256": "5dd635a0c30c8fba66210a48fdaa01c104c5871344dfeb0b22814b72fe8d0a02",
+          "response_sha256": "5a841e576addfe468a5f874561cb41b0fea69dc933153788a83477b6ded5c88e",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "f6e3a1ea85574ca7ac0187e58e4d13868ac553878f6cadb0c2fbba7f1e7c8a60",
+          "index": 2,
+          "seed": 1838843668,
+          "request_sha256": "2fb09a24fdd3bf3f2060a232a67e1af2c352e1bbc74d377862dd36333f6bc4a4",
+          "response_sha256": "2b530fa0c87fabad99d6ec81d3d0d093f6c0ae0f089b8e2497822d39533f0f91",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, alternating between repositioning and re-localizing before retrying the grasp is more effective than repeating the same grasp motion.",
+        "next_check": "Observe if the robot changes its approach angle or re-acquires the target's position after a failed grasp before attempting again."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, persisting with repositioning and grip adjustments rather than abandoning the object leads to eventual success.",
+        "next_check": "Observe whether the robot continues to adjust its approach after the first two failed grasp attempts."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that fails to close the gripper below the threshold and shows zero lift indicates a missed contact, requiring a re-localization and re-approach rather than an immediate retry.",
+        "next_check": "Verify that the gripper opening decreases below the closure threshold and the end-effector ascends above the lift threshold before proceeding."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports failure due to insufficient lift height indicates the object was not securely held, requiring a re-grasp attempt.",
+        "next_check": "Verify that the end-effector ascends above the lift threshold after closing the gripper to confirm possession."
+      }
+    ]
+  }
+}

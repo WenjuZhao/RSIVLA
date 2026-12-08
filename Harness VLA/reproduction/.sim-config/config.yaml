@@ -1,0 +1,7 @@
+{
+  "benchmark_root": "/home/wjzh/project/RSIVLA/Harness VLA/reproduction/.venv/lib/python3.11/site-packages/liberopro/liberopro",
+  "bddl_files": "/home/wjzh/project/RSIVLA/Harness VLA/reproduction/.venv/lib/python3.11/site-packages/liberopro/liberopro/bddl_files",
+  "init_states": "/home/wjzh/project/RSIVLA/Harness VLA/reproduction/.venv/lib/python3.11/site-packages/liberopro/liberopro/init_files",
+  "datasets": "/disk1/wjzh/LLMDM/datasets/LIBERO-Pro",
+  "assets": "/disk1/wjzh/LLMDM/datasets/LIBERO-Pro/assets"
+}

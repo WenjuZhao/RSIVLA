@@ -1,0 +1,35 @@
+{
+  "wave": 55,
+  "arm": 4,
+  "input_sha256": "e7eeb19b7c1847668550bed8ad5eb3542f6335ff43178701a649550d5f562ea4",
+  "prior_count": 84,
+  "sources": [
+    {
+      "cell": "libero_object_lan_4_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_4_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "ec740934-24a6-4383-903e-da8a0a5708ef",
+      "status": "ok",
+      "reflection_sha256": "7b60698e212806430e4a7acfaf6fc13bbbcc35d92b782470a5511eeacfc7dc33",
+      "request_sha256": "604f05ec59365670522776a1022d269204a971418691bcde423cd7e244afdb60",
+      "response_sha256": "950a78f561932bb4f0dd2d9ca5dfabca2fa0fa74820cd79be2590e00bfc3200d",
+      "seed": 1916016751
+    },
+    {
+      "cell": "libero_object_object_4_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_4_3/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "df964428-5a34-4421-91e4-56624113ee05",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A high peak lift and closed gripper state during a grasp primitive indicate successful object acquisition when the primitive reports success.",
+      "next_check": "Verify that the end-effector height increases significantly after the gripper closes to confirm the object is lifted."
+    }
+  ]
+}

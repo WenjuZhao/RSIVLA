@@ -1,0 +1,44 @@
+{
+  "wave": 12,
+  "arm": 4,
+  "input_sha256": "d0c53cd7c5a1fbc93152cc778776cf6c6670db5b4f721bf88b899c123e513b06",
+  "prior_count": 18,
+  "sources": [
+    {
+      "cell": "libero_object_task_1_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_1_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "c4a48418-e4a0-4ebe-9495-7035efbf2f6e",
+      "status": "ok",
+      "reflection_sha256": "8a1225b1c3e691e560848b65bc2115b3f54cf1af89bc0710b3f722101f81dc40",
+      "request_sha256": "0bf9b1c9399a2b6d4487416cdad63e652470cf5e385f4e227a83cca5384b66d7",
+      "response_sha256": "d7f0a443a8c47a9cd6bff041fb204a88bf94074c6b8536fdc8d0c527a3626b8c",
+      "seed": 1671517060
+    },
+    {
+      "cell": "libero_object_swap_1_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_1_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "4d7e1fa3-3bb2-4493-8a78-cefa73063bf4",
+      "status": "ok",
+      "reflection_sha256": "6eeceb6066499db8488558d9942a57f207d052c3dad180ec7725fcb71008a7f4",
+      "request_sha256": "c8938d013af0d01d854788c8db58933ac95641359b2a53430980c12018dcfef5",
+      "response_sha256": "d306fbe2712c8f69d4edc981d71346f3f5ec670383c92cd33416df3f266ef68a",
+      "seed": 1612853080
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move command exhausts its step limit without reaching the commanded tolerance, the end-effector is likely not positioned for the subsequent release, requiring a corrective re-approach.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating a release action."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "Retrying segmentation after an initial failure with a low confidence score can yield a valid localization for subsequent actions.",
+      "next_check": "Verify that a second segmentation attempt produces a high-confidence mask when the first attempt fails."
+    }
+  ]
+}

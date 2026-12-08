@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 63,
+  "input_sha256": "86d969217a3bf874d941c31e8a8e250c224855fd78c400b4fcef6d8c6cbf2ec1",
+  "prior_count": {
+    "task": 93,
+    "action": 93
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_2_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_2_4/arm-5/attempt-0001/cell",
+      "run_id": "29a7ddc6-f7db-48fd-b476-a1b483bc7f6e",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "854237a3580e10bac759f56a14b76201a44692e133421c12310d1fb6f0879531",
+          "index": 1,
+          "seed": 924357714,
+          "request_sha256": "cfdf7e20d22c792c1e61cbcf9716fa3aa103ec809e13f13294b6c8066dab895f",
+          "response_sha256": "e199c96cc6315bfa4137a91e5f50145256cfb433c3b724cf5bc84d72762e90fd",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "b8223bbe3c141a4512303f70e8f146a633cafa20aa0358ce9a65f7e961b0af9a",
+          "index": 2,
+          "seed": 1794362798,
+          "request_sha256": "a6f958425f7d81db1ea764816825699424841593ea97e252fdfbdb68b33885a1",
+          "response_sha256": "02a83528ced328501401a0dbaab1dab7f2cf962039739717b74cc4e95fda433c",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_2_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_2_4/arm-5/attempt-0001/cell",
+      "run_id": "d45ce13e-0fb4-4a12-8d1c-3aa80fb8e1bb",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "d0a229874cca376f6152590943b348689adcc31abcee29dfd9613672a9be8dc3",
+          "index": 1,
+          "seed": 331775701,
+          "request_sha256": "b7c166cdc044fe8513cc78f390d5ba2709870381e609068bb68d8330f071c4b3",
+          "response_sha256": "114aae661c9a12ebf73d3cf458b1a6870412ebd60bd8e579b903beba6e3e32f6",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "6516d21e144c2378c15fb0af7665c8935ba1746fb1325622b9ba80f862f9f0c2",
+          "index": 2,
+          "seed": 1855659023,
+          "request_sha256": "42dbb36328ce9cdbf96e0fae5224e868c7c0e0ad1007079d3d0243aaa6a43ee0",
+          "response_sha256": "c74332a950c26a81579f09aaaefc15765ea77b85b7347ee399dfbf4773887d5c",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before the first grasp attempt helped align the approach with the target's actual position.",
+        "next_check": "Verify that the final approach vector aligns with the most recent camera-localized target position before initiating contact."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization followed by a single grasp attempt and subsequent repositioning indicates that precise visual alignment is a prerequisite for successful manipulation in this task.",
+        "next_check": "Verify that the object's bounding box is stable and centered before initiating the grasp command."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a move command exhausts its step limit without reaching the commanded tolerance, the robot should verify its current position relative to the target before attempting further actions.",
+        "next_check": "Check if the final distance to the target exceeds the commanded tolerance after a move command that used all available steps."
+      },
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "A move command that exhausts its step budget without reaching the commanded tolerance indicates a navigation or planning failure that should be detected before proceeding.",
+        "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating the next action."
+      }
+    ]
+  }
+}

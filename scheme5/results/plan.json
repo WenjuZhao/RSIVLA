@@ -1,0 +1,2918 @@
+{
+  "method": "action_first_task_recovery",
+  "cases": {
+    "libero_object_task_0_3": {
+      "suite": "libero_object_task",
+      "task": 0,
+      "seed": 3,
+      "goal": "Pick the cream cheese and place it in the basket",
+      "rgb": "37ddb8ad01021a4e0e1bf814e1dd890292dcf565326ebaad0a840d791a65e0c6",
+      "bank": "7ac6a039dd4c74e753914db8b5d7e125f4c14746e87ef856468933683c5dd6cb.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_0_3": {
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 3,
+      "goal": "Pick the alphabet soup and place it in the basket",
+      "rgb": "ae4ecdac3e10701462e7605ad918462256b5934f6688f681d589e8dc0125dde4",
+      "bank": "7ac6a039dd4c74e753914db8b5d7e125f4c14746e87ef856468933683c5dd6cb.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_1_3": {
+      "suite": "libero_object_task",
+      "task": 1,
+      "seed": 3,
+      "goal": "Pick the alphabet soup and place it in the basket",
+      "rgb": "f363d344f360458809849ce7370ef5d58b1f4e5f565418cb73aeee3d8b7fe47a",
+      "bank": "a14fac097f42ad7346ea1fb54c2498268c0fd221f51af93a2675601e53f0b54a.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_1_3": {
+      "suite": "libero_object_swap",
+      "task": 1,
+      "seed": 3,
+      "goal": "Pick the cream cheese and place it in the basket",
+      "rgb": "e72db2cffac1f4d698b019120bca1369a421268a6bb7ffae3c2dea97533ae388",
+      "bank": "a14fac097f42ad7346ea1fb54c2498268c0fd221f51af93a2675601e53f0b54a.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_task_2_3": {
+      "suite": "libero_object_task",
+      "task": 2,
+      "seed": 3,
+      "goal": "Pick the tomato sauce and place it in the basket",
+      "rgb": "3fe806f280206fa5f4ade66aa945805d2fe9a4c6237db63d3ae669901a8e128d",
+      "bank": "222461f9b8a8abdc2441b4890122fe9796796bd81fa76241a06c987dd38d37a1.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_2_3": {
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 3,
+      "goal": "Pick the salad dressing and place it in the basket",
+      "rgb": "add4d005091bb6d23baeb2ef12a5a8586234c83a7f453cd48063554d4bb9f985",
+      "bank": "222461f9b8a8abdc2441b4890122fe9796796bd81fa76241a06c987dd38d37a1.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_task_3_3": {
+      "suite": "libero_object_task",
+      "task": 3,
+      "seed": 3,
+      "goal": "Pick the ketchup and place it in the basket",
+      "rgb": "0c83d138a2af6206adad4ca351565f4717b7222b3ed8ab6bcdf6e315708f6270",
+      "bank": "c52a1b84d290b05a057ee61f15cd2bdd52f56d58f242d42abadfd6df1d8de496.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_3_3": {
+      "suite": "libero_object_swap",
+      "task": 3,
+      "seed": 3,
+      "goal": "Pick the bbq sauce and place it in the basket",
+      "rgb": "cca5f0510ba6e2cd13be9ac4c8a66d6478036bdcab5171058f432d3e75871dd2",
+      "bank": "c52a1b84d290b05a057ee61f15cd2bdd52f56d58f242d42abadfd6df1d8de496.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_4_3": {
+      "suite": "libero_object_task",
+      "task": 4,
+      "seed": 3,
+      "goal": "Pick the milk and place it in the basket",
+      "rgb": "bdbdbcdbea15aaedb2626d4957e7b080ad613b4d6af3f7d11164da86c51ed3a3",
+      "bank": "3b306cb2500083376a644396b86fd95576c64e250de44d15037434b66c7191b6.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_swap_4_3": {
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 3,
+      "goal": "Pick the ketchup and place it in the basket",
+      "rgb": "9030e09401bac3f05144729f0f32107c8cc628feaa138b5f4023d928aabfae17",
+      "bank": "3b306cb2500083376a644396b86fd95576c64e250de44d15037434b66c7191b6.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_task_5_3": {
+      "suite": "libero_object_task",
+      "task": 5,
+      "seed": 3,
+      "goal": "Pick the bbq sauce and place it in the basket",
+      "rgb": "43a9978504643748234e34af0cba027287aad5eb498e66d2f60090a46fc86a7e",
+      "bank": "b44ec78f00d9dd2ab2d23de70e0be2a1d6ae268c769a4ff11d59fec2383f1fac.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_swap_5_3": {
+      "suite": "libero_object_swap",
+      "task": 5,
+      "seed": 3,
+      "goal": "Pick the tomato sauce and place it in the basket",
+      "rgb": "81d75b28d2e0303aa6b203a68f126465def7add7adc57b70afbbd8f8cd6fe967",
+      "bank": "b44ec78f00d9dd2ab2d23de70e0be2a1d6ae268c769a4ff11d59fec2383f1fac.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_6_3": {
+      "suite": "libero_object_task",
+      "task": 6,
+      "seed": 3,
+      "goal": "Pick the orange juice and place it in the basket",
+      "rgb": "b6afd2eb0cc6ec219b8d4dbdcc235dc834efa19e7dea23266ceb2adde909f5ef",
+      "bank": "4b2e2722cc9e7b5dbff50e877dea7374674fc486cbaf408f8b0255c0967121fd.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_6_3": {
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 3,
+      "goal": "Pick the butter and place it in the basket",
+      "rgb": "a01714840f54f9156581ded64bf9694884c62c6bd8284ccc2967907ec19df23f",
+      "bank": "4b2e2722cc9e7b5dbff50e877dea7374674fc486cbaf408f8b0255c0967121fd.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_task_7_3": {
+      "suite": "libero_object_task",
+      "task": 7,
+      "seed": 3,
+      "goal": "Pick the butter and place it in the basket",
+      "rgb": "ab022d20d0de6f5ddbab5f976be2d23cc6da5dbba397714fe7b62760c23f4b5f",
+      "bank": "bb6b6f6c19b8f2e566782bbd2fd37b3f51d8ecc235b04375d8073bb937241037.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_7_3": {
+      "suite": "libero_object_swap",
+      "task": 7,
+      "seed": 3,
+      "goal": "Pick the milk and place it in the basket",
+      "rgb": "8ae2a7c3e2a34668662a9c6dd4183a9dd09977bfb8f0b152109450fb9a4ccc6e",
+      "bank": "bb6b6f6c19b8f2e566782bbd2fd37b3f51d8ecc235b04375d8073bb937241037.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_8_3": {
+      "suite": "libero_object_task",
+      "task": 8,
+      "seed": 3,
+      "goal": "Pick the salad dressing and place it in the basket",
+      "rgb": "075a0aff60f9df517db41d436e2d442b9a42d0dcaf3d041b4bc071da369df262",
+      "bank": "828249b855c78f31e0866294950869abf2f527eee676fda633d1647caae41ab0.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_8_3": {
+      "suite": "libero_object_swap",
+      "task": 8,
+      "seed": 3,
+      "goal": "Pick the chocolate pudding and place it in the basket",
+      "rgb": "f4bd428c9b179a94c0d2ca758031c865bdc819e04db31faff0d5968493b6c8fd",
+      "bank": "828249b855c78f31e0866294950869abf2f527eee676fda633d1647caae41ab0.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_task_9_3": {
+      "suite": "libero_object_task",
+      "task": 9,
+      "seed": 3,
+      "goal": "Pick the chocolate pudding and place it in the basket",
+      "rgb": "a2a60786d0489d91bead708b9856cf699f82d86791427b1b6ffa3d339afd7a4c",
+      "bank": "9159d018ab59408711b30a9aee85c1eec53105ef31616ac5626a07fc845bda11.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_9_3": {
+      "suite": "libero_object_swap",
+      "task": 9,
+      "seed": 3,
+      "goal": "Pick the orange juice and place it in the basket",
+      "rgb": "65ba1e1ce8f5cdf9ca3c13f6f2728961872b93259f504ab9703e60428ee808da",
+      "bank": "9159d018ab59408711b30a9aee85c1eec53105ef31616ac5626a07fc845bda11.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_task_0_4": {
+      "suite": "libero_object_task",
+      "task": 0,
+      "seed": 4,
+      "goal": "Pick the cream cheese and place it in the basket",
+      "rgb": "6e642e0adc9c8cc1b980273242bf88d23ef1aa858aba006ee159117e4e8eed35",
+      "bank": "96eac72b3858c4950ee67cfca1727d58634b7b81312f27a4f9c4d372aad4d559.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_0_4": {
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 4,
+      "goal": "Pick the alphabet soup and place it in the basket",
+      "rgb": "4d5f7b10b780daa7ab077188c784d38b725571d4813df3bb2f78916cfbfdc8b5",
+      "bank": "96eac72b3858c4950ee67cfca1727d58634b7b81312f27a4f9c4d372aad4d559.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_1_4": {
+      "suite": "libero_object_task",
+      "task": 1,
+      "seed": 4,
+      "goal": "Pick the alphabet soup and place it in the basket",
+      "rgb": "d26928286ac4806827f081a6d7803582636cf337a0ff150fc4a9be74cbea8d7a",
+      "bank": "c802ead4e95b8c0b94015f30189ad11ef77448ba69b03c2fdc2e8f8e5f7f305f.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_1_4": {
+      "suite": "libero_object_swap",
+      "task": 1,
+      "seed": 4,
+      "goal": "Pick the cream cheese and place it in the basket",
+      "rgb": "1635a62b3424fffc589944f89833ecbb51efbd44c8f09ab2b0d72cef69cc5383",
+      "bank": "c802ead4e95b8c0b94015f30189ad11ef77448ba69b03c2fdc2e8f8e5f7f305f.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_task_2_4": {
+      "suite": "libero_object_task",
+      "task": 2,
+      "seed": 4,
+      "goal": "Pick the tomato sauce and place it in the basket",
+      "rgb": "26dc474429d498e90a789c7389e50fa50862b3317dfa99614e60f320a4a11674",
+      "bank": "56472e87d8f2cc406ca328d158c56ab069364743d1238a6fb02690aec152e4c7.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_swap_2_4": {
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 4,
+      "goal": "Pick the salad dressing and place it in the basket",
+      "rgb": "53bec2637a1c112f7b5f2aa9217784e1f7043989dc04849171071e17483c8e07",
+      "bank": "56472e87d8f2cc406ca328d158c56ab069364743d1238a6fb02690aec152e4c7.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_task_3_4": {
+      "suite": "libero_object_task",
+      "task": 3,
+      "seed": 4,
+      "goal": "Pick the ketchup and place it in the basket",
+      "rgb": "bfbefd64f7907dd65172ea0d85f535cb2bc10240a2d2b76a0a9507b830de35fd",
+      "bank": "d3fe13c3a18111dbd771a3d0a1b57e8f0302c46dcb6a40c5c707906294e43b39.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "failure",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_swap_3_4": {
+      "suite": "libero_object_swap",
+      "task": 3,
+      "seed": 4,
+      "goal": "Pick the bbq sauce and place it in the basket",
+      "rgb": "22a7a07f63c5c5d4d2f3d9e4b6da20619ce5a91790acb9bb5d8817699976d048",
+      "bank": "d3fe13c3a18111dbd771a3d0a1b57e8f0302c46dcb6a40c5c707906294e43b39.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_4_4": {
+      "suite": "libero_object_task",
+      "task": 4,
+      "seed": 4,
+      "goal": "Pick the milk and place it in the basket",
+      "rgb": "0df6cbbd7661a0f2dcdd7f529cf6c231b6d803cc789f287fb6125d0400476cd5",
+      "bank": "df9ad33bc161886893238f256b7ffb25b0f52962837331b8ac55f128a35d43c7.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_4_4": {
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 4,
+      "goal": "Pick the ketchup and place it in the basket",
+      "rgb": "2a41f4c2d56731df81cbbf82950fbe60f92cdec072b0a6ff19cb120e49f984d4",
+      "bank": "df9ad33bc161886893238f256b7ffb25b0f52962837331b8ac55f128a35d43c7.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_5_4": {
+      "suite": "libero_object_task",
+      "task": 5,
+      "seed": 4,
+      "goal": "Pick the bbq sauce and place it in the basket",
+      "rgb": "4179f3a7ade51590ef92af6320072058a7915bf157bf67bec3ea02c086d859b2",
+      "bank": "2fe72bd63b09fd92b4179ee3b290701ac634859349c3dfa4444505a9f2436cac.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_swap_5_4": {
+      "suite": "libero_object_swap",
+      "task": 5,
+      "seed": 4,
+      "goal": "Pick the tomato sauce and place it in the basket",
+      "rgb": "a4face8ba5a4c54085c95bdb80539822608939ade7e8c9d5b293d18e0b7f2c92",
+      "bank": "2fe72bd63b09fd92b4179ee3b290701ac634859349c3dfa4444505a9f2436cac.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_6_4": {
+      "suite": "libero_object_task",
+      "task": 6,
+      "seed": 4,
+      "goal": "Pick the orange juice and place it in the basket",
+      "rgb": "7fe6b520f3d5292382b862526ad9c47cd9b1c81b4815524429f0670063dcf86f",
+      "bank": "e81d9da8bfb1a4c8fae646a0882a8c308af30648ff971c4f96b44fb793f1fcf1.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_6_4": {
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 4,
+      "goal": "Pick the butter and place it in the basket",
+      "rgb": "ed14ec8aba8c4bfa5f19a1a95f5c40cd1b16a1dbed290e2fdfdd50f398456e0f",
+      "bank": "e81d9da8bfb1a4c8fae646a0882a8c308af30648ff971c4f96b44fb793f1fcf1.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_7_4": {
+      "suite": "libero_object_task",
+      "task": 7,
+      "seed": 4,
+      "goal": "Pick the butter and place it in the basket",
+      "rgb": "83c3710d345197df89e06bab343bbeea2f3341d7cd02bd15c9d35fb5d66ab0f8",
+      "bank": "8d5dac0eb2ce27cf7941f3c648b6b32ba39f1ae79c0d9d6736e85eaae16c49a2.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_7_4": {
+      "suite": "libero_object_swap",
+      "task": 7,
+      "seed": 4,
+      "goal": "Pick the milk and place it in the basket",
+      "rgb": "b14a76ff295b185d4947784b1c8286cba9ef4e073b9828fb8cc521a3ff1d7e88",
+      "bank": "8d5dac0eb2ce27cf7941f3c648b6b32ba39f1ae79c0d9d6736e85eaae16c49a2.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_8_4": {
+      "suite": "libero_object_task",
+      "task": 8,
+      "seed": 4,
+      "goal": "Pick the salad dressing and place it in the basket",
+      "rgb": "708b9e6729df21c06ccf6b8099fb9fae0235d5fae0f3fa25254a3d1e9b8b100a",
+      "bank": "25515a4c00b455401b3f13ee9e763390a931c2240bbfbfdd945ccf17d98ef905.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_8_4": {
+      "suite": "libero_object_swap",
+      "task": 8,
+      "seed": 4,
+      "goal": "Pick the chocolate pudding and place it in the basket",
+      "rgb": "51d488cf7805d35ce9e8982e5fa02908ea6df8dd58e20b207d8c95bd392fda2e",
+      "bank": "25515a4c00b455401b3f13ee9e763390a931c2240bbfbfdd945ccf17d98ef905.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_task_9_4": {
+      "suite": "libero_object_task",
+      "task": 9,
+      "seed": 4,
+      "goal": "Pick the chocolate pudding and place it in the basket",
+      "rgb": "cf41e59bd23af0c18204d58991a2681c05efde4b533a790fd15f5ffd01aba76b",
+      "bank": "c5a1d1b620e9b39f58f84c60c0a828ccf58a074403118ad515fa7437989a4b4d.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_swap_9_4": {
+      "suite": "libero_object_swap",
+      "task": 9,
+      "seed": 4,
+      "goal": "Pick the orange juice and place it in the basket",
+      "rgb": "c27886a08b945fbc1da36fafa8aaa14453c8029c2d4f60f230c7bd97e66b0305",
+      "bank": "c5a1d1b620e9b39f58f84c60c0a828ccf58a074403118ad515fa7437989a4b4d.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_0_5": {
+      "suite": "libero_object_task",
+      "task": 0,
+      "seed": 5,
+      "goal": "Pick the cream cheese and place it in the basket",
+      "rgb": "8de75703f4d63172ef70339ff405197fce603047a4d1918412f8a98c5e1d4931",
+      "bank": "205dc6f9e0ce572ebfdbce1ec7d25296b30de2ea1a4bf2e9099f434189d82d7e.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_0_5": {
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 5,
+      "goal": "Pick the alphabet soup and place it in the basket",
+      "rgb": "52594e0a7f7b49cdcda0546dcb0c650cc778201f13120a8d6293d59f9ae59aa4",
+      "bank": "205dc6f9e0ce572ebfdbce1ec7d25296b30de2ea1a4bf2e9099f434189d82d7e.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_1_5": {
+      "suite": "libero_object_task",
+      "task": 1,
+      "seed": 5,
+      "goal": "Pick the alphabet soup and place it in the basket",
+      "rgb": "558da7ec8cf00587659ca01c12e64d45e46731c5bf1452f057ad4779c24d8c56",
+      "bank": "a6dd99d3384b2443ab4105630fd8aac084b7a59222c536e622c98bcf8210e1c2.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_1_5": {
+      "suite": "libero_object_swap",
+      "task": 1,
+      "seed": 5,
+      "goal": "Pick the cream cheese and place it in the basket",
+      "rgb": "a702bc497bbe002439e6aa33c9f8e7f0da8f29d335d05dff882d992c834af932",
+      "bank": "a6dd99d3384b2443ab4105630fd8aac084b7a59222c536e622c98bcf8210e1c2.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_2_5": {
+      "suite": "libero_object_task",
+      "task": 2,
+      "seed": 5,
+      "goal": "Pick the tomato sauce and place it in the basket",
+      "rgb": "44c3ed29d0ea3623e5a5119e11a4dfd26444b59b7972d56bbd7f78d1af8af131",
+      "bank": "81888cdf5f169da6e2892a654a3c6af758529c4419b710150ab6b0a3f8c0aec8.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_2_5": {
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 5,
+      "goal": "Pick the salad dressing and place it in the basket",
+      "rgb": "4fce14109d66bd0a9854198bd35943073661c8309e0c3703b3291b2eba8eedf9",
+      "bank": "81888cdf5f169da6e2892a654a3c6af758529c4419b710150ab6b0a3f8c0aec8.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_3_5": {
+      "suite": "libero_object_task",
+      "task": 3,
+      "seed": 5,
+      "goal": "Pick the ketchup and place it in the basket",
+      "rgb": "86e4dee5a052749ae3710de1a86bcfa2d43afca2e245baf08deace565da83328",
+      "bank": "4d8ff9b2f18de1cc1ac45b0d2ef87ee1fa9f436c512031eecec364a4668a1fdf.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_3_5": {
+      "suite": "libero_object_swap",
+      "task": 3,
+      "seed": 5,
+      "goal": "Pick the bbq sauce and place it in the basket",
+      "rgb": "6942343c7ce7ee64c7202ee5fbc40873b56db7235fb5fee09473e7ab18fdb2c0",
+      "bank": "4d8ff9b2f18de1cc1ac45b0d2ef87ee1fa9f436c512031eecec364a4668a1fdf.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_task_4_5": {
+      "suite": "libero_object_task",
+      "task": 4,
+      "seed": 5,
+      "goal": "Pick the milk and place it in the basket",
+      "rgb": "4a7f9df63e26b752e3eed89561cc321eb20a63ede69ee479dab3adfd2207409c",
+      "bank": "a0bac7bed27877172fd66dcb1b8f0526c9ad1bfa3c63e3d2f18dbd3a0f59ec26.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_4_5": {
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 5,
+      "goal": "Pick the ketchup and place it in the basket",
+      "rgb": "9d70fd0fc548f626e0cdd48cb72689e04fd907e7afe9e5bde91ba50e78fc7a91",
+      "bank": "a0bac7bed27877172fd66dcb1b8f0526c9ad1bfa3c63e3d2f18dbd3a0f59ec26.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_5_5": {
+      "suite": "libero_object_task",
+      "task": 5,
+      "seed": 5,
+      "goal": "Pick the bbq sauce and place it in the basket",
+      "rgb": "6b83025fa56504a15a5ca36a5f47fd5aed410ba44e77e96ad1c296c6bda9e707",
+      "bank": "4eff422f6e5e7211cceb0387d1f468cea8df09c1be0ded05913f685254294d81.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "failure",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_swap_5_5": {
+      "suite": "libero_object_swap",
+      "task": 5,
+      "seed": 5,
+      "goal": "Pick the tomato sauce and place it in the basket",
+      "rgb": "b5c565e7c970ef8e257887dff559a1376efb2cfa1f1647e234ca13184f332c07",
+      "bank": "4eff422f6e5e7211cceb0387d1f468cea8df09c1be0ded05913f685254294d81.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_6_5": {
+      "suite": "libero_object_task",
+      "task": 6,
+      "seed": 5,
+      "goal": "Pick the orange juice and place it in the basket",
+      "rgb": "831374ca5d1d90afbdcbaabdd0c27101d276d65dc0522e63bf4563bcc56ec787",
+      "bank": "8e93da3bddf6585761cbac88d4720dcf9705937ee84ffdadfe042696ed3a60c4.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_6_5": {
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 5,
+      "goal": "Pick the butter and place it in the basket",
+      "rgb": "eb5d2223a2a7b86f0d9934291b6520732a0b8a9887278ba47691c8270ddc0522",
+      "bank": "8e93da3bddf6585761cbac88d4720dcf9705937ee84ffdadfe042696ed3a60c4.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_7_5": {
+      "suite": "libero_object_task",
+      "task": 7,
+      "seed": 5,
+      "goal": "Pick the butter and place it in the basket",
+      "rgb": "e0ae0c310479b88dab8b4249981bfc5c242bb4f2e9cb07e564d08b24115dadc6",
+      "bank": "55424106a4e3435039f18786a4c2a62120c43b5a44a012c1692b13e5bff95c2f.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_7_5": {
+      "suite": "libero_object_swap",
+      "task": 7,
+      "seed": 5,
+      "goal": "Pick the milk and place it in the basket",
+      "rgb": "f3e62f13d8e31a4085917962e5c014e4bbad6f8b813fd5b4749e46383e58d2da",
+      "bank": "55424106a4e3435039f18786a4c2a62120c43b5a44a012c1692b13e5bff95c2f.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_task_8_5": {
+      "suite": "libero_object_task",
+      "task": 8,
+      "seed": 5,
+      "goal": "Pick the salad dressing and place it in the basket",
+      "rgb": "ed8e354ea7206351525da6644b9cbcf4a86ce04286ad321b8b0692c69a2ab61a",
+      "bank": "0bdbf83a898f028b99ca3a549f6541ed87e6553090570a22cb1e38fd9ae31cf9.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_8_5": {
+      "suite": "libero_object_swap",
+      "task": 8,
+      "seed": 5,
+      "goal": "Pick the chocolate pudding and place it in the basket",
+      "rgb": "83831fd927b232c57e06073cb4be482de9af908df5c968eb4e3ef8870a0287ee",
+      "bank": "0bdbf83a898f028b99ca3a549f6541ed87e6553090570a22cb1e38fd9ae31cf9.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_9_5": {
+      "suite": "libero_object_task",
+      "task": 9,
+      "seed": 5,
+      "goal": "Pick the chocolate pudding and place it in the basket",
+      "rgb": "119a68d7061a3a3b05ee5c5a57d7c17b5783f31245358baef3d672369d4f63e7",
+      "bank": "66c00b12f1a40ca381b0da538e15e3f8ac6f8365e0220424aa1aecfd513dafca.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_9_5": {
+      "suite": "libero_object_swap",
+      "task": 9,
+      "seed": 5,
+      "goal": "Pick the orange juice and place it in the basket",
+      "rgb": "9d3ce779ea2c467a6d06d255679b6c50b8827ff8a14eeb9cc3a479ab86edb242",
+      "bank": "66c00b12f1a40ca381b0da538e15e3f8ac6f8365e0220424aa1aecfd513dafca.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_0_6": {
+      "suite": "libero_object_task",
+      "task": 0,
+      "seed": 6,
+      "goal": "Pick the cream cheese and place it in the basket",
+      "rgb": "a2b0585aa8177f9b0ee1bce818201c6010d944ec8abd07b68d550b32a8f37a2a",
+      "bank": "913174ba85ac77fda3a4bace40b26b32f404d542ce7bf9c17d6463dc3f141497.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_0_6": {
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 6,
+      "goal": "Pick the alphabet soup and place it in the basket",
+      "rgb": "51047071ce1f9f10bb59d62890645d25cf56edad9e76c25bb23f97b02e00ef4f",
+      "bank": "913174ba85ac77fda3a4bace40b26b32f404d542ce7bf9c17d6463dc3f141497.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_1_6": {
+      "suite": "libero_object_task",
+      "task": 1,
+      "seed": 6,
+      "goal": "Pick the alphabet soup and place it in the basket",
+      "rgb": "5f13d055daf16811500c118ecf3bfc12020874080691b62ea2e8fe8c36d385c6",
+      "bank": "da9faa71e342361b29634efc3781568effefc98bf2b6b8e56eb4d9598c979516.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_1_6": {
+      "suite": "libero_object_swap",
+      "task": 1,
+      "seed": 6,
+      "goal": "Pick the cream cheese and place it in the basket",
+      "rgb": "b3490bc140200457279a1692e522b6b4b518d30754dc15dec9a3696a1246b55b",
+      "bank": "da9faa71e342361b29634efc3781568effefc98bf2b6b8e56eb4d9598c979516.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_2_6": {
+      "suite": "libero_object_task",
+      "task": 2,
+      "seed": 6,
+      "goal": "Pick the tomato sauce and place it in the basket",
+      "rgb": "a1df214ffdb8004afde78ee9730a2bc1c07ac48cf0dcf30c20fd968d989be8a8",
+      "bank": "968f3cf8f3c8286d17ca7afd4146c0c481f8b5830331547a2ecf2b73d49a9b1d.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_2_6": {
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 6,
+      "goal": "Pick the salad dressing and place it in the basket",
+      "rgb": "79bd3ef6ec138547365d8e7b1ca91c522ac0f320ac087150e337d3f4fb0158f6",
+      "bank": "968f3cf8f3c8286d17ca7afd4146c0c481f8b5830331547a2ecf2b73d49a9b1d.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "failure",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_task_3_6": {
+      "suite": "libero_object_task",
+      "task": 3,
+      "seed": 6,
+      "goal": "Pick the ketchup and place it in the basket",
+      "rgb": "778e094198e8103650d032a6b944d7c8acb4253f04193815bc1d1f7b1f93edb9",
+      "bank": "8bff3f0a8b572e51b6f0b2c5e2714c79d11237c9de52bbc5116ba0d55310090a.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_3_6": {
+      "suite": "libero_object_swap",
+      "task": 3,
+      "seed": 6,
+      "goal": "Pick the bbq sauce and place it in the basket",
+      "rgb": "21581ffd962ae88988a61c540b3347cafe3c244ccc6da7ffba4df7f2a7938b22",
+      "bank": "8bff3f0a8b572e51b6f0b2c5e2714c79d11237c9de52bbc5116ba0d55310090a.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_4_6": {
+      "suite": "libero_object_task",
+      "task": 4,
+      "seed": 6,
+      "goal": "Pick the milk and place it in the basket",
+      "rgb": "9ec9289f1bfd28e936ac146482d8f6b3659a0c24f586390f2d1029798c3868a6",
+      "bank": "fc46d6467da24d956dd4fd6896544b2b3659c7de4afec2b7503af163a62d0525.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_swap_4_6": {
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 6,
+      "goal": "Pick the ketchup and place it in the basket",
+      "rgb": "1b1b55a41695d4cbb782caec64b5eca0ad42837a16795ba60cca0c6499ac5dc9",
+      "bank": "fc46d6467da24d956dd4fd6896544b2b3659c7de4afec2b7503af163a62d0525.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_5_6": {
+      "suite": "libero_object_task",
+      "task": 5,
+      "seed": 6,
+      "goal": "Pick the bbq sauce and place it in the basket",
+      "rgb": "a7088a01496bb17ab5eaff7ad85cecb2c28f4dc7e066c8fd9b80e228116f9329",
+      "bank": "1b6f665fae873667ab0ea26445138926f2a275cac95d798b3ab5b37136b35569.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_5_6": {
+      "suite": "libero_object_swap",
+      "task": 5,
+      "seed": 6,
+      "goal": "Pick the tomato sauce and place it in the basket",
+      "rgb": "a5b9e37db64b69120883eff8c0e647528ee3b4843b0028e209f2c66557fcd723",
+      "bank": "1b6f665fae873667ab0ea26445138926f2a275cac95d798b3ab5b37136b35569.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_6_6": {
+      "suite": "libero_object_task",
+      "task": 6,
+      "seed": 6,
+      "goal": "Pick the orange juice and place it in the basket",
+      "rgb": "7c1a312e0e7fd7c74d61caf951abef665eb3d61be5c56a122ff53086513180a8",
+      "bank": "c4b7a6dc154af6330a2960ce6d82836353d2d3d3d5700de95c0dc54d2d8a0ed9.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_6_6": {
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 6,
+      "goal": "Pick the butter and place it in the basket",
+      "rgb": "aded759c4df45e47c56747c0d0fd9ab8fe20065cd1187f2f9cf65ac728f209be",
+      "bank": "c4b7a6dc154af6330a2960ce6d82836353d2d3d3d5700de95c0dc54d2d8a0ed9.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_7_6": {
+      "suite": "libero_object_task",
+      "task": 7,
+      "seed": 6,
+      "goal": "Pick the butter and place it in the basket",
+      "rgb": "f6f62987a3455e8fa7d80689041eee531b41b4419ce5d769b4944d55cae1305b",
+      "bank": "65a51b6632ce10f8bab41992c7d5b21a57dc1b2aed8ad1b78fd42ef979b84207.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_7_6": {
+      "suite": "libero_object_swap",
+      "task": 7,
+      "seed": 6,
+      "goal": "Pick the milk and place it in the basket",
+      "rgb": "76036701045090af979989a9a4b272ee67834828c98bfb5c0f67377e952dd7fa",
+      "bank": "65a51b6632ce10f8bab41992c7d5b21a57dc1b2aed8ad1b78fd42ef979b84207.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_8_6": {
+      "suite": "libero_object_task",
+      "task": 8,
+      "seed": 6,
+      "goal": "Pick the salad dressing and place it in the basket",
+      "rgb": "ac9c93c30a87e593586b570cc4a5d4e539095ddcfcd89368537959a012e28a18",
+      "bank": "58e36c06a5d0864fef402371342c3b9bfe94a5b99487aa5b98ee4a633e4cc3fd.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_8_6": {
+      "suite": "libero_object_swap",
+      "task": 8,
+      "seed": 6,
+      "goal": "Pick the chocolate pudding and place it in the basket",
+      "rgb": "61e5ee925372502c55e2a90f3125313dd672ab0d862b7ade1ff13442fdd9db27",
+      "bank": "58e36c06a5d0864fef402371342c3b9bfe94a5b99487aa5b98ee4a633e4cc3fd.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_9_6": {
+      "suite": "libero_object_task",
+      "task": 9,
+      "seed": 6,
+      "goal": "Pick the chocolate pudding and place it in the basket",
+      "rgb": "f4e06397c57fbcd79f9e8265a473b6c11c5d9267eec4df0de0fcb6ca96749d1c",
+      "bank": "e66a585baf8b121e738919ded2529a275be1ad887d848c166d965fdf84bc3f68.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_9_6": {
+      "suite": "libero_object_swap",
+      "task": 9,
+      "seed": 6,
+      "goal": "Pick the orange juice and place it in the basket",
+      "rgb": "9d1e35918f8dcfbdf2ef348b33a3adbf43d075a0f22f63550e84f5e550bffef0",
+      "bank": "e66a585baf8b121e738919ded2529a275be1ad887d848c166d965fdf84bc3f68.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_0_7": {
+      "suite": "libero_object_task",
+      "task": 0,
+      "seed": 7,
+      "goal": "Pick the cream cheese and place it in the basket",
+      "rgb": "febbb0be0613f8eb14dbe4b2420057a5a5008a5e2b6bb4f3381b676a4d22b5db",
+      "bank": "c8e0e874bf3ce8b58ef92705ca1fc9262adec691531b6e005cb616dacd9a145d.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_0_7": {
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 7,
+      "goal": "Pick the alphabet soup and place it in the basket",
+      "rgb": "9c02ea0ce3e0abf055545acdf3b4f437701dd49ee7810d118a91b02531372510",
+      "bank": "c8e0e874bf3ce8b58ef92705ca1fc9262adec691531b6e005cb616dacd9a145d.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_1_7": {
+      "suite": "libero_object_task",
+      "task": 1,
+      "seed": 7,
+      "goal": "Pick the alphabet soup and place it in the basket",
+      "rgb": "cc2c31394014435d4fee20fa487bb9a159b6a0387bde88451bf4f5a6b83d5089",
+      "bank": "f88df6032d38f0e35443ddc3c98f257a5748fc41d5d399449ee2061982a47a84.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_1_7": {
+      "suite": "libero_object_swap",
+      "task": 1,
+      "seed": 7,
+      "goal": "Pick the cream cheese and place it in the basket",
+      "rgb": "c8918a1fcd54c218d0c100bba790f1593506f62dd17270dbac0ba215775d9d2c",
+      "bank": "f88df6032d38f0e35443ddc3c98f257a5748fc41d5d399449ee2061982a47a84.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_2_7": {
+      "suite": "libero_object_task",
+      "task": 2,
+      "seed": 7,
+      "goal": "Pick the tomato sauce and place it in the basket",
+      "rgb": "4a2564814c420b3ff89c61dfe822603869dd9cdf0fd593a41dff143b138ca8a3",
+      "bank": "923193135a37d80c4f3513fb98536ddfa4231ceb430823e147a16776d47ecd6e.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_swap_2_7": {
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 7,
+      "goal": "Pick the salad dressing and place it in the basket",
+      "rgb": "ddebfb518283cc83bdd5e6e54711bcbb6a3a982f7ced9f1397c364752bcd1429",
+      "bank": "923193135a37d80c4f3513fb98536ddfa4231ceb430823e147a16776d47ecd6e.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_3_7": {
+      "suite": "libero_object_task",
+      "task": 3,
+      "seed": 7,
+      "goal": "Pick the ketchup and place it in the basket",
+      "rgb": "73738b6c7fea7a44514518ba9bd58598bb7ea624544998f91038825c5ee09116",
+      "bank": "389bc3c539666cb9bf3c82a59f4d7e368dda61da9bffb7d5595e0acf6ee8333e.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_swap_3_7": {
+      "suite": "libero_object_swap",
+      "task": 3,
+      "seed": 7,
+      "goal": "Pick the bbq sauce and place it in the basket",
+      "rgb": "96d24ed626756103fcf24ebe98d9e835c7b0d3bafbc181d255aa3ddabc02fe44",
+      "bank": "389bc3c539666cb9bf3c82a59f4d7e368dda61da9bffb7d5595e0acf6ee8333e.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_task_4_7": {
+      "suite": "libero_object_task",
+      "task": 4,
+      "seed": 7,
+      "goal": "Pick the milk and place it in the basket",
+      "rgb": "ea9c070e9f96edefeb096e6d2ff56835d074271c7eecea1df8dc3c8a42f80433",
+      "bank": "5dedc1915ef1a379d5c71bdc3a86d5728604793b07e900089542521d9cfb166a.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_4_7": {
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 7,
+      "goal": "Pick the ketchup and place it in the basket",
+      "rgb": "6d3bb105535ded6e72ddcb3fab6e170b15ae23964e92fc0b3493419c5a8a5563",
+      "bank": "5dedc1915ef1a379d5c71bdc3a86d5728604793b07e900089542521d9cfb166a.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_5_7": {
+      "suite": "libero_object_task",
+      "task": 5,
+      "seed": 7,
+      "goal": "Pick the bbq sauce and place it in the basket",
+      "rgb": "39387f818c9af358dc43469a18fa3530e893eb61af16481ec89d7ae92c585444",
+      "bank": "7aebabff9e6734de6df0fcc81f3ee950c09f3f31196e916c798a0207c06efd5c.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "failure",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_5_7": {
+      "suite": "libero_object_swap",
+      "task": 5,
+      "seed": 7,
+      "goal": "Pick the tomato sauce and place it in the basket",
+      "rgb": "f5173bac4412912ca530407d143d87104b0fc3fde3488c8b5474932f1ddd746a",
+      "bank": "7aebabff9e6734de6df0fcc81f3ee950c09f3f31196e916c798a0207c06efd5c.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_6_7": {
+      "suite": "libero_object_task",
+      "task": 6,
+      "seed": 7,
+      "goal": "Pick the orange juice and place it in the basket",
+      "rgb": "740840a02d6032bb491fffb4c9b86c210560860d38d71b891514610143bc537d",
+      "bank": "a075567acd70233d92eca56827d72117e2e28adc207522157b4d2c72949e40db.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_6_7": {
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 7,
+      "goal": "Pick the butter and place it in the basket",
+      "rgb": "6b308a0b39976f27eb9761f9e039fe621f438980c591727c39582786f2160610",
+      "bank": "a075567acd70233d92eca56827d72117e2e28adc207522157b4d2c72949e40db.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_7_7": {
+      "suite": "libero_object_task",
+      "task": 7,
+      "seed": 7,
+      "goal": "Pick the butter and place it in the basket",
+      "rgb": "5d2f1d8e7e10e609653e97fee36829cde068865eca8b040cb210151b89f876e7",
+      "bank": "dcafadeca54255f877deb93ee8a5a3bf55a2fecb5a19ae6c3b6af42649325e8f.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_7_7": {
+      "suite": "libero_object_swap",
+      "task": 7,
+      "seed": 7,
+      "goal": "Pick the milk and place it in the basket",
+      "rgb": "19657658de261c36c7e6e6f8ab49acc64d299b4e7583c6d976990bef19ef86a2",
+      "bank": "dcafadeca54255f877deb93ee8a5a3bf55a2fecb5a19ae6c3b6af42649325e8f.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_task_8_7": {
+      "suite": "libero_object_task",
+      "task": 8,
+      "seed": 7,
+      "goal": "Pick the salad dressing and place it in the basket",
+      "rgb": "e810001672e5e0006bc14f36a5fa72d12a43c36f6f636c75b87950bea75d3a97",
+      "bank": "0dff79826e97f311bf00c6581eee87ce7a75b263cec6431ee5809288783d0e5a.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_swap_8_7": {
+      "suite": "libero_object_swap",
+      "task": 8,
+      "seed": 7,
+      "goal": "Pick the chocolate pudding and place it in the basket",
+      "rgb": "f26f3b67344ef1d2d8222e0db0c4adc1dcd8840a12627bb7746660454414fd08",
+      "bank": "0dff79826e97f311bf00c6581eee87ce7a75b263cec6431ee5809288783d0e5a.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_task_9_7": {
+      "suite": "libero_object_task",
+      "task": 9,
+      "seed": 7,
+      "goal": "Pick the chocolate pudding and place it in the basket",
+      "rgb": "e7923fc700dd8a16d29aeaaabd60cdfb81872fdcb3e7d0b1b56c4df93d547abc",
+      "bank": "acdc89c933ef271dcff4c1e79a45fb4fb935ebddff423f7e940c3eea63b6646c.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_swap_9_7": {
+      "suite": "libero_object_swap",
+      "task": 9,
+      "seed": 7,
+      "goal": "Pick the orange juice and place it in the basket",
+      "rgb": "ca4a644fd6fc29bd6549897131f98f6c06ff5f5fc18c65f9be27c9abbff7f606",
+      "bank": "acdc89c933ef271dcff4c1e79a45fb4fb935ebddff423f7e940c3eea63b6646c.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_0_3": {
+      "suite": "libero_object_lan",
+      "task": 0,
+      "seed": 3,
+      "goal": "grab alphabet soup and put it into basket",
+      "rgb": "5fe71f7ec3b22082e90a410a0787bcf8bb5340dba224204566baaeeea21ef6fe",
+      "bank": "0e6d15063a569b98660f896056a91ef1cef69723402563450b7eac7985a00349.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_0_3": {
+      "suite": "libero_object_object",
+      "task": 0,
+      "seed": 3,
+      "goal": "Pick the alphabet soup and place it in the basket",
+      "rgb": "67d71ea0731527ce2f28c291a28929494044d2d05271fbd80d088c117c7bd2cc",
+      "bank": "0e6d15063a569b98660f896056a91ef1cef69723402563450b7eac7985a00349.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "failure",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_1_3": {
+      "suite": "libero_object_lan",
+      "task": 1,
+      "seed": 3,
+      "goal": "grab cream cheese and put into basket",
+      "rgb": "32faa4d366d3dec9b1b68738ecceda584caf46129ad35e43d0473d6c843ec6a1",
+      "bank": "739599a6a2e390331f04a09d5a13b60df8882ba53703cf37d6829d8efb4aef72.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_1_3": {
+      "suite": "libero_object_object",
+      "task": 1,
+      "seed": 3,
+      "goal": "Pick the cream cheese and place it in the basket",
+      "rgb": "eeeb011a8f0972c76a5f92554d2258b2bbe75911767db7f2227e898017e29ddd",
+      "bank": "739599a6a2e390331f04a09d5a13b60df8882ba53703cf37d6829d8efb4aef72.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_2_3": {
+      "suite": "libero_object_lan",
+      "task": 2,
+      "seed": 3,
+      "goal": "grab salad dressing and put into basket",
+      "rgb": "0b02a86c9af6ce808561da2e7b8cfd9fb2439911e507bd762be81a6ca2cf822a",
+      "bank": "3db50f6416e237b10a0ebe1d418eefe5e2536525fce02a175b2ebbda11cd2a51.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_object_2_3": {
+      "suite": "libero_object_object",
+      "task": 2,
+      "seed": 3,
+      "goal": "Pick the salad dressing and place it in the basket",
+      "rgb": "62cfe144f8fe0309211ee81b7872c48d152a45d555c0385d0dd86032acdb7c64",
+      "bank": "3db50f6416e237b10a0ebe1d418eefe5e2536525fce02a175b2ebbda11cd2a51.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_3_3": {
+      "suite": "libero_object_lan",
+      "task": 3,
+      "seed": 3,
+      "goal": "pick up bbq sauce and put it into basket",
+      "rgb": "46af6f2125bd3545b2d2b78d71e7021b4b41ad37af25b9ea759449f02ce7d0ed",
+      "bank": "88099b4d4ccde85446e9eb0e8e08a6c7456ef7de7dba55871122533def6eda79.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_object_3_3": {
+      "suite": "libero_object_object",
+      "task": 3,
+      "seed": 3,
+      "goal": "Pick the bbq sauce and place it in the basket",
+      "rgb": "678a2b00b6121d382218b3d2a0c58a94e2fade580474b2324d3070c4761423b2",
+      "bank": "88099b4d4ccde85446e9eb0e8e08a6c7456ef7de7dba55871122533def6eda79.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_4_3": {
+      "suite": "libero_object_lan",
+      "task": 4,
+      "seed": 3,
+      "goal": "lift ketchup and put it in basket",
+      "rgb": "0e6f860a0ca7fe8ac5bdd06ce9c829ffe21988ce44997e990273773386930713",
+      "bank": "d74e9905daf5ac1c7788a05c45ba50fdc3b4053cf9166d5163d36ee2cefb193a.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_object_4_3": {
+      "suite": "libero_object_object",
+      "task": 4,
+      "seed": 3,
+      "goal": "Pick the ketchup and place it in the basket",
+      "rgb": "7c325466ec42ebe1f9371d26907f4696a01ffa3c2e37a65c2dbc2866ffeed9f5",
+      "bank": "d74e9905daf5ac1c7788a05c45ba50fdc3b4053cf9166d5163d36ee2cefb193a.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "failure",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_lan_5_3": {
+      "suite": "libero_object_lan",
+      "task": 5,
+      "seed": 3,
+      "goal": "pick tomato sauce and put it in basket",
+      "rgb": "ce02216c8ca34865eed32cdf379319bf9df08e2bbb093463c6417ad8251b9554",
+      "bank": "f66cb50e02c5f6c84931689c5429bb7bdf92480058db115e2e10d8e9f1db9d9b.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_5_3": {
+      "suite": "libero_object_object",
+      "task": 5,
+      "seed": 3,
+      "goal": "Pick the tomato sauce and place it in the basket",
+      "rgb": "10f791f9a3ffbc2f4da5730c78dd129d4de598815f355bdf81f9178c13377537",
+      "bank": "f66cb50e02c5f6c84931689c5429bb7bdf92480058db115e2e10d8e9f1db9d9b.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_6_3": {
+      "suite": "libero_object_lan",
+      "task": 6,
+      "seed": 3,
+      "goal": "grab butter and put it into basket",
+      "rgb": "abf14f644a697af750327c8aca10244274b14b8ce7f40a82feab4d88e1ff2205",
+      "bank": "9e9102266005bb44e8564cda0410d7cf7901287ea5746c35e541ba97174e0413.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_6_3": {
+      "suite": "libero_object_object",
+      "task": 6,
+      "seed": 3,
+      "goal": "Pick the butter and place it in the basket",
+      "rgb": "0c36191977113a26a1b9dbab1b64dffcda5a73340e6554c59d872b7c5f39b049",
+      "bank": "9e9102266005bb44e8564cda0410d7cf7901287ea5746c35e541ba97174e0413.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_7_3": {
+      "suite": "libero_object_lan",
+      "task": 7,
+      "seed": 3,
+      "goal": "grab milk and put into basket",
+      "rgb": "ee1f10efb8dd1d2fd1ecbc8644f171b8f193287288f154710913c2adde68461d",
+      "bank": "b7c47331070e3f3cd97b4b732aa92ac6182395109f7f77822677947817cf8902.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_object_7_3": {
+      "suite": "libero_object_object",
+      "task": 7,
+      "seed": 3,
+      "goal": "Pick the milk and place it in the basket",
+      "rgb": "6c8174f38a22b442b92e3c6987f044fc4042dbf132872dcc72bf5e21d0cef627",
+      "bank": "b7c47331070e3f3cd97b4b732aa92ac6182395109f7f77822677947817cf8902.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_8_3": {
+      "suite": "libero_object_lan",
+      "task": 8,
+      "seed": 3,
+      "goal": "lift chocolate pudding and put it in basket",
+      "rgb": "45d85adecbb241460d3441c6274bfcb34e268f69004566ab8083f450aefbeb43",
+      "bank": "d5da55ec4d9680aa188ae669f1649615f48868e76f30a8dce335ef247319e4d6.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_object_8_3": {
+      "suite": "libero_object_object",
+      "task": 8,
+      "seed": 3,
+      "goal": "Pick the chocolate pudding and place it in the basket",
+      "rgb": "6a115087c42e55cc11a67974b43898073f59164d05299d0ffcc148c4299fc1ff",
+      "bank": "d5da55ec4d9680aa188ae669f1649615f48868e76f30a8dce335ef247319e4d6.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_9_3": {
+      "suite": "libero_object_lan",
+      "task": 9,
+      "seed": 3,
+      "goal": "pick orange juice and put into basket",
+      "rgb": "bf8172b8314af82fa4a985d8d1e9b13979624c122215d71b3bbad66ec1c0a074",
+      "bank": "dae6c9d2beb89fe94a66724327e6c8d44b2f3b972d7910c021bdc262e20e83c1.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_9_3": {
+      "suite": "libero_object_object",
+      "task": 9,
+      "seed": 3,
+      "goal": "Pick the orange juice and place it in the basket",
+      "rgb": "52ab43391298cdeb1e491b75fa1421972ab557f1d3fa304b94f1b18356839837",
+      "bank": "dae6c9d2beb89fe94a66724327e6c8d44b2f3b972d7910c021bdc262e20e83c1.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "failure"
+      }
+    },
+    "libero_object_lan_0_4": {
+      "suite": "libero_object_lan",
+      "task": 0,
+      "seed": 4,
+      "goal": "grab alphabet soup and put it into basket",
+      "rgb": "fc4cfc26032f013eaa797707ffac76b77b195072789a75b18e68fcba1c882b1e",
+      "bank": "f9fd1fc8e98935fd6d440adab2e537d70f5c39b896a1074e66288e2ba713d936.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_object_0_4": {
+      "suite": "libero_object_object",
+      "task": 0,
+      "seed": 4,
+      "goal": "Pick the alphabet soup and place it in the basket",
+      "rgb": "08577ebac3cbcfe87105f4ab70852e0aca7c7eebf8fb7a45103c5a9010d22a88",
+      "bank": "f9fd1fc8e98935fd6d440adab2e537d70f5c39b896a1074e66288e2ba713d936.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_1_4": {
+      "suite": "libero_object_lan",
+      "task": 1,
+      "seed": 4,
+      "goal": "grab cream cheese and put into basket",
+      "rgb": "f224e7fde709106cfbe4a5d3515d517b53e446a4e0e85dfa2e2f052874dc3635",
+      "bank": "92acbea641daa06763b82c4d4dea802bd26d2c39feacdded79833034eea6d5e2.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_1_4": {
+      "suite": "libero_object_object",
+      "task": 1,
+      "seed": 4,
+      "goal": "Pick the cream cheese and place it in the basket",
+      "rgb": "48f5d0c8ee294645ffd91a06e59020b1a419bcbe1f4c1878bdca4d5790529fe0",
+      "bank": "92acbea641daa06763b82c4d4dea802bd26d2c39feacdded79833034eea6d5e2.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_2_4": {
+      "suite": "libero_object_lan",
+      "task": 2,
+      "seed": 4,
+      "goal": "grab salad dressing and put into basket",
+      "rgb": "c28637d95509b281f4207deed676a3c6c7665dab4780f77f9b28c46d754a62b9",
+      "bank": "f6ee622b447b0ea84c5a417bfd4eeac1cd24672ede83177a60d92a54b44fbb59.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_2_4": {
+      "suite": "libero_object_object",
+      "task": 2,
+      "seed": 4,
+      "goal": "Pick the salad dressing and place it in the basket",
+      "rgb": "f26b76bf362494a632fe940e515059ac078d67d390efec6bb7656192c2dbbeee",
+      "bank": "f6ee622b447b0ea84c5a417bfd4eeac1cd24672ede83177a60d92a54b44fbb59.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_3_4": {
+      "suite": "libero_object_lan",
+      "task": 3,
+      "seed": 4,
+      "goal": "pick up bbq sauce and put it into basket",
+      "rgb": "2c35cdf0622709ca1533c88d0a401d1a199f30fc1d9d984adb351782dc3cd46e",
+      "bank": "3529874162cbe8cac0c639d8fd3907da893320e48c150021541564333a1e2085.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_object_3_4": {
+      "suite": "libero_object_object",
+      "task": 3,
+      "seed": 4,
+      "goal": "Pick the bbq sauce and place it in the basket",
+      "rgb": "d6d60988f18750669a34f1ee7dfc1342d72e2745cfb766e0929cbf374af766dc",
+      "bank": "3529874162cbe8cac0c639d8fd3907da893320e48c150021541564333a1e2085.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_lan_4_4": {
+      "suite": "libero_object_lan",
+      "task": 4,
+      "seed": 4,
+      "goal": "lift ketchup and put it in basket",
+      "rgb": "14646f5c96fcf018d6d474bb440f5101b34b36ac4092aa6e273c9a6c398fceb7",
+      "bank": "5e301337dc78b6736e8b5c50edbdf4a343336e33500c3f10170c49f86cd833f4.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_4_4": {
+      "suite": "libero_object_object",
+      "task": 4,
+      "seed": 4,
+      "goal": "Pick the ketchup and place it in the basket",
+      "rgb": "f1cf74a792cd026bd9f738dccdbb9c7f07348f7b452b7f7c4b27f2adb2c3e787",
+      "bank": "5e301337dc78b6736e8b5c50edbdf4a343336e33500c3f10170c49f86cd833f4.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "failure",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_5_4": {
+      "suite": "libero_object_lan",
+      "task": 5,
+      "seed": 4,
+      "goal": "pick tomato sauce and put it in basket",
+      "rgb": "365b7359b47e351db8a2cd8e2e066713f57f0f9e787a855bd644f472085bac85",
+      "bank": "150c915aeec928a7e2dde4ca56c8b49219b2a30398db6918a56e27ab4d65036f.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_object_5_4": {
+      "suite": "libero_object_object",
+      "task": 5,
+      "seed": 4,
+      "goal": "Pick the tomato sauce and place it in the basket",
+      "rgb": "f14e0bdac71b7394bad4ad59d4f106528f19a31a521e5708c8ffcf97b3eede6d",
+      "bank": "150c915aeec928a7e2dde4ca56c8b49219b2a30398db6918a56e27ab4d65036f.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_6_4": {
+      "suite": "libero_object_lan",
+      "task": 6,
+      "seed": 4,
+      "goal": "grab butter and put it into basket",
+      "rgb": "245ce2e5aab63490771e0e1a585c4bded3cced1cbaea366e6c7762a1ee3b0035",
+      "bank": "4235e62814ef139381a65a28a0223d35de2e7f3f9d4407fb82ffd30776e8406a.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_6_4": {
+      "suite": "libero_object_object",
+      "task": 6,
+      "seed": 4,
+      "goal": "Pick the butter and place it in the basket",
+      "rgb": "e319733ae002dbabeb9beafd1d5cc33946329e47087ae3b104bc644f29307bfb",
+      "bank": "4235e62814ef139381a65a28a0223d35de2e7f3f9d4407fb82ffd30776e8406a.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_7_4": {
+      "suite": "libero_object_lan",
+      "task": 7,
+      "seed": 4,
+      "goal": "grab milk and put into basket",
+      "rgb": "4c6cfa0a537f701a5859e6a6921ccca2a990573c994fe80b65ed4ff102d2746d",
+      "bank": "0567d038b1729f290703e7f3066c8e8a66844e2be7241c1b69d58d7179cc8de0.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_object_7_4": {
+      "suite": "libero_object_object",
+      "task": 7,
+      "seed": 4,
+      "goal": "Pick the milk and place it in the basket",
+      "rgb": "7f59382f6c95fbeeada4110641920b4b2f62b56f6d2e0687305381649d5c9d76",
+      "bank": "0567d038b1729f290703e7f3066c8e8a66844e2be7241c1b69d58d7179cc8de0.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_8_4": {
+      "suite": "libero_object_lan",
+      "task": 8,
+      "seed": 4,
+      "goal": "lift chocolate pudding and put it in basket",
+      "rgb": "fb6c6877bd3298ecc68e05c49f1741a1a15c0a07babf4e186f13a80085fd5bca",
+      "bank": "9e5923728d0f01d9906afd5ca925169ce9382ddfe659b4bd7d65f30084545783.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_8_4": {
+      "suite": "libero_object_object",
+      "task": 8,
+      "seed": 4,
+      "goal": "Pick the chocolate pudding and place it in the basket",
+      "rgb": "05d5fed08c73bf93d11b0968a1f751170e5d1ffa5bb755d1801ceae8f9be0321",
+      "bank": "9e5923728d0f01d9906afd5ca925169ce9382ddfe659b4bd7d65f30084545783.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_9_4": {
+      "suite": "libero_object_lan",
+      "task": 9,
+      "seed": 4,
+      "goal": "pick orange juice and put into basket",
+      "rgb": "2850c43de3e1a19a25f705d4a9f30570c9670d129ad756a220eb3f4d8d7ae249",
+      "bank": "76fc4fece6f7ea50004d35fccf93521294cd606ebc89c0f1a5f91a7e302eace0.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_9_4": {
+      "suite": "libero_object_object",
+      "task": 9,
+      "seed": 4,
+      "goal": "Pick the orange juice and place it in the basket",
+      "rgb": "a7d4629ffdc8cef9a7d4e02594d46c4146b1927cd87a3036b41186ee444cdbf7",
+      "bank": "76fc4fece6f7ea50004d35fccf93521294cd606ebc89c0f1a5f91a7e302eace0.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "failure"
+      }
+    },
+    "libero_object_lan_0_5": {
+      "suite": "libero_object_lan",
+      "task": 0,
+      "seed": 5,
+      "goal": "grab alphabet soup and put it into basket",
+      "rgb": "14fe715199459c41df61bc86b75f8be4d110778e819780b27102a73820c104d8",
+      "bank": "c2f52546140ba7548bd4d21b5b6d55f3c5a46b6f6f1b2574c2916833ced0fb78.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_0_5": {
+      "suite": "libero_object_object",
+      "task": 0,
+      "seed": 5,
+      "goal": "Pick the alphabet soup and place it in the basket",
+      "rgb": "93118b46cf68f4dc9d4e6ec25ebbc38dc90dec4aa2afafbd5eff75f4b5c479a4",
+      "bank": "c2f52546140ba7548bd4d21b5b6d55f3c5a46b6f6f1b2574c2916833ced0fb78.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_lan_1_5": {
+      "suite": "libero_object_lan",
+      "task": 1,
+      "seed": 5,
+      "goal": "grab cream cheese and put into basket",
+      "rgb": "f85426f1ef7d2008a49edfda72879017598c72bcf8335be85b2a17839fe25c8b",
+      "bank": "b90fa68fa24d28ea4bf8ec4c5ca03d7bdd0d63479d2e1340aa663403cffee3e6.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_1_5": {
+      "suite": "libero_object_object",
+      "task": 1,
+      "seed": 5,
+      "goal": "Pick the cream cheese and place it in the basket",
+      "rgb": "2fd78e7bf48563868619fde4eb2622d0a4ca6f9c54a83dab4b77c29a5aa77ab2",
+      "bank": "b90fa68fa24d28ea4bf8ec4c5ca03d7bdd0d63479d2e1340aa663403cffee3e6.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "failure",
+        "action": "failure"
+      }
+    },
+    "libero_object_lan_2_5": {
+      "suite": "libero_object_lan",
+      "task": 2,
+      "seed": 5,
+      "goal": "grab salad dressing and put into basket",
+      "rgb": "d53cc067e997bf4e5a5b7cf405361e9fe4e05e0d21b39f8f5585ede7c0bfb45c",
+      "bank": "f413fe2a827d818b1aca9f8a14885024a2bf211fa7aa8e338445796a1858783d.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_object_2_5": {
+      "suite": "libero_object_object",
+      "task": 2,
+      "seed": 5,
+      "goal": "Pick the salad dressing and place it in the basket",
+      "rgb": "4bb7d20efa40ca233b8dfbd45f3ae4193c0323bcef1a959dc27e30cf4a7fa325",
+      "bank": "f413fe2a827d818b1aca9f8a14885024a2bf211fa7aa8e338445796a1858783d.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_3_5": {
+      "suite": "libero_object_lan",
+      "task": 3,
+      "seed": 5,
+      "goal": "pick up bbq sauce and put it into basket",
+      "rgb": "13c4655e434d8c4eba1accb68f242de1ecfe89a6bb71d48554100622db6971df",
+      "bank": "6afc6c0d10d86c9bf697769a81067698376d41260e559a40eaec43604eec6e75.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_3_5": {
+      "suite": "libero_object_object",
+      "task": 3,
+      "seed": 5,
+      "goal": "Pick the bbq sauce and place it in the basket",
+      "rgb": "3e43b44c1cab25c3781c82a8ea6626104183e401e4c52edf5c5cddfe0cc08b3a",
+      "bank": "6afc6c0d10d86c9bf697769a81067698376d41260e559a40eaec43604eec6e75.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_4_5": {
+      "suite": "libero_object_lan",
+      "task": 4,
+      "seed": 5,
+      "goal": "lift ketchup and put it in basket",
+      "rgb": "90f3cc8095a2307d735ba52d832fb7cda689b0265f362e0e03633fb4f23da44d",
+      "bank": "8c8ec72a36ab31e257c815bdf1d9dc1baf1a346e2a4312f980db4e784e16c4eb.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_object_4_5": {
+      "suite": "libero_object_object",
+      "task": 4,
+      "seed": 5,
+      "goal": "Pick the ketchup and place it in the basket",
+      "rgb": "ddfbe52d3c45e296ec822b1c12ad77b5f3e60371d3279ebe662c7bcacecf336b",
+      "bank": "8c8ec72a36ab31e257c815bdf1d9dc1baf1a346e2a4312f980db4e784e16c4eb.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_5_5": {
+      "suite": "libero_object_lan",
+      "task": 5,
+      "seed": 5,
+      "goal": "pick tomato sauce and put it in basket",
+      "rgb": "c6fb0929442a91995f553adca475d2941574da0ba661fdda39c16e4a3e841a14",
+      "bank": "f291c28d42398de14e1a3d6ec6a0290efd0d239a805ef5ccbbb4d363629f63df.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_5_5": {
+      "suite": "libero_object_object",
+      "task": 5,
+      "seed": 5,
+      "goal": "Pick the tomato sauce and place it in the basket",
+      "rgb": "8b6c54676e541a2e76bb8558c1f5bc722a720515b91b78326d4f381129075013",
+      "bank": "f291c28d42398de14e1a3d6ec6a0290efd0d239a805ef5ccbbb4d363629f63df.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_6_5": {
+      "suite": "libero_object_lan",
+      "task": 6,
+      "seed": 5,
+      "goal": "grab butter and put it into basket",
+      "rgb": "099ebdca2dc694776468ad585a3d1a1bd5096ee8036befc014aebb2e7c7d4110",
+      "bank": "ca811d057871873763bad872e27823b0cdda7418bdb5556834b05a178f600b70.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_6_5": {
+      "suite": "libero_object_object",
+      "task": 6,
+      "seed": 5,
+      "goal": "Pick the butter and place it in the basket",
+      "rgb": "eb0236665cecc78d6245b583facfd1072d961cd7ecf1aec05b47daaf90327252",
+      "bank": "ca811d057871873763bad872e27823b0cdda7418bdb5556834b05a178f600b70.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_7_5": {
+      "suite": "libero_object_lan",
+      "task": 7,
+      "seed": 5,
+      "goal": "grab milk and put into basket",
+      "rgb": "685dea645103017b016ff2a64c7abef3bf483f54065bc37d7526f8dffa542c73",
+      "bank": "9aee9e3bb3576d00a965386343796862514e208ac86dff9d166d9faae9ea7cf4.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "failure"
+      }
+    },
+    "libero_object_object_7_5": {
+      "suite": "libero_object_object",
+      "task": 7,
+      "seed": 5,
+      "goal": "Pick the milk and place it in the basket",
+      "rgb": "25370da2325a256678b5d2426b6d3ea377b410aae32b271397f58a753c483b68",
+      "bank": "9aee9e3bb3576d00a965386343796862514e208ac86dff9d166d9faae9ea7cf4.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_8_5": {
+      "suite": "libero_object_lan",
+      "task": 8,
+      "seed": 5,
+      "goal": "lift chocolate pudding and put it in basket",
+      "rgb": "378f9ad792213bb1cb2ccd2ea45568bf2f76d873eaf8071bcf8134da15488de1",
+      "bank": "6cb167d69c88a5a419e0b7c96346939b94df43b976a241055c2b9084b7878984.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "failure"
+      }
+    },
+    "libero_object_object_8_5": {
+      "suite": "libero_object_object",
+      "task": 8,
+      "seed": 5,
+      "goal": "Pick the chocolate pudding and place it in the basket",
+      "rgb": "f7f9b944d5ee6d4cd0ce2564620c47a16d505d7b38f37fb7fd8e9c9bc737e2ec",
+      "bank": "6cb167d69c88a5a419e0b7c96346939b94df43b976a241055c2b9084b7878984.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_lan_9_5": {
+      "suite": "libero_object_lan",
+      "task": 9,
+      "seed": 5,
+      "goal": "pick orange juice and put into basket",
+      "rgb": "956d8ed62854970fda8261fea73885835dea44a119086df2a4f8d7be0ba1ae8d",
+      "bank": "3d30e15f1eb72ba32ed701ec35d63c5a2491e12e84701a7264534c3656f4853b.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_object_9_5": {
+      "suite": "libero_object_object",
+      "task": 9,
+      "seed": 5,
+      "goal": "Pick the orange juice and place it in the basket",
+      "rgb": "bf9f0cf604a3506bae80d35ea8fa14ee92bab18fdc4d1446cf961b499e92325e",
+      "bank": "3d30e15f1eb72ba32ed701ec35d63c5a2491e12e84701a7264534c3656f4853b.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_0_6": {
+      "suite": "libero_object_lan",
+      "task": 0,
+      "seed": 6,
+      "goal": "grab alphabet soup and put it into basket",
+      "rgb": "6a49332aca2fbd7a19aa54fdf9e9f0fc5c233961de17b9922e1950945b63254d",
+      "bank": "53ac3393451fefb7271b6934e1527ca09973404fdd6387410b338d35ac163053.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_0_6": {
+      "suite": "libero_object_object",
+      "task": 0,
+      "seed": 6,
+      "goal": "Pick the alphabet soup and place it in the basket",
+      "rgb": "95cf577204a8ef66eac4eedeedc83f5dce1d2c82c02c2c9b89302137b6b38ef1",
+      "bank": "53ac3393451fefb7271b6934e1527ca09973404fdd6387410b338d35ac163053.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_lan_1_6": {
+      "suite": "libero_object_lan",
+      "task": 1,
+      "seed": 6,
+      "goal": "grab cream cheese and put into basket",
+      "rgb": "d734e50b35061c354c05f4dcc699743774aeac774b44831ad20dbdafce2346c0",
+      "bank": "d490660f85df5a3cd8d1508815e32917fceb9445db67e8b7b7dd50b85319ed6c.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_1_6": {
+      "suite": "libero_object_object",
+      "task": 1,
+      "seed": 6,
+      "goal": "Pick the cream cheese and place it in the basket",
+      "rgb": "47dcf530ad41960a50f0dec87f6c71f501896e2621e5bc3b66d367c9fc865720",
+      "bank": "d490660f85df5a3cd8d1508815e32917fceb9445db67e8b7b7dd50b85319ed6c.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_2_6": {
+      "suite": "libero_object_lan",
+      "task": 2,
+      "seed": 6,
+      "goal": "grab salad dressing and put into basket",
+      "rgb": "f81f1ce436cb84eec936f794fb6e7d5a309cdac01f325bc86416e10c6985c419",
+      "bank": "cef205423a5cb55f0e36bc48bf2e1abdc1c7d4073bd7f90f87ba5c2e7efa3152.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_2_6": {
+      "suite": "libero_object_object",
+      "task": 2,
+      "seed": 6,
+      "goal": "Pick the salad dressing and place it in the basket",
+      "rgb": "6e5c7c0c28ac6438ba9917c873fd32b5e151d464a3b02e6d5d9549fa190718f3",
+      "bank": "cef205423a5cb55f0e36bc48bf2e1abdc1c7d4073bd7f90f87ba5c2e7efa3152.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "failure"
+      }
+    },
+    "libero_object_lan_3_6": {
+      "suite": "libero_object_lan",
+      "task": 3,
+      "seed": 6,
+      "goal": "pick up bbq sauce and put it into basket",
+      "rgb": "b5e6ab70805e9ad1d078e70ff8d16551f5a263af6d1bfa1bb4770b86b15a05dd",
+      "bank": "bdbbe7604aa60f0cdd939fa2da5769833e67d2fcfc6437ee26b6b328685d19f0.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_3_6": {
+      "suite": "libero_object_object",
+      "task": 3,
+      "seed": 6,
+      "goal": "Pick the bbq sauce and place it in the basket",
+      "rgb": "8493186c7c60e7f0ca0a210f2faa557ad36b61075218b654b5abe3db014c86c4",
+      "bank": "bdbbe7604aa60f0cdd939fa2da5769833e67d2fcfc6437ee26b6b328685d19f0.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "failure",
+        "action": "failure"
+      }
+    },
+    "libero_object_lan_4_6": {
+      "suite": "libero_object_lan",
+      "task": 4,
+      "seed": 6,
+      "goal": "lift ketchup and put it in basket",
+      "rgb": "c0187b8543f411a817b5c42779090414c4bf0f5146eb4f5c36eeafe02e2d7dbe",
+      "bank": "9f346b8b4ce1f44a303b46fe2913b4e55db2f03d7cd0992e6617172a33aed1a3.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_4_6": {
+      "suite": "libero_object_object",
+      "task": 4,
+      "seed": 6,
+      "goal": "Pick the ketchup and place it in the basket",
+      "rgb": "8c1a6eb66a6441b16eebf1c98b42b91bc3c7f3d4a4e078eee8c1cbe51aa82a82",
+      "bank": "9f346b8b4ce1f44a303b46fe2913b4e55db2f03d7cd0992e6617172a33aed1a3.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_5_6": {
+      "suite": "libero_object_lan",
+      "task": 5,
+      "seed": 6,
+      "goal": "pick tomato sauce and put it in basket",
+      "rgb": "bf7728899f9091a0d76e78ec77acc1782d3b200e543c771095c166cc52b76096",
+      "bank": "41e83225876c36b7ddee4bd093bf70cd794f14afd60e9407a97996dcd5ced662.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_5_6": {
+      "suite": "libero_object_object",
+      "task": 5,
+      "seed": 6,
+      "goal": "Pick the tomato sauce and place it in the basket",
+      "rgb": "bb2923429b94e3604f8b092d49d6623784ad7e2d9e527b543ca1587ca53ac0bb",
+      "bank": "41e83225876c36b7ddee4bd093bf70cd794f14afd60e9407a97996dcd5ced662.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_6_6": {
+      "suite": "libero_object_lan",
+      "task": 6,
+      "seed": 6,
+      "goal": "grab butter and put it into basket",
+      "rgb": "ba5115ae862591f79cbb1d3f6d7a211e1314977a42144e0f96768be7ce2f6981",
+      "bank": "45cef164db0c753867ca365e73bb47c50ecfd7f09f86846077c14bc558b986c8.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_6_6": {
+      "suite": "libero_object_object",
+      "task": 6,
+      "seed": 6,
+      "goal": "Pick the butter and place it in the basket",
+      "rgb": "134273f77d3d0ff00f88666513e4c92f141db92cb9d71f6f307a17eff18846fe",
+      "bank": "45cef164db0c753867ca365e73bb47c50ecfd7f09f86846077c14bc558b986c8.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_7_6": {
+      "suite": "libero_object_lan",
+      "task": 7,
+      "seed": 6,
+      "goal": "grab milk and put into basket",
+      "rgb": "5844dbea63828bc9e1910b4c06ca621d2fc584b26bb5968707cf603478f40785",
+      "bank": "f83135ea915669e65126afc93a9581dc8c8a4baab62ca2301599c7f2f533624b.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_7_6": {
+      "suite": "libero_object_object",
+      "task": 7,
+      "seed": 6,
+      "goal": "Pick the milk and place it in the basket",
+      "rgb": "e889cf859492fcdd1391693ed4302b2fcfa8b602e03aa0c707e89dce1ef78e09",
+      "bank": "f83135ea915669e65126afc93a9581dc8c8a4baab62ca2301599c7f2f533624b.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_8_6": {
+      "suite": "libero_object_lan",
+      "task": 8,
+      "seed": 6,
+      "goal": "lift chocolate pudding and put it in basket",
+      "rgb": "087252ccf5f60abbfc150276e396e04d98f243d336778f05e6fd30c14fc6413e",
+      "bank": "f42b37f29f249ee5b178556ee36c70e7f2940b91fac33c9967e41e45b2a85d6c.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_8_6": {
+      "suite": "libero_object_object",
+      "task": 8,
+      "seed": 6,
+      "goal": "Pick the chocolate pudding and place it in the basket",
+      "rgb": "5f7d0c1fcddeedacbe5fa13c1fad41cf4be3be8b4eed2016938e316489ace4b0",
+      "bank": "f42b37f29f249ee5b178556ee36c70e7f2940b91fac33c9967e41e45b2a85d6c.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "failure"
+      }
+    },
+    "libero_object_lan_9_6": {
+      "suite": "libero_object_lan",
+      "task": 9,
+      "seed": 6,
+      "goal": "pick orange juice and put into basket",
+      "rgb": "f15519017c7fbfe8cda7d5771ddbc1f5728ce9369ce1ae3d914ceccbea7f05dd",
+      "bank": "b1d55bd83645c77f8c0c86bf6deb5cae80fbc5364f359ed6a98985e3cf926922.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_object_9_6": {
+      "suite": "libero_object_object",
+      "task": 9,
+      "seed": 6,
+      "goal": "Pick the orange juice and place it in the basket",
+      "rgb": "244167bd148d28aec750f5773a36d27ead326365a61ac21bc5c239cead7cab0c",
+      "bank": "b1d55bd83645c77f8c0c86bf6deb5cae80fbc5364f359ed6a98985e3cf926922.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_0_7": {
+      "suite": "libero_object_lan",
+      "task": 0,
+      "seed": 7,
+      "goal": "grab alphabet soup and put it into basket",
+      "rgb": "7b960de9ed8ed6095e5a7d77cfe2da27c70a6bd12e6db65f3c3355e591f7d722",
+      "bank": "646571af72401ca3bbc080837b13cc4149cd0148b4afbfb68e6466a7a360bfc7.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_object_0_7": {
+      "suite": "libero_object_object",
+      "task": 0,
+      "seed": 7,
+      "goal": "Pick the alphabet soup and place it in the basket",
+      "rgb": "23c88b3b99a0f43ac2c809d52cc906063d9b676e4876a2d5e7f4dd4f22019af8",
+      "bank": "646571af72401ca3bbc080837b13cc4149cd0148b4afbfb68e6466a7a360bfc7.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_lan_1_7": {
+      "suite": "libero_object_lan",
+      "task": 1,
+      "seed": 7,
+      "goal": "grab cream cheese and put into basket",
+      "rgb": "aecdd34f438a4949969604d2353afbb58e407e86e33f7f2a9e3ea9b24dea343d",
+      "bank": "91bcc6bb3d0bf7eb0e05387b4c72fd9743020bfb136fe43faa595acd1313b8af.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_object_1_7": {
+      "suite": "libero_object_object",
+      "task": 1,
+      "seed": 7,
+      "goal": "Pick the cream cheese and place it in the basket",
+      "rgb": "033a84253ddb6275b1a981b666f52e12023558ef48f7957e58b3f142e470c263",
+      "bank": "91bcc6bb3d0bf7eb0e05387b4c72fd9743020bfb136fe43faa595acd1313b8af.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_2_7": {
+      "suite": "libero_object_lan",
+      "task": 2,
+      "seed": 7,
+      "goal": "grab salad dressing and put into basket",
+      "rgb": "741cf86aa3e453a15184367396c4c39ffea2647c0840ba9063e4734187e4265c",
+      "bank": "3f45fce9dc2cd99f2039d72020a105b20c418e038626159ecbd6706434187c2e.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_2_7": {
+      "suite": "libero_object_object",
+      "task": 2,
+      "seed": 7,
+      "goal": "Pick the salad dressing and place it in the basket",
+      "rgb": "583ff6591daeea7c3559430c19ee58d8d08bd02bb52e1f9e0b0ee058835c1e37",
+      "bank": "3f45fce9dc2cd99f2039d72020a105b20c418e038626159ecbd6706434187c2e.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_3_7": {
+      "suite": "libero_object_lan",
+      "task": 3,
+      "seed": 7,
+      "goal": "pick up bbq sauce and put it into basket",
+      "rgb": "d721c72ca758bd39fba9327a4edb85465c091ae22985bc25ddaba2ee28993651",
+      "bank": "a6219807b53a72bebf3e490890e6f8708a1f86a99827d4e8e876d11c184f593b.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_object_3_7": {
+      "suite": "libero_object_object",
+      "task": 3,
+      "seed": 7,
+      "goal": "Pick the bbq sauce and place it in the basket",
+      "rgb": "395e299750cc32edc5bb009445055856029afe0822605944643f15efa0566fdc",
+      "bank": "a6219807b53a72bebf3e490890e6f8708a1f86a99827d4e8e876d11c184f593b.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_4_7": {
+      "suite": "libero_object_lan",
+      "task": 4,
+      "seed": 7,
+      "goal": "lift ketchup and put it in basket",
+      "rgb": "f857b3b7c380f7f4b5614285a03c99552dc3d88791d0dd02b420136169007c3f",
+      "bank": "51ace14bc9c3782dcd96412a417026942c9d36ab49b68058d4d99990045d9af7.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_object_4_7": {
+      "suite": "libero_object_object",
+      "task": 4,
+      "seed": 7,
+      "goal": "Pick the ketchup and place it in the basket",
+      "rgb": "646193c368c0c264958cc981db53a2e732b2a65e5e09307c60d37ac0f4c765d9",
+      "bank": "51ace14bc9c3782dcd96412a417026942c9d36ab49b68058d4d99990045d9af7.json",
+      "reference": {
+        "pi05": "failure",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_5_7": {
+      "suite": "libero_object_lan",
+      "task": 5,
+      "seed": 7,
+      "goal": "pick tomato sauce and put it in basket",
+      "rgb": "a575e56c1871fdc593c9b4ba2d577f92dd4ba2bc54eede80347ed0de06e010eb",
+      "bank": "1910bca153be930ce31f4eb8ea95ffeec3cf663749e4b8867e09219fa4f42a8a.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    },
+    "libero_object_object_5_7": {
+      "suite": "libero_object_object",
+      "task": 5,
+      "seed": 7,
+      "goal": "Pick the tomato sauce and place it in the basket",
+      "rgb": "35af9a6440c79d23ff2d4efdd16066e78c04f57f306f0b04bd453afa7d6e5a0c",
+      "bank": "1910bca153be930ce31f4eb8ea95ffeec3cf663749e4b8867e09219fa4f42a8a.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_lan_6_7": {
+      "suite": "libero_object_lan",
+      "task": 6,
+      "seed": 7,
+      "goal": "grab butter and put it into basket",
+      "rgb": "de52a69ce3b43f5dc0f6a25456cf9d0f634cbff095cb009749170c77c24b049f",
+      "bank": "50974b1181618017acc8c88010ee4d9b0751eafacbf9134c7087ad56574a4779.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_6_7": {
+      "suite": "libero_object_object",
+      "task": 6,
+      "seed": 7,
+      "goal": "Pick the butter and place it in the basket",
+      "rgb": "e1bca63e3b67c884b02f51c6a7fa013683e169a0f5cbdb7d1ef93bf139759000",
+      "bank": "50974b1181618017acc8c88010ee4d9b0751eafacbf9134c7087ad56574a4779.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_7_7": {
+      "suite": "libero_object_lan",
+      "task": 7,
+      "seed": 7,
+      "goal": "grab milk and put into basket",
+      "rgb": "1bb2df1c2be1e3e1d2a422ffe0625918bfa3e3fa96f23f7e29a1890ec39edd3a",
+      "bank": "9152722262c5e7c2aacb918c3229606e406180307dc13dd59793d429aaae77c5.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_7_7": {
+      "suite": "libero_object_object",
+      "task": 7,
+      "seed": 7,
+      "goal": "Pick the milk and place it in the basket",
+      "rgb": "82c06fc445fa968d99cace307b7c0e8ab38215018fc5762a71d645597a5a9f9d",
+      "bank": "9152722262c5e7c2aacb918c3229606e406180307dc13dd59793d429aaae77c5.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_8_7": {
+      "suite": "libero_object_lan",
+      "task": 8,
+      "seed": 7,
+      "goal": "lift chocolate pudding and put it in basket",
+      "rgb": "166608878d0ef6c91c1e7d0811711f1b485a44c11f90c8d4de54a6d2a6f41f4f",
+      "bank": "056e6200b384bd66653f452de69c8188ea8bed40b51995ef9f525837842208c2.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_object_8_7": {
+      "suite": "libero_object_object",
+      "task": 8,
+      "seed": 7,
+      "goal": "Pick the chocolate pudding and place it in the basket",
+      "rgb": "1b5d2f01b9a52c1d327fe69f55e8ff739225294bcbc95d27bcf12abbbce19fcd",
+      "bank": "056e6200b384bd66653f452de69c8188ea8bed40b51995ef9f525837842208c2.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "failure",
+        "task": "success",
+        "action": "success"
+      }
+    },
+    "libero_object_lan_9_7": {
+      "suite": "libero_object_lan",
+      "task": 9,
+      "seed": 7,
+      "goal": "pick orange juice and put into basket",
+      "rgb": "d134597930c75b93f3ea94fa7670eea2e6891e6ed29c8d535f0a5cbd8ae28433",
+      "bank": "56d197a0da52dc07d5804faac48e755339987cd65c66ec6f5fd3aa67fddedde8.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "success",
+        "action": "failure"
+      }
+    },
+    "libero_object_object_9_7": {
+      "suite": "libero_object_object",
+      "task": 9,
+      "seed": 7,
+      "goal": "Pick the orange juice and place it in the basket",
+      "rgb": "0c6bd6d17841162513ea872ba0a1c4364c91f96122519cd1065f91c213d7446f",
+      "bank": "56d197a0da52dc07d5804faac48e755339987cd65c66ec6f5fd3aa67fddedde8.json",
+      "reference": {
+        "pi05": "success",
+        "qwen": "success",
+        "task": "failure",
+        "action": "success"
+      }
+    }
+  },
+  "code": {
+    "planner.py": "d000ebf725877d0cd7d160358724bd1020c7ad72046108172ee874c14114c5a8",
+    "episode.py": "eb005250125259a282d5f3ec21dbab23303f7d3949f3b64ee0d3ade13890d58c",
+    "evaluate.py": "c0d97b604bbcab6deaa160167f73147572b39d0d9800c3a7275252974032f60a"
+  },
+  "protocol": {
+    "adapter_sha256": {
+      "compact_history.py": "925b99e235287fc0820a860493548cf50c2ba8766f4006e193bc05548bc6b545",
+      "eval_files.py": "d9e2808e5e245e6499ee7857bb93f018301f201ffab30c5fe6808938e78dc0bc",
+      "limit_history.py": "47fa1f9ab3117a24908855bf5ee03d78f30676ee3388e4651ae1442fe2d4395b",
+      "ondemand_sam3.py": "8f45ab631eb7b345c50cc799990216f04d0582a58ff5bcbcf4f385ad65e0bea5",
+      "requirements-vla.txt": "f11946a6ec3520c5a10bc8185b1e3ead4b4630f3141c06f17e692ab0d3dfc35f",
+      "run_direct.py": "5228292e7e1b21f6b11e68ac14ea55023f3b8b499a0ae1fd5f5ecc3aff64db8f",
+      "run_one.py": "1247c2b0c02b7a46e9601b2be0c2e0498ea950028a7cd6b62b02ac7a7aa48d50",
+      "run_paired.py": "ed838a51961a8b25ff558327a83adb81169e6cfe2e53dfeae7e33eac48544057",
+      "run_qwen.py": "22f8936bdc063283ab3212034df84f3b9d2ce18406f1f41445f1fe93927bf0e8",
+      "run_sim.py": "39ea49ad4822c539a4298399c2f80ffd6e465a64f26a2b68d19178e5068d1040",
+      "run_vla_ondemand.py": "2e0c24dcc09c54cf705ee9eb3557ac32fa3817fee4e4e39aba6f09a613fcedc6",
+      "setup_qwen.sh": "a13a8c1285b751c5de99b1df254b1aceae95a24c83792f2a6ba8dc7461a6dc0b",
+      "setup_vla.sh": "036a5d1c36c46938af0f40b2a27f93557a07f55dd01e109d83816d7fb11fee6d",
+      "sim_render_idle.py": "72e16785a7dad2613d1eec4f2d5145085b722d33db094e911973a06c15470da0",
+      "start_qwen.sh": "2eb8e88573f8100a9e093c88c3120845fb87fcdd60913ffb599050767444e8fa",
+      "start_sam3.sh": "28bebb7ce0e832ee6fd4cddc26a910ba3aea5176c4a8edc046d3b5526e2ba47e",
+      "start_sim.sh": "76e263674cd6bc5b2e3c044bcf6e859ca482d842bf33261ac513855ee3d7d002",
+      "start_vla.sh": "c6e8bdad744ee3ba0c4c3ea2c1356a56875a0ec920b830276eba7412fa23b5de",
+      "verify_episode.py": "16fbfb2499e92618ca57d2b8d00c21b55f45699a9973e9cdde563bc10c88e02a"
+    },
+    "adapter_symlinks": {
+      "compact_history.py": "../../context_retry/reproduction/compact_history.py",
+      "eval_files.py": "../../reproduction/eval_files.py",
+      "ondemand_sam3.py": "../../reproduction/ondemand_sam3.py",
+      "requirements-vla.txt": "../../reproduction/requirements-vla.txt",
+      "run_direct.py": "../../reproduction/run_direct.py",
+      "run_sim.py": "../../reproduction/run_sim.py",
+      "run_vla_ondemand.py": "../../reproduction/run_vla_ondemand.py",
+      "setup_qwen.sh": "../../reproduction/setup_qwen.sh",
+      "setup_vla.sh": "../../reproduction/setup_vla.sh",
+      "sim_render_idle.py": "../../reproduction/sim_render_idle.py",
+      "start_qwen.sh": "../../reproduction/start_qwen.sh",
+      "start_sam3.sh": "../../reproduction/start_sam3.sh",
+      "start_sim.sh": "../../reproduction/start_sim.sh",
+      "start_vla.sh": "../../reproduction/start_vla.sh",
+      "verify_episode.py": "../../reproduction/verify_episode.py"
+    },
+    "rpent_commit": "cfd6a3ad8be4d155b6b5a6a0fc671ab0d3350ab7",
+    "rpent_worktree_sha256": "37d2741496f6b7fcbe42065461372916bc03e8dc97f8d1c40925eff886ca0fa7",
+    "runtime_settings": {
+      "QWEN_MAX_MODEL_LEN": "65536",
+      "QWEN_GPU_MEMORY_UTILIZATION": "0.76",
+      "QWEN_RUNTIME": "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191",
+      "VLA_PYTHON": "/home/wjzh/project/VLA_Tra/.venvs/hime-pi05/bin/python",
+      "LIBERO_ROBOT_BASE": null,
+      "ROBOT_PLATFORM": "LIBERO"
+    },
+    "planner": {
+      "model": "Qwen3.8-27B",
+      "max_turns": 100,
+      "planner_timeout_s": 1200,
+      "max_tokens": 8192,
+      "retained_images": 4,
+      "enable_thinking": false,
+      "history_compaction": {
+        "trigger": "ModelContextWindowExceededError",
+        "same_request_retries": 1,
+        "keep_reduced_history": true
+      }
+    },
+    "checkpoints": {
+      "QWEN_CHECKPOINT": {
+        "path": "/disk1/wjzh/LLMDM/models/Qwen3.8-27B",
+        "files": 32,
+        "sha256_manifest": "9a6c085909fb77984e5ed6866bdb5da4cb7e01374cebb1db9c835b59a3356940"
+      },
+      "PI05_CHECKPOINT_PATH": {
+        "path": "/disk1/wjzh/LLMDM/models/RLinf-Pi05-LIBERO-130-fullshot-SFT",
+        "files": 3,
+        "sha256_manifest": "46ddbe4ee46c98ad07fb75b0cddba181a16cab2a5c829bc124d4485ea3451445"
+      },
+      "SAM3_CHECKPOINT_PATH": {
+        "path": "/disk1/wjzh/LLMDM/models/sam3/sam3.pt",
+        "files": 1,
+        "sha256_manifest": "3dd8be281cd01cb9d772340ead645da8caf78b1e898c42b5e6e53db9ec21cf9f"
+      }
+    },
+    "pi_tokenizer": {
+      "path": "/home/wjzh/project/RSIVLA/Harness VLA/reproduction/.vla-runtime/openpi/big_vision",
+      "files": 1,
+      "sha256_manifest": "9006bf952077523a0f8ccb14245f569ad28e2e2ef66c279d02aeeae4cb170747"
+    },
+    "memory": {
+      "path": "/disk1/wjzh/LLMDM/datasets/RPent-memory/551fc3157b3e56b40a3d3a3b4c7ff81721ebe89b/libero",
+      "files": 206,
+      "sha256_manifest": "e165725524b2215ac747b5886995a8b8bab6b69addcc7e44e11324f5abb8274b"
+    },
+    "sim_config_sha256": "e49da9eb3fa30106c5258d8118f39e3f70772de633966560f2682b2a84289945",
+    "simulation_inputs": {
+      "bddl_files": {
+        "path": "/home/wjzh/project/RSIVLA/Harness VLA/reproduction/.venv/lib/python3.11/site-packages/liberopro/liberopro/bddl_files",
+        "files": 771,
+        "sha256_manifest": "ea736642c213f1627113cfa47d4d2dd0887dfd293dd4557845c578fb12fc9239"
+      },
+      "init_states": {
+        "path": "/home/wjzh/project/RSIVLA/Harness VLA/reproduction/.venv/lib/python3.11/site-packages/liberopro/liberopro/init_files",
+        "files": 848,
+        "sha256_manifest": "6d0c4c8e729a963160d40bb9354b73dee3630777394924449d215d31ebb2e813"
+      },
+      "assets": {
+        "path": "/disk1/wjzh/LLMDM/datasets/LIBERO-Pro/assets",
+        "files": 864,
+        "sha256_manifest": "fd225553af6d79ab8aa37553803afe9cf5e9c3606117eab5d7f8d867f32dd67c"
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "wave": 93,
+  "arm": 4,
+  "input_sha256": "36f9f4226df2bd882ccde42463b732e65c39e3571888f7f1b54d7eec5a93921f",
+  "prior_count": 135,
+  "sources": [
+    {
+      "cell": "libero_object_lan_2_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_2_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "ee22e044-26df-4b6f-bd97-39fab704fbc5",
+      "status": "ok",
+      "reflection_sha256": "30d3bf26dab5c32e9c524656cdd39f58736bbe5770ede83332176c4aae88f4de",
+      "request_sha256": "a7e7a555ed2d08c214308e8b9c0253c2694d6e9152f8ee210068597790325a71",
+      "response_sha256": "9eaadc86896d7adc9f3e6c33d7b8f5abb9301ba5ee8034d43448dbef99cf90d6",
+      "seed": 128479716
+    },
+    {
+      "cell": "libero_object_object_2_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_2_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "7fa0a590-2ba1-4464-a685-a3080fbd2d81",
+      "status": "ok",
+      "reflection_sha256": "c7236f30494f50d8f1ede8e691b05a560e4faf570351bba35a2dcfe1e5807429",
+      "request_sha256": "22e02a91a2222a94a25122b1bdb10ab0dd9d4817033d7317c501c0531cee537d",
+      "response_sha256": "551d4c4d8ea8185f320b1ddaebf5ea28aada28fa695a086231dfe923b21416de",
+      "seed": 1991947365
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "Repeated movement steps that exhaust their maximum limits without reducing final distance indicate a navigation or control failure that requires a different approach.",
+      "next_check": "Verify if the robot's final distance to the target decreases after each movement attempt or if it remains stagnant."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move action that exhausts its step budget without reaching the commanded tolerance indicates a navigation or planning failure that should be detected before proceeding to release.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating the release action."
+    }
+  ]
+}

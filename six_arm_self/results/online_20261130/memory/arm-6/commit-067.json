@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 67,
+  "input_sha256": "42401edb0952453561cde229529f56083b7c2afd998cb406bccce034854e4c7c",
+  "prior_count": {
+    "task": 95,
+    "action": 95
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_6_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_6_4/arm-6/attempt-0001/cell",
+      "run_id": "a584c6d2-c37a-4600-bc2b-6c8103abd5c0",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "b8a36b0e8f1be07ba6f0cf3ce21c148f664878607c947aa0fb494b0c28554811",
+          "index": 1,
+          "seed": 1018609232,
+          "request_sha256": "796c5c03596a3367f9bfc914afc917ff27be86e13383271f40002a009b98c5a6",
+          "response_sha256": "eee1916177514d9375b7404e78e91d1cd6eb6e924d09f9fb6e22eddb1a9bc211",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "b6ac0d971ce1f234c4d97748332d9b267d8832e3880343b77419318cb74a0d76",
+          "index": 2,
+          "seed": 1994468733,
+          "request_sha256": "8adb43b34767c37b0e3ddce65c40b1fe0a35c549dd77ec4a94de09fde9a695b2",
+          "response_sha256": "da635182fb8c7cb4bbd2f7dee4e385ae91199b02f1a9ed12665cf4fdf15e50cf",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_6_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_6_4/arm-6/attempt-0001/cell",
+      "run_id": "a3d298ac-b775-4418-9eb0-efe03f24c34c",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "8114cf7f4349797cc306f887bbf337096595fea1dae5f376806579c73d7b2559",
+          "index": 1,
+          "seed": 77821394,
+          "request_sha256": "9de6f6caf0cd3c523c9ffbcf74dc300e9b57aee7116140fcbf47de92f0d817e6",
+          "response_sha256": "6eac84456c9cab6299b120c4cff3a832ccecb0cb0e4821663204c418bd2b7dbe",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "799b24f7f351bb8e667804ac4fed1b236122c1e552320e61a9af445ad6341e08",
+          "index": 2,
+          "seed": 573623848,
+          "request_sha256": "33b94c13f5e7a4d4d48d3c5b5f04a968812d5bc67014c0f4f2160db02f2e38f0",
+          "response_sha256": "f50136471a2c33406d0db02c6852ad1acbb8c9ef249be8e46d8c3901eec30c0e",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When a grasp attempt is followed by a release attempt and then a re-approach, the planner should verify the object's current state before committing to a second grasp cycle.",
+        "next_check": "Confirm whether the object was successfully released or remains in the gripper before initiating a new approach."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, alternating between repositioning and re-localizing from the camera before retrying the grasp is an effective strategy for recovering from misalignment.",
+        "next_check": "Observe if the robot successfully grasps the object after a re-localization step following a failed grasp attempt."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive reporting success with zero lift height indicates the object was not secured, requiring an immediate re-grasp attempt.",
+        "next_check": "Verify that the end-effector ascends above the lift threshold after closing the gripper to confirm possession."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that exhausts its maximum chunk budget without completing the descent phase indicates a failure to secure the object, even if the gripper closes.",
+        "next_check": "Verify that the descent phase completes before the chunk limit is reached during grasp attempts."
+      }
+    ]
+  }
+}

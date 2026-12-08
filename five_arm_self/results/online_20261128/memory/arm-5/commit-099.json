@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 99,
+  "input_sha256": "243732332df7ca1272b3893c54442b1c48459fdd0c4ff0d987497782a7179473",
+  "prior_count": {
+    "task": 138,
+    "action": 138
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_8_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_8_7/arm-5/attempt-0001/cell",
+      "run_id": "e02d2f7a-207d-44ee-9d75-2a2028c9a66f",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "6f39abebdb32c28eea49583411401aeb41f2d76223917157a1e560cad8abdf27",
+          "index": 1,
+          "seed": 475069125,
+          "request_sha256": "7c761f621a3a110e70e5659e918cd83bddf3200b359d42657bd3784dc20fb423",
+          "response_sha256": "fc61635783c12aac771c72f86fb4d44bd39d0ccf400a6cf6534b8e86f676d91e",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "33a536c1dc6e15b357ba9015d8aaa5bb00979c16598c476bcc6d9fef89e2ffa3",
+          "index": 2,
+          "seed": 864998248,
+          "request_sha256": "e3b4002bfa99bc2b4c86b2d5983c9a9c98a39606311f8b6394b17d6f846dff8c",
+          "response_sha256": "5949ee6082ebcd003e2754ff8fac08fc572c3e84a3e5f2a30f6c7f510359e92e",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_8_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_8_7/arm-5/attempt-0001/cell",
+      "run_id": "1cac24ba-69f7-4299-8792-04d19f806126",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization before the first grasp attempt helped establish a stable reference for subsequent manipulation cycles.",
+        "next_check": "Observe whether the robot performs multiple localization steps before initiating the first grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp primitive that reports success with a post-min ascent above the lift threshold indicates the object was likely lifted, but visual confirmation of the object in the gripper is still required to rule out false positives.",
+        "next_check": "Verify the object is visible within the gripper after the lift phase."
+      }
+    ]
+  }
+}

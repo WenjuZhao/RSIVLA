@@ -1,0 +1,44 @@
+{
+  "wave": 2,
+  "arm": 3,
+  "input_sha256": "8200db7c035fb32e32732ba865f349a4a584c4ba29815933ff5e7bf5db92ae4c",
+  "prior_count": 1,
+  "sources": [
+    {
+      "cell": "libero_object_task_1_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_1_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "da91ede9-4599-4be0-a3d5-824e0f1b802d",
+      "status": "ok",
+      "reflection_sha256": "a13f7beecb29bdfcc6bcfc9bf88561bade35588d939ba34b5b7dfab88cbc7532",
+      "request_sha256": "f3f99b7c8d99bd2cb1381eb2b869f8f5b93596b40af110ac27817b002c252f98",
+      "response_sha256": "4a4fbc7c3ccc3e8792f0d09c81ce19b69ca5899d2c1d5a9e6e5326de1c0c1142",
+      "seed": 154579952
+    },
+    {
+      "cell": "libero_object_swap_1_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_1_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "10122342-b8a1-4ba9-a428-5c5c065263f1",
+      "status": "ok",
+      "reflection_sha256": "3904d073b3f62be27db3562754e522173a34369ffe671c7aad97d1adbeacac7d",
+      "request_sha256": "3904dce7e72f17ed6ad11f621cb74f5f639de26b201f0bb8cca6617aa8ded6ab",
+      "response_sha256": "02d6fb3959717a6cb6cb3c634f596dc0ce0c3f414b3c0a8254f9ba3f759f8542",
+      "seed": 157496100
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp attempt is followed by repositioning and a subsequent grasp attempt, the planner should verify the object's new state before committing to a second grasp.",
+      "next_check": "Confirm the object is no longer in the gripper or has moved before initiating the next grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial localization is followed by a grasp attempt and subsequent repositioning, verify that the repositioning phase successfully aligns the object for release before proceeding.",
+      "next_check": "Confirm that the object is stable and correctly positioned for release after the repositioning phase."
+    }
+  ]
+}

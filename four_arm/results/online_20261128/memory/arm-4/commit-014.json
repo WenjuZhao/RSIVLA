@@ -1,0 +1,44 @@
+{
+  "wave": 14,
+  "arm": 4,
+  "input_sha256": "a997a981414fe740cfc1f678d6cbb3cdf0eb35538455a832195eedfed08f71a8",
+  "prior_count": 22,
+  "sources": [
+    {
+      "cell": "libero_object_task_3_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_3_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "c618cf6c-ee0a-4c1f-9da7-8b3af73fcaa2",
+      "status": "ok",
+      "reflection_sha256": "516c8676778b153aff7dfa9ff41e58efc379f889d2a629bea45a1412c688a41b",
+      "request_sha256": "99b92362cf53a0ba4943bc535c4e8fa304e2e4d86c21ad62599c882aea9087aa",
+      "response_sha256": "317eda1530a5097d9ccd2d08f4255088a248ea270100791ac46db4c366533f59",
+      "seed": 1962619976
+    },
+    {
+      "cell": "libero_object_swap_3_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_3_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "0e47e98b-1d39-4b2b-9eaa-fc919347bfe6",
+      "status": "ok",
+      "reflection_sha256": "9ae115d94b047b2e34efd4f5160d471104df796389d5eb08b99f312a24d6a2f4",
+      "request_sha256": "bcafbd102d93b6e7e5720a2339e2a00705cb40d7cd606e28679d1bd700434e3a",
+      "response_sha256": "b2ceaa99a8e85ec8a04b26e87956b2ad55fd40c70b53ada03194fedd16c6342b",
+      "seed": 883805490
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure and does not complete descent may still result in a successful episode if the object is secured by subsequent actions or initial conditions.",
+      "next_check": "Verify object possession by checking for sustained end-effector ascent with the object, not just gripper closure."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move command that exhausts its step budget without reaching the commanded tolerance indicates a localization or path-planning failure that should be re-evaluated before proceeding.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating the next primitive."
+    }
+  ]
+}

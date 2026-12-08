@@ -1,0 +1,44 @@
+{
+  "wave": 49,
+  "arm": 3,
+  "input_sha256": "7d61d25d48e6d8fc9287ba062815966c8879b9be960fddb6fd2183afcab16593",
+  "prior_count": 74,
+  "sources": [
+    {
+      "cell": "libero_object_task_8_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_8_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "dad0df6e-e6fe-4c36-a87c-47eab09d83e8",
+      "status": "ok",
+      "reflection_sha256": "b0a01ca5ac3c6554bb0fee70dbd871ac2a7f3ca830009904164a0797d217e160",
+      "request_sha256": "222bc8ac5b0cb0d319c77a33184bbf60bc34a1cb03cc6f7fca6b1f14126630de",
+      "response_sha256": "fae36d292591c76cd5bf8d496f6c318145ebd1e08e27ad4940713c24dd0df0da",
+      "seed": 96790204
+    },
+    {
+      "cell": "libero_object_swap_8_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_8_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "78f81f21-58cc-45e1-8462-07cb5033291e",
+      "status": "ok",
+      "reflection_sha256": "efacc03513c5d8adb8b90923d7c159b0b5311d7a543b6b25249fa6f048e9fa5b",
+      "request_sha256": "7967b83ee93d1c27342fe82b098f085ed69ddc474372e06182114bf35b72c01d",
+      "response_sha256": "53af27c900e474effb34103f2fe9a406d4a1bd63d93fdaca9aec31afa96f2865",
+      "seed": 2021792553
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing reference information before localizing the target can delay the transition to active scene inspection.",
+      "next_check": "Observe whether the agent proceeds to camera-based localization after the first reference review without additional redundant checks."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a release attempt fails to secure the object in the target, immediately re-approach and re-grasp rather than attempting another release from the same position.",
+      "next_check": "Observe if the object remains in the gripper after the release attempt to trigger a re-grasp cycle."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "wave": 14,
+  "arm": 3,
+  "input_sha256": "e9b2f2ed5d0d05794ae1a429c75ee701636443d1aa1e893026fece72e273a554",
+  "prior_count": 22,
+  "sources": [
+    {
+      "cell": "libero_object_task_3_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_3_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "d539f3a0-6508-4713-852a-59380d1a7fe4",
+      "status": "ok",
+      "reflection_sha256": "2eae50ab65201ca3137be1c5b2cb5d0f902225986510be2fa7a6ea8abebd2de0",
+      "request_sha256": "35eef5279eec0ffc328c3208ff5064f6c1c2ff897cbf4e0af7f79700a4a23311",
+      "response_sha256": "74de08cd2b3bb47a4f583885df019e1031394f3e0063bbef5c4d2301febf3230",
+      "seed": 1962619976
+    },
+    {
+      "cell": "libero_object_swap_3_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_3_4/arm-3/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "a285debe-d98c-4431-8987-395055fad5bb",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive reference review before localization can be efficient if it directly precedes successful camera-based localization without requiring replanning.",
+      "next_check": "Observe whether the transition from reference review to localization occurs without intervening failed attempts or returns to earlier phases."
+    }
+  ]
+}

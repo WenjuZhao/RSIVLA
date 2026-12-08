@@ -1,0 +1,157 @@
+{
+  "arm": 4,
+  "wave": 7,
+  "input_sha256": "c1214e707ef67974e13cb2e2dc2dba4754b823ee7c93bdb69231ad03f71935cb",
+  "prior_active_count": 5,
+  "prior_raw_count": 8,
+  "sources": [
+    {
+      "cell": "libero_object_task_6_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_task_6_3/arm-4/attempt-0001/cell",
+      "run_id": "85d264a3-1d87-4933-b821-9ddc0604ffe6",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "9dacf677ddf07f3a7720b83ff2f756d05686bc258dbb503d113fd32966689490",
+      "request_sha256": "33419d26ed421547aa50887cfc69c344dc4480361899ac1b2cda95db2dd5b933",
+      "response_sha256": "cf0a67a7b472d1601dedd2c58b7f32963b022bbf11a906563ae62687ccefe544",
+      "seed": 1329109857,
+      "raw_id": 9
+    },
+    {
+      "cell": "libero_object_swap_6_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_swap_6_3/arm-4/attempt-0001/cell",
+      "run_id": "4a776ba3-a934-48ac-b33f-6a8dc55da8ad",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "77c47702ecb5fed1a98d233c2c89405864e163668a626b09aac0c5bc8abc8f4c",
+      "request_sha256": "9815c076087a30a1957dae7c7f878bb9b519797e19c26a365b0c93765bbfc324",
+      "response_sha256": "dd88e74e89a8d271ff4a66c529c8e803c0f6f1d81cf4a906e3772d751b455504",
+      "seed": 686046819,
+      "raw_id": 10
+    }
+  ],
+  "raw_lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive can report success with a stable, non-zero lift and consistent gripper closure, but this should be verified by subsequent stable transport rather than assumed.",
+      "next_check": "Confirm the object remains attached during the first few steps of the transport move by checking for unexpected changes in end-effector load or position drift."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure and indicates descent was not completed may still result in a successful episode if subsequent actions succeed, but possession is not confirmed by ascent alone.",
+      "next_check": "Verify object presence in the gripper via a dedicated perception check before proceeding to placement."
+    }
+  ],
+  "resolution": {
+    "raw_count": 10,
+    "effective_count": 5,
+    "withheld_ids": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      9
+    ],
+    "groups": [
+      {
+        "context": "mask",
+        "condition": "the last completed operation was segmentation and returned no usable target mask",
+        "source_ids": [
+          3
+        ],
+        "disposition": "representative",
+        "representative_id": 3,
+        "branch_sources": {
+          "retry_mask": [
+            3
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "failed_low",
+        "condition": "the last completed operation was a failed grasp with measured ascent below its lift threshold",
+        "source_ids": [
+          7,
+          8
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "approach": [
+            8
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          7
+        ]
+      },
+      {
+        "context": "failed_grasp",
+        "condition": "the last completed operation was a failed grasp whose ascent or lift threshold is unavailable",
+        "source_ids": [
+          1,
+          10
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "inspect": [
+            10
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          1
+        ]
+      },
+      {
+        "context": "success_grasp",
+        "condition": "the last completed operation was a grasp reporting success",
+        "source_ids": [
+          4,
+          5,
+          6,
+          9
+        ],
+        "disposition": "verify",
+        "representative_id": null,
+        "branch_sources": {
+          "verify": [
+            4
+          ]
+        },
+        "prohibition_ids": [
+          4
+        ],
+        "withheld_ids": [
+          4,
+          5,
+          6,
+          9
+        ]
+      },
+      {
+        "context": "move",
+        "condition": "the last completed operation was move",
+        "source_ids": [
+          2
+        ],
+        "disposition": "representative",
+        "representative_id": 2,
+        "branch_sources": {
+          "position": [
+            2
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      }
+    ]
+  }
+}

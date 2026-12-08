@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 18,
+  "input_sha256": "52a7180183a220983b7fba017e4a62f1628132204ac8763148536c2dc82c8e20",
+  "prior_count": {
+    "task": 27,
+    "action": 27
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_7_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_7_4/arm-5/attempt-0001/cell",
+      "run_id": "5cd8b938-d81b-4024-91a5-fb9375d9279f",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "29d01fc437a16dfdb4a631e66cd6f5055df8a2deb8374ab4b96142d8c60468b1",
+          "index": 1,
+          "seed": 1078971247,
+          "request_sha256": "9a4d569f5886dc20e2e38d84cbffe5367f9bcd27f62fc9263f30aab7bdaa5cb9",
+          "response_sha256": "a7004b3b5a25cd7f63e42a26077699f1d798cb0520ef76ae54b02bcfe2c65049",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "fdea65f0308f0259cda77dd7294552a4469db07a77a254660f775c59dcf6b749",
+          "index": 2,
+          "seed": 287855006,
+          "request_sha256": "c7182e34864ab4611a56e4029770d8209d2241e2ebcc3ccdf34a13ca21bf514b",
+          "response_sha256": "efd769c3ed20d6935acdb91d2bce9ad3187d8e959638d254965c0e5f0089109c",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_7_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_7_4/arm-5/attempt-0001/cell",
+      "run_id": "a09cada7-66b3-4195-b822-ff08a54d976d",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization across multiple phases was effective for identifying the target before attempting manipulation.",
+        "next_check": "Verify that the target remains visible and stable in the camera feed before initiating a grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "Iterating segmentation until the mask score is high provides a more reliable localization basis than relying on a single low-confidence detection.",
+        "next_check": "Verify that the final segmentation mask score is significantly higher than initial attempts before proceeding to grasp."
+      }
+    ]
+  }
+}

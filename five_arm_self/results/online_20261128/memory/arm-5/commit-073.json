@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 73,
+  "input_sha256": "a710a4de700313361da0dac4f56493a1862b2484bbea2d19e3270a80b61cbcf4",
+  "prior_count": {
+    "task": 107,
+    "action": 107
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_2_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_2_5/arm-5/attempt-0001/cell",
+      "run_id": "1c43eddd-2fa8-4472-9468-47c2e78ae9b7",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "2f48f9a821cca45d9cffd2b87b94262ca4a88be6751bff886eab8cfd26b027cb",
+          "index": 1,
+          "seed": 1749179947,
+          "request_sha256": "d7823001fc25a3ebf312562eadb0fe9d799e41493de23a98ea0d6f355012ab7b",
+          "response_sha256": "f9c2ff25d3c3b226a27d79685446d834cf1712ac7cd2f284ee0ede120a5f6d62",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "cdf056880224957b408d6de8a51fc36fab9ceabd0b698c040bbebd437a025451",
+          "index": 2,
+          "seed": 2109953992,
+          "request_sha256": "2c959fbe52a68a98162f9b033d6b42fc776aaeb78ca7b76aa9571eb93fbe0fc3",
+          "response_sha256": "57b9787d6ef533eb5f72616c89203fda511005ac129ae5e6010291f81e09f544",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_2_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_2_5/arm-5/attempt-0001/cell",
+      "run_id": "543516e0-2581-4046-ae2a-3d8b0ea4b128",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly consulting reference records before localizing the target can delay the transition to physical action.",
+        "next_check": "Observe whether the agent proceeds to camera-based localization after the first reference review."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp is only confirmed as successful when the primitive reports success and the object is lifted above the threshold, not just when the gripper closes.",
+        "next_check": "Verify the primitive success flag and lift height before proceeding to the next step."
+      }
+    ]
+  }
+}

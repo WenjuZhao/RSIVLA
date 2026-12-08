@@ -1,0 +1,44 @@
+{
+  "wave": 13,
+  "arm": 3,
+  "input_sha256": "9ea4f34b89203b7f512a490c5befa26d3d7f17b7a296b801fcb52563bc890e00",
+  "prior_count": 20,
+  "sources": [
+    {
+      "cell": "libero_object_task_2_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_2_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "c6e09d4d-3b8a-4f58-ab95-876fdf200df4",
+      "status": "ok",
+      "reflection_sha256": "de569373e8b3cf44fc4d322fe53f448304247cf8d5dc4670186991731e544011",
+      "request_sha256": "8f72b482e8a0fad52b5b2f204d1e59de9b5d0ad870ac20be214a0260d70eee39",
+      "response_sha256": "695f23e5e057af6efd02b7a5c8a91a58cffcf406bab5391efab4549a2f28bf56",
+      "seed": 1679725544
+    },
+    {
+      "cell": "libero_object_swap_2_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_2_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "771cde0a-2169-4490-b8e2-46d8d6688565",
+      "status": "ok",
+      "reflection_sha256": "23f023cb904fc514f6cb4901c915fe7f19ae123b0da22205cb31f9543671f1cf",
+      "request_sha256": "66047f4c12376b82d4606b838f16427ce0dbe79e904cc2ca2dcbfb74c9c0c8dc",
+      "response_sha256": "1a1a9e712ce61061fd3cef80a31d0bf68141da35fda68a05ffb0156ef55b275a",
+      "seed": 368337612
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization attempts preceding a grasp attempt can lead to successful manipulation even if a repositioning step is required afterward.",
+      "next_check": "Observe whether the object is secured in the gripper after the repositioning step."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick-and-place sequence.",
+      "next_check": "Verify that the object is clearly visible and stable in the camera feed before initiating the grasp."
+    }
+  ]
+}

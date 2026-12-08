@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 21,
+  "input_sha256": "40ac46624c12f565a258eef50aa6df0e75e626969b66da62e0364e7cbdfb0442",
+  "prior_count": {
+    "task": 31,
+    "action": 31
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_0_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_0_5/arm-6/attempt-0001/cell",
+      "run_id": "00e8417e-4aca-4009-a408-d4cbc9e7c926",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "fff82da4c059e98ce965b3df7e08ccf2592e1c0dd833761d724cc93ea714bbf4",
+          "index": 1,
+          "seed": 1792229683,
+          "request_sha256": "1ce9295b65486da29b510504c4c2b895e1034c0f3ce77edb439d735d72c1ac86",
+          "response_sha256": "4bd0cb5601aa97bc888ad964449f2ad4b8a84b326bc13e504f9eb2192d9a43f7",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "8eb9b270780dffccc2e0b77a5370f38b6928ec5fdd19bfeb7448ad577ac94a49",
+          "index": 2,
+          "seed": 1912776790,
+          "request_sha256": "fddea03c656dc3387324a4b17b8ebe7a07b411be596887c9a924011d3904b374",
+          "response_sha256": "cb6e5bc8e87f32930e442d6fd9d5ca341e8630de8f0e2e2f9efaf0be6c45625c",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_0_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_0_5/arm-6/attempt-0001/cell",
+      "run_id": "f847ac56-3cbe-4ac6-be55-da072f3c5b22",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "769c8fc931a8d7ddd21a52352bc125054bded999553e33b97b712fcca5f12939",
+          "index": 1,
+          "seed": 458207498,
+          "request_sha256": "a3e31202e7b1a5dd231f81eede1800b4aead6c589b7433532e1f8188980cbf04",
+          "response_sha256": "2881ee482db451c5795bb8435d5b31f8ef2a837981249cf3763320fa31cbb6a6",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "687f92d58f1652c7a05c91147b7d33b0f37317c60c332321346425accb69e454",
+          "index": 2,
+          "seed": 696133484,
+          "request_sha256": "7e35a145163096b525c81e13a0b65ed88628185cea5e80a8a098d394d94f0732",
+          "response_sha256": "167f4e8eb3b85aa003b0e7f8e2adb5a1d6b7e36c75c62949896081110462f84c",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization before the first grasp attempt helped establish a stable reference for subsequent repositioning.",
+        "next_check": "Observe whether the first grasp attempt follows a period of consistent camera-based localization without intervening scene inspections."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When a grasp attempt is followed by scene inspection and re-localization, the planner should verify if the object state changed before committing to a second grasp.",
+        "next_check": "Observe whether the object remains in the same position or has moved after the first grasp attempt."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "uncertain",
+        "lesson": "When segmentation fails to detect the target, verify the object's presence and location using direct image observation before attempting further localization or movement.",
+        "next_check": "Confirm the target is visible in the camera feed before proceeding with localization or movement actions."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports success but ends with the gripper fully open and maximum chunk usage indicates a failed hold, not a successful pick.",
+        "next_check": "Verify that the final gripper opening remains below the closure threshold after the lift phase."
+      }
+    ]
+  }
+}

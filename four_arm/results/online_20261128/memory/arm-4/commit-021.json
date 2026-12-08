@@ -1,0 +1,44 @@
+{
+  "wave": 21,
+  "arm": 4,
+  "input_sha256": "3fcd493d138ab443472a2a8d2d280ed9fa701b14bf4897be2a062ee1dcd08c26",
+  "prior_count": 33,
+  "sources": [
+    {
+      "cell": "libero_object_task_0_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_0_5/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "dce77dbf-097f-441a-84e9-26d4b770a4f7",
+      "status": "ok",
+      "reflection_sha256": "118ec07e31bbbfaa568e17dd11e66b49522ae399092dae18bcd4627b3081d038",
+      "request_sha256": "5b70b24673c81e5fa00a6b5d509f9566da23ba193e9d59985cc0342c9a35e11b",
+      "response_sha256": "05d10a879123c00182c494aca7fc60a6e76509ff6121f6652ee8c0dc208cac99",
+      "seed": 1792229683
+    },
+    {
+      "cell": "libero_object_swap_0_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_0_5/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "a9e9dbe5-a02b-45ac-8765-1419ed3b6dc1",
+      "status": "ok",
+      "reflection_sha256": "81ff78bf7c1147d9f5998366c60265f9438346c25cc025999fdc39358aae2998",
+      "request_sha256": "35257c00210a398d301ae52d32ccb543b0cb9ef2381cba05f6a02c8d116bd170",
+      "response_sha256": "b7abaa63cba01ae88d9748b884acd5f0c64541aed15a63675affd1b1c9d9819a",
+      "seed": 458207498
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "Retrying segmentation after an initial failure with a low confidence score can yield a usable localization for subsequent actions.",
+      "next_check": "Verify that a subsequent localization attempt produces a higher confidence score and a valid mask before proceeding to motion planning."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "Exhausting the maximum chunk budget without completing the descent phase indicates the grasp primitive failed to engage the target, requiring a re-localization and approach rather than a forced closure.",
+      "next_check": "Verify that the descent phase completes and the gripper opening reduces below the closure threshold before attempting to lift."
+    }
+  ]
+}

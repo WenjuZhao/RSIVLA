@@ -1,0 +1,44 @@
+{
+  "wave": 34,
+  "arm": 4,
+  "input_sha256": "12d9905004f62e37586591b3c1f72dc3e07d5184b49a76aa7cf7737e23023f01",
+  "prior_count": 54,
+  "sources": [
+    {
+      "cell": "libero_object_task_3_6/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_3_6/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "33948e76-8f3f-4d32-9c2c-9282fd6e57a1",
+      "status": "ok",
+      "reflection_sha256": "9b6a914739b63290b295a5d7c20b0bda1671a825c64e481950237930e4e2cc0f",
+      "request_sha256": "558ffe87b2a7295518d329f9cbaeb2885aa8e2cee677dc5f5977de48cdd87f9a",
+      "response_sha256": "b0a85e8d3f865f5ac303f01a443a491882bdeec1844717052150abce7f92e40e",
+      "seed": 852415100
+    },
+    {
+      "cell": "libero_object_swap_3_6/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_3_6/arm-4/attempt-0002/cell",
+      "verdict": "success",
+      "run_id": "fbf4aa03-cb80-4436-98ea-522ba62ed0ab",
+      "status": "ok",
+      "reflection_sha256": "0d09720d4eb9c170a4f6f57a17cf41b34cee878204a46556465a79864fb1d999",
+      "request_sha256": "efd206f12cfd8a4edbed8f4875b63f7efed891cd8c203eeab3c95a823d4aaeaf",
+      "response_sha256": "95fa36238de27212eceacedf0b70a4a4e30222742e47a91806fc6f38dbe10bb4",
+      "seed": 541387687
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure and does not complete descent may still result in a successful episode if subsequent actions compensate, but the initial grasp state is unverified.",
+      "next_check": "Verify object possession via a lift test or visual confirmation before proceeding to placement."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "When a segmentation attempt fails, re-attempting localization after a state change or re-observation can recover a high-confidence mask.",
+      "next_check": "Verify that a subsequent segmentation call returns a mask score above the previous failure threshold."
+    }
+  ]
+}

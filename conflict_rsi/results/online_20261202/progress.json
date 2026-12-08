@@ -1,0 +1,39 @@
+{
+  "status": "complete",
+  "detail": "",
+  "planned": 400,
+  "assessed": 400,
+  "by_variant": {
+    "3-2": {
+      "assessed": 200,
+      "success": 116,
+      "failure": 1,
+      "inconclusive": 83,
+      "committed_waves": 100,
+      "raw_lessons": 117,
+      "active_lessons": 6
+    },
+    "4-2": {
+      "assessed": 200,
+      "success": 110,
+      "failure": 2,
+      "inconclusive": 88,
+      "committed_waves": 100,
+      "raw_lessons": 112,
+      "active_lessons": 9
+    }
+  },
+  "updated_at": "2026-12-05T03:54:13+00:00",
+  "eligible_gpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "gpu_query_errors": {},
+  "active": {}
+}

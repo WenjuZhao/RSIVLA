@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 84,
+  "input_sha256": "b205adedf0c956efa3af4b25bfad152008d54436ff3a04c53e6dfa18e8820a37",
+  "prior_count": {
+    "task": 119,
+    "action": 119
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_3_6/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_3_6/arm-6/attempt-0001/cell",
+      "run_id": "73012e20-de48-4088-93b8-abff9f71268c",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "b3a98916b35024ddfcce38685af936e143b039f75e1c0105509b46e28f1ff252",
+          "index": 1,
+          "seed": 1187108309,
+          "request_sha256": "7331e5faafb744ef0e53d7c23cfa1c17a2ae8a900ddd642ac8380a8f44ba2e69",
+          "response_sha256": "98f75277c0c953cd29ef07740e89e2a589b7df57b0dea34e2b7333d944c813ad",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "469b71b43bfa0b3f85d5009d82dd76af16e750a76e83f68ce4800339b773db04",
+          "index": 2,
+          "seed": 584857319,
+          "request_sha256": "3bf1c0b888ebbb047b2c3997a685711eabb7fef5d64c4e6a77afb40a4c66dbfa",
+          "response_sha256": "7999de6c8a3da4199b185c0711017d2109fc0a32ae691332d212c078891520d1",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_3_6/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_3_6/arm-6/attempt-0001/cell",
+      "run_id": "ffced543-c34e-41f1-858e-e72fe1a33c0b",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "0483618258fad6d02d089c54e503a4e09894648b501da2bca8e401995c93afe5",
+          "index": 1,
+          "seed": 1496224018,
+          "request_sha256": "904889203683140cb8ea0fadba804f3024eea9371cb5abb6f0101903f9e880ee",
+          "response_sha256": "adaa8c082d52ea58ef178168a08c22919923609f07dddd562ca9fda5a2c41876",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "fdab4ebccc69f940fc73416d4e1f375478f0284a2f0f01e929b55ab15d266e13",
+          "index": 2,
+          "seed": 23754498,
+          "request_sha256": "5f41398bc8618763767495f5cbdba9dca88e1cb92b1c0bbff2af945ef0da9a41",
+          "response_sha256": "720f10958d0b328f2e2ae9c719de31047aa86152179553b799579b8dbd43a74d",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, alternating between repositioning and re-localizing before retrying the grasp is an effective recovery strategy.",
+        "next_check": "Observe if the robot successfully grasps the object after a repositioning and re-localization cycle following a failed grasp."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly alternating between reviewing reference records and looking for references before inspecting the scene can delay localization without adding new information.",
+        "next_check": "Observe whether the agent transitions to scene inspection after the first failed reference lookup rather than cycling back to reference review."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that fails to lift the object above the threshold should trigger a re-localization and re-approach rather than proceeding to release.",
+        "next_check": "Verify that the object is no longer in the gripper before executing a release command."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive that reports failure with minimal lift and no confirmed object retention should trigger a re-localization and re-grasp attempt rather than proceeding to transport.",
+        "next_check": "Verify object presence in the gripper via a visual check or weight sensor before initiating the next move."
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "wave": 7,
+  "arm": 3,
+  "input_sha256": "836a9fe0d56f63eb23684610b769d703934c29a2798423c392f37251e3ef3306",
+  "prior_count": 10,
+  "sources": [
+    {
+      "cell": "libero_object_task_6_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_6_3/arm-3/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "374e9f88-96d3-48e7-9dc4-a3c1d5147b09",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    },
+    {
+      "cell": "libero_object_swap_6_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_6_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "5370c72b-4e73-4b29-854d-b14cb2462a75",
+      "status": "ok",
+      "reflection_sha256": "f266c044da854482a341534777bcfefa6a76443b257c38250d066f0c57ea9050",
+      "request_sha256": "733116820e0e399321a50fa57fb99a19899c01a1187c79aae2695753c6aa63ee",
+      "response_sha256": "f37b123f3e40a72b3a5ceef07153fda5ff44c2695cbae106809e5070915083dc",
+      "seed": 686046819
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt provided sufficient spatial context to recover from an initial grasp failure through repositioning.",
+      "next_check": "Verify that the object remains visible and tracked during the repositioning phase after a failed grasp."
+    }
+  ]
+}

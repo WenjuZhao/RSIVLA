@@ -1,0 +1,44 @@
+{
+  "wave": 46,
+  "arm": 3,
+  "input_sha256": "7442e36e9f2e047d3bcd980c81559f766a623cbde5f691156a1e47c31c7907fe",
+  "prior_count": 68,
+  "sources": [
+    {
+      "cell": "libero_object_task_5_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_5_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "e143765a-406b-4562-9181-7c735b05b688",
+      "status": "ok",
+      "reflection_sha256": "b809eaa857854e2ee3850469d9b649328dd2ecc717c6c6ec9265c1f8cf800352",
+      "request_sha256": "849a9a421561bbedf33f752731f10a070910d79bf25bada066af02e7b5dce4bb",
+      "response_sha256": "33dbe9f410832bcf0bd43f3267337b5c530711a057c667115b4523f2fa2d139c",
+      "seed": 1340921979
+    },
+    {
+      "cell": "libero_object_swap_5_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_5_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "4b942457-5088-48a4-be0b-d30f4811d710",
+      "status": "ok",
+      "reflection_sha256": "0d3746b3c954a06807c3fd964a61e97fc22ef163ae8067c14b5ef240cb2a9939",
+      "request_sha256": "6464157369fec827dffb397b37df07bc4192bad611ef69e684fd6a278f03cf23",
+      "response_sha256": "96a252f46c1d5606e3e78ceb99c238dafa8bcc794c337644277d14c7a433766f",
+      "seed": 1297547098
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts require repositioning, verify the object's stability and orientation before committing to a final placement.",
+      "next_check": "Observe whether the object remains stationary and upright after the repositioning phase concludes."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repeated localization and grasp cycles rather than abandoning the task leads to eventual success.",
+      "next_check": "Observe whether the agent continues to refine its grasp strategy after the first two failed attempts."
+    }
+  ]
+}

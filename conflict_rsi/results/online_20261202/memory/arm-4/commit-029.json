@@ -1,0 +1,306 @@
+{
+  "arm": 4,
+  "wave": 29,
+  "input_sha256": "3659beebe90630e45d74e0d3fa038572c4acf60f729fec64821b51c15d834dde",
+  "prior_active_count": 9,
+  "prior_raw_count": 42,
+  "sources": [
+    {
+      "cell": "libero_object_task_8_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_task_8_5/arm-4/attempt-0001/cell",
+      "run_id": "9616e3c1-9227-4e18-bff0-a7c273de3dd4",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "149cd72a7cecb40ff41cac9b9b714caebd985f7b242ff63b19d74945bbe80338",
+      "request_sha256": "4ca8e2d9be2c23cb6f468c0e4525bccd6f418b9d6d0b461c84ced03ecea729d1",
+      "response_sha256": "31e49e6a79e04c813b012bb6e7e6b7655e915a598df19859b9d016ca4113a0a0",
+      "seed": 2025507538,
+      "raw_id": 43
+    },
+    {
+      "cell": "libero_object_swap_8_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_swap_8_5/arm-4/attempt-0001/cell",
+      "run_id": "d96cfa09-2665-4fca-bd3e-01ff22421861",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "d77f46fcda08f815733e5def8874df377a2ccd8e75b89c5005026c4236e82d3a",
+      "request_sha256": "952e0bcda1a1945b650bd8e7281ee2b991d2846840f94e4f156319205e672e68",
+      "response_sha256": "f1e34d379c15d0a99b83d0eea33796f46e74daecd4e031672a777bbd00a8eed3",
+      "seed": 1881226665,
+      "raw_id": 44
+    }
+  ],
+  "raw_lessons_added": [
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move command that exhausts its maximum step budget without reaching the commanded tolerance indicates a localization or path-planning failure that should be flagged before proceeding.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating the next action."
+    },
+    {
+      "action_class": "contact",
+      "assessment": "success",
+      "lesson": "A reported primitive success and finger separation do not confirm object possession; verify the object is lifted before proceeding.",
+      "next_check": "Confirm the object is no longer in its original location and is held by the end-effector."
+    }
+  ],
+  "resolution": {
+    "raw_count": 44,
+    "effective_count": 9,
+    "withheld_ids": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      9,
+      11,
+      15,
+      17,
+      18,
+      21,
+      22,
+      24,
+      25,
+      28,
+      29,
+      30,
+      32,
+      34,
+      35,
+      40,
+      44
+    ],
+    "groups": [
+      {
+        "context": "mask",
+        "condition": "the last completed operation was segmentation and returned no usable target mask",
+        "source_ids": [
+          3,
+          19,
+          27
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "retry_mask": [
+            3,
+            27
+          ],
+          "project": [
+            19
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "localize",
+        "condition": "the last completed operation was localization and the failed-mask condition does not apply",
+        "source_ids": [
+          39
+        ],
+        "disposition": "representative",
+        "representative_id": 39,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "failed_lift",
+        "condition": "the last completed operation was a failed grasp with measured ascent at or above its lift threshold",
+        "source_ids": [
+          17,
+          18,
+          32,
+          34
+        ],
+        "disposition": "verify",
+        "representative_id": null,
+        "branch_sources": {
+          "regrasp": [
+            17
+          ],
+          "check_hold": [
+            18,
+            32
+          ]
+        },
+        "prohibition_ids": [
+          34
+        ],
+        "withheld_ids": [
+          17,
+          18,
+          32,
+          34
+        ]
+      },
+      {
+        "context": "failed_low",
+        "condition": "the last completed operation was a failed grasp with measured ascent below its lift threshold",
+        "source_ids": [
+          7,
+          8,
+          13,
+          16,
+          23,
+          25,
+          28,
+          29,
+          36
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "approach": [
+            8,
+            13,
+            16,
+            23,
+            36
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          7,
+          25,
+          28,
+          29
+        ]
+      },
+      {
+        "context": "failed_grasp",
+        "condition": "the last completed operation was a failed grasp whose ascent or lift threshold is unavailable",
+        "source_ids": [
+          1,
+          10,
+          12,
+          21,
+          30,
+          38
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "inspect": [
+            10,
+            12
+          ],
+          "approach": [
+            38
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          1,
+          21,
+          30
+        ]
+      },
+      {
+        "context": "success_grasp",
+        "condition": "the last completed operation was a grasp reporting success",
+        "source_ids": [
+          4,
+          5,
+          6,
+          9,
+          11,
+          15,
+          22,
+          24,
+          40
+        ],
+        "disposition": "verify",
+        "representative_id": null,
+        "branch_sources": {
+          "verify": [
+            4,
+            11,
+            22,
+            40
+          ]
+        },
+        "prohibition_ids": [
+          4,
+          22,
+          40
+        ],
+        "withheld_ids": [
+          4,
+          5,
+          6,
+          9,
+          11,
+          15,
+          22,
+          24,
+          40
+        ]
+      },
+      {
+        "context": "grasp",
+        "condition": "the last completed operation was a grasp and its success flag is unavailable",
+        "source_ids": [
+          20
+        ],
+        "disposition": "representative",
+        "representative_id": 20,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "move",
+        "condition": "the last completed operation was move",
+        "source_ids": [
+          2,
+          14,
+          26,
+          31,
+          33,
+          37,
+          41,
+          42,
+          43
+        ],
+        "disposition": "representative",
+        "representative_id": 43,
+        "branch_sources": {
+          "position": [
+            2,
+            14,
+            26,
+            31,
+            33,
+            37,
+            41,
+            42,
+            43
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "contact",
+        "condition": "the last completed operation was contact",
+        "source_ids": [
+          35,
+          44
+        ],
+        "disposition": "verify",
+        "representative_id": null,
+        "branch_sources": {},
+        "prohibition_ids": [
+          44
+        ],
+        "withheld_ids": [
+          35,
+          44
+        ]
+      }
+    ]
+  }
+}

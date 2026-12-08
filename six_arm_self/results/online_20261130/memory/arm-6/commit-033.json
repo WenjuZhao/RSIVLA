@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 33,
+  "input_sha256": "c3e566baee3cc77e98403e1baf7eafcec26995de20daeac797a901ff8daa96d1",
+  "prior_count": {
+    "task": 46,
+    "action": 46
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_2_6/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_2_6/arm-6/attempt-0001/cell",
+      "run_id": "734c7a36-05bd-48da-829e-b203ec2188e6",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "fcc6b932c1438725ecbf256d5411dea55e6e77be41d72b6bf766d06d816b8d56",
+          "index": 1,
+          "seed": 1101698147,
+          "request_sha256": "1304e9f9b302487f96862fd8ab6f8412f741166a4e227ffc6824b49337492224",
+          "response_sha256": "99d729878b419e586cd0352374410d06b645aaf77aa6ace813353e3182915afe",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "663d17af09a6cb5f79e9c0dbfb94addd9ea25af4a64f69ca47f141f0bad3e226",
+          "index": 2,
+          "seed": 1046835663,
+          "request_sha256": "d0423f2a0f17922a0fcf3768a3b7e88a1c986b4c797d10dd581a08d0910da234",
+          "response_sha256": "28ccfb41ba08382002a68d9910a7e5b819b58edd091d50f40fda4baf3718b603",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_2_6/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_2_6/arm-6/attempt-0001/cell",
+      "run_id": "6ed2c4b5-1b05-4fd9-a5ba-32ddf557141b",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "a2ce5aca3e63a73880ad807612c42f6c067e4a4688f3a817b6727bbf94a80b93",
+          "index": 1,
+          "seed": 1479242174,
+          "request_sha256": "c5792488c7617e32ed382a89feb5e6f970ea2c27ec34e58c830de3a609ccb212",
+          "response_sha256": "2558b5dedc50f603f577b94608cef977b96aebe0641dca5b5c230c526f4b12d0",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "8b77a85f9e6c58188719e241481b772536ee31aeb60717993e9d8ffdfa09405e",
+          "index": 2,
+          "seed": 715878574,
+          "request_sha256": "4b7be1160810451a6da2bcfbd837ba55d9c46829292623a86d6d1d9b15b7cfa0",
+          "response_sha256": "ad574c80b68d6774d59f8aca3cf29d02ecb09e492085a23e0c66f4795c7769f9",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extending the review of reference records before localizing from the camera helped establish a stable target hypothesis prior to physical interaction.",
+        "next_check": "Observe whether the agent pauses to consolidate reference information before initiating camera-based localization."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly reviewing reference records before localizing the target can delay the transition to active scene inspection.",
+        "next_check": "Observe whether the agent proceeds to camera-based localization after the first reference review without additional record checks."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A primitive report of failure during a grasp with high lift and closed fingers does not confirm object loss if the episode later succeeds.",
+        "next_check": "Verify object possession via a subsequent observation or successful placement rather than relying solely on the primitive success flag."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive that reports failure and shows no descent completion cannot confirm object possession, even if the episode later succeeds.",
+        "next_check": "Verify that the end-effector descends below the object and the gripper opening reduces before lift, rather than relying on final ascent height."
+      }
+    ]
+  }
+}

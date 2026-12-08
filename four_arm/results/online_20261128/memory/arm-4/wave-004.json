@@ -1,0 +1,35 @@
+{
+  "task": [],
+  "action": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without closing the gripper below the threshold indicates a failed contact or slip, not a successful hold.",
+      "next_check": "Verify that the gripper opening decreases significantly during the descent phase before attempting lift."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure despite significant end-effector ascent may still result in successful object transport if the object remains attached during subsequent motion.",
+      "next_check": "Verify object presence in the gripper via visual segmentation or weight sensing immediately after the ascent phase of a failed grasp report."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "Retrying segmentation after an initial failure with a low mask score can yield a usable localization for subsequent actions.",
+      "next_check": "Verify that a retry produces a mask score sufficient to enable localization before proceeding to grasp."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive success report and end-effector ascent do not confirm object possession if the final gripper opening remains wide.",
+      "next_check": "Verify that the gripper opening decreases significantly below the pre-grasp separation during the lift phase."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive can report success and achieve significant lift even if the descent phase is not explicitly marked as complete, provided the lift exceeds the threshold and the gripper remains closed.",
+      "next_check": "Verify that the post-grasp lift height exceeds the defined lift threshold and the gripper opening remains below the closure threshold to confirm object possession."
+    }
+  ]
+}

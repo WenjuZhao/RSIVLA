@@ -1,0 +1,44 @@
+{
+  "wave": 17,
+  "arm": 3,
+  "input_sha256": "10ec36fe1ebaa5007ff167dadc89eade0ed1aab056051802ef10de22643ab3a9",
+  "prior_count": 24,
+  "sources": [
+    {
+      "cell": "libero_object_task_6_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_6_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "e5eb3beb-70df-4bd3-bc3d-a72763355a2b",
+      "status": "ok",
+      "reflection_sha256": "de0fab40ac9cda6c152347e28dfd99f934b3ef5322aec4a4a98c519d0194f194",
+      "request_sha256": "52c10d00c56b27acac7a02fa045ed0e7f63351a3cfd6088e1486f683db1f7c14",
+      "response_sha256": "a049f45cfea374504fb8fdb93250ab1b737ad1d278844dd9cd26cee111972387",
+      "seed": 397357356
+    },
+    {
+      "cell": "libero_object_swap_6_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_6_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "124a7464-8335-4e00-a72a-88c4220d74af",
+      "status": "ok",
+      "reflection_sha256": "6dfacade7bd7ed252178edeff83ee48bc2e3988b25c2169dc4e888a6c9713903",
+      "request_sha256": "a1c6b71e908b2a2e8309e108b8f7575a661cd87c5cb80d0fb51e74911180e129",
+      "response_sha256": "7fcb39d5c5f85eb47956ba29c8167fabdcc9e5938e2b74512f576cba04a7a1e8",
+      "seed": 2064741621
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive reference review before localization can delay the first physical attempt, but proceeding to grasp after sufficient localization is a valid strategy when the initial grasp succeeds.",
+      "next_check": "Observe whether the first grasp attempt occurs after a stable localization phase without excessive prior reference review."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt provided the necessary spatial context to execute a successful pick-and-place sequence.",
+      "next_check": "Verify that the object's position is confirmed via visual feedback before initiating the first physical grasp."
+    }
+  ]
+}

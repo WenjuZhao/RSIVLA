@@ -1,0 +1,44 @@
+{
+  "wave": 10,
+  "arm": 3,
+  "input_sha256": "6dea814d2d8a9b658e12618649dfcbbe32f46e787f746062674199d657760ff5",
+  "prior_count": 14,
+  "sources": [
+    {
+      "cell": "libero_object_task_9_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_9_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "a4ce43aa-d9bd-4e1a-9091-25d36131cc62",
+      "status": "ok",
+      "reflection_sha256": "dde236683383776085158223618723d0f5f2d39be7b83632c9634f54fbf3d9b7",
+      "request_sha256": "d65bea57c58bfdacad00ddf18bec551738be2dab4dfde3bc44259cda33eb5d00",
+      "response_sha256": "aefe839ebe14a838de52e69333421eaf7f5e2e1b759e27165e86f0712acb6f89",
+      "seed": 227432034
+    },
+    {
+      "cell": "libero_object_swap_9_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_9_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "d1367d6f-9974-482b-b036-188644600692",
+      "status": "ok",
+      "reflection_sha256": "fa59f7c1faa4df246184eb0f37a38e1c4dcb9b01753bf300f0aab1f0ca4bbd1f",
+      "request_sha256": "ed9ff54df1bb183485c11473931b2724d0ec46fdd8b0e2909c81a1b66b32779a",
+      "response_sha256": "02783731785e7018d75451934b7361bae7596f5ee9b6e7efa3b3867ec6ed2352",
+      "seed": 1066831251
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained reference review before camera localization helped establish a stable target prior to physical interaction.",
+      "next_check": "Verify that the target is visually confirmed and stable before initiating the first grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repositioning and grip adjustments rather than abandoning the target leads to eventual success.",
+      "next_check": "Observe whether the agent continues to refine its approach after the first failed grasp attempt."
+    }
+  ]
+}

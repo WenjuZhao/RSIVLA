@@ -1,0 +1,44 @@
+{
+  "wave": 2,
+  "arm": 4,
+  "input_sha256": "23c1b4d1d25b796daf6cf07c9f2a327788412ab6e05a5193d1ecf7378c23f665",
+  "prior_count": 1,
+  "sources": [
+    {
+      "cell": "libero_object_task_1_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_1_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "5f260f22-8cc1-41de-abcd-9282738de571",
+      "status": "ok",
+      "reflection_sha256": "a591553928ff3e52b5b55ecc5bfbf6a6b884dde6e57e77a7016790d77da1acfb",
+      "request_sha256": "df7276a934b6dafe9ff13e166d0410b2c3c5512f088078ae6f11b53c60548222",
+      "response_sha256": "d61c2feb29b50f5a14b322c695ddbeb25901d36911bfa949e5a4789ef8a74cbc",
+      "seed": 154579952
+    },
+    {
+      "cell": "libero_object_swap_1_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_1_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "f7c4b445-fc94-4750-b404-4523aad22010",
+      "status": "ok",
+      "reflection_sha256": "bb372dfb7adfbb88c1ee53c8795b9ee1bad88aa73519b929ab8296fa4c66b974",
+      "request_sha256": "7194344964ff545dc4b02977f00626a42e1beed176d5de443e119632450b5cea",
+      "response_sha256": "767dcde21102f9805ee98bcef0ddd2e88b1f0ba4123c3d67e803d089725174d4",
+      "seed": 157496100
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure despite significant end-effector ascent may still result in successful object transport if the object remains attached during subsequent motion.",
+      "next_check": "Verify object presence in the gripper via visual segmentation or weight sensing immediately after the ascent phase of a failed grasp report."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "Retrying segmentation after an initial failure with a low mask score can yield a usable localization for subsequent actions.",
+      "next_check": "Verify that a retry produces a mask score sufficient to enable localization before proceeding to grasp."
+    }
+  ]
+}

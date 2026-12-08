@@ -1,0 +1,81 @@
+﻿随机种子,场景套件,任务编号,任务指令,方案一 · 直接 π0.5,方案二 · Qwen Harness,方案三 · 整任务 RSI,方案四 · 动作级 RSI
+3,Object-Task,0,Pick the cream cheese and place it in the basket,成功,成功,成功,成功
+3,Object-Task,1,Pick the alphabet soup and place it in the basket,成功,失败,成功,成功
+3,Object-Task,2,Pick the tomato sauce and place it in the basket,失败,成功,成功,成功
+3,Object-Task,3,Pick the ketchup and place it in the basket,失败,成功,成功,成功
+3,Object-Task,4,Pick the milk and place it in the basket,成功,成功,成功,失败
+3,Object-Task,5,Pick the bbq sauce and place it in the basket,成功,成功,成功,失败
+3,Object-Task,6,Pick the orange juice and place it in the basket,成功,成功,成功,成功
+3,Object-Task,7,Pick the butter and place it in the basket,成功,成功,成功,成功
+3,Object-Task,8,Pick the salad dressing and place it in the basket,成功,失败,成功,成功
+3,Object-Task,9,Pick the chocolate pudding and place it in the basket,成功,失败,成功,成功
+3,Object-Swap,0,Pick the alphabet soup and place it in the basket,成功,成功,成功,成功
+3,Object-Swap,1,Pick the cream cheese and place it in the basket,成功,成功,成功,失败
+3,Object-Swap,2,Pick the salad dressing and place it in the basket,成功,失败,成功,失败
+3,Object-Swap,3,Pick the bbq sauce and place it in the basket,失败,成功,成功,成功
+3,Object-Swap,4,Pick the ketchup and place it in the basket,成功,失败,失败,成功
+3,Object-Swap,5,Pick the tomato sauce and place it in the basket,成功,成功,成功,成功
+3,Object-Swap,6,Pick the butter and place it in the basket,成功,成功,失败,成功
+3,Object-Swap,7,Pick the milk and place it in the basket,成功,成功,成功,成功
+3,Object-Swap,8,Pick the chocolate pudding and place it in the basket,成功,成功,失败,成功
+3,Object-Swap,9,Pick the orange juice and place it in the basket,成功,成功,成功,失败
+4,Object-Task,0,Pick the cream cheese and place it in the basket,成功,成功,成功,成功
+4,Object-Task,1,Pick the alphabet soup and place it in the basket,成功,成功,成功,成功
+4,Object-Task,2,Pick the tomato sauce and place it in the basket,失败,成功,成功,失败
+4,Object-Task,3,Pick the ketchup and place it in the basket,失败,失败,成功,失败
+4,Object-Task,4,Pick the milk and place it in the basket,成功,成功,失败,成功
+4,Object-Task,5,Pick the bbq sauce and place it in the basket,成功,成功,成功,失败
+4,Object-Task,6,Pick the orange juice and place it in the basket,成功,失败,成功,成功
+4,Object-Task,7,Pick the butter and place it in the basket,失败,成功,成功,成功
+4,Object-Task,8,Pick the salad dressing and place it in the basket,成功,成功,成功,成功
+4,Object-Task,9,Pick the chocolate pudding and place it in the basket,成功,失败,成功,失败
+4,Object-Swap,0,Pick the alphabet soup and place it in the basket,成功,成功,成功,成功
+4,Object-Swap,1,Pick the cream cheese and place it in the basket,成功,成功,成功,失败
+4,Object-Swap,2,Pick the salad dressing and place it in the basket,成功,成功,成功,失败
+4,Object-Swap,3,Pick the bbq sauce and place it in the basket,失败,成功,成功,成功
+4,Object-Swap,4,Pick the ketchup and place it in the basket,失败,成功,成功,成功
+4,Object-Swap,5,Pick the tomato sauce and place it in the basket,成功,失败,成功,成功
+4,Object-Swap,6,Pick the butter and place it in the basket,成功,失败,成功,成功
+4,Object-Swap,7,Pick the milk and place it in the basket,成功,成功,成功,成功
+4,Object-Swap,8,Pick the chocolate pudding and place it in the basket,成功,成功,成功,失败
+4,Object-Swap,9,Pick the orange juice and place it in the basket,失败,成功,成功,成功
+5,Object-Task,0,Pick the cream cheese and place it in the basket,成功,成功,成功,成功
+5,Object-Task,1,Pick the alphabet soup and place it in the basket,成功,成功,失败,成功
+5,Object-Task,2,Pick the tomato sauce and place it in the basket,失败,成功,成功,成功
+5,Object-Task,3,Pick the ketchup and place it in the basket,成功,失败,成功,成功
+5,Object-Task,4,Pick the milk and place it in the basket,成功,成功,成功,成功
+5,Object-Task,5,Pick the bbq sauce and place it in the basket,失败,失败,成功,失败
+5,Object-Task,6,Pick the orange juice and place it in the basket,成功,成功,成功,成功
+5,Object-Task,7,Pick the butter and place it in the basket,成功,成功,成功,成功
+5,Object-Task,8,Pick the salad dressing and place it in the basket,成功,成功,成功,成功
+5,Object-Task,9,Pick the chocolate pudding and place it in the basket,成功,失败,成功,成功
+5,Object-Swap,0,Pick the alphabet soup and place it in the basket,成功,成功,成功,成功
+5,Object-Swap,1,Pick the cream cheese and place it in the basket,成功,成功,成功,成功
+5,Object-Swap,2,Pick the salad dressing and place it in the basket,成功,成功,成功,成功
+5,Object-Swap,3,Pick the bbq sauce and place it in the basket,成功,成功,失败,成功
+5,Object-Swap,4,Pick the ketchup and place it in the basket,失败,失败,成功,成功
+5,Object-Swap,5,Pick the tomato sauce and place it in the basket,成功,成功,成功,成功
+5,Object-Swap,6,Pick the butter and place it in the basket,成功,成功,成功,成功
+5,Object-Swap,7,Pick the milk and place it in the basket,成功,失败,失败,成功
+5,Object-Swap,8,Pick the chocolate pudding and place it in the basket,成功,成功,成功,成功
+5,Object-Swap,9,Pick the orange juice and place it in the basket,成功,失败,成功,成功
+6,Object-Task,0,Pick the cream cheese and place it in the basket,成功,成功,成功,成功
+6,Object-Task,1,Pick the alphabet soup and place it in the basket,成功,成功,成功,成功
+6,Object-Task,2,Pick the tomato sauce and place it in the basket,失败,成功,成功,成功
+6,Object-Task,3,Pick the ketchup and place it in the basket,失败,失败,成功,成功
+6,Object-Task,4,Pick the milk and place it in the basket,失败,成功,成功,失败
+6,Object-Task,5,Pick the bbq sauce and place it in the basket,成功,失败,成功,成功
+6,Object-Task,6,Pick the orange juice and place it in the basket,成功,成功,失败,成功
+6,Object-Task,7,Pick the butter and place it in the basket,成功,失败,成功,成功
+6,Object-Task,8,Pick the salad dressing and place it in the basket,成功,成功,成功,成功
+6,Object-Task,9,Pick the chocolate pudding and place it in the basket,成功,成功,成功,成功
+6,Object-Swap,0,Pick the alphabet soup and place it in the basket,成功,成功,成功,成功
+6,Object-Swap,1,Pick the cream cheese and place it in the basket,成功,成功,成功,成功
+6,Object-Swap,2,Pick the salad dressing and place it in the basket,失败,失败,成功,失败
+6,Object-Swap,3,Pick the bbq sauce and place it in the basket,失败,失败,成功,成功
+6,Object-Swap,4,Pick the ketchup and place it in the basket,失败,成功,成功,成功
+6,Object-Swap,5,Pick the tomato sauce and place it in the basket,成功,失败,成功,成功
+6,Object-Swap,6,Pick the butter and place it in the basket,成功,成功,成功,成功
+6,Object-Swap,7,Pick the milk and place it in the basket,成功,成功,成功,成功
+6,Object-Swap,8,Pick the chocolate pudding and place it in the basket,成功,失败,成功,成功
+6,Object-Swap,9,Pick the orange juice and place it in the basket,失败,成功,成功,成功

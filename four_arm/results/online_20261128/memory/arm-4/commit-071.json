@@ -1,0 +1,35 @@
+{
+  "wave": 71,
+  "arm": 4,
+  "input_sha256": "6025c8670de85345359e21335a768270b5730a632617b3f66a4d5ffc3e2c1d21",
+  "prior_count": 108,
+  "sources": [
+    {
+      "cell": "libero_object_lan_0_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_0_5/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "72fe422a-2817-4eae-a6f5-6fbe79ac45aa",
+      "status": "ok",
+      "reflection_sha256": "704a52263989051430422606ce88b67e746b039482908e0c8c453fc0d5f60685",
+      "request_sha256": "fee6d3fc1b037286aba0d13bfd091bad3cde00901da37fa2cb6a637c6482e992",
+      "response_sha256": "efd47c2ff6f77a552c95ddd501a674b70314376294c27f11ca6ef70490fd3d30",
+      "seed": 925159916
+    },
+    {
+      "cell": "libero_object_object_0_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_0_5/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "0f24103b-343d-4527-9b2a-8b2d89924c1a",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports failure despite achieving lift height and gripper closure may indicate a lack of secure contact or object slippage during the lift phase.",
+      "next_check": "Verify if the object remains attached to the end-effector immediately after the lift phase before proceeding to transport."
+    }
+  ]
+}

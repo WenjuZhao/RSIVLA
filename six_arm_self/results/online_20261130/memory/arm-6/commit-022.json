@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 22,
+  "input_sha256": "f004f5436b5073d12e93704ce2aa39cc1e061fcffb37859099d94e188e6f15f9",
+  "prior_count": {
+    "task": 33,
+    "action": 33
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_1_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_1_5/arm-6/attempt-0001/cell",
+      "run_id": "61f6801d-5bac-4fe2-83ae-3c112b8a18ef",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "0c9da2453f85ea1bcb7e0cd5d7dddc22e6cf78ac04259984949ecd653346f143",
+          "index": 1,
+          "seed": 1456629650,
+          "request_sha256": "fc07696b1629642a92aef1a01a4c0ae5f7ab5832b7dbc49d39fde3d9f4f498bb",
+          "response_sha256": "45c550b52ccabc85b6cfdbbe5f3d72d02c37be89d14b31b0793f2c96c7b8b8f7",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "6a58a3b829f21bf3494a150b740be0609e7003668095d5ad277653e12eb82105",
+          "index": 2,
+          "seed": 1159642715,
+          "request_sha256": "db853757f1799c84d99cc748b5373c688f55208554df88a226994469e330a912",
+          "response_sha256": "19d65b909b21ec9095c13e9ef391f3deb18acd66d312b0e2acf7e82fe0fcc1a1",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_1_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_1_5/arm-6/attempt-0001/cell",
+      "run_id": "7ef3a3c7-ae2b-408e-8742-2b72f7a173ff",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Investing multiple initial steps in reference review and scene localization before the first physical approach established a stable basis for subsequent manipulation.",
+        "next_check": "Verify that the object's location is confirmed via camera before initiating the first approach movement."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports failure despite significant lift height indicates the object was not securely held, requiring a re-grasp attempt.",
+        "next_check": "Verify that the gripper opening remains below the closure threshold during the lift phase to confirm secure possession."
+      }
+    ]
+  }
+}

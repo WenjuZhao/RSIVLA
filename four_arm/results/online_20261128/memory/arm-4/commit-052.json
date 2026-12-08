@@ -1,0 +1,35 @@
+{
+  "wave": 52,
+  "arm": 4,
+  "input_sha256": "223c9e4d7cfcec7a1145a3d228f7f39913ae9003b26191df43bdf0ad2c55b170",
+  "prior_count": 82,
+  "sources": [
+    {
+      "cell": "libero_object_lan_1_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_1_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "f2d663f6-cc0f-49e9-b899-5bcc911cbf4f",
+      "status": "ok",
+      "reflection_sha256": "65934785090bd08cf1bc3b71914dfd7e000974d59d6aecf9976901dc65fad302",
+      "request_sha256": "673cb5fdeec06c1ab9c247c9ad341bca3d4c4af0f80aecc542d753f29c6619fe",
+      "response_sha256": "477af3e31c4131f96363161196d7d70352363db998ff6180d0b2689a8ca51f9d",
+      "seed": 1879984314
+    },
+    {
+      "cell": "libero_object_object_1_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_1_3/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "e69fc443-3472-4d89-a966-fbebb3f4c62f",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without completing descent indicates a failed approach or occlusion, requiring a re-localization before retrying.",
+      "next_check": "Verify that the end-effector successfully reaches the target depth before initiating the closing motion."
+    }
+  ]
+}

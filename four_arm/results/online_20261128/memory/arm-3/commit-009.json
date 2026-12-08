@@ -1,0 +1,44 @@
+{
+  "wave": 9,
+  "arm": 3,
+  "input_sha256": "9ce11e19b3cf9975d2ae4b5fc1620ae927bfdb69ff554698e230aa2b06ec1c84",
+  "prior_count": 12,
+  "sources": [
+    {
+      "cell": "libero_object_task_8_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_8_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "c7e5ea15-1c1c-4dc4-9af0-b259269ea33f",
+      "status": "ok",
+      "reflection_sha256": "eef9489711b4b3181a21477b9992299955745b6d4cc4b928f329c748638cd548",
+      "request_sha256": "54d5e561d6e85e3df451901528836b941cb1b166cf905d80a0c8126ed8d9113d",
+      "response_sha256": "606415376c6c3c8f94a6bd295df122d2316f5ad3c4c0dfedfe8e02557658fc60",
+      "seed": 1018876706
+    },
+    {
+      "cell": "libero_object_swap_8_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_8_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "380ad7b6-540f-4b33-96c5-2dcd07856de9",
+      "status": "ok",
+      "reflection_sha256": "cd274a908a82d68382e7a76df941bef80d07120b65ead58225536aeccad7b128",
+      "request_sha256": "ef1b03dd01cf781dd84631d6874dce2ce4d50947eb6cc8633ae14b7077197c29",
+      "response_sha256": "95906a8025520a30d53290e1390444be135320f2ab26e5a978a6ffa85c37d1a7",
+      "seed": 1649148279
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt provided a stable basis for the subsequent manipulation sequence.",
+      "next_check": "Verify that the object's position is confirmed from multiple camera angles before initiating the first grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive camera-based localization before the first grasp attempt helped establish a stable reference for subsequent repositioning after a failed grip.",
+      "next_check": "Observe whether the robot re-localizes from the camera after a failed grasp before attempting a second grasp."
+    }
+  ]
+}

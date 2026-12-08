@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 73,
+  "input_sha256": "b1fb54abab1f926c4c8604b917a456fffe403c8d8a46374146ef74cbe26258e4",
+  "prior_count": {
+    "task": 104,
+    "action": 104
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_2_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_2_5/arm-6/attempt-0001/cell",
+      "run_id": "6404b381-507c-4d6f-ac26-6be86aa04649",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "aeeb2bf261eee04001351a7665ac98e154697d7a6b96ab4a884e6c6286b85caa",
+          "index": 1,
+          "seed": 1749179947,
+          "request_sha256": "4f17a4931c88774fcbf7ec214c4e18fba163e9298c242a90d739a250e3535d87",
+          "response_sha256": "683132913024e87c125fa211c3206760c67a54cd4cb79472503bf0aefe5a12b1",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "ff3c3e100c99d615fdbb8ac4cb71d7e3637404b36349c47e3f44926f3b681dc6",
+          "index": 2,
+          "seed": 2109953992,
+          "request_sha256": "7e0e0cb6309e46d51bf2a8d713c36d151f631e75d2600fcce471441e725f0b9e",
+          "response_sha256": "91d370383a44f67d88c1f1f3963216857b3333fa805ea1d1ab61ec0a99e5b23a",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_2_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_2_5/arm-6/attempt-0001/cell",
+      "run_id": "4184c4c8-923d-4a3c-9cc3-19bfbb80612a",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "cf29c51da1f734c7d19d0619c25178fce1517472340e79bde0fdb63671ea796c",
+          "index": 1,
+          "seed": 413761935,
+          "request_sha256": "0d4ddf9763e087f3a8255788e0cc187c51222af5564fa4c807d86b18b0d128bf",
+          "response_sha256": "d0a8b6b59aeab6424c711978cfffa7e71424b0321fa9dbf898dcfb26371e6b1d",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "49c9d5d03b9b256c304f801938fbf6f77e948996bbef1f2cf35e6892096bef65",
+          "index": 2,
+          "seed": 1362561532,
+          "request_sha256": "5bf40a5dfab411b57fa413468aa5147684f8f81d3fb1b651c513287a9509ff73",
+          "response_sha256": "7fbd2cb604735f748e9b5ee0167e3b8aef9c725ed60042e83fe2b0616f271abe",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When an initial grasp attempt fails to secure the object, re-localizing and repositioning before a second attempt is a viable recovery strategy.",
+        "next_check": "Observe whether the object remains in the gripper after the first release attempt to determine if a full re-grasp cycle is needed."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive reference review before localization can delay the transition to physical interaction, but proceeding to grasp once the target is localized maintains task progress.",
+        "next_check": "Observe whether the agent initiates physical approach actions immediately after confirming target localization."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "Verify that the object remains in the gripper after the initial lift before proceeding to transport.",
+        "next_check": "Confirm the object is still visible within the gripper frame after the first ascent."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A primitive failure report during grasping does not necessarily indicate a lack of possession if the subsequent release action successfully opens the gripper from a closed state.",
+        "next_check": "Verify that the gripper opening increases significantly during the release phase to confirm the object was held."
+      }
+    ]
+  }
+}

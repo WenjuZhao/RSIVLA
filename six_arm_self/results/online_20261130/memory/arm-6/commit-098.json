@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 98,
+  "input_sha256": "99ecbf792f8331872c0ec7cb91fd06ce343360722b30e8ffa784a8a0689c37b0",
+  "prior_count": {
+    "task": 132,
+    "action": 132
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_7_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_7_7/arm-6/attempt-0001/cell",
+      "run_id": "b0fb04ce-83e5-46a4-920c-ebbbcf2304cf",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "f0a9d86d10b6315e99df368a939d5ad00e68c0ce361ffe485c65a736c018132c",
+          "index": 1,
+          "seed": 1762343079,
+          "request_sha256": "c65723d48b475b733e79442b14418ec7b934f737e05098c60b5e8e046dc95c53",
+          "response_sha256": "66334f9845890fee92e1efad5315204a13b4a45b3ab62976d82837a5c8ab0cc1",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "f891295646397312a6d2c47f1244ac56c6361c3e81bda8404300aa298c830638",
+          "index": 2,
+          "seed": 232089973,
+          "request_sha256": "51f1e77cf61b52fe7f4b832e8ba018cdd68be9837ab5dc9fc83081c72415398c",
+          "response_sha256": "f9c57b8cf2f9a22e03fe8d12f7502ded84ccd4806071047422ac4b35e2bc265b",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_7_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_7_7/arm-6/attempt-0002/cell",
+      "run_id": "9a0cadb3-83d3-4cba-b464-6a434577e5eb",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "0a3c9f5bdfa9a182314499a254c841c8aa786fcc39d64a2ee4ec7110e5765974",
+          "index": 1,
+          "seed": 855621503,
+          "request_sha256": "955f4493d8d1f8ea4a84ec99d1cb2aecac0ed1ac4bd54d3f0ce029eb32e57168",
+          "response_sha256": "2efb951e1796a9beb9c0a0427b12843190b8e2d0788f3e24f6625d0c41214d73",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "55f9bc3eee61910c10be6b58ce8bd77d06a4c35bfe306d63b6bd3f209f12daef",
+          "index": 2,
+          "seed": 1808529921,
+          "request_sha256": "13ddc2219125db22b1b4d5c79937fb1856d6b3b490ed88e941fe62d23db1f844",
+          "response_sha256": "e2c8104c99360c0004d5500fb147096183fec7d2759cbe437fcd9d4408627b2f",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When an initial grasp attempt fails, a brief repositioning phase followed by a second attempt is an effective recovery strategy.",
+        "next_check": "Observe whether the second grasp attempt succeeds after the repositioning phase."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Establishing scene context and object localization before physical interaction supports successful task completion.",
+        "next_check": "Verify that scene inspection and localization steps occur before any grasp attempt."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that terminates with the gripper remaining open and descent incomplete indicates a failed capture, even if the primitive reports success.",
+        "next_check": "Verify that the gripper opening decreases below the closure threshold and the end-effector ascends after the descent phase."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A primitive reported failure with incomplete descent does not preclude a successful episode outcome, so verify actual object possession via independent state checks rather than relying solely on primitive success flags.",
+        "next_check": "Confirm the object is securely held by observing a stable lift height and closed gripper state before proceeding to the next action."
+      }
+    ]
+  }
+}

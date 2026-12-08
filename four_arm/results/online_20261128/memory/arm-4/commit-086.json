@@ -1,0 +1,35 @@
+{
+  "wave": 86,
+  "arm": 4,
+  "input_sha256": "ae0b65ea68dc8ce5b63b575be826b4ece6a679ad86ec97d41c494e82d4f5d542",
+  "prior_count": 125,
+  "sources": [
+    {
+      "cell": "libero_object_lan_5_6/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_5_6/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "fa82d827-8e8d-4c8f-bfbc-bb1bb4d6e966",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    },
+    {
+      "cell": "libero_object_object_5_6/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_5_6/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "5219e335-d2c7-404b-b797-50ebd2328717",
+      "status": "ok",
+      "reflection_sha256": "8c8e057a32d5a5ee475ee88716d40bb0ba39a26d7d3ae38394f4e6432211b4d7",
+      "request_sha256": "58e0c593a0efa82278ce4d48b5aa4f9c6831ae004f7f19d8bf8bb39135c58294",
+      "response_sha256": "be00fc25f8bbef03c1e68f5916c8e694f62f12c2e6aa2f2f0f605bcce40f43f9",
+      "seed": 770045944
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "localize",
+      "assessment": "failure",
+      "lesson": "When segmentation fails to find a mask, immediately switch to back-projection or other localization methods rather than relying on visual segmentation alone.",
+      "next_check": "Verify that an alternative localization method is attempted when segmentation returns no mask."
+    }
+  ]
+}

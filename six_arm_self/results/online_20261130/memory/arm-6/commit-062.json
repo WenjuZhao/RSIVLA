@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 62,
+  "input_sha256": "a48d2020e3221a96f615f39350bd3c544fd747dacc6ba077940c9a01b9d0c81c",
+  "prior_count": {
+    "task": 87,
+    "action": 87
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_1_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_1_4/arm-6/attempt-0001/cell",
+      "run_id": "2c667ea3-866b-43db-a1a1-20363321c43a",
+      "verdict": "failure",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "53244548875e89e2635227a4e9cad857a0b12fe5ef4e3aa48ae15e22a0ac4a93",
+          "index": 1,
+          "seed": 143575457,
+          "request_sha256": "38df862d8f55f352e3298e1552ff7e1989e0261a213f196bd967acdc48526cb5",
+          "response_sha256": "f7cf392fe0edfeb64a4ea4540b5f4b7a9fe7a8ed54cbe99997a13ac3220389f4",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "23947f31b2d553c0e626af72854828fd2cc327e9cf56cf9be93d0827106edcdb",
+          "index": 2,
+          "seed": 931604680,
+          "request_sha256": "1b7509e3251d9394f4556e534a477f4f96444c6d349ba7eb4ddbfc5597f2fed7",
+          "response_sha256": "ddd0af1b833ee546167084146dc5d32bdeeeb62dd4390a2e5424f1c3eee88113",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_1_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_1_4/arm-6/attempt-0002/cell",
+      "run_id": "55b35bb6-a652-44f8-8c33-32a3ad8ecdbf",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "c8bdc8913c0d917f2a32dea0e76615f86c2910dac83e6a423bb3755352d02953",
+          "index": 1,
+          "seed": 930592327,
+          "request_sha256": "1394f10325b65d92ae67e26d94a40ab15334120a1a20eb919ba9c391030cfc20",
+          "response_sha256": "26dd9a20047b25e1eed8f57e776cbb66e94accce28b93c6b8d1c2767edae3d87",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "6ddfac3a95c455cf579135629da3f01c586246e6befafe2a41b5fc83d72f8bf8",
+          "index": 2,
+          "seed": 1530362738,
+          "request_sha256": "96543dc55d33db44b1b2839e3759498fb55cb74114830051cd6a785ce5d295d8",
+          "response_sha256": "29840f28e12b78937712a7db958f33869a08083999c8ad7498b26292fbcbe0e1",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "failure",
+        "lesson": "Repeatedly cycling between repositioning and grasping without a distinct change in strategy indicates the initial approach was insufficient and required a fundamental shift in method rather than incremental adjustments.",
+        "next_check": "Observe if the planner introduces a new manipulation technique or tool after multiple failed grasp-reposition cycles."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, alternating between re-localization and repositioning allows the agent to recover without abandoning the task.",
+        "next_check": "Observe whether the agent returns to camera-based localization after a failed grasp before attempting another grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "Repeated grasp attempts that fail to achieve descent or lift indicate the approach pose or target localization is misaligned, requiring a re-localization before retrying.",
+        "next_check": "Verify that the end-effector reaches the expected descent depth and that the object lifts above the threshold before proceeding."
+      },
+      {
+        "action_class": "localize",
+        "assessment": "uncertain",
+        "lesson": "A failed segmentation attempt with a low confidence score should trigger an immediate fallback to alternative localization methods rather than relying on subsequent unverified steps.",
+        "next_check": "Verify if the system automatically switched to a different localization strategy after the segmentation failure."
+      }
+    ]
+  }
+}

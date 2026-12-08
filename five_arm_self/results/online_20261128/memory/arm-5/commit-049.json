@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 49,
+  "input_sha256": "c28c29b782f110300417ebc28d6b1a272c1780346eb300e0ee5542953eb54ce8",
+  "prior_count": {
+    "task": 75,
+    "action": 75
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_8_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_8_7/arm-5/attempt-0001/cell",
+      "run_id": "62669043-f738-463a-b9bd-2c1944d1bd08",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_8_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_8_7/arm-5/attempt-0001/cell",
+      "run_id": "eb96b266-8a7a-4db0-942f-d318b6f3a28f",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "19d623d9cc6285409efeb9c56e5d7660c758f583e684a8ef91f8f8d0ed10c1ba",
+          "index": 1,
+          "seed": 2021792553,
+          "request_sha256": "3a816112ba3723f30f52ba49cacfd5af3e87e2fff0883c7d28715268b68dd5b1",
+          "response_sha256": "d673f365c33703ffa71c361f53bb4c5063bc7b18b3c142dfb4f8be7c536db672",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "cd5dc103124fc561c59213a160e6cf983fe5aec529d32808530b1135db895ce6",
+          "index": 2,
+          "seed": 1299700582,
+          "request_sha256": "fdadf9aa259cfdbadf9e57c8c9ca345db08ea8484ae40fabbcabeac5edd6c921",
+          "response_sha256": "fafc799d7d7784767b4482a4a8e391b7a29b15b5372fe9c8c46f69c904654bda",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and scene inspection before localization helped establish a stable plan for the pick-and-place task.",
+        "next_check": "Observe whether the robot proceeds to localization only after completing a sufficient number of reference review and scene inspection steps."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive that reports failure and indicates incomplete descent may still result in successful object possession if subsequent movement and release actions succeed.",
+        "next_check": "Verify object possession by observing the object's position relative to the gripper during the ascent phase, rather than relying solely on the primitive's success flag."
+      }
+    ]
+  }
+}

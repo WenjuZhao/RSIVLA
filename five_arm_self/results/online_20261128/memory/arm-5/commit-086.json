@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 86,
+  "input_sha256": "8c4f89ba1830cbdc99731f2eb7fc7e452cb422ead124653dfb67cf38e02904f5",
+  "prior_count": {
+    "task": 125,
+    "action": 125
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_5_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_5_6/arm-5/attempt-0003/cell",
+      "run_id": "01b4b524-5bd6-4b8a-a5ed-ebd6e307dc60",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "52ac30432419693b6b11af3950172086b99043a83b3416ab9d9c964bde609a25",
+          "index": 1,
+          "seed": 756016491,
+          "request_sha256": "5a7630ce4a6c9918f871a4484cc5bfdebd466bfc7998081f88b2240ee28cddd6",
+          "response_sha256": "fa90fcee0b545a54f3d329e99a859e3ba943dd3cfbf537e7b4c5ed937e58cf02",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "f02ff64d8d9f6f9d3e0179cf8a14ac8f1f1e36a20913b2b2b0e8e5594a8eb1d8",
+          "index": 2,
+          "seed": 841514353,
+          "request_sha256": "8fc81045a53028ae0af83b6023eff5e6759ff2265ac332f8d8465bb144c8e859",
+          "response_sha256": "8774f74ff04a50115399ab01ba7c8a365b0c98d95e6da4ab40ab350c3fee21b2",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_5_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_5_6/arm-5/attempt-0002/cell",
+      "run_id": "d9f10b1c-fccd-4735-afac-d92b920af0cf",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained reference review followed by camera-based localization enabled a successful grasp attempt.",
+        "next_check": "Verify that the object is visually confirmed in the camera frame before initiating the grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a move command exhausts its step limit without reaching the commanded tolerance, the agent should re-localize the target or adjust the approach vector rather than proceeding to release.",
+        "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating a release action."
+      }
+    ]
+  }
+}

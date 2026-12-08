@@ -1,0 +1,44 @@
+{
+  "wave": 50,
+  "arm": 3,
+  "input_sha256": "cdf43e8f76aa555f8b17c8cda1a8629f525907e4c8b102fdd653b32881a543fd",
+  "prior_count": 76,
+  "sources": [
+    {
+      "cell": "libero_object_task_9_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_9_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "810a45ed-10db-44c8-9d60-6d8aa4310a8e",
+      "status": "ok",
+      "reflection_sha256": "a8b95e687d3837578b8cca55719157afac2bf9d9af948e83ec5b360c2976cc35",
+      "request_sha256": "35b0a7fc58978121dd1ddd439a473babb3724d60777457238761afaffd7e6feb",
+      "response_sha256": "57b0606852ef74bb727022cda6eae261beed8a38c08e59e345d4f90d4f5025ee",
+      "seed": 1524235668
+    },
+    {
+      "cell": "libero_object_swap_9_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_9_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "ab954912-86a6-4b13-ba3e-6c8f8ae41bb9",
+      "status": "ok",
+      "reflection_sha256": "3c12d66b767468478f13e5e2123653645c490f5f262abe5a9549e6b6d695b46f",
+      "request_sha256": "9c66bfc8a6652df7a40624219562d76dd972382fbe8112138dc3c9772336a981",
+      "response_sha256": "a301da25f4ee2a65256a81d524c8a6d4222418a736b7d93322d684892001dddc",
+      "seed": 1245263051
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repeated repositioning and grasp cycles can eventually succeed if the object remains accessible.",
+      "next_check": "Observe whether the object is still within the workspace and not obstructed after multiple failed grasp attempts."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick-and-place sequence.",
+      "next_check": "Observe whether the robot maintains visual tracking of the target until the grasp attempt is initiated."
+    }
+  ]
+}

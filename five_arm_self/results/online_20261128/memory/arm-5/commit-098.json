@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 98,
+  "input_sha256": "89180f65d6f521a542a6b4a1b3ee256fe74c14f54f9d9ed50d77d92bedfa49f2",
+  "prior_count": {
+    "task": 137,
+    "action": 137
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_7_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_7_7/arm-5/attempt-0001/cell",
+      "run_id": "33aa499d-a589-4620-a98c-c779df8beb21",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "12e9230c44200d5f41bb9687a7d14761cdb5b8f9ff970eb7f23607efe23f8fb3",
+          "index": 1,
+          "seed": 1762343079,
+          "request_sha256": "fbcb7cf7e556994360ae2a4128f7af2a83b2ae878fb76887e525efbf50969ae6",
+          "response_sha256": "8406da07c8c5158824d7ef0043879441663de0946a990dceee91024a65fc5f42",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "fd5b8756a615565a6a2711e3dcdcd05a29817c896942eb23b1ba24f36b9af492",
+          "index": 2,
+          "seed": 232089973,
+          "request_sha256": "deae0a652b222145de63e322bb634ff896b707852e00b934b818198581df49e8",
+          "response_sha256": "699a7af65aa6271bd6dbc15148c52bcdb8db8a4413e88e8b0b87404e0461e261",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_7_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_7_7/arm-5/attempt-0002/cell",
+      "run_id": null,
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and scene inspection before physical interaction supports successful task completion.",
+        "next_check": "Verify that the robot confirms object identity and location via visual inspection before initiating any grasp attempt."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports failure and shows no descent completion should not be followed by a release action without first verifying object possession.",
+        "next_check": "Check if the object is still in the gripper or on the table before attempting to release."
+      }
+    ]
+  }
+}

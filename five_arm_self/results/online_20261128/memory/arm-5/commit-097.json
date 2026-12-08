@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 97,
+  "input_sha256": "d4eb36e4ca9ac3185be639a69e2b415e315335164dc40a25ddb45e5032e4e92f",
+  "prior_count": {
+    "task": 135,
+    "action": 135
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_6_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_6_7/arm-5/attempt-0002/cell",
+      "run_id": "399aa056-56a8-4982-9c81-d5180cda1d39",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "cb5a12b34fcb668feeeefc5540aa15da80c2aa03a1ee9b5d38ab56ce42a7f56d",
+          "index": 1,
+          "seed": 13103467,
+          "request_sha256": "a078fe06a54049643c6b31ca9a9e8366e707a2a4c5aa66d1c2723bed27ac6794",
+          "response_sha256": "b7ae3692d245cc67e69c81f7151e4d9f74bc591e22e6e33687166d2fe9fcfd01",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "d93bbd87b1bc6ef44811530e765dc0b8d760aa2704a21685410d40bc6bbccf0c",
+          "index": 2,
+          "seed": 1818160862,
+          "request_sha256": "bd5e7dccf2e6d7356c1295e48a5792f3b255cf9145de52b56dd43adbc65132ec",
+          "response_sha256": "f7c2cb25e19543ec9dfc459f4de995b54ade85289a4a1a2271f5ff6121d33021",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_6_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_6_7/arm-5/attempt-0001/cell",
+      "run_id": "45f41325-e298-438d-8c47-b39397677428",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "eb75d8e53e0b1f9660a2abca12896a665bc7bd52f150040ff81e39a6779f1e01",
+          "index": 1,
+          "seed": 1671928243,
+          "request_sha256": "70402325af1eda4ddb86e98e64e20ef82a00085fd972a075bf944aca55880523",
+          "response_sha256": "42c562a568eb2bbe367338a0d3e41ee7539dc682256a7f715d94ec8baba3f789",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "db79a3face51fdbd98db7a585794c66194ee56a2956f4c569f143c817d56dcb7",
+          "index": 2,
+          "seed": 1055353657,
+          "request_sha256": "a4f680c4d6d6efd92ec9f1151a6819e4c2b92beb05bf9a98cd8394a354570349",
+          "response_sha256": "a19d0ebc7d5d27c3cf371a2ec4c35acbe34ce7de69ad491aca272b88667dd286",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization followed by a single grasp attempt and subsequent repositioning indicates that precise alignment is a prerequisite for successful manipulation.",
+        "next_check": "Verify that the object's position relative to the gripper is stable before initiating the grasp."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before the first grasp attempt allowed a successful recovery when the initial grip required adjustment.",
+        "next_check": "Verify that multiple localization calls precede the first physical grasp attempt in the action log."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "When semantic segmentation fails to identify the target, immediately switch to geometric back-projection to establish a workable pose.",
+        "next_check": "Verify that the back-projected point aligns with the visible object boundary in the camera feed."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp primitive can report success with a very small peak lift, so verify object possession with a subsequent stable lift or visual confirmation rather than relying on the primitive flag alone.",
+        "next_check": "Confirm the object remains attached to the end-effector during a controlled vertical lift before proceeding to transport."
+      }
+    ]
+  }
+}

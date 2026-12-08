@@ -1,0 +1,35 @@
+{
+  "wave": 73,
+  "arm": 4,
+  "input_sha256": "66cd717bc84456b981e430481d1dcffdce19ea13db66f37959de2b038c92b1bb",
+  "prior_count": 109,
+  "sources": [
+    {
+      "cell": "libero_object_lan_2_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_2_5/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "9fd74c51-9cdb-4ed2-b62a-2f27b9d5c3cf",
+      "status": "ok",
+      "reflection_sha256": "44b166304e95c2f513137fff49ceb425da55b5c1f1ea57d6f66e9db890b6b728",
+      "request_sha256": "5a90984d360e558fefee034a69df5dc6c785adf40f8ac624505a0d82551a1b61",
+      "response_sha256": "5efaac3412744d6ea3117c72017682990f1b63665d67527c559a78298ec1f722",
+      "seed": 1749179947
+    },
+    {
+      "cell": "libero_object_object_2_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_2_5/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "8bb2e931-3765-4d87-80fc-d8652f62fadb",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without completing descent indicates a failure to secure the object, requiring a re-evaluation of approach or object state.",
+      "next_check": "Verify if the object remains in the gripper or has fallen back to the surface after a failed grasp attempt."
+    }
+  ]
+}

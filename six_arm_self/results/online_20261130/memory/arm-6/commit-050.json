@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 50,
+  "input_sha256": "cf1b1d2e8ab96fb9cd8973e19e858c5466456c3ced99fae70d8ae89b40063422",
+  "prior_count": {
+    "task": 68,
+    "action": 68
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_9_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_9_7/arm-6/attempt-0001/cell",
+      "run_id": "8a6d95c2-e4f4-44d3-9f22-d8975ce573c7",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "a93bf9ff2bf85dea501fe6b195d91c41dc11cb8fefebb790294727d7f78ef188",
+          "index": 1,
+          "seed": 1524235668,
+          "request_sha256": "5f9d62b5676fe62462f629836aeab9abd6980ceb86588f4751f5b61db6d38462",
+          "response_sha256": "2976698d4ae5a3f2d6c69ef8ec9bace06c77af5b27d1c14c5429a0cf72ee1792",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "afac3b36406abb67b025ef849f054a0fcaa3489c408bd9933d712a586f72fea9",
+          "index": 2,
+          "seed": 1880231903,
+          "request_sha256": "3b3395bd50a7312e2ea2732e6173c64f8db75cb9157dfc40c8f7b4bcaf62b5db",
+          "response_sha256": "6004d8bcb7ac929ba7709b2fd2f418a6dd4c953a5fae26ca792360352658ae08",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_9_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_9_7/arm-6/attempt-0002/cell",
+      "run_id": null,
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and repeated camera localization before the first grasp attempt supported a successful pick-and-place sequence.",
+        "next_check": "Observe whether the robot completes the placement without additional re-localization cycles after the initial grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp primitive that reports success with a post-min ascent above the lift threshold indicates the object was likely secured.",
+        "next_check": "Verify the end-effector rises with the object before initiating transport."
+      }
+    ]
+  }
+}

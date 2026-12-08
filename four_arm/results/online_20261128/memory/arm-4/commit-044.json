@@ -1,0 +1,44 @@
+{
+  "wave": 44,
+  "arm": 4,
+  "input_sha256": "ae6d2afa12ede8db297ebc8e23b035de8cc26edb35fc29cc9bc222c498ce7791",
+  "prior_count": 70,
+  "sources": [
+    {
+      "cell": "libero_object_task_3_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_3_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "d9924141-28c4-4f80-a785-af7033650a85",
+      "status": "ok",
+      "reflection_sha256": "968f66d51726d1cef526c40f63f42bfeae056afe05c30e9e40aa828f95b9c60a",
+      "request_sha256": "a19e8f092f6d3adb4f4c0dc779bf99f140e3a50b65cbdb96a52fa8e691145a55",
+      "response_sha256": "f5a5afc96070cc9ce6d9ca4d96187ae389b12339279e97dcf1b3614c82acd098",
+      "seed": 1353095800
+    },
+    {
+      "cell": "libero_object_swap_3_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_3_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "38eecd5d-ed4c-47c6-bade-095bb338f03b",
+      "status": "ok",
+      "reflection_sha256": "98257630d071b5158ca482202f7eb7a3a773844da049cace6cfc42946d962ae4",
+      "request_sha256": "3764b34bbf1bc77f3649e21f652266bd5be21c836adb27bcde9bf77005fdb376",
+      "response_sha256": "9bff52db379540c53b22c7d20e207469ac8232ab323ad54e6edb111708856af6",
+      "seed": 87747829
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "When initial segmentation fails, retrying segmentation can yield a valid mask for localization.",
+      "next_check": "Verify that a subsequent segmentation attempt produces a mask with sufficient confidence before proceeding to grasp."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move action exhausts its step budget without terminating, the resulting position error may be too large for subsequent precise actions, requiring a re-localization or corrective move before proceeding.",
+      "next_check": "Verify that the final distance to the target is within the tolerance required for the next action before attempting it."
+    }
+  ]
+}

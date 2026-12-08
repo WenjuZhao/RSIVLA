@@ -1,0 +1,44 @@
+{
+  "wave": 79,
+  "arm": 3,
+  "input_sha256": "e4cc5fc08390f57bfe9064ffc7c5dbb2c32f4f36011641815f394b6d5f76703b",
+  "prior_count": 115,
+  "sources": [
+    {
+      "cell": "libero_object_lan_8_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_8_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "8664f236-dbfd-422b-8006-8278f27c2e13",
+      "status": "ok",
+      "reflection_sha256": "92acbfc8b1bd3ed3749085e9cdf36840090771b4dafaef06bb4410a725df5384",
+      "request_sha256": "a4692c70c1774beee85ae5d72d6740785b9615755da108d99d2942c02eefae9d",
+      "response_sha256": "42c4505007c64adbdf1bba50035f84f3f0dea2cea25390c67d8479b9c75615db",
+      "seed": 1675291465
+    },
+    {
+      "cell": "libero_object_object_8_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_8_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "32162f5a-75e8-49a5-a2a9-fc1b08637494",
+      "status": "ok",
+      "reflection_sha256": "72421ed01bf3be4c651abd0466be26ce72f617e18113733befe0b80a8e23fe16",
+      "request_sha256": "f552a1a7db2657cba44e6721598b7319a7ddf18ec095699c75211d5ff9a2d9d3",
+      "response_sha256": "0b5848e8cbd380cbaf88db216b14926a4c716e22662fb33fe09de1ac3366ef12",
+      "seed": 1178694689
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt helped establish a stable reference for the subsequent manipulation sequence.",
+      "next_check": "Observe whether the robot maintains a consistent visual lock on the target object for several consecutive steps before initiating the first grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial localization or grasp attempts stall, returning to camera-based localization before repositioning helps recover alignment without abandoning the task.",
+      "next_check": "Observe whether the robot re-engages visual localization after a failed grasp or repositioning step before attempting the next physical action."
+    }
+  ]
+}

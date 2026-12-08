@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 24,
+  "input_sha256": "7f63de821e16eec89bad15d1a143c0c614d241ba4f5460b952fa9eae5c807eac",
+  "prior_count": {
+    "task": 35,
+    "action": 35
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_3_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_3_5/arm-6/attempt-0001/cell",
+      "run_id": "b3140eb4-83f8-4c09-a385-df33dbca141e",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_3_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_3_5/arm-6/attempt-0001/cell",
+      "run_id": "6a252e3f-56d0-4343-b553-5d597536d788",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "1d76ed544ab7809c1a68a2795597feb6cc753ee7401e2331f07cd2e1069a5a1e",
+          "index": 1,
+          "seed": 247962472,
+          "request_sha256": "7c817c5f9b2764ef86b88d6024ae0961569d2afa99e4368dafeb2f101b20bd75",
+          "response_sha256": "4e3acc0c29ee236192690794e27c3ecaaec9b20ef8d4ee7c292efd1861cf153e",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "710937c4d82448dc925d2ff617fda0bb61318f6fb0a5244c655be1bbf522f79c",
+          "index": 2,
+          "seed": 518297810,
+          "request_sha256": "1ae6eb777a013011cacbfa9d7101d82baebac759aa039f6a7b5af8c43ddf01bc",
+          "response_sha256": "6045f775f42917d2c4044822c3375f6590491d1876f1760d746d8361bd130184",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick-and-place sequence.",
+        "next_check": "Verify that the object is clearly visible and stable in the camera feed before initiating the grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "A higher segmentation confidence score provides a more reliable basis for subsequent localization than a lower score.",
+        "next_check": "Verify that the segmentation mask score exceeds a moderate confidence threshold before proceeding to back-projection."
+      }
+    ]
+  }
+}

@@ -1,0 +1,723 @@
+{
+  "waves": [
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 0,
+        "seed": 3
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 0,
+        "seed": 3
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 1,
+        "seed": 3
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 1,
+        "seed": 3
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 2,
+        "seed": 3
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 2,
+        "seed": 3
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 3,
+        "seed": 3
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 3,
+        "seed": 3
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 4,
+        "seed": 3
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 4,
+        "seed": 3
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 5,
+        "seed": 3
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 5,
+        "seed": 3
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 6,
+        "seed": 3
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 6,
+        "seed": 3
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 7,
+        "seed": 3
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 7,
+        "seed": 3
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 8,
+        "seed": 3
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 8,
+        "seed": 3
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 9,
+        "seed": 3
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 9,
+        "seed": 3
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 0,
+        "seed": 4
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 0,
+        "seed": 4
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 1,
+        "seed": 4
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 1,
+        "seed": 4
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 2,
+        "seed": 4
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 2,
+        "seed": 4
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 3,
+        "seed": 4
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 3,
+        "seed": 4
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 4,
+        "seed": 4
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 4,
+        "seed": 4
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 5,
+        "seed": 4
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 5,
+        "seed": 4
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 6,
+        "seed": 4
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 6,
+        "seed": 4
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 7,
+        "seed": 4
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 7,
+        "seed": 4
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 8,
+        "seed": 4
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 8,
+        "seed": 4
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 9,
+        "seed": 4
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 9,
+        "seed": 4
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 0,
+        "seed": 5
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 0,
+        "seed": 5
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 1,
+        "seed": 5
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 1,
+        "seed": 5
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 2,
+        "seed": 5
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 2,
+        "seed": 5
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 3,
+        "seed": 5
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 3,
+        "seed": 5
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 4,
+        "seed": 5
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 4,
+        "seed": 5
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 5,
+        "seed": 5
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 5,
+        "seed": 5
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 6,
+        "seed": 5
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 6,
+        "seed": 5
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 7,
+        "seed": 5
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 7,
+        "seed": 5
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 8,
+        "seed": 5
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 8,
+        "seed": 5
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 9,
+        "seed": 5
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 9,
+        "seed": 5
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 0,
+        "seed": 6
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 0,
+        "seed": 6
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 1,
+        "seed": 6
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 1,
+        "seed": 6
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 2,
+        "seed": 6
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 2,
+        "seed": 6
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 3,
+        "seed": 6
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 3,
+        "seed": 6
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 4,
+        "seed": 6
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 4,
+        "seed": 6
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 5,
+        "seed": 6
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 5,
+        "seed": 6
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 6,
+        "seed": 6
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 6,
+        "seed": 6
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 7,
+        "seed": 6
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 7,
+        "seed": 6
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 8,
+        "seed": 6
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 8,
+        "seed": 6
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 9,
+        "seed": 6
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 9,
+        "seed": 6
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 0,
+        "seed": 7
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 0,
+        "seed": 7
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 1,
+        "seed": 7
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 1,
+        "seed": 7
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 2,
+        "seed": 7
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 2,
+        "seed": 7
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 3,
+        "seed": 7
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 3,
+        "seed": 7
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 4,
+        "seed": 7
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 4,
+        "seed": 7
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 5,
+        "seed": 7
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 5,
+        "seed": 7
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 6,
+        "seed": 7
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 6,
+        "seed": 7
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 7,
+        "seed": 7
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 7,
+        "seed": 7
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 8,
+        "seed": 7
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 8,
+        "seed": 7
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 9,
+        "seed": 7
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 9,
+        "seed": 7
+      }
+    ]
+  ],
+  "schemes": [
+    "task",
+    "action"
+  ],
+  "baseline_dir": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline",
+  "baseline_plan_sha256": "64046f5368005115b8cecf0729132c42517c4b7d976fb99d93db16e8473a528e",
+  "source_sha256": {
+    "planner_memory.py": "f09b0bd605559ee9aec1d9bfa495131e463f6cb0430fe4c24c7dcd2cc98ac6fa",
+    "reflection.py": "5885be0dd2190c7351b85dd98d43b3813a23ee5f2abed3c3a99f85bc1b6d38db",
+    "run_episode.py": "c6c05c5b161ced716b5e834a3f158057e053b35419dbc53f420208f0fe6917a3"
+  },
+  "baseline_protocol": {
+    "adapter_sha256": {
+      "compact_history.py": "925b99e235287fc0820a860493548cf50c2ba8766f4006e193bc05548bc6b545",
+      "eval_files.py": "d9e2808e5e245e6499ee7857bb93f018301f201ffab30c5fe6808938e78dc0bc",
+      "limit_history.py": "47fa1f9ab3117a24908855bf5ee03d78f30676ee3388e4651ae1442fe2d4395b",
+      "ondemand_sam3.py": "8f45ab631eb7b345c50cc799990216f04d0582a58ff5bcbcf4f385ad65e0bea5",
+      "requirements-vla.txt": "f11946a6ec3520c5a10bc8185b1e3ead4b4630f3141c06f17e692ab0d3dfc35f",
+      "run_direct.py": "5228292e7e1b21f6b11e68ac14ea55023f3b8b499a0ae1fd5f5ecc3aff64db8f",
+      "run_one.py": "1247c2b0c02b7a46e9601b2be0c2e0498ea950028a7cd6b62b02ac7a7aa48d50",
+      "run_paired.py": "ed838a51961a8b25ff558327a83adb81169e6cfe2e53dfeae7e33eac48544057",
+      "run_qwen.py": "22f8936bdc063283ab3212034df84f3b9d2ce18406f1f41445f1fe93927bf0e8",
+      "run_sim.py": "39ea49ad4822c539a4298399c2f80ffd6e465a64f26a2b68d19178e5068d1040",
+      "run_vla_ondemand.py": "2e0c24dcc09c54cf705ee9eb3557ac32fa3817fee4e4e39aba6f09a613fcedc6",
+      "setup_qwen.sh": "a13a8c1285b751c5de99b1df254b1aceae95a24c83792f2a6ba8dc7461a6dc0b",
+      "setup_vla.sh": "036a5d1c36c46938af0f40b2a27f93557a07f55dd01e109d83816d7fb11fee6d",
+      "sim_render_idle.py": "72e16785a7dad2613d1eec4f2d5145085b722d33db094e911973a06c15470da0",
+      "start_qwen.sh": "2eb8e88573f8100a9e093c88c3120845fb87fcdd60913ffb599050767444e8fa",
+      "start_sam3.sh": "28bebb7ce0e832ee6fd4cddc26a910ba3aea5176c4a8edc046d3b5526e2ba47e",
+      "start_sim.sh": "76e263674cd6bc5b2e3c044bcf6e859ca482d842bf33261ac513855ee3d7d002",
+      "start_vla.sh": "c6e8bdad744ee3ba0c4c3ea2c1356a56875a0ec920b830276eba7412fa23b5de",
+      "verify_episode.py": "16fbfb2499e92618ca57d2b8d00c21b55f45699a9973e9cdde563bc10c88e02a"
+    },
+    "adapter_symlinks": {
+      "compact_history.py": "../../context_retry/reproduction/compact_history.py",
+      "eval_files.py": "../../reproduction/eval_files.py",
+      "ondemand_sam3.py": "../../reproduction/ondemand_sam3.py",
+      "requirements-vla.txt": "../../reproduction/requirements-vla.txt",
+      "run_direct.py": "../../reproduction/run_direct.py",
+      "run_sim.py": "../../reproduction/run_sim.py",
+      "run_vla_ondemand.py": "../../reproduction/run_vla_ondemand.py",
+      "setup_qwen.sh": "../../reproduction/setup_qwen.sh",
+      "setup_vla.sh": "../../reproduction/setup_vla.sh",
+      "sim_render_idle.py": "../../reproduction/sim_render_idle.py",
+      "start_qwen.sh": "../../reproduction/start_qwen.sh",
+      "start_sam3.sh": "../../reproduction/start_sam3.sh",
+      "start_sim.sh": "../../reproduction/start_sim.sh",
+      "start_vla.sh": "../../reproduction/start_vla.sh",
+      "verify_episode.py": "../../reproduction/verify_episode.py"
+    },
+    "rpent_commit": "cfd6a3ad8be4d155b6b5a6a0fc671ab0d3350ab7",
+    "rpent_worktree_sha256": "37d2741496f6b7fcbe42065461372916bc03e8dc97f8d1c40925eff886ca0fa7",
+    "runtime_settings": {
+      "QWEN_MAX_MODEL_LEN": "65536",
+      "QWEN_GPU_MEMORY_UTILIZATION": "0.76",
+      "QWEN_RUNTIME": "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191",
+      "VLA_PYTHON": "/home/wjzh/project/VLA_Tra/.venvs/hime-pi05/bin/python",
+      "LIBERO_ROBOT_BASE": null,
+      "ROBOT_PLATFORM": "LIBERO"
+    },
+    "planner": {
+      "model": "Qwen3.8-27B",
+      "max_turns": 100,
+      "planner_timeout_s": 1200,
+      "max_tokens": 8192,
+      "retained_images": 4,
+      "enable_thinking": false,
+      "history_compaction": {
+        "trigger": "ModelContextWindowExceededError",
+        "same_request_retries": 1,
+        "keep_reduced_history": true
+      }
+    },
+    "checkpoints": {
+      "QWEN_CHECKPOINT": {
+        "path": "/disk1/wjzh/LLMDM/models/Qwen3.8-27B",
+        "files": 32,
+        "sha256_manifest": "9a6c085909fb77984e5ed6866bdb5da4cb7e01374cebb1db9c835b59a3356940"
+      },
+      "PI05_CHECKPOINT_PATH": {
+        "path": "/disk1/wjzh/LLMDM/models/RLinf-Pi05-LIBERO-130-fullshot-SFT",
+        "files": 3,
+        "sha256_manifest": "46ddbe4ee46c98ad07fb75b0cddba181a16cab2a5c829bc124d4485ea3451445"
+      },
+      "SAM3_CHECKPOINT_PATH": {
+        "path": "/disk1/wjzh/LLMDM/models/sam3/sam3.pt",
+        "files": 1,
+        "sha256_manifest": "3dd8be281cd01cb9d772340ead645da8caf78b1e898c42b5e6e53db9ec21cf9f"
+      }
+    },
+    "pi_tokenizer": {
+      "path": "/home/wjzh/project/RSIVLA/Harness VLA/reproduction/.vla-runtime/openpi/big_vision",
+      "files": 1,
+      "sha256_manifest": "9006bf952077523a0f8ccb14245f569ad28e2e2ef66c279d02aeeae4cb170747"
+    },
+    "memory": {
+      "path": "/disk1/wjzh/LLMDM/datasets/RPent-memory/551fc3157b3e56b40a3d3a3b4c7ff81721ebe89b/libero",
+      "files": 206,
+      "sha256_manifest": "e165725524b2215ac747b5886995a8b8bab6b69addcc7e44e11324f5abb8274b"
+    },
+    "sim_config_sha256": "e49da9eb3fa30106c5258d8118f39e3f70772de633966560f2682b2a84289945",
+    "simulation_inputs": {
+      "bddl_files": {
+        "path": "/home/wjzh/project/RSIVLA/Harness VLA/reproduction/.venv/lib/python3.11/site-packages/liberopro/liberopro/bddl_files",
+        "files": 771,
+        "sha256_manifest": "ea736642c213f1627113cfa47d4d2dd0887dfd293dd4557845c578fb12fc9239"
+      },
+      "init_states": {
+        "path": "/home/wjzh/project/RSIVLA/Harness VLA/reproduction/.venv/lib/python3.11/site-packages/liberopro/liberopro/init_files",
+        "files": 848,
+        "sha256_manifest": "6d0c4c8e729a963160d40bb9354b73dee3630777394924449d215d31ebb2e813"
+      },
+      "assets": {
+        "path": "/disk1/wjzh/LLMDM/datasets/LIBERO-Pro/assets",
+        "files": 864,
+        "sha256_manifest": "fd225553af6d79ab8aa37553803afe9cf5e9c3606117eab5d7f8d867f32dd67c"
+      }
+    }
+  }
+}

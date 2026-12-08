@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 91,
+  "input_sha256": "65169e1957333823be3d5db15d804457adb80798e224790c956128f14ab68f75",
+  "prior_count": {
+    "task": 129,
+    "action": 129
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_0_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_0_7/arm-5/attempt-0002/cell",
+      "run_id": "20d1b894-11b7-4077-bb1a-7ae512f0e732",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "5126e83d3a59cbd87de5baebf979b564cc23235ab7b4ba87a72ebeb3bbc6e3f5",
+          "index": 1,
+          "seed": 249118841,
+          "request_sha256": "7565c332eaebd8c4f77db86a69c7d3510c4ceeb1350392de1e0fbb703d5bad39",
+          "response_sha256": "fedddb26f16330206938eab5194cae9c3a7b706a177fad41aa6898c3c0cfff69",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "671f30736c4dec6a1ecab248553e0a8cf43009f50361f620c4086ac24937d1bb",
+          "index": 2,
+          "seed": 1019921916,
+          "request_sha256": "0b27e4713bf28226608f8dc336d1e6fc295b5425faf8131d68f845a7d54e24d3",
+          "response_sha256": "a934f85b9494b3075dd3ecb315a143cf17a5b3cf77a69e4db8b9d4f6f34341e9",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_0_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_0_7/arm-5/attempt-0001/cell",
+      "run_id": "c034dda1-48d4-410e-b9cb-1e71308dbdfe",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Alternating between camera localization and repositioning before the final grasp attempt helped maintain alignment when the target was not immediately accessible.",
+        "next_check": "Observe whether the robot pauses to re-localize after each repositioning step before committing to a grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive reporting failure despite significant end-effector ascent does not confirm object loss if the subsequent release action completes successfully.",
+        "next_check": "Verify the object's presence in the target location after the release action to confirm possession was maintained."
+      }
+    ]
+  }
+}

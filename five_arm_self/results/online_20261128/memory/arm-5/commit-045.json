@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 45,
+  "input_sha256": "f70f6a2d2a980e8326d4efbf240736c0471a6dce57f4ced2e01ff5ab7b7754fe",
+  "prior_count": {
+    "task": 69,
+    "action": 69
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_4_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_4_7/arm-5/attempt-0001/cell",
+      "run_id": "1e199a00-dc5b-4b10-82be-a460160b7d98",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_4_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_4_7/arm-5/attempt-0001/cell",
+      "run_id": "16fed923-a66c-4dc0-9cf8-0d296b91c5aa",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "a7b1bcc3685ad7dc8dac4e57509c8e63b70d8464603af92f312f57b6ce4dc609",
+          "index": 1,
+          "seed": 1830156964,
+          "request_sha256": "fa3f7f1b4ac1896f3862f7f8cb732636d63a8a7da1d57b02b21e36d084ff5d26",
+          "response_sha256": "1b0172275d5bafe6e58c81308db3f3ca16ceaa17c57acbb91bd2eb909802823d",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "951477687d40fd68779b2e49f602518c2bd8a2fa4e6ae2f8373ffd911ced1841",
+          "index": 2,
+          "seed": 759320768,
+          "request_sha256": "86205fdffa4b9ddc85e23c8bc518c1c5735e3d4800d7ca05496cd8f308b289c3",
+          "response_sha256": "e04e83f07efe1d9fdc547e0f138ac82f5422275a62746d58db700310d9fa754f",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization before the first grasp attempt helped establish a stable reference for subsequent manipulation.",
+        "next_check": "Observe whether the robot completes a consistent localization sequence before initiating the first grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that reports failure despite significant lift and closed fingers indicates the object was not securely held, requiring a re-localization and re-grasp strategy.",
+        "next_check": "Verify if the object remains in the gripper after a failed grasp attempt by checking for object presence in the gripper's field of view."
+      }
+    ]
+  }
+}

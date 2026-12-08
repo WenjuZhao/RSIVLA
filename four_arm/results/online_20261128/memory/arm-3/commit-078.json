@@ -1,0 +1,44 @@
+{
+  "wave": 78,
+  "arm": 3,
+  "input_sha256": "abfb233ea74f81468b9cbb0418db756d8c097defab5f9a5e4b7a3a3a33d21fc2",
+  "prior_count": 113,
+  "sources": [
+    {
+      "cell": "libero_object_lan_7_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_7_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "3f803d8f-8a7d-486b-b285-9d031b427fda",
+      "status": "ok",
+      "reflection_sha256": "212db8097a9bba86e3ac9d275cc9431a269e0fbd2d72cb0235ea40b968dff636",
+      "request_sha256": "e28019119ab4c08caee0e8019ce6adb40ec819bae5e45c9d8b2d58b3ccdab0e3",
+      "response_sha256": "50408ea6cb728b09085da4558422bfb0e364e58d7271552fdb7b40fce9b0e6aa",
+      "seed": 1594275940
+    },
+    {
+      "cell": "libero_object_object_7_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_7_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "9981da73-7839-40b6-84fb-dca5ab245d52",
+      "status": "ok",
+      "reflection_sha256": "b3e21f6408a644e03416e7b3be524d182e9a3deb96aa521b9a706dbbb59df061",
+      "request_sha256": "6cff6de15ffed76b4d6ae22698243ba4b576bdde9cac6c5e3fa4b947b8b1be13",
+      "response_sha256": "7851bd3d495e80c3328c62948dd9769bc4074272b956abe64edd4f675060c0e0",
+      "seed": 407626903
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Alternating between reviewing reference records and localizing from camera before attempting a grasp supports successful execution when the target location is not immediately obvious.",
+      "next_check": "Observe whether the agent performs at least one camera-based localization step after reviewing reference information before initiating a physical action."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When repositioning repeatedly fails to secure a grasp, switching to a dedicated contact skill can resolve the interaction.",
+      "next_check": "Observe whether the object is successfully manipulated after the contact skill is executed."
+    }
+  ]
+}

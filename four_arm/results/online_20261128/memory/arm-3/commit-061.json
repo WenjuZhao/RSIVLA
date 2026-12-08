@@ -1,0 +1,44 @@
+{
+  "wave": 61,
+  "arm": 3,
+  "input_sha256": "63f49b822c9da9296eac4f8f8a7b5299d2cf3221ba479ddfdc2b852460991787",
+  "prior_count": 90,
+  "sources": [
+    {
+      "cell": "libero_object_lan_0_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_0_4/arm-3/attempt-0002/cell",
+      "verdict": "success",
+      "run_id": "8363ddcc-6a3e-4e2e-ae88-f33a0d8a4fc8",
+      "status": "ok",
+      "reflection_sha256": "4b1ecafd7c8ec36bb00bb2ce956aa4a2f4056c65a107c8e432ab7eec141699f6",
+      "request_sha256": "db2327dac7a8cab1623bdf98ecc174965f4991c8bd863fc6b59d0d5e326087a1",
+      "response_sha256": "da87363d728d61a2ca255d68d072addc0c452e5fd9f945d93fc1d16bfaa59dec",
+      "seed": 975110395
+    },
+    {
+      "cell": "libero_object_object_0_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_0_4/arm-3/attempt-0001/cell",
+      "verdict": "failure",
+      "run_id": "0f07050d-457d-4b36-b91a-df991311f585",
+      "status": "ok",
+      "reflection_sha256": "8cfe29686c4528a58e67784495bc6bea0a81ae523c3f930bf7eff877b7b1a9d5",
+      "request_sha256": "d624a08d08ef1b7be4d6e4a06ab5485efba980850de303ead276dafe6f8de4fd",
+      "response_sha256": "e1b2bb0ee8cc724c243992b1f5cfa78826a038cf92c20a1ffa407b5190a754ac",
+      "seed": 1643780304
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before physical interaction supports successful grasping when the target is not immediately visible.",
+      "next_check": "Observe whether the robot maintains a stable visual lock on the target for multiple consecutive steps before initiating motion."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "failure",
+      "lesson": "Repeatedly cycling between repositioning and release attempts without a distinct diagnostic step indicates a stalled strategy that should trigger a broader replanning decision rather than continued local adjustments.",
+      "next_check": "Observe whether the planner initiates a new high-level approach or scene re-evaluation after multiple failed release cycles."
+    }
+  ]
+}

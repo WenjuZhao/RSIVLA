@@ -1,0 +1,147 @@
+{
+  "arm": 3,
+  "wave": 8,
+  "input_sha256": "a86ff59a33488c813413f270696e32b5a9872342c346ede3f9e0d6db783bb719",
+  "prior_active_count": 5,
+  "prior_raw_count": 9,
+  "sources": [
+    {
+      "cell": "libero_object_task_7_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_task_7_3/arm-3/attempt-0001/cell",
+      "run_id": "71401aaa-425d-4363-bd41-38b426ac685e",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "17d7120af57fa5eae375dd31c738e452edd1bd478515815e93d22d9866733202",
+      "request_sha256": "5e899bcbe34f44875a8c8b9dbeb3f37c2adf13668fe35c51bd1fa19fb053644b",
+      "response_sha256": "fd659a52660c59ec2ec52a54d54a17543256f3f880e0524c6d4c98886fe2f9f7",
+      "seed": 1801074498,
+      "raw_id": 10
+    },
+    {
+      "cell": "libero_object_swap_7_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_swap_7_3/arm-3/attempt-0001/cell",
+      "run_id": "677f5020-f19b-4c62-bcc4-202bd62a75ac",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "29163bfd3dc1487c318596ea1ded00a0a6f57bac3c5f1282e65f404361478152",
+      "request_sha256": "0c74017e0d471ee8a813f75f15e57b1d61f036f6b1a816a786aeb725289742f7",
+      "response_sha256": "85b1aec2c29c4fac2ca259c1fee18a7c74f02f92f3ccc0f410ccaba142b87466",
+      "seed": 178122831,
+      "raw_id": 11
+    }
+  ],
+  "raw_lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When an initial grasp attempt is followed by repositioning and a second grasp attempt, the planner should verify that the repositioning actually changed the approach geometry before committing to the next grasp.",
+      "next_check": "Confirm that the robot's end-effector pose differs measurably from the pre-repositioning pose before the subsequent grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained reference review followed by camera-based localization enabled successful execution without replanning.",
+      "next_check": "Observe whether the agent transitions from reference review to localization before attempting physical interaction."
+    }
+  ],
+  "resolution": {
+    "raw_count": 11,
+    "effective_count": 5,
+    "withheld_ids": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "groups": [
+      {
+        "context": "release",
+        "condition": "the last physical attempt was a release and placement is unresolved",
+        "source_ids": [
+          9
+        ],
+        "disposition": "representative",
+        "representative_id": 9,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "references",
+        "condition": "no physical attempt has occurred and the requested object's identity is unclear",
+        "source_ids": [
+          2,
+          4,
+          6,
+          11
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "review": [
+            2,
+            6
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          4,
+          11
+        ]
+      },
+      {
+        "context": "initial",
+        "condition": "before the first physical attempt, with the requested object's identity established",
+        "source_ids": [
+          1,
+          3,
+          5
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "visual": [
+            1
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          3,
+          5
+        ]
+      },
+      {
+        "context": "retry_grasp",
+        "condition": "the most recent physical action was a grasp reporting failure",
+        "source_ids": [
+          7,
+          10
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "inspect": [
+            7
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          10
+        ]
+      },
+      {
+        "context": "task_other",
+        "condition": "none of the more specific active task contexts applies",
+        "source_ids": [
+          8
+        ],
+        "disposition": "representative",
+        "representative_id": 8,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": []
+      }
+    ]
+  }
+}

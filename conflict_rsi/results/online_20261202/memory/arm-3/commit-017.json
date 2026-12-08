@@ -1,0 +1,201 @@
+{
+  "arm": 3,
+  "wave": 17,
+  "input_sha256": "4055e7cdfac96bb0f2db70ef8082f397a438b52f6a422ab58091fc4c63fb0f67",
+  "prior_active_count": 6,
+  "prior_raw_count": 23,
+  "sources": [
+    {
+      "cell": "libero_object_task_6_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_task_6_4/arm-3/attempt-0001/cell",
+      "run_id": "63c7482c-5f67-4344-b3b7-5da63a7eb37a",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "c817b79db3db8548050070bef326c15244596ad8958200de83846687b01a3ae6",
+      "request_sha256": "2d8fb9271dfb71b6d3d9368413a5f566adb82d0e197c3394ed66007a782ddb63",
+      "response_sha256": "7f9c0a8ba1d2021eec404e73fe8d93e40af9e5b0305a6ab7fe8699831740fb3c",
+      "seed": 397357356,
+      "raw_id": 24
+    },
+    {
+      "cell": "libero_object_swap_6_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_swap_6_4/arm-3/attempt-0002/cell",
+      "run_id": "7a6f6836-bc04-4894-8c56-d7594c83f32e",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "0ef620453a7b809467fca94b97777dfe4ab87a3d24251b46ee0ce0f7672614f8",
+      "request_sha256": "e616c24afe3d42964f6c33630149cea685c5412399c332170342e7f138906a26",
+      "response_sha256": "48c59ccc048f2187544233b38617996c073d81eb7493501b50876f6fca6e64af",
+      "seed": 2064741621,
+      "raw_id": 25
+    }
+  ],
+  "raw_lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization effort preceding a single grasp attempt allowed the system to recover from initial placement errors through repositioning rather than abandoning the task.",
+      "next_check": "Observe whether the robot adjusts its approach trajectory after the first failed grasp attempt instead of repeating the identical motion."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repositioning and grip adjustments rather than abandoning the target leads to eventual success.",
+      "next_check": "Observe whether the agent continues to refine its approach after the first two failed grasp attempts."
+    }
+  ],
+  "resolution": {
+    "raw_count": 25,
+    "effective_count": 6,
+    "withheld_ids": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11,
+      15,
+      16,
+      19,
+      22,
+      24
+    ],
+    "groups": [
+      {
+        "context": "release",
+        "condition": "the last physical attempt was a release and placement is unresolved",
+        "source_ids": [
+          9,
+          16
+        ],
+        "disposition": "verify",
+        "representative_id": null,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": [
+          9,
+          16
+        ]
+      },
+      {
+        "context": "references",
+        "condition": "no physical attempt has occurred and the requested object's identity is unclear",
+        "source_ids": [
+          2,
+          4,
+          6,
+          11,
+          12,
+          14,
+          20,
+          21
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "review": [
+            2,
+            6
+          ],
+          "inspect_scene": [
+            12,
+            14,
+            20,
+            21
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          4,
+          11
+        ]
+      },
+      {
+        "context": "initial",
+        "condition": "before the first physical attempt, with the requested object's identity established",
+        "source_ids": [
+          1,
+          3,
+          5,
+          13,
+          17,
+          22,
+          23,
+          24
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "visual": [
+            1,
+            13,
+            17,
+            23
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          3,
+          5,
+          22,
+          24
+        ]
+      },
+      {
+        "context": "retry_grasp",
+        "condition": "the most recent physical action was a grasp reporting failure",
+        "source_ids": [
+          7,
+          10,
+          15,
+          19,
+          25
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "inspect": [
+            7
+          ],
+          "reposition": [
+            25
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          10,
+          15,
+          19
+        ]
+      },
+      {
+        "context": "held",
+        "condition": "the most recent physical action was a grasp reporting success",
+        "source_ids": [
+          18
+        ],
+        "disposition": "representative",
+        "representative_id": 18,
+        "branch_sources": {
+          "confirm": [
+            18
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "task_other",
+        "condition": "none of the more specific active task contexts applies",
+        "source_ids": [
+          8
+        ],
+        "disposition": "representative",
+        "representative_id": 8,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": []
+      }
+    ]
+  }
+}

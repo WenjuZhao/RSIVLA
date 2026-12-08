@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 23,
+  "input_sha256": "18f979e81452ce8338ef120df484c4ab12df162ab89370075fcc3f935e7dc1f8",
+  "prior_count": {
+    "task": 34,
+    "action": 34
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_2_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_2_5/arm-6/attempt-0001/cell",
+      "run_id": "0bb968b7-4c28-474c-911f-cc36135f257f",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_2_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_2_5/arm-6/attempt-0001/cell",
+      "run_id": "c5fac229-17fc-4f93-9ac3-1aaea43b328d",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "ed9cd06cef5864d29575089df5f7717e234d05495af9280fa7a2c8780914dd1c",
+          "index": 1,
+          "seed": 956956956,
+          "request_sha256": "0265c415bdb407883a63bfd4c57721896591c9ac22166ca4314483b7aa80c264",
+          "response_sha256": "ba5dd93e8f70181489c3b8b8bfd67ac50127154d72a02416f01e4dc8c2f92e76",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "c215debe941d767a7a5d66cffdf1821ea5af89f966a471d3ef1ce958e59b59e9",
+          "index": 2,
+          "seed": 805706549,
+          "request_sha256": "6a25024f5ae841e1701a54dc70c08acc97bdc7fb14a4f2fe1dc1399aaf2e7244",
+          "response_sha256": "e8a02ad9418c16e89c71a658619406baeb212252651e5ee0f920d055edf026ff",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick-and-place sequence.",
+        "next_check": "Verify that the object is clearly visible and stable in the camera feed before initiating the first grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive that reports failure and indicates incomplete descent may still result in successful object transfer if subsequent release actions succeed.",
+        "next_check": "Verify object presence in the target location after release rather than relying solely on the grasp primitive's success flag."
+      }
+    ]
+  }
+}

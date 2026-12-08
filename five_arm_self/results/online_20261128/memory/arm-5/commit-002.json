@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 2,
+  "input_sha256": "b3cbf045ff1d7f5571c76b5df277ff2afc344f7a588e8e626cbe6e0ce838b948",
+  "prior_count": {
+    "task": 2,
+    "action": 2
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_1_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_1_3/arm-5/attempt-0001/cell",
+      "run_id": "f51a2ca8-9548-47e6-934c-7c930eed80a7",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "7b2c6a776e88b77c2aa12f3c39811e1b5c30fabc597b56f16e215d201ed01fa4",
+          "index": 1,
+          "seed": 154579952,
+          "request_sha256": "5ede0ff47109c9a1738ec00099d3a09eeda15a4d422ff07cbb6eff6fed424726",
+          "response_sha256": "e0cbfcf8afe2a00cd1d05c13effcc1e48bdd6decefb8f0d72d550a17833e6467",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "8dac5efa99690ac2d36d72715fa853789647f8d79b1436b1ee126f244a001ca1",
+          "index": 2,
+          "seed": 1669375916,
+          "request_sha256": "2115893d40b8f8f486390e7fd82cd2ceeb51794e217888223de7e76606d249d2",
+          "response_sha256": "31e4511eb73729918f299654e5c16bfb7ceeb0ed5f3bc37006d9971dc30a967c",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_1_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_1_3/arm-5/attempt-0001/cell",
+      "run_id": "3e06844b-c66f-4986-bfb9-3842e1fbb886",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and scene inspection before physical interaction helped establish a stable plan for the pick-and-place task.",
+        "next_check": "Observe whether the agent completes a full scene localization phase before initiating the first grasp attempt."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports failure despite significant lift and closed fingers indicates the object was not securely held, requiring a re-grasp attempt.",
+        "next_check": "Verify if the object remains in the gripper after the lift phase by checking for unexpected drop or slippage signals."
+      }
+    ]
+  }
+}

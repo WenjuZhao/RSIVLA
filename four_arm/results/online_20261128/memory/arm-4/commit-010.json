@@ -1,0 +1,35 @@
+{
+  "wave": 10,
+  "arm": 4,
+  "input_sha256": "df8d726753b04e9b497826018ee71d7ab0c1d50b6a48488206322d1fee87a9e0",
+  "prior_count": 15,
+  "sources": [
+    {
+      "cell": "libero_object_task_9_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_9_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "5f6ef2a5-f692-438e-aa1b-063a08206ec6",
+      "status": "ok",
+      "reflection_sha256": "6c89c35bbcd3949de6389bb6538a52ecea3bc32239567e237cad08884dad055d",
+      "request_sha256": "74a6fd9ebbb2f9ecd8700d8ca902cfc8977e4669162dbf3ed6b26587bf77a346",
+      "response_sha256": "360526503544abf3636ac7e46a22f75c88bfca1d89bc91eb1c457b0f2c90068b",
+      "seed": 227432034
+    },
+    {
+      "cell": "libero_object_swap_9_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_9_3/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "b2dec6fa-9d3f-4bb2-a8c9-c688e4e1fd40",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "localize",
+      "assessment": "failure",
+      "lesson": "A failed segmentation attempt with a low mask score indicates the current visual approach is insufficient for target identification.",
+      "next_check": "Verify if the target is visible in the current camera frame before attempting segmentation."
+    }
+  ]
+}

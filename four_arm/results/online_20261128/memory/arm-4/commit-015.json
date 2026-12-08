@@ -1,0 +1,44 @@
+{
+  "wave": 15,
+  "arm": 4,
+  "input_sha256": "7a75ac70c7caad0b8e06420a1c1e1dc04c90ec415073b5782f9ecb62b7aaa5c4",
+  "prior_count": 24,
+  "sources": [
+    {
+      "cell": "libero_object_task_4_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_4_4/arm-4/attempt-0001/cell",
+      "verdict": "failure",
+      "run_id": "6fd4a0b7-827d-4edb-8365-03355002c6c0",
+      "status": "ok",
+      "reflection_sha256": "181e0c80b4aeec44e44021c13cda37656e13b6a1d46bc2508aa6c08011713e36",
+      "request_sha256": "4ef4c880a1c2cbb6d0b5005e6d79b349fb8f814a481079d57482d6e3a8e24615",
+      "response_sha256": "254b94ab3c30f99400871d1dcdd4ca006ac46ffcd93237de474d455357893864",
+      "seed": 895040048
+    },
+    {
+      "cell": "libero_object_swap_4_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_4_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "1de11852-fcad-4872-9702-8c40c9f51129",
+      "status": "ok",
+      "reflection_sha256": "99bdabbb7495ef46d0178a19a86f16af52f4eba4d8d82e95355bb67e9915c67f",
+      "request_sha256": "28c9870019ce9cf6f3e3cb6f4f083a7cb75b7f42a1bebb070cc5f0edfa8d5b74",
+      "response_sha256": "6c451bb121f8f8d59d41fcd20dc66ce64845aa4b463784a0259436511016b7cd",
+      "seed": 89303932
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that exhausts its maximum chunks without reporting success indicates the object was not secured, requiring a re-localization and re-approach rather than proceeding to transport.",
+      "next_check": "Verify that the primitive reports success and the object moves with the end-effector before initiating a transport move."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive that reports success with a post-min ascent above the lift threshold indicates the object was likely secured before transport.",
+      "next_check": "Verify that the end-effector rises a measurable distance after the gripper closes before initiating the next move."
+    }
+  ]
+}

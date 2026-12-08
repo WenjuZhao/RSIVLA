@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 46,
+  "input_sha256": "9a29603c92bd6c21125b31325b5a8e118ec5ec19aff20b2f2ec5185e05baed99",
+  "prior_count": {
+    "task": 70,
+    "action": 70
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_5_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_5_7/arm-5/attempt-0001/cell",
+      "run_id": "da638dad-6bda-44b5-981d-3c4be5a4bad0",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "072dadfb70b25938e65e6c25e44eb8040c2230007d5433c91612b6c2ef92ea6d",
+          "index": 1,
+          "seed": 1340921979,
+          "request_sha256": "c4698620456cf32147c81784b66ba30726631ef89b8c2be61d58846f6bd5e290",
+          "response_sha256": "40c1b9e8c440b04de410c4894fa82a0738752b93c8c8e3f660495cb2abd4eeeb",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "09092bb1dbec146eeafef16ff5bc9ebffc4647faa20506f7663ead891b07fb7d",
+          "index": 2,
+          "seed": 2076059638,
+          "request_sha256": "f924d278d17642d2e81c9e6496fd8997ab702005a516a0fe9da3a3a1c354e8c9",
+          "response_sha256": "434cd7d2100752163e97b387f2953644404b6d98d6f50dd9767afad24eac4b2b",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_5_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_5_7/arm-5/attempt-0002/cell",
+      "run_id": null,
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When a long sequence of repositioning attempts fails to secure a grasp, switching to a fresh camera localization before the next contact attempt can resolve persistent alignment issues.",
+        "next_check": "Observe whether a new localization step occurs after multiple consecutive repositioning attempts without a successful grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that exhausts its chunk budget without achieving the lift threshold indicates a failed contact or alignment, requiring a re-localization before retrying.",
+        "next_check": "Verify that the end-effector has descended to the target surface and that the gripper has closed to the expected separation before initiating a lift."
+      }
+    ]
+  }
+}

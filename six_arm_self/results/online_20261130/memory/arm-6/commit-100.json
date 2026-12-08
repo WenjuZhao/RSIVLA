@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 100,
+  "input_sha256": "4b1819ebab62b6e9e2177dd70754906b42b9897760334c24079953f9499d300f",
+  "prior_count": {
+    "task": 134,
+    "action": 134
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_9_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_9_7/arm-6/attempt-0003/cell",
+      "run_id": null,
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_9_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_9_7/arm-6/attempt-0002/cell",
+      "run_id": "0cc67333-dd57-42fc-bd84-ffd6169b8ebe",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "297dccf0364b44739f0d5f18ca11d7d804ec9aac3ee15a85234c365289fccaae",
+          "index": 1,
+          "seed": 1113202692,
+          "request_sha256": "f457735fdc7fd1c5d43e679adafc4826f9a0d7cb244014aecf3b3add30e7183d",
+          "response_sha256": "f6b70b6de0b83a842b66fae17b712fd77e392695e48545cb4a08e07a738af894",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "47b1c501f0f68ae54fdf90d62c15aae5f792a0b85f7172f47edf3a9df1a1406b",
+          "index": 2,
+          "seed": 1728916530,
+          "request_sha256": "f82b7d803869b5c9309c249b60def4a098af00cdb18777552ed51b5080a95f36",
+          "response_sha256": "7f1a3bd8c54f2da871d17213fc0798ebba1022dd49ef73b5738359fd3e7a40c8",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before physical repositioning and grasping supported successful completion of the pick-and-place task.",
+        "next_check": "Verify that the object remains visible and stable in the camera feed before initiating the grasp attempt."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp primitive can report success and achieve significant lift even if the descent phase is not explicitly marked as complete, provided the lift exceeds the threshold and the gripper remains closed.",
+        "next_check": "Verify that the post-grasp lift height exceeds the defined lift threshold and the gripper opening remains below the closure threshold to confirm object possession."
+      }
+    ]
+  }
+}

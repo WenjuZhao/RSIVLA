@@ -1,0 +1,44 @@
+{
+  "wave": 68,
+  "arm": 4,
+  "input_sha256": "173082f2e9fe945a175297a683d907bf1dbeac71a6c0b5e916c926a02368d40d",
+  "prior_count": 103,
+  "sources": [
+    {
+      "cell": "libero_object_lan_7_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_7_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "2ad15bef-9839-4529-bb8b-ebc2c22510fd",
+      "status": "ok",
+      "reflection_sha256": "1ec5df4634bee8078fb430cbff3e3347ccc6790fdc080dfffe7174328aabcc7c",
+      "request_sha256": "2677cb817f8ca1e409dd8b7fbd014a72cc2e5ea5b358aed7179510f76ce1e861",
+      "response_sha256": "1c6314c8f019e5c6d080fcea35d4c861eefa036e19eba640ef84d9495bf9e736",
+      "seed": 1007077104
+    },
+    {
+      "cell": "libero_object_object_7_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_7_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "3d323315-0d04-435b-8def-4bac51b019c4",
+      "status": "ok",
+      "reflection_sha256": "bdfa38674e7a046b93906018d7e9f8082aad42bfee68e0330499dd1c05f21b1c",
+      "request_sha256": "f2d6da1d9f8eb2e3b50bd9e451dad7ae7d986d7489d108a7986c6bc92cb1a4a4",
+      "response_sha256": "a253de772ba6af49187e32881b46df62b0de1e4a90d4b91dd3efb0f9ffa19397",
+      "seed": 618864055
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "When segmentation fails, immediately switch to back-projection to maintain localization availability.",
+      "next_check": "Verify that a localization method is available after a segmentation failure."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports failure despite significant lift height indicates the object was not securely held, requiring a re-grasp attempt rather than proceeding to placement.",
+      "next_check": "Verify that the gripper opening remains stable and below the closure threshold during the lift phase before initiating the move to the target location."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 41,
+  "input_sha256": "3322dab89d511ad7d594b30f6a5d64de4a5bcf107cbdb0d7ba8dffe3813e9896",
+  "prior_count": {
+    "task": 56,
+    "action": 56
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_0_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_0_7/arm-6/attempt-0002/cell",
+      "run_id": null,
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_0_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_0_7/arm-6/attempt-0002/cell",
+      "run_id": "4f1fa67b-43d0-4fc2-803b-990b5dd3cbad",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "c97284a321ebd59b04432c230ace8d3f9b1c57266e0bf2591a5bdcb9e5ff719a",
+          "index": 1,
+          "seed": 396503050,
+          "request_sha256": "a444d0a86daca5185f2aa819ffecd369c464f81763c1abac43320a54de6d43c2",
+          "response_sha256": "621c1d7afd6e02a22b0b13309c3e33ad11747910c819bdc248cc171a4b48eb4a",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "af46f99ddf1911222263235641a03b3c14433c8792078f0fa7152428989a486b",
+          "index": 2,
+          "seed": 1879699734,
+          "request_sha256": "14a3d141a66f8993c7b8a43499d737fc4cfd1370918e06b21eafdd502e3b758b",
+          "response_sha256": "c7a76dc800d783f0f2d8f2adbe54ca3eabe43ffc6b2dd03582abd150a5df67d1",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, alternating between repositioning and new grasp attempts allows the system to converge on a successful hold.",
+        "next_check": "Observe if the object remains securely held after the final grasp attempt before proceeding to release."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "Repeated grasp failures with low lift heights indicate the object was not securely held, requiring a re-evaluation of grip position or force before attempting transport.",
+        "next_check": "Verify that the end-effector lifts the object above the clearance threshold before initiating a move command."
+      }
+    ]
+  }
+}

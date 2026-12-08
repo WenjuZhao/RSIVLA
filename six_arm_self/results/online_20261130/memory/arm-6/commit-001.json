@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 1,
+  "input_sha256": "8455c5aca0d0ccbaf7f1812b2b1c9a868c1463138579d0ac3e1c717ed3cb9cff",
+  "prior_count": {
+    "task": 0,
+    "action": 0
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_0_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_0_3/arm-6/attempt-0001/cell",
+      "run_id": "1f1c343b-ac4f-4063-a7c5-73848d229b5d",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "d7676981099a03ee0b3d92df74753fb1ea34c626eacdbb5356692ee05f72c746",
+          "index": 1,
+          "seed": 250043792,
+          "request_sha256": "1cf3585a37b7ba5a2a6df40d56ab280d33a91c32d5c54632b8a3da95e7915528",
+          "response_sha256": "1b0889273d1ac4fa3c284c5550150db9623e302a26288beda5d2b75efe95cac3",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "7947af9c68a4738d7e13defecbc2e6b263225528ce78a5ad00b0fba4d0f499ec",
+          "index": 2,
+          "seed": 1327922818,
+          "request_sha256": "f2f2934482d9e55caf5422c829b4117ed60030e07d98bac56243a98de8652e70",
+          "response_sha256": "2e056094671336eea3192ed5b2cc31138a9c74a7c4b9499b82d6ea7ee9c124ae",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_0_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_0_3/arm-6/attempt-0001/cell",
+      "run_id": "c60a5ea5-128c-4276-b7f7-86fb9bb2457d",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "e37caefa3476d8c415bfb21cb536182b1c8cfffb8c9bc9ad0f1622b4db619210",
+          "index": 1,
+          "seed": 881505025,
+          "request_sha256": "df66674148d7e3a786dbd70dc2c73275d739ac5a92fa303ae2ccc50b17844917",
+          "response_sha256": "9138349a14acacbdb3d472931c67e2f38c41c4b2260a9d74543b5ba481b442d8",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "db6eda8c1272f23a9d68e2458cea8f08d569ba19365c69ce149eaebba09bb0f0",
+          "index": 2,
+          "seed": 1290972465,
+          "request_sha256": "94ea85a9618c1fd96ca52f6108dc404b07f18e2f7b3e775b66c68ca509e19af3",
+          "response_sha256": "e2a9525fc05d4a3566e5b953c126d72f96fce8fe0e2afc17134c6b7082b99c61",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization followed by repositioning after a grasp attempt indicates that iterative visual alignment is a viable strategy for precise placement tasks.",
+        "next_check": "Observe whether the robot maintains visual lock on the target during the repositioning phase after an initial grasp attempt."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before and between grasp attempts supports successful manipulation when initial positioning is uncertain.",
+        "next_check": "Observe whether the agent re-localizes from camera after a failed or partial grasp before retrying."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "Re-segmenting the target after initial localization can improve mask confidence before back-projection.",
+        "next_check": "Verify if a second segmentation pass yields a higher mask score than the first."
+      },
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "Retrying segmentation after an initial failure with a low confidence score can yield a usable localization for subsequent actions.",
+        "next_check": "Verify that a subsequent localization attempt produces a higher confidence score and a valid mask before proceeding to motion."
+      }
+    ]
+  }
+}

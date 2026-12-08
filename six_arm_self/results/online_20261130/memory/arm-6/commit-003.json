@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 3,
+  "input_sha256": "a9781a5d798b93b10aaa44f750999fade77b4a0f5d80dad4fba00890cbac379a",
+  "prior_count": {
+    "task": 3,
+    "action": 3
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_2_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_2_3/arm-6/attempt-0001/cell",
+      "run_id": "e658c984-4477-4b47-9ea1-80e45228eb73",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "01d5b4231e51d65307029eccaf1f29efa02ae371409f4d33a1899abb9df0c6ac",
+          "index": 1,
+          "seed": 1451873199,
+          "request_sha256": "c6bba5022d4b9f3076007173b2ebddaedbe5d3cb57eda90104cd6df0afe04a4d",
+          "response_sha256": "d2ab41445d65071f1a1049f15dda42bb9cd8eb6caf228bf4149b8e10f2afc154",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "9144e49627110f19729783830043dc7e97a63c3abe875ca084b00febf2913d15",
+          "index": 2,
+          "seed": 1057096947,
+          "request_sha256": "016ce6ae11fcd2b44edfc993c991d1c5b13882ffda178d095308d78bf0313062",
+          "response_sha256": "ab2e983c11c5beb4e88dfec79cb7da91af92ac12788df1b0615a901a9c43e2b7",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_2_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_2_3/arm-6/attempt-0001/cell",
+      "run_id": "c3e31e47-0399-4b63-b246-7a1c25145bc9",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "a81c8b48b63f11d9e7450b70a6800d670c524ccad661833df583296ff152c2b0",
+          "index": 1,
+          "seed": 648004194,
+          "request_sha256": "d5e8ebd8c8c050a15ba9442d7532fe1ce14012e124dc33f0e7af94beeb19c2e8",
+          "response_sha256": "3081b8ec6d59593fa9debf28fa9595ab05a6a36f8fe8a9dce7a1d43122d0ef42",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "b16dbe1f06617b50aecdd98e12b314d6b69c2257ddb7f14f5905275e06328118",
+          "index": 2,
+          "seed": 1381137503,
+          "request_sha256": "a3090b8289d2e146a86eca112ef4ca7b9f6664ee79b16e5ea1c094cd49b60515",
+          "response_sha256": "9636e9a3a2142843c95b093c932e8f26de3b97575474326e4f6adafc943619a0",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and scene inspection before the first physical attempt supports successful localization and grasp planning.",
+        "next_check": "Verify that the object's location and orientation are confirmed via visual inspection before initiating the first grasp attempt."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When an initial grasp attempt fails, returning to camera localization before the next grasp attempt helps re-establish object position.",
+        "next_check": "Observe whether a new localization step occurs between a failed grasp and the subsequent successful grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "A move command that exhausts its maximum step budget without reaching the commanded tolerance indicates a localization or path-planning failure that should be re-evaluated before proceeding.",
+        "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating the next manipulation step."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that fails to complete descent or achieve lift height indicates the object was not secured, requiring a re-localization and retry rather than proceeding.",
+        "next_check": "Verify that the end-effector has fully descended and lifted the object above the threshold before initiating transport."
+      }
+    ]
+  }
+}

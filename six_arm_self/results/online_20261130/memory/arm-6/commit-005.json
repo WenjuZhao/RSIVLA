@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 5,
+  "input_sha256": "fb16df22fdba4080454aa9ae4fe517f2aeaa7e22920bce8f8b7d7aba5a16ffb8",
+  "prior_count": {
+    "task": 6,
+    "action": 6
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_4_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_4_3/arm-6/attempt-0001/cell",
+      "run_id": "a62b3551-1b70-4d89-a610-0663568e858d",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "374b64826a278de4ea859314222b6712086a417f039ec5a046a33658ed966524",
+          "index": 1,
+          "seed": 1267484151,
+          "request_sha256": "263269ef03fd1af7b2533eb5a6c6f92a8209c26f163c5d9e455f8d998e072659",
+          "response_sha256": "feb3ed73e83a17ca0acf69cdda49bfdb1564888f416ef48f65dc36f9f6831fba",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "947575b554f5f8b7a910bf3ccee9a5e1c47d25baba0b309dcc245eeddbf4cdd2",
+          "index": 2,
+          "seed": 1375772310,
+          "request_sha256": "b05902b9bfb9e71a8d18911af03c55a1293090ffce88fbc01d7c9f2850ba8c20",
+          "response_sha256": "76a8604f35b1426814618d44f6f0fbb236eb23bae4e5965535c8c372be262c39",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_4_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_4_3/arm-6/attempt-0001/cell",
+      "run_id": "4945d19e-4c1d-4a86-8a20-69da899db58d",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "3905c0bd735697f44c100a2bbb42d941d3d382e1e0f5c1d0d8653d6eca925fc2",
+          "index": 1,
+          "seed": 1289512460,
+          "request_sha256": "16e4dd08c10e22126b5b9643e413b57a335476d00c32a490c81fa9472197cea1",
+          "response_sha256": "bb8b95fb5d7ba4892de4fb1edca192f7f9c24f2fb56abe3b3c1a1f24a1c88ab0",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "7829711a349bbc46edeb106f48d3c3d9ffdf161bdacc820590ec712bd165c0d8",
+          "index": 2,
+          "seed": 852718789,
+          "request_sha256": "a68a91af036704b078e6f90e9f0da6fc6ee08e0761ab31be50ef0b3241d15fdd",
+          "response_sha256": "369fc2144a87b6ebc9f949637533fe38c10f41e6e4751764c78c9df916f4c124",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial placement attempts fail, alternating between repositioning and grip adjustment allows the agent to refine the release location without abandoning the task.",
+        "next_check": "Observe whether the agent returns to the target area after a failed release to retry placement."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and scene inspection before physical interaction helped establish a stable plan for the pick-and-place task.",
+        "next_check": "Verify that the object's location and orientation are confirmed before initiating the first grasp attempt."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "Exhausting the maximum step budget without reaching the commanded tolerance indicates a navigation or control failure that requires immediate re-planning.",
+        "next_check": "Verify if the final distance to the target exceeds the commanded tolerance after the move primitive terminates."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive that reports failure and shows no descent completion may still result in object possession if the subsequent release succeeds.",
+        "next_check": "Verify object presence in the gripper via visual observation immediately after the grasp primitive completes, regardless of its internal success flag."
+      }
+    ]
+  }
+}

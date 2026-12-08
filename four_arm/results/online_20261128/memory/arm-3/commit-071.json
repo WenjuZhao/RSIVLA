@@ -1,0 +1,35 @@
+{
+  "wave": 71,
+  "arm": 3,
+  "input_sha256": "513ca0b794f4657db3a3fafe3bbebdf00815fae90d1063d652d2e2bb8cb2c3c3",
+  "prior_count": 102,
+  "sources": [
+    {
+      "cell": "libero_object_lan_0_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_0_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "d29fe09e-1ccc-4dd7-ab29-c61c15489ec9",
+      "status": "ok",
+      "reflection_sha256": "5f9c9f771036edf4153db9b1706cba8acb5c11f887fe0a2011a131e4e6e401cf",
+      "request_sha256": "c5ff0bbd820689c81978ac33c77f2d03f9bfe3a1fc91f3e7df208468d636cdf1",
+      "response_sha256": "adb0ae7ff4436c115c9be6ba31f645bcb175cedef90d669d8fe3049205043ca0",
+      "seed": 925159916
+    },
+    {
+      "cell": "libero_object_object_0_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_0_5/arm-3/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "50ff5bcd-4e2f-465a-b12e-6fd5364121bd",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When the first grasp attempt fails, the planner should return to localization and repositioning before retrying the grasp rather than immediately repeating the same motion.",
+      "next_check": "Observe whether the planner inserts a localization or repositioning phase between consecutive failed grasp attempts."
+    }
+  ]
+}

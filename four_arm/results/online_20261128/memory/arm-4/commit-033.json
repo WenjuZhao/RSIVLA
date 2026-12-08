@@ -1,0 +1,44 @@
+{
+  "wave": 33,
+  "arm": 4,
+  "input_sha256": "fda869a93edcd0010fcd45027f375effa56ba1e5cf6b198321b204a82796b08f",
+  "prior_count": 52,
+  "sources": [
+    {
+      "cell": "libero_object_task_2_6/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_2_6/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "81cb7728-b935-41e1-ac49-08305eed21df",
+      "status": "ok",
+      "reflection_sha256": "2df2c856a9747ced83c571df9cfd8242bf524169d16e914b484edf0361933640",
+      "request_sha256": "82fc1c586c9893d89e3452867b6122955ac152bfa81bd790f64290239a0c892c",
+      "response_sha256": "db49d5ccfb499ccd42d979e2d7a1f8f3a4e40df776959383174a2f93955604f3",
+      "seed": 1101698147
+    },
+    {
+      "cell": "libero_object_swap_2_6/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_2_6/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "a4faad00-92f4-4860-bdf4-a1698b309730",
+      "status": "ok",
+      "reflection_sha256": "07211637576fcfd92d89a8baa9bee2d7dd0b750bf441b5aa5540b33a63d5cd1c",
+      "request_sha256": "e2feaa6ec9182f322464c4f7d7ec83dca8faade9f6cc6f36ed103c18d201ab0e",
+      "response_sha256": "983236f2cdaf229076d48d851f427bb669c1b38a07f5534c23452e53de13d29b",
+      "seed": 1479242174
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive failure report during grasping does not necessarily indicate a lack of possession if the object is subsequently moved and released successfully.",
+      "next_check": "Verify object possession by observing a change in the object's position relative to the environment after the grasp attempt."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure and shows no descent completion may still result in a successful episode if subsequent moves and release succeed, indicating the failure flag may not reflect actual possession.",
+      "next_check": "Verify whether the object is physically held by checking for consistent end-effector load or object co-movement during the subsequent transport move."
+    }
+  ]
+}

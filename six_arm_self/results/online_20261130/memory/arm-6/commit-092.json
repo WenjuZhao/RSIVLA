@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 92,
+  "input_sha256": "6c1f57c24f694e87f8286e2bbddc0dd1abb6255c2d296c7513f0260f9b0a8bb7",
+  "prior_count": {
+    "task": 124,
+    "action": 124
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_1_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_1_7/arm-6/attempt-0002/cell",
+      "run_id": null,
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_1_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_1_7/arm-6/attempt-0002/cell",
+      "run_id": "06390d06-ae98-44e9-86d7-a6cd540f7170",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "325ac80c4716ba9dfb144c58a30bde6f3ff488e455570f89a1813ac8bde5a331",
+          "index": 1,
+          "seed": 2002691331,
+          "request_sha256": "a1a59ca3024964cd4f18fb9f7bb1590a461e7024641af03026c1b89b3305aa9d",
+          "response_sha256": "f464010322899be1f1f1b0f8a5352c356274593d3c853e1001e37fae38df78ab",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "985f4a2033b3e6c9516e1c3ad695037c70fc15e8ace088d506c44f8104ee839a",
+          "index": 2,
+          "seed": 1457254331,
+          "request_sha256": "ebc900702d7c73490a2d49871c33960d323add8158d30047fc6ab0ef1de36c42",
+          "response_sha256": "92c155aad5e52cb68a559d1b4c41036e9c6dcae0318d6a544b30e7a807c6b475",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before and between grasp attempts supported successful task completion.",
+        "next_check": "Verify that localization phases occur immediately before each grasp attempt."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that fails to exceed the lift threshold should be treated as a failure even if the gripper closes, prompting a re-localization and retry.",
+        "next_check": "Verify that the end-effector ascent exceeds the defined lift threshold before confirming possession."
+      }
+    ]
+  }
+}

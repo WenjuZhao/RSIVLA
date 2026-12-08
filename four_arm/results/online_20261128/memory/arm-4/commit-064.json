@@ -1,0 +1,35 @@
+{
+  "wave": 64,
+  "arm": 4,
+  "input_sha256": "2df3b1ecda2fa0781ad231c2805e6e526958658d294772673822ca4de33672e8",
+  "prior_count": 97,
+  "sources": [
+    {
+      "cell": "libero_object_lan_3_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_3_4/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "af868fdc-b7b9-4f15-aeb9-6d11b29030ce",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    },
+    {
+      "cell": "libero_object_object_3_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_3_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "2f736fc7-1ff5-4c47-9a2f-b13cc2ec0768",
+      "status": "ok",
+      "reflection_sha256": "1dbd7f0c1eb846830930d046d6427e130b1c3fb1fe7ef5c22d174af4243cc290",
+      "request_sha256": "21a1452ba6371ae711739e09a6ea53f90d565e0f861eb2aace6303de9a205d43",
+      "response_sha256": "0d017a158c5fe76e15b82ac46e8d6daab0d7c009e30a197fdacc2c96d31a5bc5",
+      "seed": 1068898928
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp is only confirmed when the end-effector ascends significantly after closure, not merely when the gripper closes.",
+      "next_check": "Verify that the vertical position increases by a measurable margin after the gripper reaches its minimum opening."
+    }
+  ]
+}

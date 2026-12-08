@@ -1,0 +1,44 @@
+{
+  "wave": 72,
+  "arm": 3,
+  "input_sha256": "20cf21f6c1526e68ddc5ec8e6f1d95754741334b81d90433423ff63e6310d491",
+  "prior_count": 103,
+  "sources": [
+    {
+      "cell": "libero_object_lan_1_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_1_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "2e0666c6-41c2-480d-8361-2c983be5a732",
+      "status": "ok",
+      "reflection_sha256": "214d8ecceed698494cc7ed9a55449df0f92837204c990c0a372f205a3f898ee8",
+      "request_sha256": "e6945585fd12273086a25a78b30b0f9f953a0b2b1c728865aaac58e4c73a36f3",
+      "response_sha256": "ec2fa68ecc655add607738863f3627b73950f4b2e5391682909dd41ec682c3a5",
+      "seed": 1794272175
+    },
+    {
+      "cell": "libero_object_object_1_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_1_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "3e615e45-2f4f-40a1-aad5-15e8dc5eaaa3",
+      "status": "ok",
+      "reflection_sha256": "e04eaa6ff885e2f547496eb225872d0c36e0a38c6860c7c767470a2e061d6e5e",
+      "request_sha256": "f0989cb33e8c4921befd4e371630bab8220fb0b082e9312e883123c74d5f977b",
+      "response_sha256": "871a87afa79ad9055e7aed309955b6924c63c2553f0fb4ee453fcf37fc566511",
+      "seed": 593643102
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, alternating between repositioning and re-localizing before retrying the grasp is an effective recovery strategy.",
+      "next_check": "Observe if the robot successfully grasps the object after a repositioning and re-localization cycle following a failed grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp is secured but the release fails, prioritize re-evaluating the release mechanism or target alignment over immediately re-grasping the object.",
+      "next_check": "Verify if the object remains held after a failed release attempt before initiating a new grasp sequence."
+    }
+  ]
+}

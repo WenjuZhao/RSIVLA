@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 27,
+  "input_sha256": "0172c23291e7e51a43f700b13aa2e81e81cd1d1c109d63158047d9c634905ac4",
+  "prior_count": {
+    "task": 39,
+    "action": 39
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_6_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_6_5/arm-6/attempt-0001/cell",
+      "run_id": "2c058db6-12eb-4c59-9459-1f92f9c86f04",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_6_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_6_5/arm-6/attempt-0001/cell",
+      "run_id": "372bc8b0-3ec9-48e0-a1c9-1ebd55afaf47",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "ef2225de4f3a072e3bda749905615a22468e398f648fe087a978bd43778a40ec",
+          "index": 1,
+          "seed": 1855377372,
+          "request_sha256": "eaa321b2ddf9507d9270189008f898f661b458c774cd4c68bc8f016c9ba3fbd3",
+          "response_sha256": "b115f346f72926cc661627cf6e5fd74db6a329b0fc381cc4751bf0320c683f71",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "14d607d20c7d4a620064ec0f473178abbc470bd77b032c8ac75d92213df7800b",
+          "index": 2,
+          "seed": 976494465,
+          "request_sha256": "fc208413cafa9fae4096edfdcb49ed3e191a73571d14f5f5d243820e740907bd",
+          "response_sha256": "8cb707fca7f83b612a811b52bfab929ed48a5c66bd4b23175814d44677ed7985",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before and after repositioning supported a successful grasp and release sequence.",
+        "next_check": "Verify that localization attempts precede each physical interaction attempt."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive that reports failure and indicates incomplete descent may still result in a successful episode if the object is secured by subsequent actions or prior positioning.",
+        "next_check": "Verify object possession by observing a stable lift or change in object pose relative to the gripper after the grasp attempt."
+      }
+    ]
+  }
+}

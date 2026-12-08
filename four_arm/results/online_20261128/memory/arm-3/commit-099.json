@@ -1,0 +1,44 @@
+{
+  "wave": 99,
+  "arm": 3,
+  "input_sha256": "0e06115bde0f69adea8599259c3bb5bdcfe9505340c5f79fcac5037ea5ccc720",
+  "prior_count": 145,
+  "sources": [
+    {
+      "cell": "libero_object_lan_8_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_8_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "a6e8b8e7-26fb-48e9-a0e4-771a14a0c380",
+      "status": "ok",
+      "reflection_sha256": "42cfb20b9ad8a6e8d05634ba13a48ac8f3a8967f1ae288169d2a1db3e2dc8a85",
+      "request_sha256": "248291d4f5d4281da10386fef2dbc1028fd7341b96a37b996b354497c1f4a6ec",
+      "response_sha256": "5d6ded867480a26aa46e18cd1a6c7db31855761e4739e680c72626ef35c69e30",
+      "seed": 475069125
+    },
+    {
+      "cell": "libero_object_object_8_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_8_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "3756a8fd-65c1-4741-b838-6ce006a9b9d4",
+      "status": "ok",
+      "reflection_sha256": "a976d4e9ce2822a012793bf9b1a2da5da07412b42561999384e46c55d427b19f",
+      "request_sha256": "76285e69613898fd01fed84587eecafd6e19a103b2eb1369147adb2c2df601c5",
+      "response_sha256": "b000c0b336b2cec3c55cea4e90c285296372f9155cefc05a07a0c59656dd8858",
+      "seed": 1930508191
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization before the first grasp attempt allowed the robot to commit to a grasp without immediate failure, suggesting that investing in visual confirmation prior to contact is a viable strategy when the target is not immediately stable.",
+      "next_check": "Observe whether the first grasp attempt succeeds or requires repositioning after a period of continuous localization."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repositioning and repeated grasp trials rather than abandoning the target can lead to eventual success.",
+      "next_check": "Observe whether the robot continues to adjust its approach and retry grasping after the first failure."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "wave": 1,
+  "arm": 3,
+  "input_sha256": "8455c5aca0d0ccbaf7f1812b2b1c9a868c1463138579d0ac3e1c717ed3cb9cff",
+  "prior_count": 0,
+  "sources": [
+    {
+      "cell": "libero_object_task_0_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_0_3/arm-3/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "23acf88c-99e2-4fb0-965a-bfbae67ad56c",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    },
+    {
+      "cell": "libero_object_swap_0_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_0_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "75110146-66e5-4fa0-ab8f-f2bf070c5612",
+      "status": "ok",
+      "reflection_sha256": "3ccad1227b4da60ca13c3f9c041058f2eff33c3f5370707c8d78c2dfe3292d21",
+      "request_sha256": "0a76771ca90ef47f89da1d111c17aed0321fa77e9259dd663e2a37c165862503",
+      "response_sha256": "8cad165b62c7ad8c560577328ba89c318e9ad7649b2ea1ba043278c0a1ba1f5d",
+      "seed": 881505025
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before and between grasp attempts supports successful manipulation when initial positioning is uncertain.",
+      "next_check": "Observe whether the agent re-localizes from camera after a failed grasp before attempting again."
+    }
+  ]
+}

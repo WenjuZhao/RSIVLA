@@ -1,0 +1,44 @@
+{
+  "wave": 6,
+  "arm": 3,
+  "input_sha256": "36b0984b3330e2d494310487d2a7811ea3f096ef3f5df1c7fdab9324d24b6659",
+  "prior_count": 8,
+  "sources": [
+    {
+      "cell": "libero_object_task_5_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_5_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "9f15d17a-af41-4515-bd0f-5e0d1153ab01",
+      "status": "ok",
+      "reflection_sha256": "ae92a20f011461154c70bb6877228bbf6461c28b3cf1ac75e1667796b2f84a4f",
+      "request_sha256": "20f1133e4032653f76391acdfb64bdac919294188655995aa540185d52a81759",
+      "response_sha256": "348c723203fb416e0f266f34f01878cb0b57486f495cf0d44cca799298e4162b",
+      "seed": 673710553
+    },
+    {
+      "cell": "libero_object_swap_5_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_5_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "aca2127d-3cb4-4bc2-94aa-c6791f6daa84",
+      "status": "ok",
+      "reflection_sha256": "64167c0b60b1bc8091d6c1b5c8243acdf817dd3da0618d9dc6166f550648f286",
+      "request_sha256": "5fcc13d2f042d93489bd2c63dd49bc78fbf4dbeea006a3471c4394b661fd4b3e",
+      "response_sha256": "b729c3ceac0649a79e936bb8b2acebf7e1fa227f6ac202b359b2c53834483edc",
+      "seed": 248458029
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp attempt is followed by multiple repositioning steps before a release, verify that the object is actually secured before committing to the transport phase.",
+      "next_check": "Confirm the object remains attached to the end-effector after the repositioning sequence concludes."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repositioning and grip adjustments before attempting release is a viable strategy for securing the object.",
+      "next_check": "Observe if the object remains held after the release attempt following multiple repositioning cycles."
+    }
+  ]
+}

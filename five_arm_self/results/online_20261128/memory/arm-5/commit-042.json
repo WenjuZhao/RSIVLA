@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 42,
+  "input_sha256": "19538acd0ecbbd2879b023c3f47631ca97dbcc10941f838dc2b4f07e544e09ba",
+  "prior_count": {
+    "task": 63,
+    "action": 63
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_1_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_1_7/arm-5/attempt-0001/cell",
+      "run_id": "822682b2-7e2d-475a-99e9-a3a060bccbcb",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "ca2b184e4b594c0b0306885aca7bfe50f78c1fa97af8f10eb4e94fc7a269eb84",
+          "index": 1,
+          "seed": 127819960,
+          "request_sha256": "1650b0b9e387a76974f4da69fcf52730b639d73bea523783e1f09bf0800b3cbe",
+          "response_sha256": "dc3468b6d552e046cd57478baf0241d07772b32f74ec20e274697b7eb8e55f72",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "7867d98bf8407eabfd92ccab88e6a061fcba6783b812e2b72d0bc4e0a05dd1c1",
+          "index": 2,
+          "seed": 1965321282,
+          "request_sha256": "f6389c07d7cd02c6a4acd1a1a2cd3e98bdfa39281fba27f00865efe41484e106",
+          "response_sha256": "a1e1903d9ebf764f4efaaba799b73cd7b6f928d908c2135fbbe716e97088bd60",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_1_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_1_7/arm-5/attempt-0002/cell",
+      "run_id": "38496c72-1fdc-443a-b9ce-8cf2bd49fcc5",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "f6a7eaf3c9b9e934015687add0394c4286cc4d32570c2e0f2932a128474a320d",
+          "index": 1,
+          "seed": 873524867,
+          "request_sha256": "ba464d1a5968eb63f4fb955959677f6b34e90f9f6d7cf4a9e22dcbeb54f3a8b9",
+          "response_sha256": "5159cd0b4dab4cf8a1b076c0806c50e30af36b1efce85283d742898d1aaa9e1d",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "394aadf3bbbda4e5e660048dc8d557b79234b1b3a611c5d49d63d6e1535b8469",
+          "index": 2,
+          "seed": 1075160265,
+          "request_sha256": "19a68c3b66ddb2c6b0a432d222feacb9453997829811ba513da685dc547fb0c6",
+          "response_sha256": "f0d981ee249d298584903d84f369e71c71b3ea93fff284393076291d4bf753e7",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review before scene inspection can delay localization but may be necessary if the target is not immediately visible.",
+        "next_check": "Observe whether the first scene inspection occurs after multiple reference reviews or immediately after a single check."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, persisting with repositioning and retrying the grasp rather than abandoning the object leads to eventual success.",
+        "next_check": "Observe whether the agent continues to adjust its position and retry grasping after the first failure."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports failure despite significant end-effector ascent and gripper closure should trigger a re-localization and re-approach rather than an immediate release.",
+        "next_check": "Verify if the object remains in the gripper after a failed grasp report by checking for object presence in the gripper frame before releasing."
+      },
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a move action exhausts its step budget without reaching the commanded tolerance, the end-effector is likely obstructed or the target is unreachable from the current approach, requiring a re-plan rather than repeated attempts.",
+        "next_check": "Verify if the end-effector is in contact with an obstacle or if the target location is occluded before initiating another move."
+      }
+    ]
+  }
+}

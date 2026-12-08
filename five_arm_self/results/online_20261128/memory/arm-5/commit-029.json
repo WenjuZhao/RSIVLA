@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 29,
+  "input_sha256": "6f5357dde80e575bc6d9965ab864c106201ff33100ed449d80889c14b157f526",
+  "prior_count": {
+    "task": 43,
+    "action": 43
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_8_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_8_5/arm-5/attempt-0001/cell",
+      "run_id": "190c28e5-8ad2-4c3b-b359-7c5622232524",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "f3c99944f1d17a8d860e8e35e47f48b018806c0f346d31a56f6675297bf156cd",
+          "index": 1,
+          "seed": 2025507538,
+          "request_sha256": "a68ba071bb38096e7150983beed8fe4aa6c4621b54ee669b0dfdc5ba392c7d89",
+          "response_sha256": "b15e1f04c0517568045634cd08a1ce9ef57fd883449f40f10a7778786dd4de4a",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "94da398adf20fa0645360202b9e17fbb49b4dbf7406e130556479bccee88f281",
+          "index": 2,
+          "seed": 1091787330,
+          "request_sha256": "02d4a7f003445389b966453f2bad7c68742386750aafb559c3bb93c4f85e11a8",
+          "response_sha256": "cbf920229cd8aac5693b933cd81318f35c1ebe08e64e9022bb9b0897200c858d",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_8_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_8_5/arm-5/attempt-0001/cell",
+      "run_id": "7acf21fa-17db-4dc2-a002-f5e96b48bb79",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "231dea2d8d01cd42003834ab58bd1bcf1260eaef539378d8aab755c28e9863de",
+          "index": 1,
+          "seed": 1881226665,
+          "request_sha256": "b6c099e90ee6f2102950a7db701f5add1e3b3984e8f0857e93afb6f8795a499c",
+          "response_sha256": "9da591ac96f3523b8bbab571aaeacb16b9ac2b38d12eab42d6e9a6ecb6d9830f",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "a897538cbb9c7ff9f7d4e3fc70c5cced1249497bb3fd85d256867a3db016ccb3",
+          "index": 2,
+          "seed": 79554277,
+          "request_sha256": "cdcbf478b348f17708fa44e0ab93e9bb259eda21ac5669901b64001c9bf30bb7",
+          "response_sha256": "110ced33c4bd9db2164fc153dd332196ae316aa9b2b63e60376b0283b7c6bd97",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Alternating between reference review and camera-based localization before physical action helped resolve target ambiguity in a cluttered scene.",
+        "next_check": "Observe whether the agent pauses to re-verify target identity after initial localization before committing to a grasp."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, persisting with repositioning and repeated grasp cycles is more effective than immediately switching to a different manipulation strategy.",
+        "next_check": "Observe whether the robot continues to adjust its position and retry grasping after the first failure rather than abandoning the current approach."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "uncertain",
+        "lesson": "A reported error during back-projection does not necessarily prevent successful localization in subsequent attempts.",
+        "next_check": "Verify if the next localization attempt after an error returns a valid position."
+      },
+      {
+        "action_class": "contact",
+        "assessment": "failure",
+        "lesson": "A contact primitive that exhausts its maximum chunk budget without reporting success indicates the interaction failed to achieve the intended physical effect.",
+        "next_check": "Verify if the object's position or orientation changed after the contact attempt to confirm if the force was sufficient."
+      }
+    ]
+  }
+}

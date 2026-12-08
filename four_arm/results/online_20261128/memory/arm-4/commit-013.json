@@ -1,0 +1,44 @@
+{
+  "wave": 13,
+  "arm": 4,
+  "input_sha256": "7bbf89a16ea98bc6cd4158306eeb079c0d53cd292285cd1118f1c1283dc0e302",
+  "prior_count": 20,
+  "sources": [
+    {
+      "cell": "libero_object_task_2_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_2_4/arm-4/attempt-0001/cell",
+      "verdict": "failure",
+      "run_id": "2e607c93-10b7-4718-9d0d-4849f7255d40",
+      "status": "ok",
+      "reflection_sha256": "dc9b7fefe5f4dafbc07a3e0b2b6dae8f65f693168eea75238d8c376b584020b2",
+      "request_sha256": "86ff9907fb73eba288ebb5b05c2035be690fb4461206f757d24b44cc0b4da244",
+      "response_sha256": "36166ac63d3e2c4818cc3cc6a3bb7b984ac2c1fda4318253c036b2f995b3cdb2",
+      "seed": 1679725544
+    },
+    {
+      "cell": "libero_object_swap_2_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_2_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "cbc65462-c45d-4f21-80e4-da6bd53323da",
+      "status": "ok",
+      "reflection_sha256": "8e0acf5e9da043512a2d4bbcb306f796a23661465673d76c755829df3a51892b",
+      "request_sha256": "3cbff4da46eec95a9a846ea99870743fd61de311c3e864f80bfd06dc258aa741",
+      "response_sha256": "5f749bb0e734eb391063a9a18134bb5918c1d3f982500e1df94ab7f623d6a1c0",
+      "seed": 368337612
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without achieving the required lift height indicates a failure to secure the object, regardless of initial descent completion.",
+      "next_check": "Verify that the end-effector rises above the defined lift threshold after the gripper closes to confirm object possession."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "failure",
+      "lesson": "When segmentation fails to find a mask, the system should not proceed to back-projection or grasp without re-localizing the target.",
+      "next_check": "Verify that a valid mask is obtained before attempting to grasp or move the object."
+    }
+  ]
+}

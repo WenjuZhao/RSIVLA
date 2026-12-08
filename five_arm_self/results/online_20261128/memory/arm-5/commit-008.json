@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 8,
+  "input_sha256": "869cb35d9c4d1590481be09e6bf6dcb7d9d44ebcb05ca23acc61ad8ef7c7438d",
+  "prior_count": {
+    "task": 11,
+    "action": 11
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_7_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_7_3/arm-5/attempt-0001/cell",
+      "run_id": "fc514dbe-11ee-44bd-99f1-e08751043d2f",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "b63dd47bc4d55a7ac9377612127aa9bd5042b36ed811ec1d1e2a9efc7bf93a2e",
+          "index": 1,
+          "seed": 1801074498,
+          "request_sha256": "9a10647caf6c72565a8fb99229903dca05b88064ab0ec27ed2493a205c7894b3",
+          "response_sha256": "d29e3d4eded889dab397369f044d7582f32eb504c79a88131d18c0389a05f496",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "4cc60a6e13266c768d6ac3a7c538aef4123860d5e687364d4330dc1728d6e9c4",
+          "index": 2,
+          "seed": 1895984029,
+          "request_sha256": "74ff7a9cb894fe8a8ff59b1a24fec6e364ac3ef82fe063dd3eebce64a70eb18b",
+          "response_sha256": "e4a303cfba37804e3c5d0ed2d5d087ef46744000464bd88a73a33e53e506f800",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_7_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_7_3/arm-5/attempt-0001/cell",
+      "run_id": "1fec4dd4-c37d-4d8f-b7bd-de02efd8a593",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "8ad19a9013dc2c558c439b696dd724ca5341db0c5bbe9b8353f2d2cc7c436180",
+          "index": 1,
+          "seed": 178122831,
+          "request_sha256": "17ec096f2540f7c1c715940cd736c29058e485b956d77d407ea7b5899480555c",
+          "response_sha256": "c9bf0977143515887c75f2614ef1189086382f138dbc35a8241467159e2fdc3d",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "9b8a43538fe392338e3e45f8af834038046278e69bbf47942ebc07f92f6dedb7",
+          "index": 2,
+          "seed": 1920030327,
+          "request_sha256": "e72e0250aaad345fe435e795dd4fd926cb31327167fde2064ff40979fbd68af2",
+          "response_sha256": "d35e5862528c06332acb1669866261f5dc58fd566b3883e7046032718c2956cf",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, returning to camera-based localization before retrying the grasp helps re-establish a reliable pose estimate.",
+        "next_check": "Observe whether the robot re-localizes the target object from the camera view after a failed grasp before attempting another grasp."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive camera-based localization before the first grasp attempt helped establish a stable reference for subsequent repositioning after a failed grasp.",
+        "next_check": "Observe whether the robot performs multiple localization steps before the first grasp attempt in a new episode."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that fails to close the gripper sufficiently or lift the object should be treated as a failure requiring a re-localization and re-approach, not a continuation of the same trajectory.",
+        "next_check": "Verify that the gripper opening decreases below the closure threshold and the end-effector ascends above the lift threshold before proceeding."
+      },
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "Retrying segmentation after an initial failure can yield a usable mask when the first attempt reports low confidence.",
+        "next_check": "Verify that a subsequent segmentation attempt produces a higher confidence score before proceeding to back-projection."
+      }
+    ]
+  }
+}

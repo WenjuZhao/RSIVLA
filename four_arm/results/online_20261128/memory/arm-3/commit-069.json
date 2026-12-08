@@ -1,0 +1,35 @@
+{
+  "wave": 69,
+  "arm": 3,
+  "input_sha256": "858c261a6bc1b6ac2a4f891d99a603995797b01b260d371c01569650d4166110",
+  "prior_count": 99,
+  "sources": [
+    {
+      "cell": "libero_object_lan_8_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_8_4/arm-3/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "1f84d4e5-4a83-4ac9-a911-69bd4bb9f281",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    },
+    {
+      "cell": "libero_object_object_8_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_8_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "2f4a7bfb-3b6a-47cc-ba08-3bc2591ec1a5",
+      "status": "ok",
+      "reflection_sha256": "ce9f22011d9ae92f3a6e1db7184db2b94d4bdc8fbeeef8f8d08b92f191d45b90",
+      "request_sha256": "90bea15518e50375fcfee1962f0cfc0034c10314401173d922baa4c81540b695",
+      "response_sha256": "045ce23262fe745f0b78863dd2a010bb71481802f266fa856c41098c21820166",
+      "seed": 1606192505
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization and repositioning cycles before the first grasp attempt indicate that the planner should continue refining the approach until the grasp attempt is executed, rather than switching strategies prematurely.",
+      "next_check": "Observe whether the first grasp attempt occurs after a sequence of localization and repositioning phases without an intervening strategy change."
+    }
+  ]
+}

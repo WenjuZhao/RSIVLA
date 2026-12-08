@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 71,
+  "input_sha256": "c20f8ab69af568d9bb6b96389ee4bcb880c79fbb8a96efef007b9fbd3358b227",
+  "prior_count": {
+    "task": 105,
+    "action": 105
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_0_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_0_5/arm-5/attempt-0001/cell",
+      "run_id": "4c976b11-499d-46fb-9697-8bb533123aed",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "810032578a10a5808bfcb19b07e252705aa0f7c4226b30f43f9670d58c8f42b8",
+          "index": 1,
+          "seed": 925159916,
+          "request_sha256": "dabe5b0ca3362d27d9c6790a89b3032cc78ad5d2c7c2993ae8f58dd5f7052302",
+          "response_sha256": "6a0c16e7791e21542f2fd659295ee4a8b6b26402859a07aead2b4a25680d0878",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "9427ac05efd5beb4685cac662ab1d5cf5b958aa347d841847a56784306cd3a76",
+          "index": 2,
+          "seed": 1790254620,
+          "request_sha256": "c059c7d2729e7147dea775c3a36ae63bc5118e6b55660c92dc29ae42d84f8e4d",
+          "response_sha256": "addcf33283cba3338de67bd9836ef948429f94a69f06c6b8c72db90d64983b5e",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_0_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_0_5/arm-5/attempt-0002/cell",
+      "run_id": "a74e6b11-c58b-4903-99fb-20078243c1d5",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "fb5b26cf4f304070ab00f266a93c04491b86afb49d2aa6b11688ac2be4fb3605",
+          "index": 1,
+          "seed": 1035734631,
+          "request_sha256": "0f1b0eaf5d7ee81f2f3a1012715f5f45152211b8fb165cba976f1480d15d8f75",
+          "response_sha256": "c78ea0cf27e9608f7229808a05f7e13004ab90d6dfa79be753e11abddebb4de3",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "e10a439e967a1786e09f49c11c1c380be05b49443ac60b1bc8a636ab29497540",
+          "index": 2,
+          "seed": 518035167,
+          "request_sha256": "db3908737d1f1c4ae8e3df0c3af67417990765ac4728b63ae4af0b079ce0637d",
+          "response_sha256": "aaf62a88d211974cb25bbf1956658477779baa38872fb81268c8723980635079",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before the first grasp attempt helped align the approach with the target's actual position.",
+        "next_check": "Observe whether the robot performs multiple localization steps before initiating the first grasp."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and scene inspection before the first grasp attempt established a stable localization baseline that supported subsequent successful manipulation.",
+        "next_check": "Verify that the object's position is confirmed via multiple visual references before initiating the first physical interaction."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that fails to close the gripper sufficiently indicates the object was not secured, requiring a re-localization and retry rather than proceeding to release.",
+        "next_check": "Verify the gripper opening decreases below the closure threshold before initiating the lift phase."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "Repeated grasp failures with high peak lift but open final gripper indicate the object was not secured, so the robot should verify grip stability before attempting transport.",
+        "next_check": "Confirm the gripper remains closed and the object stays attached during the initial lift phase."
+      }
+    ]
+  }
+}

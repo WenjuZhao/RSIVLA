@@ -1,0 +1,44 @@
+{
+  "wave": 20,
+  "arm": 3,
+  "input_sha256": "330e66f5d363399ca2111da3bdb008a00632bd9bdb35a5aae861fc36e54c2188",
+  "prior_count": 29,
+  "sources": [
+    {
+      "cell": "libero_object_task_9_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_9_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "9b23e866-5e36-4b70-b30b-c013efe38c45",
+      "status": "ok",
+      "reflection_sha256": "63dadf7b8c13c17ef33ff363e74e2d5300da635e3b80e091a44e719320982ab3",
+      "request_sha256": "52b645a4cfb37896e4f53709159ff8b8a1edc931b0a529aaeb61211a91257928",
+      "response_sha256": "40c737146cc8e1402b393ba003a1d383d28e808bca70c66dff9c89bebedf5cbf",
+      "seed": 579799749
+    },
+    {
+      "cell": "libero_object_swap_9_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_9_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "7cecb4dc-6310-4a9f-8342-a8034e3e7f3f",
+      "status": "ok",
+      "reflection_sha256": "59de6dc13a6c10093134b56299e5c9119e31182073c3c16986b7bbd0e1438d2f",
+      "request_sha256": "685c0b220f1bc74a4f29dce1036537ed8ea40bc8ea1eca95463950f2f993ee6a",
+      "response_sha256": "7b3f41aaf983164d56a4f732f9f73f0146b870e763512bd0d4499a15e8f501b4",
+      "seed": 1233228908
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization followed by a single approach and grasp attempt is an effective sequence for completing a pick-and-place task.",
+      "next_check": "Verify that the object is visually confirmed in the camera frame before initiating the approach motion."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing reference records before localizing the target can delay the start of physical interaction.",
+      "next_check": "Observe whether the agent transitions to scene inspection or camera localization after a single reference review."
+    }
+  ]
+}

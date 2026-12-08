@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 92,
+  "input_sha256": "2a623ebf0aa0ff98dd409489e72e61d72c54230274d0f71da29acdb23ce9f426",
+  "prior_count": {
+    "task": 130,
+    "action": 130
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_1_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_1_7/arm-5/attempt-0002/cell",
+      "run_id": "56261ca3-dc56-4096-a00f-bce355424f25",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_1_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_1_7/arm-5/attempt-0001/cell",
+      "run_id": "ccdbd45e-80eb-4650-8997-40133cfdd1e4",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "387b6e93cb6d2b5c81c3a7dc99235968af1cdc2dec865d29c11b903e3901cc99",
+          "index": 1,
+          "seed": 2002691331,
+          "request_sha256": "357cfeb9e9197b392ee238e7ebae90a2961d73a069c8201a46bbd3897f3e3469",
+          "response_sha256": "6bc9ebc59edfae58f68a7198f518f4c66ff7a0591254543283da51c323b009e9",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "ec6cf4e6a3c4c1b91f553529d19e15abbe011062c87142cf3fa63bc6898c00c1",
+          "index": 2,
+          "seed": 1457254331,
+          "request_sha256": "5145cc5d5cc3e316707e4dcc90deacd38bb95a3afc937c1009c613ddf5808446",
+          "response_sha256": "13e3a5f5f484f050a735d15de0f67815b76d46178e1481bad9187a9d2c2db9d7",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Persisting through multiple repositioning cycles after initial grasp failures can lead to successful object acquisition when the object remains accessible.",
+        "next_check": "Observe whether the object is still within the workspace and not occluded before continuing repositioning attempts."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "Repeated grasp failures with zero or minimal lift indicate the end-effector is not making effective contact with the target, requiring a re-localization or approach adjustment before retrying.",
+        "next_check": "Verify that the end-effector descends to the target surface and that the gripper closes around the object before attempting a lift."
+      }
+    ]
+  }
+}

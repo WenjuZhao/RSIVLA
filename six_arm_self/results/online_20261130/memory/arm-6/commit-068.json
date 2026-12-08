@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 68,
+  "input_sha256": "6ec2a8467449368b7b0e3c77e83762b05fe86c42030ad47bf8cfe83b28cabe3f",
+  "prior_count": {
+    "task": 97,
+    "action": 97
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_7_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_7_4/arm-6/attempt-0001/cell",
+      "run_id": "e08f3424-5baf-477d-b45b-b91c6204e680",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "c6a98a6c50125965434e24c75f965e468b0e5b3ad4985991d9c289c18dd90e68",
+          "index": 1,
+          "seed": 1007077104,
+          "request_sha256": "828155aa0b351b3a50e62be470e1e383abb3d58601e62e889cc207bfe39cbb8f",
+          "response_sha256": "9336ecfc56606e25d71a4692db91ac4911bc7e4b902a66b64dd8705ac566f826",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "7a88fc721307acb8521acf80341c14cf969b5ab588473ca576115a62228b3083",
+          "index": 2,
+          "seed": 1899844984,
+          "request_sha256": "9fd9e0850a05cb0a6986c60e88e7015fcb4ca1533c2d4d2cbffdad76cdf99516",
+          "response_sha256": "8e43c530a8cdc7da4b7fe00c110822b9086c788dacfbd5409c2f62fd8b149500",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_7_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_7_4/arm-6/attempt-0002/cell",
+      "run_id": "42390464-12f4-44fc-8df6-dcf93eecbd42",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "70f83063de6f3a8cc1aa22f9e0a16f3d1795f9b8524109a06d5bde653bc293ed",
+          "index": 1,
+          "seed": 618864055,
+          "request_sha256": "76720b31a420ab15aecdc7f881385dd1b7cec36ce33eb8a92ca6252b4763c0e6",
+          "response_sha256": "bde8a9f3864ef2047992b3d42fc945074a48571faf87b32e3befbd1fcd0e40c3",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "666b18bd4b7f8f8e451eb162eb696c2eb9a4d6e6f4156141bcde1854741eb420",
+          "index": 2,
+          "seed": 1182768423,
+          "request_sha256": "08534b13cb1394a1323ecabfbec045bc3b92232af40af1da274cb91fab58df39",
+          "response_sha256": "8a51352c8369db6b9a14e8b774931a177d348f35a06b61ae4e9341c3ae7d970b",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, returning to camera-based localization before repositioning helps refine the target pose more effectively than repeated blind adjustments.",
+        "next_check": "Observe whether the robot re-queries visual localization after a failed grasp before attempting repositioning."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, alternating between re-localization and repositioning can resolve alignment issues without abandoning the task.",
+        "next_check": "Observe whether the robot successfully grasps the object after the second repositioning attempt."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "A move command that exhausts its step budget without reaching the commanded tolerance indicates a localization or path-planning failure that should trigger a re-localization before further motion.",
+        "next_check": "Verify that the final distance to the target exceeds the commanded tolerance and that the step count equals the maximum allowed."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that exhausts its maximum chunk budget without completing descent indicates a failure to secure the object, requiring a re-localization and re-approach rather than a continued lift.",
+        "next_check": "Verify that the descent phase completes and the gripper opening reduces below the closure threshold before initiating the lift phase."
+      }
+    ]
+  }
+}

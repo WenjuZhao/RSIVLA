@@ -1,0 +1,35 @@
+{
+  "wave": 81,
+  "arm": 4,
+  "input_sha256": "46ef92f84739fc96192adeafb80732dd41ee81ad1bf951b00edb7077cd2b835f",
+  "prior_count": 118,
+  "sources": [
+    {
+      "cell": "libero_object_lan_0_6/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_0_6/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "3441cd74-db25-446b-bae1-bbd56372d1cd",
+      "status": "ok",
+      "reflection_sha256": "a137fe83fa948d103392c80ec3e97a67fe993e81a79fe521c20f27f80c055d19",
+      "request_sha256": "b614111961a1be1f7f847f93c9b69e9b0c442a70ad6323f03251744ff29254b5",
+      "response_sha256": "d196b4b3ba212f054bd0180d48d26f4b94d3e83a5f93ae1292331267c68feb6d",
+      "seed": 2006383428
+    },
+    {
+      "cell": "libero_object_object_0_6/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_0_6/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "026004d1-be01-4f14-81ef-69e33f4864d7",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive reporting success with a post-min ascent above the lift threshold indicates the object was likely lifted, but this should be confirmed by observing the object's position relative to the gripper.",
+      "next_check": "Verify the object is no longer at the original location and is visible within the gripper's workspace."
+    }
+  ]
+}

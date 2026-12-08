@@ -1,0 +1,14 @@
+GPU 0, PID 1901780, attempt /home/wjzh/project/RSIVLA/Harness VLA/context_limit_retry/runs/object_swap_t1_s3_dzdv21ln
+Episode output: /home/wjzh/project/RSIVLA/Harness VLA/context_limit_retry/runs/object_swap_t1_s3_dzdv21ln/episode
+Traceback (most recent call last):
+  File "/home/wjzh/project/RSIVLA/Harness VLA/context_limit_retry/reproduction/run_one.py", line 312, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/wjzh/project/RSIVLA/Harness VLA/context_limit_retry/reproduction/run_one.py", line 269, in main
+    model_info = wait_for_qwen(qwen_url, qwen_process, watched)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/wjzh/project/RSIVLA/Harness VLA/context_limit_retry/reproduction/run_one.py", line 179, in wait_for_qwen
+    check_starting_services(services)
+  File "/home/wjzh/project/RSIVLA/Harness VLA/context_limit_retry/reproduction/run_one.py", line 151, in check_starting_services
+    raise RuntimeError(f"{name} service exited ({code}) during startup. See {name}_server.log.")
+RuntimeError: qwen service exited (1) during startup. See qwen_server.log.

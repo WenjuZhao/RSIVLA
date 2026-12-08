@@ -1,0 +1,138 @@
+{
+  "arm": 4,
+  "wave": 5,
+  "input_sha256": "6ab5e5a993075758ee8c6c66aafcd75125968c0ba294f8f0c67b63266f0e3c9d",
+  "prior_active_count": 4,
+  "prior_raw_count": 5,
+  "sources": [
+    {
+      "cell": "libero_object_task_4_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_task_4_3/arm-4/attempt-0001/cell",
+      "run_id": "17de5b1f-23e2-4346-a08a-0c16c02b3886",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "3b8e93153373e58de432008aa57eccfa11bb77c68c7a5ce4300c9de836c48874",
+      "request_sha256": "1b6c5507a5ec2dbde90d067c9a73c6406170626a36a7bf5141b40c343cb63eae",
+      "response_sha256": "3640702541997753292e2171960d6062bffd15f72a20ec103d988431bcbfd467",
+      "seed": 1267484151,
+      "raw_id": 6
+    },
+    {
+      "cell": "libero_object_swap_4_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_swap_4_3/arm-4/attempt-0002/cell",
+      "run_id": "2681cf95-5c86-410f-9fd6-9017aae7a9b6",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "ecc807efcb2d10c4a179e1ff3200d1ace65079b664e334f3df18b05694eeb5d2",
+      "request_sha256": "294b9b4fefa2bd0a8319fc2ebb6e8a1f23d63304adcdc0cfdd63e7cf407d5e33",
+      "response_sha256": "84ddf8418f2d7ec9ff84fb857bfd0c47afb3b166a2fe72e9d70007d4b13afa30",
+      "seed": 1289512460,
+      "raw_id": 7
+    }
+  ],
+  "raw_lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that terminates before completing its descent phase may not have securely contacted the target, even if it reports success and achieves lift.",
+      "next_check": "Verify that the descent phase completes and the gripper opening stabilizes at a closed value before initiating lift."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without achieving the required lift height indicates a failed acquisition, even if the gripper closed.",
+      "next_check": "Verify that the end-effector ascends above the defined lift threshold after the gripper closure phase."
+    }
+  ],
+  "resolution": {
+    "raw_count": 7,
+    "effective_count": 5,
+    "withheld_ids": [
+      4,
+      5,
+      6
+    ],
+    "groups": [
+      {
+        "context": "mask",
+        "condition": "the last completed operation was segmentation and returned no usable target mask",
+        "source_ids": [
+          3
+        ],
+        "disposition": "representative",
+        "representative_id": 3,
+        "branch_sources": {
+          "retry_mask": [
+            3
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "failed_low",
+        "condition": "the last completed operation was a failed grasp with measured ascent below its lift threshold",
+        "source_ids": [
+          7
+        ],
+        "disposition": "representative",
+        "representative_id": 7,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "failed_grasp",
+        "condition": "the last completed operation was a failed grasp whose ascent or lift threshold is unavailable",
+        "source_ids": [
+          1
+        ],
+        "disposition": "representative",
+        "representative_id": 1,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "success_grasp",
+        "condition": "the last completed operation was a grasp reporting success",
+        "source_ids": [
+          4,
+          5,
+          6
+        ],
+        "disposition": "verify",
+        "representative_id": null,
+        "branch_sources": {
+          "verify": [
+            4
+          ]
+        },
+        "prohibition_ids": [
+          4
+        ],
+        "withheld_ids": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "context": "move",
+        "condition": "the last completed operation was move",
+        "source_ids": [
+          2
+        ],
+        "disposition": "representative",
+        "representative_id": 2,
+        "branch_sources": {
+          "position": [
+            2
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      }
+    ]
+  }
+}

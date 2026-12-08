@@ -1,0 +1,44 @@
+{
+  "wave": 86,
+  "arm": 3,
+  "input_sha256": "d57808f9e3ca24771431380b909e15cc10d4a282f72e186f4e5a78870fce9c66",
+  "prior_count": 125,
+  "sources": [
+    {
+      "cell": "libero_object_lan_5_6/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_5_6/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "206026df-e199-4bea-902c-776dd9ff478b",
+      "status": "ok",
+      "reflection_sha256": "b10a315382071e6fbc26552ea9ebc03b9e18e1e35db344f3b95e6c4da9302275",
+      "request_sha256": "d2382c6c62f7e16ea888f93ecf80358d8bc701734eca19409d96c07ecbace1c9",
+      "response_sha256": "81d1dac78d0dadfc94be43c0e2b69549908a4e8b81a2016b696fcaca317169c6",
+      "seed": 756016491
+    },
+    {
+      "cell": "libero_object_object_5_6/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_5_6/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "d5a9e12a-a9b0-4ee7-a7a1-f739133a635f",
+      "status": "ok",
+      "reflection_sha256": "57524ac75ddecad07da026c75241796fbfc998aa07d46912290f06450cae5303",
+      "request_sha256": "8bd15c38c20c48e0c4bd6c84c3761b22ec21ba7feb224f5a0bd97961a77fd687",
+      "response_sha256": "735c696862d20643660dc5dc5efb27711958128ced66859f984bf45a436d5b7e",
+      "seed": 770045944
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing reference records before localizing the target can help confirm the correct object identity when the scene is ambiguous.",
+      "next_check": "Observe whether the agent pauses to verify object identity before initiating the first grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When an initial grasp attempt fails, immediately transitioning to a repositioning phase before retrying the grasp is a more effective strategy than repeating the same grasp attempt without adjustment.",
+      "next_check": "Observe if the robot changes its approach angle or distance after a failed grasp before attempting to grasp again."
+    }
+  ]
+}

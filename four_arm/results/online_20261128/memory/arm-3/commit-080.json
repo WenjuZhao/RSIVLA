@@ -1,0 +1,44 @@
+{
+  "wave": 80,
+  "arm": 3,
+  "input_sha256": "32fcace262ba45de80ecac313b54bc0dcc8b15edecbd9b3508417f7fd18e96ab",
+  "prior_count": 117,
+  "sources": [
+    {
+      "cell": "libero_object_lan_9_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_9_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "5bd573fe-97cd-470f-9825-50276d376504",
+      "status": "ok",
+      "reflection_sha256": "f01a808893db46f7edfb7c5933aa5b3f0fd7f10b4cc55b2bbc768abf7fd27b9d",
+      "request_sha256": "4ace4ed0ed999c52f6aab1d9cbeb28adc95d6ccc2e6e6b9cb3b0bed03f871a1f",
+      "response_sha256": "2003f6451dd775698cfdd9f521a44ebfec19e16cb5fd5696da39b03fe070d1e9",
+      "seed": 1906467324
+    },
+    {
+      "cell": "libero_object_object_9_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_9_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "a5ed87c2-f451-4260-a32a-6fa340431bce",
+      "status": "ok",
+      "reflection_sha256": "3b3bd5c30db94c15a566afed1dbb58ccfe68cea61b984cbee2b850cf9447a2f8",
+      "request_sha256": "077be95730aacb1980224c2f433f12e8b9d2c8e50155c15fdab6ee19788377d9",
+      "response_sha256": "fb64548bbd49e9f93d4ab10aec315df0ca228d2f832576781ec567ce1a82e027",
+      "seed": 669823580
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial localization is followed by a grasp attempt and subsequent repositioning, verify that the repositioning phase directly addresses the specific failure mode of the grasp rather than repeating the initial localization.",
+      "next_check": "Observe whether the repositioning actions change the approach vector or contact point relative to the initial grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing references before inspecting the scene can delay localization without adding necessary context.",
+      "next_check": "Observe whether the agent transitions to scene inspection after a single reference review cycle."
+    }
+  ]
+}

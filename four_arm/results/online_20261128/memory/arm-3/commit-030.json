@@ -1,0 +1,44 @@
+{
+  "wave": 30,
+  "arm": 3,
+  "input_sha256": "83c6da108006645c790bbaa8ddbab6c26fad786351f429c51d33f4f0f7b57833",
+  "prior_count": 45,
+  "sources": [
+    {
+      "cell": "libero_object_task_9_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_9_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "033d5922-7047-493f-9ccd-6bcdf86c39b9",
+      "status": "ok",
+      "reflection_sha256": "530fe31506ed348f27d8dd830ddbbec6ed8e6239e91475923aaf080683db21ed",
+      "request_sha256": "ab6b2b0e5e780c3caa4252499aa9d00d95c854ed779689703599987c55c5da9c",
+      "response_sha256": "12e4cea3277b3956171372fde8ec026980fc1e6210d11bfb4f4b86be553db5d2",
+      "seed": 763009436
+    },
+    {
+      "cell": "libero_object_swap_9_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_9_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "b7e4fc08-876d-4657-b22a-c3f222d4dec4",
+      "status": "ok",
+      "reflection_sha256": "702460cbd76f569e8217a0d5d7e519e6518d4e1277c9dac3c66ad80b5582b165",
+      "request_sha256": "c82690af12654c1ac7e530d4aaf0f20b91db55375d8626435ec7f1993781156f",
+      "response_sha256": "594ec1eeb1d31998693ef3428173df5476965e01fcb7a00e872ed0306ccc4aed",
+      "seed": 806096964
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing reference records before localizing the target can delay the transition to active scene inspection.",
+      "next_check": "Observe whether the agent proceeds to camera-based localization after a limited number of reference reviews."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before a single grasp attempt, followed by repositioning, supported successful object acquisition.",
+      "next_check": "Observe whether the object is securely held after the repositioning phase following the initial grasp attempt."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 5,
+  "input_sha256": "66159e7f7f12fc0ca7ed175c2cac372a95ae2f3b68fdd1b4526dbdc0465b0973",
+  "prior_count": {
+    "task": 6,
+    "action": 6
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_4_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_4_3/arm-5/attempt-0001/cell",
+      "run_id": "bfe1e477-6336-49d1-b153-6ce69b8601db",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "2a6fd359182a5a945c9e4e8faaee63b1895253d606efcf3a1cdf7f8ec76366db",
+          "index": 1,
+          "seed": 1267484151,
+          "request_sha256": "addf0d472f997bc9cfd36bf7c26259c5f26b6e0b26704b64ffbd41d06e2e60f2",
+          "response_sha256": "0d2bbcb46e2310de029724f8cf5d1613492542c77056042d4e7dcab518931b1c",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "54aa312c3bbad91a9186845ab580af5526d5dd82eb165a5b9f1e356385f3df8a",
+          "index": 2,
+          "seed": 1375772310,
+          "request_sha256": "c5ed0523856da49a430f6403e5f45e3e47b07964cb2f1e7d12e194a27dfd56a9",
+          "response_sha256": "f814816b5a21fa08e0803385cccff3b1a6c9c813b62649b19e926d8039312abb",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_4_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_4_3/arm-5/attempt-0001/cell",
+      "run_id": "ae61e25f-a2b0-4fc7-b447-e8dcd112738e",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "9128557489407b1376f561f4ddc853c25a07cd253397dc543f52c90873827b49",
+          "index": 1,
+          "seed": 1289512460,
+          "request_sha256": "91e9769c5cee54f540162587ada469d82f40de2d703afbc76230a4e37fdeb17c",
+          "response_sha256": "6f198f380b60293b0f946dfecd8b5508ba510fe1c26f2c1ffb15f96b6cd8759c",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "7af4ef94627b9952a4473da12a06f03b55e6abd7abe7e2b947cf5f0a49346529",
+          "index": 2,
+          "seed": 852718789,
+          "request_sha256": "c79f303c2c5ae087f70f2b7ee37e97269bdd4846c34a2201b713b3d422fe8b67",
+          "response_sha256": "9ba6255113e3103d0fb09f8c692570b95a9c14cbbf69afaa689fe87f4ca58377",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before a single grasp attempt supported successful execution without replanning.",
+        "next_check": "Observe whether the agent maintains a consistent localization phase before initiating the first physical interaction."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and scene inspection preceded the first physical attempt, suggesting that establishing a clear spatial map before acting reduced the need for corrective replanning later.",
+        "next_check": "Observe whether the robot proceeds to physical manipulation without additional reference review after the initial inspection phase."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports failure and shows no descent completion should not be followed by a release action if the goal requires possession.",
+        "next_check": "Verify that the grasp primitive reports success and descent is complete before initiating a release."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports failure despite significant lift and closed fingers indicates the object was not securely held, requiring a re-grasp attempt.",
+        "next_check": "Verify the object remains attached to the end-effector after the lift phase before proceeding to transport."
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "wave": 27,
+  "arm": 3,
+  "input_sha256": "0c8939b78a088d997d51850aac12563c37747e31f1b975640c5b2964b7874723",
+  "prior_count": 39,
+  "sources": [
+    {
+      "cell": "libero_object_task_6_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_6_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "5d127593-c986-4c1e-9e3e-0e513fcbb5d1",
+      "status": "ok",
+      "reflection_sha256": "0a6a190953abb127d4f12821a27585b0a3906c49cdbb0fc2cc2903c73abd91d0",
+      "request_sha256": "e517894165405a595b92375e9c7f4eb458aa59962dcfa978183717ff9d9c7375",
+      "response_sha256": "56d72d452e5fe7895b8c5edd707b27ab1027b381742aa8158311491ad9faaf1f",
+      "seed": 428519678
+    },
+    {
+      "cell": "libero_object_swap_6_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_6_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "e361abac-018c-46f7-86a2-febd6ce60c5e",
+      "status": "ok",
+      "reflection_sha256": "a5f3471e24c06e1402685f11057e8f7fcfc82b3a5a0dcd0b4f3bf674e6af9338",
+      "request_sha256": "6ac264a6505f7a15018c58cfffe6ca3350a575ccf91f2a2558f5502ea9dc06d3",
+      "response_sha256": "292dd7f6782b4ba651be1927f0eef92bd1dac490b40abdcf43a3d7ad894fdab8",
+      "seed": 1855377372
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained re-localization and repositioning phases indicate that initial grasp or placement attempts were insufficient, requiring iterative refinement to achieve the goal.",
+      "next_check": "Observe whether the robot successfully transitions from repositioning to a stable grasp or placement without further re-localization cycles."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing reference records before localizing the target can delay the transition to active scene inspection.",
+      "next_check": "Observe whether the agent proceeds to camera-based localization after the first reference review without additional record checks."
+    }
+  ]
+}

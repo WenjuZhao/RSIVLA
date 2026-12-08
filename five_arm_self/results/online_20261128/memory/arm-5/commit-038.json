@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 38,
+  "input_sha256": "c495777f07be2c7c269b74efa7ee2dffae850169750b28d7856d24052daec33f",
+  "prior_count": {
+    "task": 57,
+    "action": 57
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_7_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_7_6/arm-5/attempt-0001/cell",
+      "run_id": "0f7e40c1-bd8c-4d93-85b0-b5fcb1e94816",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "2c2e779b9e8878f0b6ef11a0a1f7d70b523b7b712cb0ead69b2eb1e7a55f7626",
+          "index": 1,
+          "seed": 281243661,
+          "request_sha256": "a496501ad397cb3c7a29cd2f0a5f8ff04a21452c263d6fc117901b410058d88a",
+          "response_sha256": "ad9ddd1c54637c65bb3441f7876bd4f0e4cf7e2549140a609da623c38620c8f8",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "b268035b9fb65ef907f043d832d422d0b80dc39f3e69c736c909b3e3a955aff4",
+          "index": 2,
+          "seed": 903090766,
+          "request_sha256": "c9204b752d3d8ac0e63358f19517217d2edd0c78b7eccf395b6d1790bceb85b3",
+          "response_sha256": "c24f22bb63faaf58b9ee198351eaa79a7746cb00f6c42258c846bad8d4534099",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_7_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_7_6/arm-5/attempt-0001/cell",
+      "run_id": "990570b1-e37a-48a0-acd5-5cebd8200bc7",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "daa7d06d96149dc64ae3f09854c48a3479f3de8bbaba59aa5c371cb00d175167",
+          "index": 1,
+          "seed": 105631524,
+          "request_sha256": "6682a5b30a9b5fff921a27d1b8c437ba8b059531de802561b14e19562e8dcf7b",
+          "response_sha256": "3c7be78bb79c33a61bd4f28f746daa1f16e2c276c94350b9d7e6d9a18f3ee5f6",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "aa6ad444f8d665e71011d3b1b67725b0e90b1b9d77e1545b392e77300fbe5b39",
+          "index": 2,
+          "seed": 1745166798,
+          "request_sha256": "6144f1da140945ef6d8c46f0bfde6b3fabc27a195dd775284e714cf694625276",
+          "response_sha256": "9e9e859c864f95d0d70da02303c97fe851eb8dcf4da8ffd9b8680ff8910f7bce",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When a grasp-release cycle fails to secure the object, re-localize the target from the camera before attempting a new grasp rather than relying on previous positional estimates.",
+        "next_check": "Verify that a fresh camera-based localization step occurs between a failed release and the subsequent grasp attempt."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, persisting with repositioning and retrying the grasp is more effective than abandoning the approach early.",
+        "next_check": "Observe whether the robot continues to adjust its position and retry grasping after the first failure."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that fails to complete descent and reports failure should be treated as a non-possession state, requiring a re-localization and re-grasp attempt rather than proceeding to transport.",
+        "next_check": "Verify that the grasp primitive reports success and that the end-effector has ascended with the object before initiating a transport move."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "Exhausting the maximum grasp chunks without completing descent indicates a failed grasp attempt that should trigger a re-localization or re-approach rather than immediate retry.",
+        "next_check": "Verify if the grasp primitive reported success and if descent was completed before attempting the next action."
+      }
+    ]
+  }
+}

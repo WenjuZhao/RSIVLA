@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 20,
+  "input_sha256": "792612598d168857647f41880e06da3ad2ca06f19766880c7ee1ac3f2eec7a80",
+  "prior_count": {
+    "task": 30,
+    "action": 30
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_9_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_9_4/arm-6/attempt-0001/cell",
+      "run_id": "a2599c55-eb4a-44b0-b053-0049aaa29fce",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_9_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_9_4/arm-6/attempt-0001/cell",
+      "run_id": "adda699f-7551-4570-9f94-64ab9e4c5f7b",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "9bb947962704f8e69de409d3219a234aa9da442a1ca231faa981f8b854552655",
+          "index": 1,
+          "seed": 1233228908,
+          "request_sha256": "c632d37fa65f02533d61a77f8c5801af893b3f146e2e20d289b80654fcfe8cd3",
+          "response_sha256": "c32d4ae1c0be87f1cd7c8540ed52c18e3a76324d1c842e1a6134a8fd6b23445a",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "6f64975209455062052eb4c4a281e34856996f31478c4e88c99d7a4e051314b4",
+          "index": 2,
+          "seed": 1863552352,
+          "request_sha256": "6b839c44a483e33cc86498194941645260871417aeb22ab51ef48fc942e37088",
+          "response_sha256": "78f1e09860936d2a1c78ba50edb2d2169cc1154e58fa2e18f5fd3c9b65322d82",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Frequent returns to reference review between localization attempts indicate a strategy of verifying context before committing to physical actions, which supported successful completion.",
+        "next_check": "Observe whether the agent pauses to re-verify scene context after each failed or uncertain localization before attempting a grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive may report failure despite significant lift and closed fingers, so verify possession via post-lift localization rather than trusting the primitive status.",
+        "next_check": "Check if a subsequent segmentation or back-projection confirms the object is no longer at the original location or is attached to the end-effector."
+      }
+    ]
+  }
+}

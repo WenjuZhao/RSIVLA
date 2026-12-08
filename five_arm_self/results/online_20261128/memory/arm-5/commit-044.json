@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 44,
+  "input_sha256": "4ffb49008d8748ac0f8c371b70518fd7ee69935f33b39ec5d3cccd988ed54288",
+  "prior_count": {
+    "task": 67,
+    "action": 67
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_3_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_3_7/arm-5/attempt-0001/cell",
+      "run_id": "4e50f219-d98f-452c-b98c-e8f9d4e565bf",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "1c09f7e57cac6ba312809e5ee759bc71c00d514361415175d6c62601e511b1ff",
+          "index": 1,
+          "seed": 1353095800,
+          "request_sha256": "e0b159406d43dc0ff4638ea567d497eebdc632c4cbc11d35b1d503c23c079324",
+          "response_sha256": "03ccd1eafd504529da07e770ecd00a3fab50065d73644502af20ae22f17a06f8",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "b242d11c6ef05a82a4d9bb566a8226e26f6d64716e80299bcc379d6bfbee557b",
+          "index": 2,
+          "seed": 188584152,
+          "request_sha256": "181468be89c269c5bc17884abd7124e812ec2dc883f58415f6cf5ad529b627bb",
+          "response_sha256": "a18f90b0278429045e7c85194c56391ec04f1972552a2145f8d0b040ddc447bb",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_3_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_3_7/arm-5/attempt-0002/cell",
+      "run_id": "1f9838bf-db88-43d3-8f62-6ea8c09329af",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "8a8ca154b54ef3a1fdadae32f7391d0c179ed3027e9c88aa436ee5b317ce889c",
+          "index": 1,
+          "seed": 87747829,
+          "request_sha256": "0b21e6077a5e1d547235deb7c458a3b573a3240c9e487689487fa5c555b55641",
+          "response_sha256": "439241352fc07413107d9ac952f0913fc7d0730e9a314177e5da36d2816f922a",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "0df2c1e3139b4241d262b8f63c0af1d5a226307e1350765556e05f358c62e128",
+          "index": 2,
+          "seed": 307511184,
+          "request_sha256": "fd2c87ca20c4d98c7a213aa0574b6d7fc4f671bb63ddc4c7bcf27fca4fa2fee8",
+          "response_sha256": "9e83384c37031f96e524f03cccac33a6b9bd8008a0e6f1476fb68d07f56b0b8d",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, persisting with repeated grasp cycles and repositioning can eventually succeed if the object remains accessible.",
+        "next_check": "Observe whether the object is still within the workspace and not obstructed after multiple failed grasp attempts."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization and repositioning phases indicate that initial grasp or release attempts may require iterative refinement rather than immediate success.",
+        "next_check": "Observe whether the robot adjusts its position or grip after a failed attempt before retrying."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "When a grasp primitive reports failure despite significant end-effector ascent, verify object possession via a secondary sensor or visual check before attempting to move the payload.",
+        "next_check": "Confirm the object remains attached to the gripper after the lift phase by observing the gripper's payload state."
+      },
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a move command exhausts its step limit without reaching the commanded tolerance, the robot may be stuck or the target is unreachable, requiring a re-localization or strategy change rather than continued blind movement.",
+        "next_check": "Verify if the end-effector position changed significantly after the move command completed."
+      }
+    ]
+  }
+}

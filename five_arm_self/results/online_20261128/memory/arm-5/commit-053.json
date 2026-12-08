@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 53,
+  "input_sha256": "c1ecebf2b8f4f909a42d7bbbdf712383f18f395fd9e6538951cf041ad34e324f",
+  "prior_count": {
+    "task": 78,
+    "action": 78
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_2_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_2_3/arm-5/attempt-0001/cell",
+      "run_id": "4a559bc7-12e5-4413-9258-c440071cfc02",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "7f6553860c04d2fea1ba35222f4ebd560a7d709ba69dc5375ad9840ae9656d1a",
+          "index": 1,
+          "seed": 117236490,
+          "request_sha256": "0d587acb006bead3337c2df4f2beabf9b941e5766d5064f9bddaa014a7012412",
+          "response_sha256": "7833d2630a9d3e55cede02790994d7d50396fb478d545b21b8a25ef9cba9a55c",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "83db1008341e90330be0a713195340dbdae66864e59d6bb6e126f4d0d1d1557b",
+          "index": 2,
+          "seed": 908285512,
+          "request_sha256": "9504a9aca848c5edf2001eb1ef6dbe889acdde70efe904a186490f2c4fed0ac5",
+          "response_sha256": "4e82fc2e25994d93d027919cb00f9acb4af46c5f8d951e5d2a7ef4df93a721fd",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_2_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_2_3/arm-5/attempt-0001/cell",
+      "run_id": "2d974f19-d811-43ec-aa9b-10522302a30d",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "9d43908d0052861eb2fcd3a7dc364b6ea2a015a84e1434cef25651e14d24286f",
+          "index": 1,
+          "seed": 918596670,
+          "request_sha256": "d428edccf806a0ae229348592532adce8d08e55e82fb1faff6578bbd5f57aa8f",
+          "response_sha256": "09628f6c521ea5f17979533aa6d2dbdd7853d6c34db37a99a7ad3e65d8fac965",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "1c2179b96b01889ceed292da2319b0ecfb5a326a3b1391f9266dd21ee8302f77",
+          "index": 2,
+          "seed": 555980220,
+          "request_sha256": "283f90b7410eff2297dcf25b43dbf5cd104d5c56646f4140260467537c2cfa75",
+          "response_sha256": "7528cd773cda371ace022a2f28e6b24d8363375764de62e3d23250965f8f4547",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly reviewing reference records before localizing the target can delay the start of physical interaction.",
+        "next_check": "Observe whether the agent transitions to scene inspection or camera localization after a single reference review."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization immediately preceding a single grasp attempt supports successful execution when prior reference reviews have established context.",
+        "next_check": "Verify that the final localization phase directly precedes the physical action without intervening replanning steps."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "contact",
+        "assessment": "failure",
+        "lesson": "A contact primitive that exhausts its maximum chunk budget without reporting success indicates the interaction failed to achieve the intended physical effect.",
+        "next_check": "Verify whether the object's position or orientation changed after the contact attempt before proceeding to release."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp primitive can report success and achieve significant lift even if the final gripper opening remains above the closure threshold, indicating the object may not be securely held.",
+        "next_check": "Verify that the final gripper opening is below the closure threshold before confirming possession."
+      }
+    ]
+  }
+}

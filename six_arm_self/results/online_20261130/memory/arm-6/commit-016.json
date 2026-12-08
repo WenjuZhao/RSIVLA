@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 16,
+  "input_sha256": "9ccb154112c640dcac0a17ac7d65a68ce27758b9f955765248178dadbe150ab7",
+  "prior_count": {
+    "task": 24,
+    "action": 24
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_5_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_5_4/arm-6/attempt-0001/cell",
+      "run_id": "53cc2fc3-e213-48d3-ae9a-5e3f9cc38f20",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "678b71abcfd155d13ddfbd0aae8eab2afd58e8036eb3923cd2bbef33e214102f",
+          "index": 1,
+          "seed": 672468705,
+          "request_sha256": "3266b991c7f078281c55fb1ed41f07ffe2276e812d1b1fd0d5720a6a1cde4807",
+          "response_sha256": "7b55cfa34b14f2298cd13709466521cbdee59e0a89c9a9f08450835cec10164a",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "8cbbf351ae173e54bb1a22642a72ee17c50577eb04768d9509ca0f97e0cf9cfc",
+          "index": 2,
+          "seed": 634734839,
+          "request_sha256": "c21184bcadbfa95285aac89da657871dba6c72a95cc482c5779090d1e197b038",
+          "response_sha256": "8808bd3de101ba90c5b26980c447714ecc0fe25dcdf3060530f8d2f2ea713342",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_5_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_5_4/arm-6/attempt-0001/cell",
+      "run_id": "b9d91db1-b6e8-4f86-b189-51413911624e",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "bd67b5102bfd8eb9662ba47a58286a6b00551c381b07d3f5cd9da58c4dbad3d9",
+          "index": 1,
+          "seed": 1472030941,
+          "request_sha256": "204f24c5d2f562cdb407b5643e781085ba1e0d0136be09c8107e9e78005ad09b",
+          "response_sha256": "7c69550bcccbeac3956b4cbe4710366a9f8edfb8caf753a5350c996a23ad3884",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "a39d57d1b9a8b847a4f3b2bbe7c3e0e759e0e0f6014b1a31582c077dd583685c",
+          "index": 2,
+          "seed": 1657329746,
+          "request_sha256": "b2f7f5506533db9c66b97344dcba05506ede2ec4710ef16e2454db43a4a1595e",
+          "response_sha256": "bb4f37edc2f91bb936a309a43982d66423d1c13ffb3b0aaa5148101f1d24c676",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Persisting through repeated repositioning after a failed grasp attempt can lead to successful release when the initial approach was insufficient.",
+        "next_check": "Observe whether the object is securely held before attempting release after multiple repositioning cycles."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, alternating between repositioning and grip adjustment is a more effective recovery strategy than repeating the same grasp motion.",
+        "next_check": "Observe if the robot changes its approach (e.g., repositioning or adjusting grip) after a failed grasp attempt rather than immediately retrying the identical grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "A transport move that exhausts its maximum step budget without reaching the target distance indicates a path planning or collision avoidance failure.",
+        "next_check": "Verify that the final distance to the target is below the success threshold before proceeding to the next action."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports failure with a final gripper opening wider than the closed threshold indicates the object was not secured, requiring a re-localization and re-grasp attempt rather than proceeding to transport.",
+        "next_check": "Verify that the final gripper opening is below the closed threshold and the lift height exceeds the success threshold before initiating a move."
+      }
+    ]
+  }
+}

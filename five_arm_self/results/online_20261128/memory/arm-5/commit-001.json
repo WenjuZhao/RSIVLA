@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 1,
+  "input_sha256": "8455c5aca0d0ccbaf7f1812b2b1c9a868c1463138579d0ac3e1c717ed3cb9cff",
+  "prior_count": {
+    "task": 0,
+    "action": 0
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_0_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_0_3/arm-5/attempt-0001/cell",
+      "run_id": "de6e3e38-c674-4d16-81a3-af27a2cce7ad",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "56adc59054b26d66c359e03433242facfa794a95709c7dc8a312f2076ecdccf6",
+          "index": 1,
+          "seed": 250043792,
+          "request_sha256": "140ec221a9be3d074889396d17383b5a1ad1e2020c1803999ef46289945f1ba5",
+          "response_sha256": "217c644a4fe3a09662e9be8121a334d5979d1c900318fd8703e66b35137d3c9f",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "f38551d72d3046e885f6a3cdf9fb779fd3d7dcf2de0b2a1604ea6d1f8018aa0d",
+          "index": 2,
+          "seed": 1327922818,
+          "request_sha256": "332083b441e9888a376efc1ec9a2ff710f278ca7092793d3ecc2e95dbaeab1c3",
+          "response_sha256": "606a0ecea07668f3b2fcf6b2d41eada927e99013ecee990167029106f477e7fe",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_0_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_0_3/arm-5/attempt-0001/cell",
+      "run_id": "d075300c-b455-494b-a458-dc5cea6350d2",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "43948329da3220626d6c4fadb6e2bc87adc22870fbce597279a1a5ed40fceb67",
+          "index": 1,
+          "seed": 881505025,
+          "request_sha256": "0a76771ca90ef47f89da1d111c17aed0321fa77e9259dd663e2a37c165862503",
+          "response_sha256": "8cad165b62c7ad8c560577328ba89c318e9ad7649b2ea1ba043278c0a1ba1f5d",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "9a57a64800f001cc4d457c6e631036c0bf121458da85703c3bfd7d73bce4d236",
+          "index": 2,
+          "seed": 1290972465,
+          "request_sha256": "1c6107621b392aa1b0d202bea472c9696011f82c5b6edacdf36b39661802066c",
+          "response_sha256": "e4e110d602de6f8347e3ae796c840c94b3b4df27afa053ca2839fd4ad92c2e80",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before the first grasp attempt provided a stable basis for subsequent repositioning cycles.",
+        "next_check": "Verify that the robot maintains a consistent visual lock on the target before initiating the first physical interaction."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before and between grasp attempts supports successful manipulation when initial positioning is uncertain.",
+        "next_check": "Observe whether the agent re-localizes from camera after a failed grasp before attempting again."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that exhausts its maximum chunk budget without completing descent indicates a failure to secure the object, requiring a re-localization or approach adjustment rather than a simple retry.",
+        "next_check": "Verify if the end-effector completed the descent phase before the chunk limit was reached."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that exhausts its maximum chunk budget without closing the gripper below the threshold indicates a failed contact or slip, not a successful hold.",
+        "next_check": "Verify that the gripper opening decreases significantly during the descent phase before attempting lift."
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 61,
+  "input_sha256": "ba9e506524b812a16303d440af75065c7e4caac644570746bef01435de8ae64d",
+  "prior_count": {
+    "task": 86,
+    "action": 86
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_0_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_0_4/arm-6/attempt-0001/cell",
+      "run_id": "6ffbb594-cd3f-427e-bd62-4f9546c8c89f",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "07311996eac34047fcb45e0e605af40abfec9c0503c3d988526395e8487efca0",
+          "index": 1,
+          "seed": 975110395,
+          "request_sha256": "0271d337103d938819fb8bc3e88d85a2650bcd1b3ef13d0c13e85b8e5d662e5c",
+          "response_sha256": "574c53810a8586e73f960461a43ebd5ac20ebae2a2124d5ffffb1da3217a0859",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "819d0be30595e3cafbe8ce06b60e627ebf44590c7c557f34bdee1c2859bd2526",
+          "index": 2,
+          "seed": 1219083127,
+          "request_sha256": "5c3912b2105de72fbf9c337642c8125a0dc17eee059626fd03e99121f619f63c",
+          "response_sha256": "c1cc5466309ee894b2e9e6752585adda246bccd657e4cdf5ae4b40ab88b033cd",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_0_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_0_4/arm-6/attempt-0001/cell",
+      "run_id": "24bb0991-81c6-49ad-bd0c-0352e41eedcb",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization phases following initial reference review indicate that repeated visual confirmation is a viable strategy for stabilizing target position before physical interaction.",
+        "next_check": "Observe whether the robot maintains a stable visual lock on the target during the longest localization phase before initiating the grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive that reports failure but achieves significant lift height may still have secured the object, so verify possession via visual observation before concluding failure.",
+        "next_check": "Check if the object is visible in the gripper after the lift attempt."
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "wave": 52,
+  "arm": 3,
+  "input_sha256": "f8687fd3f6e61cc6b52a1885341c4132877efff92ab697a95e27abcae31319f0",
+  "prior_count": 78,
+  "sources": [
+    {
+      "cell": "libero_object_lan_1_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_1_3/arm-3/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "76c5c1f0-5c55-4d58-9b58-186c8a147d37",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    },
+    {
+      "cell": "libero_object_object_1_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_1_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "bf40abe8-b63c-4aa0-9cdd-96de5819cd3a",
+      "status": "ok",
+      "reflection_sha256": "fe335d1ba59183c98c37699e61e5760cb0b64da5ff63b68d61defb0c5141e6e6",
+      "request_sha256": "e02047c8c6094c01fa00848d1db89593a73d4b0dbde6383590f056cf09b1c8e4",
+      "response_sha256": "3d20cbe2fd6475bc6e65893e93716143dfe035d9d60823413101b13058b14063",
+      "seed": 1536606343
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When an initial grasp attempt is followed by repositioning and a second attempt, the strategy of retrying after adjustment is effective for securing the object.",
+      "next_check": "Observe whether the object remains in the gripper after the second grasp attempt."
+    }
+  ]
+}

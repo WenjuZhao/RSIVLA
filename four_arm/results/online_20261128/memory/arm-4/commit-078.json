@@ -1,0 +1,44 @@
+{
+  "wave": 78,
+  "arm": 4,
+  "input_sha256": "1603644c97a0593172a42b9c332808468b8a489f095c9cbf54829dfb10918713",
+  "prior_count": 114,
+  "sources": [
+    {
+      "cell": "libero_object_lan_7_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_7_5/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "e66888f8-e983-4527-8a8d-876d9ead49d0",
+      "status": "ok",
+      "reflection_sha256": "f8ec2b8fc673c330b1f765c059b452342751eede375277aea6207d266308f73e",
+      "request_sha256": "94d424ad251e7061b500b05c57c1d60c27b57e07089d8f720dea6fd9c1129e59",
+      "response_sha256": "39f7d54a577ab387b7a011c0807ad929a885128ad4439f564009da56ef955d11",
+      "seed": 1594275940
+    },
+    {
+      "cell": "libero_object_object_7_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_7_5/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "0a3d83d0-3706-4263-ba82-230ea80a655b",
+      "status": "ok",
+      "reflection_sha256": "8b21a176ae1e6a423f99414fb03ac9889db2b7b7c65d6e2d3dd74ce948b853d3",
+      "request_sha256": "123641e4a47d337096b110562e0d0682d1234802c57507bf72a4aa06a74e16fc",
+      "response_sha256": "bb9ff944ede9b4283ae35042a859b4b5d7cb34ccd31e855c8ca73875c65094d2",
+      "seed": 407626903
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "localize",
+      "assessment": "failure",
+      "lesson": "When segmentation fails to produce a valid mask, the system should not proceed to back-projection without first re-acquiring a clear visual observation or adjusting the localization strategy.",
+      "next_check": "Verify that a valid segmentation mask is obtained before attempting coordinate back-projection."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move action exhausts its step budget without reaching the commanded tolerance, the end-effector may remain significantly distant from the target, requiring a re-localization or corrective move before proceeding.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating the next action."
+    }
+  ]
+}

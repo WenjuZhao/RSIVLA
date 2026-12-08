@@ -1,0 +1,19 @@
+# Install from the reproduction directory using Python 3.11.
+# python3.11 -m venv .venv-planner
+# .venv-planner/bin/python -m pip install -r requirements-planner.txt
+# The simulation and policy run in separate processes.
+openai-codex==0.171.0
+openai-codex-cli-bin==0.171.0
+# The historical RPent server uses the MCP 1.x list_tools decorator.
+mcp==1.30.0
+httpx==0.28.1
+# Local Qwen uses RPent's multimodal API loop and an OpenAI-compatible client.
+pydantic-ai-slim[openai]==2.71.0
+openai==3.57.0
+uvicorn==0.54.0
+prompt-toolkit==3.0.53
+numpy==2.4.6
+scipy==1.17.1
+imageio==2.38.2
+imageio-ffmpeg==0.8.1
+pillow==13.0.0

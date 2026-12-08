@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 71,
+  "input_sha256": "9a30290982836b3a50b2181a88ca028d5e4a69be08050d876bed4f2021c78f21",
+  "prior_count": {
+    "task": 102,
+    "action": 102
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_0_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_0_5/arm-6/attempt-0001/cell",
+      "run_id": "c7b51a7a-f89d-4ae6-b7b6-5376ed26b4a5",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "6357fb48423f5f6aea678c0cdd899156a3ee31a62815f8c0f68c96fdf7258d4d",
+          "index": 1,
+          "seed": 925159916,
+          "request_sha256": "20e7a215711ec0366922e99b1b7ed665f01a0f3c3b84a400b62888dc50868a24",
+          "response_sha256": "b27e5da9c22117965b08e69ba26f51e2108a2781456798561c125fd52fd06630",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "efae81be2281b7b96c5c0c8a1b90945f70b77ebb11c684446c2df820b328fa9e",
+          "index": 2,
+          "seed": 1790254620,
+          "request_sha256": "f8b876df541ea7ccb01aab04f8cf7ff44f26039d2e8b57255e3d1c77c8179c96",
+          "response_sha256": "610dfd9b2f8b27c6eae7a16b3a26a42ba3ebcd5e5fd093565c158fecded92fec",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_0_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_0_5/arm-6/attempt-0002/cell",
+      "run_id": "dad4b50f-20a7-4e1d-8a15-7df3721be1b6",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization before the first grasp attempt helped establish a stable reference for subsequent manipulation steps.",
+        "next_check": "Observe whether the robot performs multiple localization steps before its first grasp attempt in a new episode."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "Repeated grasp attempts that report failure despite significant lift height indicate the object was not securely held, requiring a re-evaluation of grip stability before proceeding.",
+        "next_check": "Verify that the object remains attached to the gripper during the ascent phase by monitoring for unexpected drops or changes in end-effector load."
+      }
+    ]
+  }
+}

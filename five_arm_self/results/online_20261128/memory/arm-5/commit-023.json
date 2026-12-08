@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 23,
+  "input_sha256": "9657b7aa1237d5839904191a956738bd023a05c97bec33c08730535ae7b0c951",
+  "prior_count": {
+    "task": 35,
+    "action": 35
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_2_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_2_5/arm-5/attempt-0001/cell",
+      "run_id": "0c4a8dc5-83e9-41d0-87c6-b952f58335b4",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "cea3ee090b4061ad093868e8add861b894cfad119c35fadeaa03ad1f09172d38",
+          "index": 1,
+          "seed": 529588454,
+          "request_sha256": "da8c262b747aaa7d6d8b39bd91739dc5e15e4d63cc47a521aad1116dcf4192da",
+          "response_sha256": "1db1be7af6b15835366807cc199f5a0caa72aeba52b68365f52bd61c88fd8581",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "6bdb5070e1ca15d78707b4293b3635a870bd23918f38b247edc3fbf28e9c689f",
+          "index": 2,
+          "seed": 971512176,
+          "request_sha256": "15c9be4b5b102340ae063adb154ef4711b413969b0494e5f4e4ace51deed7598",
+          "response_sha256": "32995b24df9e13807c789a6dcb3266580f9a07fc465ca31c0c6a9009bae0ad5c",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_2_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_2_5/arm-5/attempt-0001/cell",
+      "run_id": "f6822d4a-3639-4c32-86bf-bc55fe21d83d",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When an initial grasp attempt fails, re-localizing the target before the second attempt is more effective than immediately repositioning without new visual data.",
+        "next_check": "Verify that a fresh camera localization step occurs between consecutive failed grasp attempts."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that exhausts its maximum chunk budget without achieving the required lift height indicates a failed manipulation, even if the end-effector ascends.",
+        "next_check": "Verify that the object's vertical displacement exceeds the lift threshold before concluding the grasp is successful."
+      }
+    ]
+  }
+}

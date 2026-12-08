@@ -1,0 +1,35 @@
+{
+  "wave": 41,
+  "arm": 4,
+  "input_sha256": "4d699dc703b2ee2a85749de50232e30508172f703d0e283024197cacfeae64fe",
+  "prior_count": 66,
+  "sources": [
+    {
+      "cell": "libero_object_task_0_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_0_7/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "3d2a25bd-0a4e-4aff-81fe-292ca8b8f116",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    },
+    {
+      "cell": "libero_object_swap_0_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_0_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "71cc897e-299d-4ce6-830b-931e89a70f2c",
+      "status": "ok",
+      "reflection_sha256": "228f190df9d300925d02d819341b2dc86ae3dbe177780e97aa184b37969c6a98",
+      "request_sha256": "af8d7b52df5b5f7b9aae9209e75474827cd68398833ad57894ba4fcf395c03ee",
+      "response_sha256": "a901609093b6b472d0f071199b0e83fd882ee5125a0dbc86b16d334e62109fc1",
+      "seed": 396503050
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "localize",
+      "assessment": "failure",
+      "lesson": "Repeatedly executing identical localization operations without verifying target identity or updating the plan leads to inefficient resource consumption.",
+      "next_check": "Confirm that each localization step yields a distinct, valid target coordinate before proceeding to the next."
+    }
+  ]
+}

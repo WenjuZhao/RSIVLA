@@ -1,0 +1,44 @@
+{
+  "wave": 62,
+  "arm": 4,
+  "input_sha256": "58991c8df482cb386344de0b6ab36fb7e40906b5c8fa5fa0160b3563f831d6b2",
+  "prior_count": 93,
+  "sources": [
+    {
+      "cell": "libero_object_lan_1_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_1_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "fa9b94fd-164a-4f51-b0d6-425169e3c018",
+      "status": "ok",
+      "reflection_sha256": "0a387696773f307882db5036d5b1f75580242f2ee3f2425c9cc8c6f85cc0b652",
+      "request_sha256": "be7fd90e84207cedba7aede6210d6e8d6c25a80e24c0ab40ee113e85e743c5be",
+      "response_sha256": "dca509ace7764084d2d6955fe2d24bb450a2ff31ed995c7da768607abf97e41c",
+      "seed": 143575457
+    },
+    {
+      "cell": "libero_object_object_1_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_1_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "40cff478-ce4a-4144-9264-211832b0941f",
+      "status": "ok",
+      "reflection_sha256": "71cb9445431e87849e4b03887ea284425e7448b5906b07c6170f426a5ac9a666",
+      "request_sha256": "70ccb90970e279a6981950c0196bcf69c54e650bf0cdd785e3b9682055a0586b",
+      "response_sha256": "13912833a5cdebc02724c0361a841bc01b8742c35bf05083c8bcdfd2751f07a0",
+      "seed": 930592327
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "Retrying segmentation after an initial failure with a low confidence score can yield a valid localization for subsequent actions.",
+      "next_check": "Verify that a second segmentation attempt produces a mask score significantly higher than the initial failure threshold."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "Retrying segmentation after an initial failure with a low confidence score can yield a usable localization for subsequent actions.",
+      "next_check": "Verify that a subsequent localization attempt produces a higher confidence score and a valid mask before proceeding to motion."
+    }
+  ]
+}

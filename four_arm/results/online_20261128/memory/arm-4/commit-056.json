@@ -1,0 +1,35 @@
+{
+  "wave": 56,
+  "arm": 4,
+  "input_sha256": "11cb1bece46fad3e8bb1e6ae52975acd30909258619e9ca310b060e2dc15592a",
+  "prior_count": 85,
+  "sources": [
+    {
+      "cell": "libero_object_lan_5_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_5_3/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "56a21d8c-791e-42b1-be8e-7e13c196196a",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    },
+    {
+      "cell": "libero_object_object_5_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_5_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "6fc1578b-dfb4-4eb9-8054-4b64bc6372a6",
+      "status": "ok",
+      "reflection_sha256": "0573a6664ab47ee0b1283d3f35579bb779aa499a8aadcc37fbc1134c49d0db05",
+      "request_sha256": "78e164cae4bfbc54fbcfc6dea09456ef3ba7e2dcd12737bc965601d7270634fa",
+      "response_sha256": "b75a92a2ae25da7a3bdba4445f0da268bf7984be85b76695bdb860cf28e73871",
+      "seed": 301694833
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure but shows significant lift and closed fingers may still have secured the object, so verify possession before abandoning the attempt.",
+      "next_check": "Check if the object moves with the end-effector during a short lift test after a failed grasp report."
+    }
+  ]
+}

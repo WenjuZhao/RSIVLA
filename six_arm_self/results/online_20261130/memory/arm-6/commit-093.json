@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 93,
+  "input_sha256": "8e452648fd3e56c8aaf02fc3eb5d7ed4c0757835b4e297d74cb275feb4eaac13",
+  "prior_count": {
+    "task": 125,
+    "action": 125
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_2_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_2_7/arm-6/attempt-0002/cell",
+      "run_id": null,
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_2_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_2_7/arm-6/attempt-0002/cell",
+      "run_id": "644e1b78-09e7-4b4a-86ee-10d121f5e754",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "2dc113fdca150abb2dd76619a2af32cfc8e746a3e7ca87af6f66a02923ae86ce",
+          "index": 1,
+          "seed": 1991947365,
+          "request_sha256": "de7afba54376b13758b093c835854ec3df753bac1cfe36e9e9b9419afc4cd75b",
+          "response_sha256": "79d272378d76eb3afe865ce2ed54f072496dbc6610c5e3d073c2feb55ece7925",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "88a77ff4b542148e22b16c7a31df18204f3424772842bbc2f4ea48fca7430903",
+          "index": 2,
+          "seed": 2062073222,
+          "request_sha256": "690ac747eb9aa4cdcbe5a8eccbf8d99e8b21688423e4e66bdddc9812445c968c",
+          "response_sha256": "810c98ce29d86cf4f6e472dfd9d7cb85af4fae41ac8f691b092b4a70ec6fc50a",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When a grasp or release attempt fails, prioritize repositioning and re-localizing the target over immediately retrying the same manipulation action.",
+        "next_check": "Observe whether the robot changes its approach angle or distance after a failed manipulation before attempting the next grasp or release."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "failure",
+        "lesson": "A failed segmentation attempt with a low confidence score indicates the target is not currently visible or distinguishable in the current view.",
+        "next_check": "Verify if the camera angle or lighting conditions changed to obscure the target before attempting further localization."
+      }
+    ]
+  }
+}

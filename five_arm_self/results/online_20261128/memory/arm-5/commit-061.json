@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 61,
+  "input_sha256": "1664e257a37ec0a29d2c0e8fa54d98376c0db473b19c498eff90fd326851c025",
+  "prior_count": {
+    "task": 89,
+    "action": 89
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_0_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_0_4/arm-5/attempt-0001/cell",
+      "run_id": "7c3251d7-b5a2-4346-ad30-a0aa73705647",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "e9dd6a4486e5407856966b6c5b5df1363bb55e8cfd6b04ff62c40ca5ff94fbbc",
+          "index": 1,
+          "seed": 975110395,
+          "request_sha256": "b5faa936bbb1b22b9151409cdde7617b54bd1866070151428be7fed47ae0d20f",
+          "response_sha256": "984138806e63687586cc2ee5f3f87744ae344408028c391c1229880a338e6ad6",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "afb5618b9ba77ab25fdfab10582d7178be9d45ca2ae66e547f0687921d045678",
+          "index": 2,
+          "seed": 1219083127,
+          "request_sha256": "4e083cc3b44760ecc3fd6d13081c9e22676e15156efaf3a1701b7c8665fe6083",
+          "response_sha256": "0de596314f8666b150f39f0ee15ce321ea224fa4ac74752afc41cfef1dc9a018",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_0_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_0_4/arm-5/attempt-0001/cell",
+      "run_id": "9f250f01-874c-4173-b22a-ff1c3518f345",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "414e470c07747890b84ef7294c7d3df31bad1a870a2e099c0bb2830f00a9571d",
+          "index": 1,
+          "seed": 1643780304,
+          "request_sha256": "73fb936fd2e32d3a6039696704451cbce246d99e013ca1fb5a594ea0aa1590fc",
+          "response_sha256": "71cabd86d3363b3895b2b9c6c94834086513f68eac5ed976dcfc21b0f1673f96",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "413b1cc3e31a98ce47c7072f840f789d0ae70c88162ea430bcc992e0018c9886",
+          "index": 2,
+          "seed": 40599981,
+          "request_sha256": "4e5d72590191f82d3de73775168e7ccf9df76de71be1fc4ecfb3098686afd19d",
+          "response_sha256": "2006da1e19fdabb170d14886c3bd6206816e4fc52dd0717d332d5000147ff1ba",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization before the first grasp attempt helped align the approach with the target's current position.",
+        "next_check": "Observe whether the robot performs multiple localization steps immediately before initiating a grasp."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, interleaving repositioning with fresh camera localization before retrying improves success over repeated static grasps.",
+        "next_check": "Observe whether the robot re-localizes the target after a failed grasp before the next attempt."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports failure despite significant lift height indicates the object was not securely held, requiring a re-grasp attempt rather than proceeding to release.",
+        "next_check": "Verify the object remains attached to the end-effector after the lift phase before initiating any release motion."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that exhausts its maximum chunk budget without completing descent indicates a failure to secure the object, requiring a re-localization or approach adjustment rather than a simple retry.",
+        "next_check": "Verify if the end-effector completed the descent phase before the chunk limit was reached."
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "wave": 79,
+  "arm": 4,
+  "input_sha256": "8d00f1209f46ff611521ab04160697b2d09716c618b3742a1036a3019ed2344d",
+  "prior_count": 116,
+  "sources": [
+    {
+      "cell": "libero_object_lan_8_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_8_5/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "422fc78b-a866-4ce1-b4a4-2c7bf622cb93",
+      "status": "ok",
+      "reflection_sha256": "953bcdaa61129e97a573875b85980f2901d2c99b36691a2e149ea6847aebb193",
+      "request_sha256": "5da68b9b5ea0c3f6124896f7fca0ae57ed7fc1c6e5a9c35c02f34a5b6c13b823",
+      "response_sha256": "7bf1602d0139b7e9debc034fc5a58e1f3e5dace389cb9dc626b5d08dc0001906",
+      "seed": 1675291465
+    },
+    {
+      "cell": "libero_object_object_8_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_8_5/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "2aee931f-fe6e-44cc-9d8e-1e2681449517",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "localize",
+      "assessment": "uncertain",
+      "lesson": "A low segmentation confidence score may indicate a degraded or ambiguous target localization that could compromise subsequent grasp planning.",
+      "next_check": "Verify if the low-confidence segment corresponds to the intended target or a background artifact before proceeding to grasp."
+    }
+  ]
+}

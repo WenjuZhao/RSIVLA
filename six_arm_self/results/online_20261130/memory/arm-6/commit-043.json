@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 43,
+  "input_sha256": "6ac68b0b20f0d651d664f5ad89b2cded75c455aa40d33fca6b458b485be649eb",
+  "prior_count": {
+    "task": 59,
+    "action": 59
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_2_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_2_7/arm-6/attempt-0001/cell",
+      "run_id": "6281b118-ea2c-47a0-a896-c8dcd0b66bd8",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "74ab95258197a610042424cad2d6b8cce7b9d40aa5d7c8fd40149a6ec8b9364e",
+          "index": 1,
+          "seed": 993678924,
+          "request_sha256": "67e4c4dd432dda3ef6bcc24afd67758c106b24f7f8d3c1ecb915a214413408ed",
+          "response_sha256": "8206e6ad12eefd4284431dcc12c2d62d3c433546dd459f88dd1d74d264e074ad",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "43572aaab569907caea8dd90bdb8baac2182f5a4ca63eb70d37865bba69d0a27",
+          "index": 2,
+          "seed": 2086496794,
+          "request_sha256": "1d70182eaea6b73b40dd8cd2a1e5d621204803dc3693cff1204d02fc1c1e033a",
+          "response_sha256": "543ceeb7e345d9f32b6fcc87f4a75919aca2f27322bc36a11dbc432bb2887134",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_2_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_2_7/arm-6/attempt-0001/cell",
+      "run_id": "8bfceb82-8fd4-4c72-9396-22e4ef021dbd",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "b8d0a98451d3b510a8191853f38a7ff94e7d2c55177b1446a4ea99cbe4868e51",
+          "index": 1,
+          "seed": 1325667775,
+          "request_sha256": "691be60ae3b3cfa201b350a2ea7984e6b9e8cd0d2e210e6278b990e5df227cea",
+          "response_sha256": "cfd31c960f6e5292bbe47232a10c1ba5bee8cb43acb41d35f3757ca528ade9c1",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "c8c5af03376671fed4451bde25aaaff97430a3aa2ab7e9ffb8a8d1d484b14876",
+          "index": 2,
+          "seed": 749317572,
+          "request_sha256": "f9e5f99e154651415e4dbd552b61a3b0459d6ab60d337e2929c39bf70cebd47d",
+          "response_sha256": "c9fb31948bce2b064d0879c3e4bd8236f6e95874e32eb614bef1dccc9fa7d2bb",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp and release attempts fail, alternating between repositioning and grip adjustments allows the system to recover and complete the task.",
+        "next_check": "Observe if the robot successfully transitions from a failed grasp to a successful placement after multiple repositioning and grip adjustment cycles."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick-and-place sequence.",
+        "next_check": "Verify that the object remains visually tracked and stable in the camera feed immediately before initiating the grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a move command exhausts its step budget without reaching the commanded tolerance, the subsequent release may occur at a significant distance from the intended target.",
+        "next_check": "Verify that the final distance metric is within the commanded tolerance before initiating a release action."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive that reports failure and indicates incomplete descent may still result in a successful episode if subsequent actions compensate, but this outcome should not be assumed without verifying object possession.",
+        "next_check": "Verify that the object is securely held by checking for consistent end-effector load or visual confirmation of the object attached to the gripper before proceeding to placement."
+      }
+    ]
+  }
+}

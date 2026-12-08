@@ -1,0 +1,44 @@
+{
+  "wave": 28,
+  "arm": 3,
+  "input_sha256": "51987d0b033be1f08bef378c9e0664dfb654838e8400742e8fd0b6957327a967",
+  "prior_count": 41,
+  "sources": [
+    {
+      "cell": "libero_object_task_7_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_7_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "a6462758-bd7d-4304-95f4-57567403a51a",
+      "status": "ok",
+      "reflection_sha256": "eb00943c9b6ff7e02b11fb6a8a068d2fae931d527bcd1682b4a2cc316612cd9d",
+      "request_sha256": "3cdfb03b843b292501462b9d7698b289a2bf8ea2462c2b7e0a7ce2659b5c3bfe",
+      "response_sha256": "7eefb558dbf5b0235f01a336e767dbb01e4e1bdb39b5e7484497593674cf95db",
+      "seed": 1974249653
+    },
+    {
+      "cell": "libero_object_swap_7_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_7_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "bd454ae5-3460-4202-9446-2c2f88a2178f",
+      "status": "ok",
+      "reflection_sha256": "c445d2525c74097fb74a74cdd92f34cc676c8bf5a00dfc22dd3e2f03379370b7",
+      "request_sha256": "128ff1b8213e89e933ced07a147a59f1842ae4868860c433087c9d06a8ebb5a1",
+      "response_sha256": "9366c745267df84a95cbd34c62ae708438070224de998b5f61a29dd244eaad39",
+      "seed": 996004645
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt provided the necessary spatial context to execute a successful pick-and-place sequence.",
+      "next_check": "Verify that the object's position is confirmed via visual feedback before initiating the first physical interaction."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive reference review before localization can delay the transition to active scene inspection.",
+      "next_check": "Observe whether the agent initiates camera-based localization after a limited number of reference reviews."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "wave": 62,
+  "arm": 3,
+  "input_sha256": "2d22ffbc1f5e6aa5633696592655249218b86ca8f68e657bd89f7b48ff2d8da7",
+  "prior_count": 92,
+  "sources": [
+    {
+      "cell": "libero_object_lan_1_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_1_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "a221a2e4-25cc-4039-a2d5-019f230cb5db",
+      "status": "ok",
+      "reflection_sha256": "aca4b31d6134bcba26f62ee8fc5bf4200f6f4a4eb35a2feaa83869fb15016588",
+      "request_sha256": "040edf7af21a888004724b39ddbe624f590b8b749c350cb82cfec33752860173",
+      "response_sha256": "8c92941c2f9af71621fadae8e9e42bd8474e23348ee82594b82408cfa870acb9",
+      "seed": 143575457
+    },
+    {
+      "cell": "libero_object_object_1_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_1_4/arm-3/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "9eae0135-74b4-4b94-aa38-4adb38f9e7a3",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with a cycle of repositioning and grip adjustment rather than abandoning the target can lead to eventual success.",
+      "next_check": "Observe whether the agent continues to refine its approach after the first two failed grasp attempts."
+    }
+  ]
+}

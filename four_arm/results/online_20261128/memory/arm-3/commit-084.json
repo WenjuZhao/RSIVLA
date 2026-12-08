@@ -1,0 +1,44 @@
+{
+  "wave": 84,
+  "arm": 3,
+  "input_sha256": "bc81ccbc86b7e88b19fdce0130a72df979e396577e85266c05330636c15ddd2b",
+  "prior_count": 123,
+  "sources": [
+    {
+      "cell": "libero_object_lan_3_6/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_3_6/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "cede202f-542f-4f8b-aa86-7e761f6c168d",
+      "status": "ok",
+      "reflection_sha256": "f2f0947e8e2c137c961dc871be53c4631e20c94d236fd0df2f695b66229cdc9f",
+      "request_sha256": "c4b678afc2120bea52a678c23b932dafb6843bbc9210df4eb4ad7246b4d52999",
+      "response_sha256": "a3e1a88913e0fc379c02a6b10676ac7ac583699333fa9f853e759986ed07eb9d",
+      "seed": 1187108309
+    },
+    {
+      "cell": "libero_object_object_3_6/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_3_6/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "8dba3cfe-d926-44ae-ab2b-1fa776cd904a",
+      "status": "ok",
+      "reflection_sha256": "963881b5c358a924e7485328bf25a0ad44f98e15471f5cbaf3f425a0ed57a679",
+      "request_sha256": "8d0da61d4097f78f1f752e2e8144f112d40c4ec6859f6c1b7331a85dc64998fd",
+      "response_sha256": "ec7ff6aba0edc28539b8d29f91dce9c6f581a5975650d0120fd5930de74595e1",
+      "seed": 1496224018
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization and repositioning phases indicate that initial alignment was insufficient, requiring iterative refinement before successful manipulation.",
+      "next_check": "Observe whether the robot performs multiple consecutive repositioning steps after the first grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before a single grasp attempt allowed the task to complete without replanning.",
+      "next_check": "Verify that the object remains visible and stable in the camera feed immediately before initiating the grasp."
+    }
+  ]
+}

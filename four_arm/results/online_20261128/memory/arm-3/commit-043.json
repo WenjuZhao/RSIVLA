@@ -1,0 +1,44 @@
+{
+  "wave": 43,
+  "arm": 3,
+  "input_sha256": "94b5539457ea9643640dccbaf994f3b98bf00a29351bc7e571ae9bf728d30a71",
+  "prior_count": 63,
+  "sources": [
+    {
+      "cell": "libero_object_task_2_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_2_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "b0316e50-2ce3-424b-83fb-2cace7cfa433",
+      "status": "ok",
+      "reflection_sha256": "f6c299957457ecda4b650e9bfa36547e64ba7730b58c13382aba97f51741cffe",
+      "request_sha256": "da3d1d4414e988dd9cc2eb720bfa3fcdfbcacbc83fd68881b0314d8e36329e70",
+      "response_sha256": "88bb8e7e4a1982d60f342a9bccf6d2649fad0aee5e27e968530af97d72c403b9",
+      "seed": 993678924
+    },
+    {
+      "cell": "libero_object_swap_2_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_2_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "a07895bc-4118-4de3-b48b-1bf095d600b8",
+      "status": "ok",
+      "reflection_sha256": "b1746ba47249ee77ce8a04fdc202276fa3908fb4d574c983958fa39a7a1a03aa",
+      "request_sha256": "faec622b358fd7ce1f7f26c0ccca6a71be74ec684cdcb58ea349ccc6b4b35498",
+      "response_sha256": "1d436318d6ef044c7de7ad762fe532f181252668aeaca3cac9b7d652598428cc",
+      "seed": 1325667775
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repositioning and retrying the grasp is more effective than abandoning the current approach.",
+      "next_check": "Observe whether the robot successfully grasps the object after multiple repositioning attempts."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before physical interaction enabled a direct and successful grasp sequence.",
+      "next_check": "Verify that the object remains visible and stable in the camera feed before initiating the approach."
+    }
+  ]
+}

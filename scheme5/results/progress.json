@@ -1,0 +1,39 @@
+{
+  "updated": "2026-11-27T22:49:03+00:00",
+  "status": "complete",
+  "planned": 200,
+  "completed": 200,
+  "successes": 141,
+  "method": "action_first_task_recovery",
+  "by_historical_task_action": {
+    "success/success": {
+      "planned": 118,
+      "completed": 118,
+      "success": 86,
+      "intervened": 12,
+      "success_after_intervention": 2
+    },
+    "success/failure": {
+      "planned": 34,
+      "completed": 34,
+      "success": 23,
+      "intervened": 5,
+      "success_after_intervention": 2
+    },
+    "failure/success": {
+      "planned": 40,
+      "completed": 40,
+      "success": 28,
+      "intervened": 5,
+      "success_after_intervention": 3
+    },
+    "failure/failure": {
+      "planned": 8,
+      "completed": 8,
+      "success": 4,
+      "intervened": 2,
+      "success_after_intervention": 0
+    }
+  },
+  "active": {}
+}

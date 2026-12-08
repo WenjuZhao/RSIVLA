@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 80,
+  "input_sha256": "c606ae992a3d963bb3de53e6546d98656f6650a2f2f4edd950d93575a9f386ce",
+  "prior_count": {
+    "task": 114,
+    "action": 114
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_9_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_9_5/arm-6/attempt-0001/cell",
+      "run_id": "07725c0c-5ede-4215-b738-a7f5b2822d73",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "3586899b2736d9eea905a5d1a8d113d0a19a5b8c83d035d9a82c01caa07b3268",
+          "index": 1,
+          "seed": 1906467324,
+          "request_sha256": "69de840e9ab12810a94bb5a6ac3b5808c1b96987df1c732a101165bd398727c1",
+          "response_sha256": "aae41792a5625a32f34984a964e3a1752ffcee0e00e85de4d475340681a9e771",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "d615f749dfde1b611299f29a8ec5e8f078b6f4d54f5dc11c8f9e48f863d30e86",
+          "index": 2,
+          "seed": 2113717992,
+          "request_sha256": "8ffba838616dfc0ca54239b3c36e49106723771b89464735bb1d98037f1c71cc",
+          "response_sha256": "788a2c03239013038cfaf058754c1de2545a082d5f787f3aeb2e4bef474044bf",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_9_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_9_5/arm-6/attempt-0001/cell",
+      "run_id": "3e631e03-b66e-4248-ab74-024a2b3ab637",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Alternating between reviewing records and looking for references before localizing helped confirm the target's location without premature action.",
+        "next_check": "Observe whether the agent pauses to verify reference information before initiating localization in a new scene."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A reported grasp success with high lift and closed fingers does not confirm object possession if the descent phase was not completed.",
+        "next_check": "Verify that the gripper fully descended to the target surface before closing to ensure contact was made."
+      }
+    ]
+  }
+}

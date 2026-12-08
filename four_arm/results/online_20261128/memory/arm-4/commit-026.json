@@ -1,0 +1,44 @@
+{
+  "wave": 26,
+  "arm": 4,
+  "input_sha256": "b8df7861f4f25e1620e1e5f9819ed91b94b17b6d53ec233669ac21a2c47dcf25",
+  "prior_count": 40,
+  "sources": [
+    {
+      "cell": "libero_object_task_5_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_5_5/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "e98c0146-3a2b-4d38-a598-1b398e47355d",
+      "status": "ok",
+      "reflection_sha256": "6075e83f28a4d96b1874973ac0d581fb3cc1d0912f31349f60415dd7a3052277",
+      "request_sha256": "c3c6c50e556ad44896f6a01735c5d3a78454a7fad0f871f15bd5ea4f8eeba4d8",
+      "response_sha256": "ff0f05ce3f6d7703fb0b54ff8d46bf3965b3c3f04f2fc1246016d86702bfbd0a",
+      "seed": 1778347544
+    },
+    {
+      "cell": "libero_object_swap_5_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_5_5/arm-4/attempt-0001/cell",
+      "verdict": "failure",
+      "run_id": "d6d18e5a-fe1f-4b19-ba78-932e5d350cf5",
+      "status": "ok",
+      "reflection_sha256": "66a1c503a80627a66f89b784808ab92bb4ff5e1cf38d039bc6bdc9e2fc0eb502",
+      "request_sha256": "76356abb3575fb6d763c341084cb41b028db4ca3a88a9599bac2b43a0f0a9f24",
+      "response_sha256": "aaeb02e01c7ee8a47cd73577aa460253424ba93445b433b4557b1542b80887af",
+      "seed": 368098211
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a positioning move exhausts its step budget without meeting the commanded tolerance, the subsequent release may occur at a suboptimal location, risking a drop or misplacement.",
+      "next_check": "Verify that the end-effector distance to the target is within the commanded tolerance before initiating the release action."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports failure despite significant lift height indicates the object was not securely held, requiring a re-grasp rather than proceeding to placement.",
+      "next_check": "Verify the object remains in the gripper by checking for a drop in lift height or a change in the object's position relative to the end-effector before moving."
+    }
+  ]
+}

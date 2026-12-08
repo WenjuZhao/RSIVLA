@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 95,
+  "input_sha256": "36dc6ef0c1879533deed426019f2b56f072ac95fe7481d4e278cacada630e340",
+  "prior_count": {
+    "task": 126,
+    "action": 126
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_4_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_4_7/arm-6/attempt-0002/cell",
+      "run_id": "1fda0722-620a-4af2-b8e2-2ea6c62125ba",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "0460b12725e1098a7862526ede562371ac30aef0c83642ea2cb8a4a1e88cfa74",
+          "index": 1,
+          "seed": 1901329908,
+          "request_sha256": "b101dbf6be8028ebb31ebf23d26704e6c453b9f795efcdb12d32416ffe09a79a",
+          "response_sha256": "366e00790ff9e5dc790bc199a1442e9d1edac4a837c43479291a071e2ff82cea",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "274214cf2ec970c2c6da924dd68b3c63972663029b9d272a883a82b1e4024e14",
+          "index": 2,
+          "seed": 763707662,
+          "request_sha256": "f1b3aae435c895a01ea868e9dff825d80dedd7482cbddc775d8326a70c44e31e",
+          "response_sha256": "148b2f78b293b3e4d5d91f8ccabd80be8d6c699f3d5299af10fa0be1f898844f",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_4_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_4_7/arm-6/attempt-0002/cell",
+      "run_id": "eb4cba49-096b-4e86-bec2-0a3fa29e3a02",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "1bcb65c3e3825305321872a2b41f9c1ac5676be07bb57cb7a9bdefc1009f6cce",
+          "index": 1,
+          "seed": 301294631,
+          "request_sha256": "ed2bd1e9438aa91d5ded256fb15e6b3a1425c27bb80b53c5d6492288b02c834d",
+          "response_sha256": "699fd192f4e34c6ea4b45e765fb2c2e407b7a6aa7dce2a6e9523f1bb41d884c4",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "7b6569815b368c673cdf243eda24ef8ada670d351f779a370e5950526b531f33",
+          "index": 2,
+          "seed": 323508170,
+          "request_sha256": "237215511676268d8bbfbd4ecba55c8a943d7b6ff55b7713642568ac09b858b2",
+          "response_sha256": "c7f3df018f52be51b55774019ac1a632cbc572769ccc98138e3f05e527310d84",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Prioritizing reference review and camera-based localization before the single grasp attempt allowed the task to complete in one physical action.",
+        "next_check": "Verify that the final grasp attempt occurred only after the object's position was confirmed via camera localization."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, persisting with iterative repositioning and grip adjustments rather than abandoning the target leads to eventual success.",
+        "next_check": "Observe if the robot continues to refine its approach after the first two failed grasp attempts."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp primitive that reports success with a final gripper opening wider than the minimum closure threshold may indicate a loose or unstable hold rather than a secure grasp.",
+        "next_check": "Verify that the final gripper opening is significantly smaller than the object's width to confirm a secure closure before lifting."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that exhausts its maximum chunk budget without achieving the required lift height indicates a failure to secure the object, even if the gripper closes.",
+        "next_check": "Verify that the end-effector ascends above the defined lift threshold after the gripper closure command."
+      }
+    ]
+  }
+}

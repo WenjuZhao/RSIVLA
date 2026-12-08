@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 47,
+  "input_sha256": "abb08244f1eba4d8c14e7ad682a162b888c8091b5d1db5936a635ff4484dd7c1",
+  "prior_count": {
+    "task": 71,
+    "action": 71
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_6_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_6_7/arm-5/attempt-0001/cell",
+      "run_id": "a465aebb-a75f-42df-92f6-01cb0fc7e705",
+      "verdict": "failure",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "eb40abb77ee17d25e5c401fed3031030af33de955edf75477ba9be25ec39d7cf",
+          "index": 1,
+          "seed": 1454323016,
+          "request_sha256": "539ac510e4be9f2c7a7a8e787b7c4d5c28c7a3da6a096c5397991394d0696b90",
+          "response_sha256": "01de59475f01fe09699b6fc373320058ee5a117a925b6bdac91c0bdabf9bef08",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "881b8bc0b1ad2f159cb7ca9dc89de3ce396cf16cb57a4c31ee24343eeccd8281",
+          "index": 2,
+          "seed": 1314949322,
+          "request_sha256": "d9fe963fa90c9e316336035c8d505c341090e23e22a0f2d17e31e7231a23b693",
+          "response_sha256": "958f02874a52188bc78a0d31e86094a5263367a108d627351c7ab2a716f36dce",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_6_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_6_7/arm-5/attempt-0002/cell",
+      "run_id": "31d5b1cc-0a8f-48c9-b231-1a693476fe5c",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "be2227c17bd787d6af641941d82149aa3cb350729155a17395add17a6a051e12",
+          "index": 1,
+          "seed": 1459639403,
+          "request_sha256": "9507d77dd0ab9251083402c419c4fb20d0814c231785b8b6bcfcff3b84abb6df",
+          "response_sha256": "9c06c73a58027a473b2f879c7410dfd0638040730fdeb505dea9dbca2f75a83c",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "a1ee716dabfe3961404f7212c550fd708bc313f0907a341a5dbf6ea60ff50d93",
+          "index": 2,
+          "seed": 2094384625,
+          "request_sha256": "9b7ba04cbe2be96592a655baa66ee7f5eca0af02c68d8256f3715aacc6cae331",
+          "response_sha256": "fc5f6931e58f9494f0959b91b7b2c267345d4ed757dc0c15e14a6c6805d6929e",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "failure",
+        "lesson": "Repeatedly cycling between grasp attempts and repositioning without a distinct change in strategy indicates the initial approach was insufficient.",
+        "next_check": "Observe if the planner introduces a new manipulation technique or reference check after the second failed grasp cycle."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before and during repositioning supported a successful grasp when the target was not immediately visible.",
+        "next_check": "Observe whether the robot maintains visual tracking of the target through repositioning steps before attempting contact."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports failure due to insufficient lift height should not be followed by a release action, as the object was likely never secured.",
+        "next_check": "Verify that the lift height exceeds the success threshold before initiating a release."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A reported grasp success with high peak lift but incomplete descent and final gripper opening above the closed threshold does not confirm object possession.",
+        "next_check": "Verify that the gripper opening remains below the closed threshold during ascent and that the object is visible in the gripper."
+      }
+    ]
+  }
+}

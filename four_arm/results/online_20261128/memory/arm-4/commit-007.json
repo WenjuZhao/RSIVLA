@@ -1,0 +1,35 @@
+{
+  "wave": 7,
+  "arm": 4,
+  "input_sha256": "2b3804106fb632b230b85be69b78af4d476ee50a3211a97dbfcdc019a923f239",
+  "prior_count": 10,
+  "sources": [
+    {
+      "cell": "libero_object_task_6_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_6_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "94c13956-b0ea-4543-8969-e96b695323bd",
+      "status": "ok",
+      "reflection_sha256": "c9f22dc401a754ea260ee14daf7d9f02fe160d5d409b84bbe077963654edebf6",
+      "request_sha256": "e35e16fea3e2ea969366bd6e7a2440cb4e16d7a03fcb78bdb08be93a409ba32b",
+      "response_sha256": "6a7a7216f8a850425a65c199d653064e5bcd0b559fdc8cd83851865d73abb5c7",
+      "seed": 1329109857
+    },
+    {
+      "cell": "libero_object_swap_6_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_6_3/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "2b2ec00c-8724-4713-ad12-2ac4124c1d94",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive reporting success with a stable, non-increasing gripper opening during ascent indicates a secure hold.",
+      "next_check": "Verify that the gripper opening remains constant or decreases slightly during the lift phase."
+    }
+  ]
+}

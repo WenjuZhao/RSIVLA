@@ -1,0 +1,44 @@
+{
+  "wave": 18,
+  "arm": 3,
+  "input_sha256": "5d6ea8faf19c12a507e18a3ed8ccf4c76ecacc49896c0f4016d74f0cd6ff2994",
+  "prior_count": 26,
+  "sources": [
+    {
+      "cell": "libero_object_task_7_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_7_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "17f9c230-d178-417e-b57e-3c13e3f665c9",
+      "status": "ok",
+      "reflection_sha256": "31d25ff847b33c7b88a91e21e3e991d87c44eaeda8c1ecf0c8d2961a644d2a36",
+      "request_sha256": "13be57bd83287c167fc53c2390d31fb1be468201207e5d75dbbd2083203aa930",
+      "response_sha256": "0512e69ded65a74d82ea4cd3c9bd38be1db3cb18d6568899c5dca9e6a2ab4557",
+      "seed": 1078971247
+    },
+    {
+      "cell": "libero_object_swap_7_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_7_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "78876977-2c35-479b-a5ba-47c7424946a5",
+      "status": "ok",
+      "reflection_sha256": "3c46fd96db444ebd6c492f955c4f8e1fce6970d740a77c0e024ee3eea8584307",
+      "request_sha256": "e73cf47c5420413e4798dbad489ec13a6ea60915e7ab093aefa4bebb3617c8c2",
+      "response_sha256": "8243c6fce621e2cbd554d052ec67adb81f0ca092c0b324b1d26a74116228b06a",
+      "seed": 441773110
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repositioning and repeated grasp attempts rather than abandoning the object can lead to successful acquisition.",
+      "next_check": "Observe if the robot continues to adjust its approach and retry grasping after the first failure."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp or release attempt is followed by a return to camera-based localization, treat the localization as a verification step before committing to the next physical action.",
+      "next_check": "Observe whether the robot pauses to re-localize the target after a failed or uncertain manipulation attempt before moving again."
+    }
+  ]
+}

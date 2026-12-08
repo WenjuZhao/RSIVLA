@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 41,
+  "input_sha256": "894dada1a9fda03f5ad7e4ce417442d7b3f03af455c211387b0ba5936d81a72a",
+  "prior_count": {
+    "task": 62,
+    "action": 62
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_0_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_0_7/arm-5/attempt-0001/cell",
+      "run_id": "84436cd2-0f43-47bc-9103-5e201e45f39c",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "5c149d835079b9688f1cc3b8169df5610fac098b781037e83a600815abd1733c",
+          "index": 1,
+          "seed": 1757537609,
+          "request_sha256": "c56b8ade85110024aa3faad98e970d7f92b13e90033cb01b5adbbdcb5b7b50a6",
+          "response_sha256": "1a1a9e712ce61061fd3cef80a31d0bf68141da35fda68a05ffb0156ef55b275a",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "5e710f04b1f8b85f0db92386ce1618cb751e7380a80bd30fbfd8dce6d60abf36",
+          "index": 2,
+          "seed": 2071739435,
+          "request_sha256": "9bc84af7287e079446cdb991b6bc1a23c90941196ff3ad7d33c5809f3f394c2a",
+          "response_sha256": "b885132ce7d17e565aa53a7c9371752d76328fd6da06256cc1a2d962c8979fb4",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_0_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_0_7/arm-5/attempt-0001/cell",
+      "run_id": "08ff23bf-0cae-4fc2-90f0-ebae92ef5c2c",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick-and-place sequence.",
+        "next_check": "Verify that the object is clearly visible and stable in the camera feed before initiating the grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "failure",
+        "lesson": "A failed segmentation attempt with a low mask score indicates the target was not reliably identified at that moment, requiring a fallback localization strategy before proceeding.",
+        "next_check": "Verify if a subsequent successful localization or visual confirmation occurred after the segmentation failure."
+      }
+    ]
+  }
+}

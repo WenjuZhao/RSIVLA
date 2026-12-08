@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 27,
+  "input_sha256": "864e2772a9c7f080f01801f4de76412d3fa897b8772049dc3c75374a8fc5c95f",
+  "prior_count": {
+    "task": 40,
+    "action": 40
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_6_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_6_5/arm-5/attempt-0001/cell",
+      "run_id": "45316578-e939-48bd-ae47-437f8c603864",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "f485b88d98719dfff71ac8496e7e5799f472a9e9da220769d62754799bcb2c47",
+          "index": 1,
+          "seed": 428519678,
+          "request_sha256": "4630a5478ad37db85c597bb31d205a873900eae6f17f3ad1119e4a9a2ed47300",
+          "response_sha256": "839fbced98fbafbee51d092d827ab7f3805d52362bd3dd4ca95daefd98b7cb9a",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "59ff9943fc6ad895bdddc26e2ec530f098eb26ce4361a80e76a9f942d06422a6",
+          "index": 2,
+          "seed": 981947646,
+          "request_sha256": "52d7be7fb47a96bcccbb3deca56125a41df5b2edc2b8af6f986c34fe516033ba",
+          "response_sha256": "c0731b756e89cc1538ad31a6cf6ff05738c3f7e230017b90d272abc15d84c614",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_6_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_6_5/arm-5/attempt-0001/cell",
+      "run_id": "8cd983b9-f75f-4834-85a6-282573b5005f",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "b2c377621fa0e27ff76c07e5477ce5989c77ae0ce389d2d2da407cce1770507a",
+          "index": 1,
+          "seed": 1855377372,
+          "request_sha256": "c96406ced1d54ab98784990faac8afbe06a272519cf628ff9a6baeb55b8d7235",
+          "response_sha256": "292dd7f6782b4ba651be1927f0eef92bd1dac490b40abdcf43a3d7ad894fdab8",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "ee079b863bbb984f2cb974b21b36c6dff9182b7a0ba61cd70384bd6cc7499943",
+          "index": 2,
+          "seed": 976494465,
+          "request_sha256": "4c569fa79b9dfea648a4a64b13f9382e523b67b3dc811b7332ceb2b500508109",
+          "response_sha256": "fa4d5fa211d5cba76fbeb3b8f4f52c30911aea5c6fadb0d52ccac68889920628",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, returning to camera-based localization before retrying the grasp helps refine the approach trajectory.",
+        "next_check": "Observe whether a new localization step occurs between consecutive failed grasp attempts."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly reviewing reference records before localizing the target can delay the transition to active scene inspection.",
+        "next_check": "Observe whether the agent proceeds to camera-based localization after the first reference review without additional record checks."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "A move command that exhausts its step budget without reaching the commanded tolerance indicates a localization or path-planning failure that should trigger a re-localization before retrying.",
+        "next_check": "Verify that the final distance to the target exceeds the commanded tolerance and that the step count equals the maximum allowed."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A reported grasp success with incomplete descent and a final gripper opening wider than the minimum does not confirm object possession.",
+        "next_check": "Verify that the end-effector ascends with the object by checking for a change in the object's position relative to the gripper after lift."
+      }
+    ]
+  }
+}

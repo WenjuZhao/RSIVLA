@@ -1,0 +1,35 @@
+{
+  "wave": 55,
+  "arm": 3,
+  "input_sha256": "e485dbf8b3aeef084fb1cd2401f8adbc204acd970304a1c9664291b356416c5c",
+  "prior_count": 81,
+  "sources": [
+    {
+      "cell": "libero_object_lan_4_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_4_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "d1c31fb6-1fca-48c7-ba10-f48802ae01f8",
+      "status": "ok",
+      "reflection_sha256": "2c36cdac6363b5cae3800932a047f0424279bb9285e0675e2f13e695ba8a0570",
+      "request_sha256": "673d65cba9f70612917c88158a244fd93f4ea6ca0b1ef34ba7e6899cacc7be35",
+      "response_sha256": "dc0943d2671b1ba1f875f1527e342ad2ca3fc7e2ed912f0a4ab9774058ced276",
+      "seed": 1916016751
+    },
+    {
+      "cell": "libero_object_object_4_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_4_3/arm-3/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "612e8181-b045-4c6d-93c0-5cd018c658f5",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing reference records before inspecting the scene can delay progress if the goal is already defined.",
+      "next_check": "Observe whether the agent proceeds to scene inspection after the first reference review."
+    }
+  ]
+}

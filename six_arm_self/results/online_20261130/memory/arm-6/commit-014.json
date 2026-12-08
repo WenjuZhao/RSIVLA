@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 14,
+  "input_sha256": "da151a475cd42ee6bda482e7146abb4750d1305e10939565f1d9ee26ca6a359b",
+  "prior_count": {
+    "task": 20,
+    "action": 20
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_3_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_3_4/arm-6/attempt-0001/cell",
+      "run_id": "7cd065c2-61c7-4c95-ba7a-abf80d06912a",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "f003c471bf938888c132618449374957c580795ee23c354465b771c2a47b15af",
+          "index": 1,
+          "seed": 1962619976,
+          "request_sha256": "893ac81d2496ce5412448072f8c7f8daf114986b95ed24db5e325aff77b730cc",
+          "response_sha256": "dfbfba9573b79ac56b355d7f0b1af588c2c49af6f30cb91ccebf9f1d018c1d72",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "3650f06313266b24e03d44915e2222557a3e93a33a217e849e675997069656d4",
+          "index": 2,
+          "seed": 66570203,
+          "request_sha256": "8e7f5535e39b839047975f9f18453fa235834d58c1d7c9f29675809c7ed4986a",
+          "response_sha256": "128a95a7b0e6446acd6595fb6710d055316ebb1c56fc9f7924e42c7a54a990e3",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_3_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_3_4/arm-6/attempt-0001/cell",
+      "run_id": "1aa89f42-5f99-416e-a04d-9ce59536a0fe",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "944e5586ac91787040746292eaf9cb8d0c0478f09f346737592823cf3c05f2e4",
+          "index": 1,
+          "seed": 883805490,
+          "request_sha256": "65fe998812e0501666b7dc099f3fd72e61adc5b3f1184c97fff0b9f32b6adf1c",
+          "response_sha256": "292dd7f6782b4ba651be1927f0eef92bd1dac490b40abdcf43a3d7ad894fdab8",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "526af300c998546606ed398951b7c97f20626bd23b173edcced09e21cc907c68",
+          "index": 2,
+          "seed": 1749880633,
+          "request_sha256": "362e486914b121e07fdf1f83215c54d64829444fa0b4f72fb9f079a0cd530bc3",
+          "response_sha256": "f768ae0e33c7ff91f66ef4e15ff67192e802b4c07c174a58bfb646eb449be783",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained reference review before scene inspection and localization supported a successful single-attempt grasp.",
+        "next_check": "Observe whether the agent transitions from reference review to scene inspection before attempting physical interaction."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly reviewing reference records before localizing the target can delay the transition to active scene inspection.",
+        "next_check": "Observe whether the agent proceeds to camera-based localization after the first reference review without additional record checks."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A primitive success report and end-effector ascent do not confirm object possession if the gripper remains open and descent is incomplete.",
+        "next_check": "Verify the gripper opening is below the closure threshold and the object is visible in the gripper before proceeding."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A primitive reported failure with incomplete descent does not preclude a successful episode outcome if subsequent release actions complete the task.",
+        "next_check": "Verify whether the object was actually lifted and transported despite the grasp primitive reporting failure."
+      }
+    ]
+  }
+}

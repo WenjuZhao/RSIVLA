@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 11,
+  "input_sha256": "feb6cdfa7cb0df3bde0d2720af37b6d9848c0a7e6c85ed5803544da2c4477770",
+  "prior_count": {
+    "task": 15,
+    "action": 15
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_0_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_0_4/arm-6/attempt-0001/cell",
+      "run_id": "f3e1b96e-9743-4323-8c40-9f756c4e3c68",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "4bf00b652d54ee1a4270ea0431d120fb8f7d9f788ee5aa6e1140d5a9e4997bf6",
+          "index": 1,
+          "seed": 1775721210,
+          "request_sha256": "3ee071360f72c2a6e684900e387e47516fdc7b23764d91beb2139f2f542d9ab1",
+          "response_sha256": "e5182495cbe75738556a03f2913ac8aa9081b4e13121fb7afe8be0aba7db35c9",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "78e4d4924d91915b31692823b8e685841917cf06f97af05d123793c1cff4ddd0",
+          "index": 2,
+          "seed": 1384185692,
+          "request_sha256": "fe6368629166c056af566fb8532f8e553c46f15f00a5ccd3b82b33ab408949a6",
+          "response_sha256": "4d8152a103a5369a92e4669fef1fa8ba9fc07d90c08d253bdc084c1a4ced9a49",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_0_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_0_4/arm-6/attempt-0001/cell",
+      "run_id": "4fb8fea8-dc6c-4503-8c4c-1414c710d110",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive reference review before camera-based localization can delay the transition to active scene inspection.",
+        "next_check": "Observe whether the agent initiates camera localization after a limited number of reference reviews rather than after prolonged review."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "When a segmentation attempt fails, retrying the segmentation operation can yield a valid mask with higher confidence.",
+        "next_check": "Verify that a subsequent segmentation attempt returns a mask with a score above the failure threshold."
+      }
+    ]
+  }
+}

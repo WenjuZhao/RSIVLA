@@ -1,0 +1,44 @@
+{
+  "wave": 100,
+  "arm": 3,
+  "input_sha256": "ebf48dedfa5d8adbd4944246fa2cf9a77aecf699cbec1874589f0a87f73a14b4",
+  "prior_count": 147,
+  "sources": [
+    {
+      "cell": "libero_object_lan_9_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_9_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "fb0758e7-372a-4191-912f-524f2be2ad93",
+      "status": "ok",
+      "reflection_sha256": "8d0149ec61b71618e256fbf48c211bf6d587f4759513efea77d30d4b4d93fd72",
+      "request_sha256": "45769367b8388e220df1ff707dfad37af9a2a321c158d9543af35a37083adc86",
+      "response_sha256": "2150189c07ab47a8b6fc1fb82c3ba8baf23429fb442a3073585083216ba19fdb",
+      "seed": 2087549973
+    },
+    {
+      "cell": "libero_object_object_9_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_9_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "1d4292b2-f2fd-483d-a94b-707e69238e2c",
+      "status": "ok",
+      "reflection_sha256": "32c33ba0471d1c871b2dd9022c0595066d96564970ce0306f500b421c3023580",
+      "request_sha256": "630b7c93e8b608325e8fb894d03f38b67d8ea457c98828d9400fd2e0e86b7659",
+      "response_sha256": "2c927aff17544416722c26e63969d2e0b4b2a9f20adbc467991dda28aaa2d323",
+      "seed": 1113202692
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick-and-place sequence.",
+      "next_check": "Verify that the object remains visible and tracked in the camera feed immediately before initiating the grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization followed by a single approach and grasp attempt efficiently resolved the task without replanning.",
+      "next_check": "Observe whether the robot transitions directly from localization to physical interaction without returning to reference review."
+    }
+  ]
+}

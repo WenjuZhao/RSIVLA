@@ -1,0 +1,44 @@
+{
+  "wave": 75,
+  "arm": 3,
+  "input_sha256": "d5fecb948665763bc5d379072f8b0cacd633059f39f7f24cbdf8ac70f4b029aa",
+  "prior_count": 108,
+  "sources": [
+    {
+      "cell": "libero_object_lan_4_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_4_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "acad2226-cfeb-4add-93e5-275ee347520d",
+      "status": "ok",
+      "reflection_sha256": "d38bf91e56ee09c5c58eba07989e209da4fd6adb25b2cc68d56a25889c9ca2b7",
+      "request_sha256": "74c7fed7abad97ab3c67ba288764ca796f7dbf92da770336845a21f842111819",
+      "response_sha256": "613e518263d56e022fe6530d4c8c1f2aa8b835e0eb72226bf77bbd0bab0dbc5b",
+      "seed": 422310651
+    },
+    {
+      "cell": "libero_object_object_4_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_4_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "1cca0562-039f-4b93-ba34-781f7715e57b",
+      "status": "ok",
+      "reflection_sha256": "6c784efa3dfc107f20c383c16dbed035edb1e449de057676492caa785e45d795",
+      "request_sha256": "8a21f03c1b6bcfc7eb9de834d3915c18041eb125ca0b18fcb5c723d3dce65f6e",
+      "response_sha256": "90381d380d75fe5a2d1529d99e13b3a1fd194f63146ca29afc073015ce1f9d6a",
+      "seed": 1493787310
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained reference review before localization can precede a successful single-attempt grasp when the scene is static.",
+      "next_check": "Observe whether the robot proceeds to localization after multiple reference reviews without intervening scene changes."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp or release attempt is followed by a long sequence of repositioning, verify that the object's state has actually changed before committing to a new manipulation strategy.",
+      "next_check": "Confirm the object is no longer in the initial location or is securely held before initiating the next phase of movement."
+    }
+  ]
+}

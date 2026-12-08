@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 16,
+  "input_sha256": "a623ba3d6bd08e089284bbf047b2f1ba776bf9d78b2f72d4d956401e046f9020",
+  "prior_count": {
+    "task": 25,
+    "action": 25
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_5_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_5_4/arm-5/attempt-0001/cell",
+      "run_id": "d4867dae-3864-4d5c-8928-f6dc3298cd01",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "e381904fe44ef212e11478e3221416f695385f97822801a8d3ac362010ea75e3",
+          "index": 1,
+          "seed": 672468705,
+          "request_sha256": "0754e4d6b55a2370e96e1839bcb5b8c5a59cfd09e92cdbb90184cac547dd3fe5",
+          "response_sha256": "c734cb3c71fdac600727706911289523dc40621422cd080e5a0c5b84f1f9c37a",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "a62f4729c3eaf203f27535dbfaeaf98d70eff96d0a976545072ccfdb79a64960",
+          "index": 2,
+          "seed": 634734839,
+          "request_sha256": "d9e1036228fa0b81ebf99033d9ccb3f1cf5089b54c7559f67b56d9d84613aa62",
+          "response_sha256": "808b1ac8065fc1fd3ad45304250f5b2870e59ec181b2f4c868934ba9ca141624",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_5_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_5_4/arm-5/attempt-0001/cell",
+      "run_id": "a9bc954c-ec32-4f3b-af32-f33b5131749e",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "bc8bc633927c30a0bfd15e0666104d0855195ed9d4ea571e45b67208a58a0ae5",
+          "index": 1,
+          "seed": 1472030941,
+          "request_sha256": "4b52cdbea00f0f851bcc4a1df2582579a3ef4d2503711944f73bd1a51082248e",
+          "response_sha256": "7d0731154b68b81b1fd05bf4852c32afea32f6d7656012ca455c204c406847aa",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "65f8b5139db2566f597500c8a17ca6343f347fa0f7e021ca520c71aeec833646",
+          "index": 2,
+          "seed": 1657329746,
+          "request_sha256": "7e3a5f527c8715020a055a64c8340b9f1ca7144346e2906fafef48c07a6c7bc0",
+          "response_sha256": "380872cff9a0d20e847e44159aba132cc37e8280ea0d8b9a46788985f419d3d5",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When an initial grasp attempt is followed by a scene inspection, verify whether the object state changed before re-localizing.",
+        "next_check": "Confirm if the object remains in the gripper or has shifted position after the first grasp attempt."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and scene inspection before localization helped establish a stable plan for the pick-and-place task.",
+        "next_check": "Observe whether the robot completes the reference review phase before initiating localization in a new task."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that exhausts its maximum chunk budget without completing descent indicates a failure to secure the object, even if the overall episode goal is eventually met.",
+        "next_check": "Verify that the descent phase completes before the chunk limit is reached during grasp attempts."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that exhausts its maximum chunk budget without achieving the required lift height indicates a failed acquisition, even if the primitive reports descent completion.",
+        "next_check": "Verify that the end-effector lift height exceeds the defined threshold before proceeding to transport."
+      }
+    ]
+  }
+}

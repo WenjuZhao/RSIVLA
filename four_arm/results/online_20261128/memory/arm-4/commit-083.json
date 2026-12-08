@@ -1,0 +1,44 @@
+{
+  "wave": 83,
+  "arm": 4,
+  "input_sha256": "4d09efe3748b3ef8f067724d9716ca121b179ceca350b4260991ea0399845a23",
+  "prior_count": 120,
+  "sources": [
+    {
+      "cell": "libero_object_lan_2_6/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_2_6/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "eb4f2aaf-8a5a-40f8-8633-713df355b18b",
+      "status": "ok",
+      "reflection_sha256": "f44da9be47b76afdb04ec833659f7416604abc0c69ea91ffd3a900eb01a1571c",
+      "request_sha256": "18dbbb9e34c3da53e02aa9f16b92a777eddf34821f518c6b6f45c8afa5d75cf8",
+      "response_sha256": "9c4b0aaf51547fb06619985b77ce13d589f4f9787d0c5ca476f6138b0e71545f",
+      "seed": 368246181
+    },
+    {
+      "cell": "libero_object_object_2_6/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_2_6/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "be520be3-812c-4d2b-aea3-52352c543392",
+      "status": "ok",
+      "reflection_sha256": "f46b4d5bed5944642be910de989628832bd1dac3ad2d7a0a3b9d97011cd787b9",
+      "request_sha256": "2cf71f22ca382e78095e0d486abc574fcedb12d81cdfc78576666395a8e60cbf",
+      "response_sha256": "e13a10d75a8ea399d81ace55d21617f45399ccd9a84439e2d7c87e9bba967497",
+      "seed": 675716935
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp is only confirmed as successful when the primitive reports success and the object is lifted above the threshold, not just when the gripper closes.",
+      "next_check": "Verify the primitive success flag and lift height before proceeding to the next step."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without completing descent indicates a failure to secure the object, requiring a re-localization and retry rather than proceeding to release.",
+      "next_check": "Verify that the descent phase completes and the gripper opening stabilizes below the closure threshold before initiating lift."
+    }
+  ]
+}

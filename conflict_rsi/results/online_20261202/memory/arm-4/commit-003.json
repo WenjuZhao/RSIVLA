@@ -1,0 +1,77 @@
+{
+  "arm": 4,
+  "wave": 3,
+  "input_sha256": "43fc53f9e875ca2afb8693c205e10441c2e222ab383a209f6c14d89d4ba8eabc",
+  "prior_active_count": 3,
+  "prior_raw_count": 3,
+  "sources": [
+    {
+      "cell": "libero_object_task_2_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_task_2_3/arm-4/attempt-0002/cell",
+      "run_id": null,
+      "verdict": "inconclusive",
+      "status": "skipped",
+      "reason": "infrastructure_attempts_exhausted"
+    },
+    {
+      "cell": "libero_object_swap_2_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_swap_2_3/arm-4/attempt-0002/cell",
+      "run_id": "d0499910-1a4a-4269-962b-ca0783b147e1",
+      "verdict": "inconclusive",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "raw_lessons_added": [],
+  "resolution": {
+    "raw_count": 3,
+    "effective_count": 3,
+    "withheld_ids": [],
+    "groups": [
+      {
+        "context": "mask",
+        "condition": "the last completed operation was segmentation and returned no usable target mask",
+        "source_ids": [
+          3
+        ],
+        "disposition": "representative",
+        "representative_id": 3,
+        "branch_sources": {
+          "retry_mask": [
+            3
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "failed_grasp",
+        "condition": "the last completed operation was a failed grasp whose ascent or lift threshold is unavailable",
+        "source_ids": [
+          1
+        ],
+        "disposition": "representative",
+        "representative_id": 1,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "move",
+        "condition": "the last completed operation was move",
+        "source_ids": [
+          2
+        ],
+        "disposition": "representative",
+        "representative_id": 2,
+        "branch_sources": {
+          "position": [
+            2
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      }
+    ]
+  }
+}

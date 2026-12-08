@@ -1,0 +1,210 @@
+{
+  "arm": 3,
+  "wave": 19,
+  "input_sha256": "3299552b2d9e7f4d6e49e6d84fb078792c65bf71cade86e3f9521ded66bf4f65",
+  "prior_active_count": 6,
+  "prior_raw_count": 27,
+  "sources": [
+    {
+      "cell": "libero_object_task_8_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_task_8_4/arm-3/attempt-0002/cell",
+      "run_id": "7dd0e274-a28b-4543-9180-034f37251b74",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "74af819aece9743dff52a35539e185d5cc1aaa70b45c12c2a4ca2dfeaf2a4e1c",
+      "request_sha256": "dc4cba19efdd34d8c20d47727c50851d4c32cbe3d76c42905519b80d33ff3004",
+      "response_sha256": "3013b6b9aef47e3aa05927843dabca482d0c1e4d5f2e5d05253ecba40d21b7ca",
+      "seed": 1522458539,
+      "raw_id": 28
+    },
+    {
+      "cell": "libero_object_swap_8_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_swap_8_4/arm-3/attempt-0001/cell",
+      "run_id": "498fc3e9-8a04-4352-9772-d76a10239c14",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "1204c1a7878e12d05387891b17a5f44ed9470ed11e53e16ea3232b4856df9c19",
+      "request_sha256": "ad94891172aec202f4b9d2566e5afd7b3f7c1929bf9f6f42fc992cf998c474b8",
+      "response_sha256": "a39c34f9ac0af5d7f2efbd507dc5a7c65f371a077bb2a484b9135ee8d224f03d",
+      "seed": 2059152075,
+      "raw_id": 29
+    }
+  ],
+  "raw_lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing reference records before inspecting the scene can delay localization and action initiation.",
+      "next_check": "Observe whether the agent transitions to scene inspection or localization after the first reference review."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repeated grasp cycles combined with repositioning can eventually secure the object.",
+      "next_check": "Observe if the object remains in the gripper after the final grasp attempt."
+    }
+  ],
+  "resolution": {
+    "raw_count": 29,
+    "effective_count": 6,
+    "withheld_ids": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11,
+      15,
+      16,
+      19,
+      22,
+      24,
+      29
+    ],
+    "groups": [
+      {
+        "context": "release",
+        "condition": "the last physical attempt was a release and placement is unresolved",
+        "source_ids": [
+          9,
+          16
+        ],
+        "disposition": "verify",
+        "representative_id": null,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": [
+          9,
+          16
+        ]
+      },
+      {
+        "context": "references",
+        "condition": "no physical attempt has occurred and the requested object's identity is unclear",
+        "source_ids": [
+          2,
+          4,
+          6,
+          11,
+          12,
+          14,
+          20,
+          21,
+          26,
+          27,
+          28
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "review": [
+            2,
+            6,
+            27
+          ],
+          "inspect_scene": [
+            12,
+            14,
+            20,
+            21,
+            26,
+            28
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          4,
+          11
+        ]
+      },
+      {
+        "context": "initial",
+        "condition": "before the first physical attempt, with the requested object's identity established",
+        "source_ids": [
+          1,
+          3,
+          5,
+          13,
+          17,
+          22,
+          23,
+          24
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "visual": [
+            1,
+            13,
+            17,
+            23
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          3,
+          5,
+          22,
+          24
+        ]
+      },
+      {
+        "context": "retry_grasp",
+        "condition": "the most recent physical action was a grasp reporting failure",
+        "source_ids": [
+          7,
+          10,
+          15,
+          19,
+          25,
+          29
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "inspect": [
+            7
+          ],
+          "reposition": [
+            25
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          10,
+          15,
+          19,
+          29
+        ]
+      },
+      {
+        "context": "held",
+        "condition": "the most recent physical action was a grasp reporting success",
+        "source_ids": [
+          18
+        ],
+        "disposition": "representative",
+        "representative_id": 18,
+        "branch_sources": {
+          "confirm": [
+            18
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "task_other",
+        "condition": "none of the more specific active task contexts applies",
+        "source_ids": [
+          8
+        ],
+        "disposition": "representative",
+        "representative_id": 8,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": []
+      }
+    ]
+  }
+}

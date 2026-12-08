@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 57,
+  "input_sha256": "4ff75c3920961dea100c75b6c3d1b0cb8cd922af6bc5d403bb6ea83e01308258",
+  "prior_count": {
+    "task": 83,
+    "action": 83
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_6_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_6_3/arm-5/attempt-0001/cell",
+      "run_id": "4c9657fd-bd44-4f18-ac80-23d93fbfdc9f",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "1d2c06e09a1fc7fb4d33372cf32117c2f9850b8da2d56d083e00ab6cecdd51e5",
+          "index": 1,
+          "seed": 1036784175,
+          "request_sha256": "0fad11186577cd2a694000da306159074bdc09dcf5c8d64955c98d9d8576f419",
+          "response_sha256": "f5de6985c3fe14b5f733553591619454e6a5b3a68a2804c2eff33194346a26b2",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "62a03bab8de652e193e78e40c3a52e931ff1accc02e64903619988d0bb3c1ce5",
+          "index": 2,
+          "seed": 1906167606,
+          "request_sha256": "e636eb4bca1b60c929c8c8d9632fcad4021949e4799b9bd4ca8404b48ea168c6",
+          "response_sha256": "db424c3057dbb2a5936aea034934d4cc037b549de28f2b1281e6b50b0b60f965",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_6_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_6_3/arm-5/attempt-0001/cell",
+      "run_id": "93795bd2-431e-4ff3-9bb2-d0c7d4e178ec",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "da7752ec0d106cf2793a87eb4d58d4004e86659922945b1305438887cb58a5c2",
+          "index": 1,
+          "seed": 1657860267,
+          "request_sha256": "a5cd3d63d9f000fab0c30931ffb993ca17e19603024e5f6dcdc9cb1774f64e46",
+          "response_sha256": "be8bbc3a555f02788461b617a968e33e38926cd1271bbf4eb46adb394fb8467e",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "cbacafd5153751b3d16b077a1b04b276984d0987ee1b2112ee503ef3b5dfd409",
+          "index": 2,
+          "seed": 1525605497,
+          "request_sha256": "e482752ab3dd01f3be324c9cdcc6c20a6cfe2bdd4e535768642fa79d462b6b1d",
+          "response_sha256": "99e6df7cb47b529e89a6dd45a0305ea6a2a873fd64bee0d4bf13b3fa563529bc",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization across multiple phases was effective for maintaining target tracking during approach and post-grasp adjustments.",
+        "next_check": "Verify that the target remains visible and centered in the camera feed before initiating each new movement phase."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive reference review before camera-based localization can delay the transition to active scene inspection.",
+        "next_check": "Observe whether the agent initiates camera localization after a limited number of reference reviews rather than after an extended sequence."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "Retrying segmentation after an initial failure with a low confidence score can yield a high-confidence localization.",
+        "next_check": "Verify that a subsequent segmentation attempt produces a high confidence score before proceeding to back-projection."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A primitive report of failure combined with a high peak lift does not confirm object possession, as the descent phase was not completed.",
+        "next_check": "Verify that the descent phase completes and the gripper opening stabilizes below the closure threshold before initiating lift."
+      }
+    ]
+  }
+}

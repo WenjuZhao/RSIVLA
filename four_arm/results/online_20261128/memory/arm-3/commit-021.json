@@ -1,0 +1,44 @@
+{
+  "wave": 21,
+  "arm": 3,
+  "input_sha256": "4b11d04f149f1c887e4c86610500eba146f3043a168523fd7f4c54ced0557b60",
+  "prior_count": 31,
+  "sources": [
+    {
+      "cell": "libero_object_task_0_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_0_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "bbf7cc29-627e-4df9-9ab9-d714f739f28c",
+      "status": "ok",
+      "reflection_sha256": "895e8e09849b4e4a115b3a13851f495f130c93c8d05afc80a8e1aa57c51cac59",
+      "request_sha256": "fb845e411a2b25b62a24f316e573583020fd27f48f7f6eb6c958a247bbfda5a2",
+      "response_sha256": "dc23b57d40904c0d980f7da75005365a447ce7855b5edea7983bf824615e10ef",
+      "seed": 1792229683
+    },
+    {
+      "cell": "libero_object_swap_0_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_0_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "fb6d6c35-7fb2-425b-965c-1dbf42efed41",
+      "status": "ok",
+      "reflection_sha256": "9628eb0b58414942294da4c385e690f56529631dd23d588a07897ac3b3b29951",
+      "request_sha256": "cb843304d1f4381eb5c349eb371ebbb30ece8728a21e1078ab488e43e78d20c9",
+      "response_sha256": "6be0faba42c5ba0e1b26f9f7d3edb0361d4da6eac629ff190a1738a9a6137918",
+      "seed": 458207498
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization attempts preceding a single grasp attempt indicate that precise positioning is a prerequisite for successful manipulation in this task.",
+      "next_check": "Observe whether the robot adjusts its pose multiple times before committing to a grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before and between grasp attempts supports successful manipulation when initial approaches fail.",
+      "next_check": "Observe whether the agent re-localizes the target after a failed grasp before attempting again."
+    }
+  ]
+}

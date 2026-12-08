@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 75,
+  "input_sha256": "25ce2f3215b730cfbf10920f524235a959b8e60d75c937c4315c4d91faed99c4",
+  "prior_count": {
+    "task": 108,
+    "action": 108
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_4_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_4_5/arm-5/attempt-0001/cell",
+      "run_id": "46a50ae8-bd12-42bf-9a5b-86cc0758ce84",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "64ddfb81c37b181d8c2ec7da4c369ccbeb6b0dcf43d26a7760bdea64e0005eb4",
+          "index": 1,
+          "seed": 422310651,
+          "request_sha256": "b44b183473fa01e9a555012d59651fd7c3eb2c8cb8022b8b53035ccd0630bb5c",
+          "response_sha256": "f923a193aafe63365d74903a61e765342a6b31eac0701254d00e14a362687b3f",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "b636ff76fc4101f931aadfed560d709d6132b1ce7ea2f0871e66f493906a01d4",
+          "index": 2,
+          "seed": 2046133454,
+          "request_sha256": "100f8f22d7d4ba9356332f39dd9bc6d708bb85fab33d8ff0860a0a1ee4616f81",
+          "response_sha256": "d6d0ee678049567e4c16897372efc20b24ca9aec04b6b373fbeda87af728325b",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_4_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_4_5/arm-5/attempt-0002/cell",
+      "run_id": "2b09e127-3b87-4c7f-b381-b844393e6312",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When an initial grasp attempt fails, persisting with repositioning and retrying the grasp is more effective than abandoning the object.",
+        "next_check": "Observe whether the robot re-attempts the grasp after a failed first attempt."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports failure due to insufficient lift height should be treated as a failed attempt, not a success, even if the gripper closes.",
+        "next_check": "Verify that the end-effector ascent exceeds the defined lift threshold before confirming object possession."
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "wave": 40,
+  "arm": 4,
+  "input_sha256": "50d9dd7ee8c81152cc021ba874a066cb9f599eccbeb61817cc5b2081a6b90290",
+  "prior_count": 64,
+  "sources": [
+    {
+      "cell": "libero_object_task_9_6/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_9_6/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "f7bf4705-4d54-40e5-9561-20f56edffe96",
+      "status": "ok",
+      "reflection_sha256": "89bde43646d0134d7f5fd424bda94d60ea00dc8fee9cb4a65814ea437ed103af",
+      "request_sha256": "45e008af4fe0b72c7ef6bd48a429ea24055a6c1141185f06bb5bbed3b40076b5",
+      "response_sha256": "4a9ac355c850e93152da8df080738eb82730f6250b75aeed5c13004056f31ec7",
+      "seed": 2055985824
+    },
+    {
+      "cell": "libero_object_swap_9_6/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_9_6/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "55de4649-2a73-40ce-b6de-a327abe7ed0c",
+      "status": "ok",
+      "reflection_sha256": "81b30b6ff63d0798daa9d631663997f1ec047856e2f47ecb6d2b085a0c316506",
+      "request_sha256": "d5a3d8455ebed6bde4ea81a570ee50db27d258cd21312d976403b7fc84bb6555",
+      "response_sha256": "5be5752c10e9ed8acd909a8aa1bf91f91f62eb54d121525a63c01148093e537a",
+      "seed": 1119863560
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that exhausts its maximum chunk budget without completing descent indicates a failed approach or occlusion, requiring a re-localization before retrying.",
+      "next_check": "Verify that the descent phase completes within the allocated chunk budget before attempting lift."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without completing descent indicates a failure to secure the object, requiring a re-localization or approach adjustment rather than a release.",
+      "next_check": "Verify if the gripper completed the descent phase before the chunk limit was reached."
+    }
+  ]
+}

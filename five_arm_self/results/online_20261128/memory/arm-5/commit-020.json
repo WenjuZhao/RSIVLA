@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 20,
+  "input_sha256": "45f65cdd354fd25f9402c9a27e3fcc8f6d8bd338bc3764816b440605985b3298",
+  "prior_count": {
+    "task": 29,
+    "action": 29
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_9_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_9_4/arm-5/attempt-0001/cell",
+      "run_id": "843f9cb1-1cf7-4778-9361-427c7b176f64",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "a207178324483a8848b91d5d155afb565fff0c7f6e67dff5cbce4c04466d780d",
+          "index": 1,
+          "seed": 579799749,
+          "request_sha256": "1d28da9a0813126466d712a31831ab909f0ac33853b50a4d32f52e6f64993e5f",
+          "response_sha256": "ff520a45bb9d413ccfd85e29b20d2ffaffa186989aef47717595b79c0d6d723a",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "749e64f57314ea4c12f8cb87350b2bad230d7e763f6550dcb3c700fe0354938a",
+          "index": 2,
+          "seed": 1719446784,
+          "request_sha256": "656bae57b8a12d0f46bd8f3eaf8bbec47932f0b2f22cf1d62d91427cf231b1c9",
+          "response_sha256": "5c7114f72035e6c02e290864e392c7b842492cb814af75ea75eb3f56c229404f",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_9_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_9_4/arm-5/attempt-0001/cell",
+      "run_id": "03eab9e9-a7ad-486f-8c0e-ba143897d819",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "393b3185c3567d7576dbcc1998d2ba3019036ba2c3511af6d8556d6ac557d570",
+          "index": 1,
+          "seed": 1233228908,
+          "request_sha256": "c994bfe5116247097f5ee8b7f230d6fff095c683103fb6a7f05afeece51627be",
+          "response_sha256": "fe1617ba097fdbdaaebbe520ef153d5462d11ad0d2c57d398f533c86d17bda75",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "9f39f5d6a414b6a86ae5711c5ce83ec1f513a5150cb7e101cc9061809eb1f749",
+          "index": 2,
+          "seed": 1863552352,
+          "request_sha256": "11bfacaf8efca003d825ddb493edf4f38aa831ba3ffbce0ec19104e22da1d0fb",
+          "response_sha256": "9f9b38cf49a162b9501d4c9e01c901f5124e45677410ffd67ebc25b170d83003",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization across multiple phases was necessary to maintain target tracking before and during manipulation.",
+        "next_check": "Verify that the target remains visible and tracked in the camera feed before initiating a grasp attempt."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before the first grasp attempt helped establish a stable reference for subsequent repositioning and contact actions.",
+        "next_check": "Observe whether the robot maintains a consistent localization phase before initiating the first physical interaction."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp primitive that reports success but ends with the gripper opening wider than the closed threshold may indicate a release or drop rather than a secure hold.",
+        "next_check": "Verify that the final gripper opening remains below the closed threshold after the lift phase to confirm the object is still held."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that fails to lift the object above the threshold should trigger a re-localization and re-approach rather than an immediate retry from the same pose.",
+        "next_check": "Verify that the object is no longer visible in the gripper's field of view before initiating a new grasp sequence."
+      }
+    ]
+  }
+}

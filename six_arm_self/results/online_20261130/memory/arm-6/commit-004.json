@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 4,
+  "input_sha256": "9396dbffa4ebbcad709628b2c25444461168cea0c1283d641e266622102ae7cd",
+  "prior_count": {
+    "task": 5,
+    "action": 5
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_3_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_3_3/arm-6/attempt-0001/cell",
+      "run_id": "18736558-1a2b-413a-b13b-5f012f4e0916",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_3_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_3_3/arm-6/attempt-0001/cell",
+      "run_id": "28399188-d8bb-4e93-91d9-8c318a1531c6",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "2fe359e79b6c12078feca9e7db215526bc464b666da83b019663e674bef94c16",
+          "index": 1,
+          "seed": 88997853,
+          "request_sha256": "4c4310b507e3102ce948bd9d90d4b4b0a6c53375cffd6b54f0c2287c4a4e75bf",
+          "response_sha256": "e29c6ff2611dce89a5551b8c5ca537fbe7bda941f8029ff134a0b9341650d755",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "b1ef4dc68ca2112933dcf9beae13ff2ec75b51dbb4c818d1d0efde4770b6f57c",
+          "index": 2,
+          "seed": 1342520227,
+          "request_sha256": "30e100bee410c3b207af9d861c334d999a0150ec4a16bd64b03db039e885727d",
+          "response_sha256": "5086686f578ef3cf83ef9427fbd3a87bfbd0ffee9a785f68b85f6e0cfe230e02",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization and repositioning phases indicate that initial alignment was insufficient, requiring iterative refinement before successful manipulation.",
+        "next_check": "Observe whether the robot achieves stable alignment in fewer repositioning cycles in future episodes."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "contact",
+        "assessment": "failure",
+        "lesson": "A contact primitive that exhausts its maximum chunks without reporting success indicates the interaction failed to achieve the intended effect, even if the episode eventually succeeds.",
+        "next_check": "Verify whether the object's position or state changed after the contact primitive completed."
+      }
+    ]
+  }
+}

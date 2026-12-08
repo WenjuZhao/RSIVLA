@@ -1,0 +1,35 @@
+{
+  "wave": 22,
+  "arm": 4,
+  "input_sha256": "8b2c1be98cd22ade009c31664b5cb0ec27d98788daabb1aeb22968239e60fcc2",
+  "prior_count": 35,
+  "sources": [
+    {
+      "cell": "libero_object_task_1_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_1_5/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "4fbb5b81-f73f-43b4-b75a-f517b6104c4e",
+      "status": "ok",
+      "reflection_sha256": "54b0041eccaea87a4b56024c1175f6a3887d5532e010b58e9b72c8e1bd49ccd1",
+      "request_sha256": "1ce3e70501d1a1ccf6f9df65379b59d37aba5bbca5e2ee828df6b60e823be708",
+      "response_sha256": "4e449133283486ecd50898678ccda2829609a0bdad4a58a7aa45647b4b6d9a6d",
+      "seed": 1456629650
+    },
+    {
+      "cell": "libero_object_swap_1_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_1_5/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "f1aa4fd8-c46e-4506-9abd-bbbde940ed68",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive reporting failure despite significant end-effector ascent does not confirm object loss if the subsequent release action successfully terminates the goal.",
+      "next_check": "Verify whether the object remains in the gripper or on the target surface after a failed grasp report by checking the final release state."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "wave": 35,
+  "arm": 4,
+  "input_sha256": "63a21f1030dedb40620c960298499afa87ed77f136f68ea175b803174d6ee398",
+  "prior_count": 56,
+  "sources": [
+    {
+      "cell": "libero_object_task_4_6/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_4_6/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "78630582-ed67-40f1-816f-5cba99552d7b",
+      "status": "ok",
+      "reflection_sha256": "56f001a624754b570243438f1a460729cf4f280094ab2605d61efd0ae69ec058",
+      "request_sha256": "83d7f5e2f57939d062c0a22f6fce1842db2087549dfac99ab1cee98b4687f9a5",
+      "response_sha256": "a2f4f926de8a5f550284ebf8646056ae465a67e1c183e76c31919323675e864d",
+      "seed": 226259020
+    },
+    {
+      "cell": "libero_object_swap_4_6/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_4_6/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "b8957ace-cbe4-4f6a-bef3-d71333d6048d",
+      "status": "ok",
+      "reflection_sha256": "5bf3fe8d734a447523c37e0651308218025585eb1600982f53da15e4e4db5221",
+      "request_sha256": "d8a9c335c6444c64836f64ce23655ccfcd7af9e1fde821c02b8c644afaca5161",
+      "response_sha256": "923311f74c305ec9f81e4f8cec18fa41a93f233cbc1bc3fe48f85d29815d8384",
+      "seed": 890742181
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "contact",
+      "assessment": "failure",
+      "lesson": "Contact primitives that exhaust their maximum chunk budget without reporting success indicate a failure to achieve the intended interaction, requiring a change in approach rather than repetition.",
+      "next_check": "Verify if the contact primitive reports success before the maximum chunk limit is reached."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move command that exhausts its step budget without reaching the commanded tolerance indicates a localization or path-planning failure that should be re-evaluated before attempting release.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before proceeding to the next action."
+    }
+  ]
+}

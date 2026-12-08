@@ -1,0 +1,44 @@
+{
+  "wave": 59,
+  "arm": 3,
+  "input_sha256": "5de2d34aeb5705b14be67708f4fbbcde910e62bfedc16dd2297f22eaabac846b",
+  "prior_count": 86,
+  "sources": [
+    {
+      "cell": "libero_object_lan_8_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_8_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "b3ff2943-b734-4354-a691-998f2b0e5570",
+      "status": "ok",
+      "reflection_sha256": "b2f008582825c96affc104b4933dea2d64658dea3cd33ed1094fda33d64ca1a6",
+      "request_sha256": "d74b2fe4d447f210b46608ddd184b773a51dd58c0b56db7dfb59e58fe10d260f",
+      "response_sha256": "836728ef6de6f835e481d0f3de8f9c37e539b5a12be1a21d2119e49636394f4d",
+      "seed": 712385278
+    },
+    {
+      "cell": "libero_object_object_8_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_8_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "129ae7fd-925c-4bd5-81db-d1dbc84f27cc",
+      "status": "ok",
+      "reflection_sha256": "91d9a13c4956376df5a546d4b8c3f765d59fb747eafde4a546b3e57600562359",
+      "request_sha256": "457aa271dc28db48a9c77363bdae1054baa0178a6808c2999196cc0ce6eb679a",
+      "response_sha256": "5fcc24bf58697fa7b1926377d70de146054cb9d585368acee68def9f9414485c",
+      "seed": 1005829915
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repositioning and repeated grasp trials rather than abandoning the task can lead to eventual success.",
+      "next_check": "Observe whether the agent continues to adjust its approach after a failed grasp instead of terminating the task."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt allowed the subsequent repositioning phase to correct alignment and achieve a successful release.",
+      "next_check": "Verify that the object remains within the camera's field of view and the grasp attempt is followed by a repositioning phase if the initial hold is unstable."
+    }
+  ]
+}

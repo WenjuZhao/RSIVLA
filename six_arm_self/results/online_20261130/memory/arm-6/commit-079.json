@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 79,
+  "input_sha256": "18ff7021ec0d7a11de882f3ed8341776b997ce73a4f1ef4d2399389cf4b75137",
+  "prior_count": {
+    "task": 112,
+    "action": 112
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_8_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_8_5/arm-6/attempt-0001/cell",
+      "run_id": "fe031445-7722-42bb-821f-d27245ad3a92",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "3152f4b08724e4089f7129aedd8234e2db25c39eaeab284b2d5f47cabd560323",
+          "index": 1,
+          "seed": 1675291465,
+          "request_sha256": "b3b5caf25cf68d7f2180cad8108e6f31ff68a7b6a5039ef7e941ff1606b2786e",
+          "response_sha256": "0c8809ce429f69209dc13d0840084738fced507c4ac07683153f3f904dffc17f",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "80fff9bbf7311a4fcdd07ac25b08e1f0d9bfaf0694944399e4018c5a3d56d823",
+          "index": 2,
+          "seed": 569283539,
+          "request_sha256": "349d1c3eb8584a628c5fd2ae4e89c10a8b5a4e2d3731951b7282cf14a04e06f9",
+          "response_sha256": "54e6f67392182754944374d3e269d30a1139ade06eb0798f2a8c3b19c40e0ba4",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_8_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_8_5/arm-6/attempt-0002/cell",
+      "run_id": "d939dde2-c6f3-4255-9c06-0d1b3448df9b",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "1020e76fe580616672e72209fdf5a8f1fd6fbc8c0795fd178fbefdcd36800b35",
+          "index": 1,
+          "seed": 1178694689,
+          "request_sha256": "8a55e30067f5643631f3d9bb24c76fb529ee7e75c646bab3fd9a5bfcf6237c68",
+          "response_sha256": "b78213c0fc810ef7c0cc65c937df581b0b75a4e914a504d0ee6ddd8c88653946",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "fe47f349ce311a4af42ae631f2620868249a044d86b820781098cb1994d0f0c8",
+          "index": 2,
+          "seed": 1060364442,
+          "request_sha256": "92c2a032987fd03852048929023b17c362f2a0a5d5355e34edb91301d0576ba3",
+          "response_sha256": "48fdfda1be9819420d2370ce9b0d04995c31531fabbbff3366cc35be97d75d72",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization effort preceding a single grasp attempt indicates that precise positioning is a prerequisite for successful manipulation in this task.",
+        "next_check": "Observe whether the robot performs multiple localization steps before initiating the first grasp attempt."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization immediately preceding a single grasp attempt supports successful execution when prior reference review has established context.",
+        "next_check": "Verify that the final localization phase directly precedes the physical action without intervening replanning steps."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "When a segmentation attempt fails, retrying the same operation can yield a valid mask, so persistence in localization is effective.",
+        "next_check": "Verify that a subsequent segmentation attempt after a failure produces a mask with a score above the success threshold."
+      },
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "A high segmentation confidence score provides a more reliable basis for subsequent localization than a low-confidence detection.",
+        "next_check": "Verify that the segmentation mask score exceeds a high confidence threshold before proceeding to back-projection."
+      }
+    ]
+  }
+}

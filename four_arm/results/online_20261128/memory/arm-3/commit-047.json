@@ -1,0 +1,44 @@
+{
+  "wave": 47,
+  "arm": 3,
+  "input_sha256": "0f0d9ad16b13b6542e0eb5ab3e59574c62dbfea2e3376cd864580312ff06168c",
+  "prior_count": 70,
+  "sources": [
+    {
+      "cell": "libero_object_task_6_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_6_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "edb41b6c-007f-4b9a-b784-f0c8c24ebf9b",
+      "status": "ok",
+      "reflection_sha256": "419471790860169f0d04cfd50518ace5416330e83c8d1244c133270615ebf6a7",
+      "request_sha256": "febb047412b843e87c77f983bab83dfdd4135d74d533bd44712288cf49eba5fa",
+      "response_sha256": "fb9552db4a9abbdf61fff2f8cec2ed9459eafc157e1dee4c54c604a26b9fd485",
+      "seed": 1454323016
+    },
+    {
+      "cell": "libero_object_swap_6_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_6_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "932ab6dd-744c-46bf-90e3-db7163cb3201",
+      "status": "ok",
+      "reflection_sha256": "bff1f0b736fb0a56ddc9a474ce07b25ce3594e7540aa12e57ef46d7f7df0e4c2",
+      "request_sha256": "c4e88fb9326e06d1b0d96e033e5f397ad13d84cbb9c6c51d698fa409320c5694",
+      "response_sha256": "944fa7e761c4734ff9a66934c3084e59c3f763c72ae353710f4b41ed27fbc45f",
+      "seed": 1459639403
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When repositioning after a grasp attempt fails to stabilize the object, re-localizing from the camera before further repositioning can clarify the current state and guide the next move.",
+      "next_check": "Observe whether the object's position relative to the gripper changes after the re-localization step."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a release action is followed by a new grasp attempt, the planner should verify the object's current location before re-engaging to avoid redundant repositioning cycles.",
+      "next_check": "Confirm the object is no longer in the gripper and identify its new position before initiating the next grasp sequence."
+    }
+  ]
+}

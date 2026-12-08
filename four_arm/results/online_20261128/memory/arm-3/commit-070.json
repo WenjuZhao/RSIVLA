@@ -1,0 +1,44 @@
+{
+  "wave": 70,
+  "arm": 3,
+  "input_sha256": "6e8ed3b047f889eaa1102983218de511ea678d181b8f31691e4ddce37bb73748",
+  "prior_count": 100,
+  "sources": [
+    {
+      "cell": "libero_object_lan_9_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_9_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "82f29757-88c6-4450-afe6-eecda4b9b9ad",
+      "status": "ok",
+      "reflection_sha256": "a9ee3de995d8f7b709549db3812f6a788d5742e3f95c8a25f7dbe064d92c3178",
+      "request_sha256": "5db2e2b5a5175c7aec12c13623b5ddde99d68a0678acd1fff588db78725e6a2e",
+      "response_sha256": "b4979e0c3a1086f304f6cea8f48b64b084a128c5b77aa61ec1df1de8ee2edd4d",
+      "seed": 482501482
+    },
+    {
+      "cell": "libero_object_object_9_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_9_4/arm-3/attempt-0002/cell",
+      "verdict": "success",
+      "run_id": "51cef64d-98da-49d5-9764-099ad8baf0f8",
+      "status": "ok",
+      "reflection_sha256": "479ceed1c9bad6af7f408e892a608e60b7308667d2b276ffe495d68df3e90e54",
+      "request_sha256": "dbfc6f8c6f927a24e60df0f321590eccebda9105a8f48970016ddc248630d1b4",
+      "response_sha256": "0116b0ac7e203154e91af4b465e4f8af93e9ae0b974830c1b9d836ec1d56119a",
+      "seed": 2029646161
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained reference review and camera localization before physical approach supports successful execution of pick-and-place tasks.",
+      "next_check": "Verify that the robot completes a sequence of reference checks and camera-based localization before initiating any physical movement toward the target object."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extending the review of reference records before localizing the target helped establish a stable plan that led to a successful grasp.",
+      "next_check": "Observe whether the agent pauses to consolidate reference information before initiating the first localization step."
+    }
+  ]
+}

@@ -1,0 +1,3061 @@
+{
+  "updated_utc": "2026-11-26T14:51:15+00:00",
+  "scheduled_pairs": 100,
+  "matched_pairs": 100,
+  "paired_outcomes": {
+    "pi05": 31,
+    "qwen": 4,
+    "both": 62,
+    "neither": 3
+  },
+  "successes": {
+    "pi05": 93,
+    "qwen": 66
+  },
+  "median_arm_wall_s": {
+    "pi05": 78.03999999999999,
+    "qwen": 606.875
+  },
+  "by_suite": {
+    "libero_object_lan": {
+      "scheduled_pairs": 50,
+      "matched_pairs": 50,
+      "paired_outcomes": {
+        "pi05": 10,
+        "qwen": 1,
+        "both": 39,
+        "neither": 0
+      },
+      "successes": {
+        "pi05": 49,
+        "qwen": 40
+      },
+      "median_arm_wall_s": {
+        "pi05": 78.14,
+        "qwen": 544.055
+      }
+    },
+    "libero_object_object": {
+      "scheduled_pairs": 50,
+      "matched_pairs": 50,
+      "paired_outcomes": {
+        "pi05": 21,
+        "qwen": 3,
+        "both": 23,
+        "neither": 3
+      },
+      "successes": {
+        "pi05": 44,
+        "qwen": 26
+      },
+      "median_arm_wall_s": {
+        "pi05": 77.13,
+        "qwen": 797.0999999999999
+      }
+    }
+  },
+  "active": [],
+  "paused": null,
+  "pairs": [
+    {
+      "suite": "libero_object_lan",
+      "task": 0,
+      "seed": 3,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "5fe71f7ec3b22082e90a410a0787bcf8bb5340dba224204566baaeeea21ef6fe",
+          "task_language": "grab alphabet soup and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 87.42,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-0_seed-3/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "5fe71f7ec3b22082e90a410a0787bcf8bb5340dba224204566baaeeea21ef6fe",
+          "task_language": "grab alphabet soup and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1077.65,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-0_seed-3/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 0,
+      "seed": 3,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "67d71ea0731527ce2f28c291a28929494044d2d05271fbd80d088c117c7bd2cc",
+          "task_language": "Pick the alphabet soup and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 916.64,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-0_seed-3/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "67d71ea0731527ce2f28c291a28929494044d2d05271fbd80d088c117c7bd2cc",
+          "task_language": "Pick the alphabet soup and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1278.62,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-0_seed-3/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 1,
+      "seed": 3,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "32faa4d366d3dec9b1b68738ecceda584caf46129ad35e43d0473d6c843ec6a1",
+          "task_language": "grab cream cheese and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 71.52,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-1_seed-3/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "32faa4d366d3dec9b1b68738ecceda584caf46129ad35e43d0473d6c843ec6a1",
+          "task_language": "grab cream cheese and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 284.82,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-1_seed-3/qwen/attempt-0002"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 1,
+      "seed": 3,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "eeeb011a8f0972c76a5f92554d2258b2bbe75911767db7f2227e898017e29ddd",
+          "task_language": "Pick the cream cheese and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 81.87,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-1_seed-3/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "eeeb011a8f0972c76a5f92554d2258b2bbe75911767db7f2227e898017e29ddd",
+          "task_language": "Pick the cream cheese and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 341.07,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-1_seed-3/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 2,
+      "seed": 3,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "0b02a86c9af6ce808561da2e7b8cfd9fb2439911e507bd762be81a6ca2cf822a",
+          "task_language": "grab salad dressing and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.45,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-2_seed-3/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "0b02a86c9af6ce808561da2e7b8cfd9fb2439911e507bd762be81a6ca2cf822a",
+          "task_language": "grab salad dressing and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 340.94,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-2_seed-3/qwen/attempt-0002"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 2,
+      "seed": 3,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "62cfe144f8fe0309211ee81b7872c48d152a45d555c0385d0dd86032acdb7c64",
+          "task_language": "Pick the salad dressing and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 71.97,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-2_seed-3/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "62cfe144f8fe0309211ee81b7872c48d152a45d555c0385d0dd86032acdb7c64",
+          "task_language": "Pick the salad dressing and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 364.36,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-2_seed-3/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 3,
+      "seed": 3,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "46af6f2125bd3545b2d2b78d71e7021b4b41ad37af25b9ea759449f02ce7d0ed",
+          "task_language": "pick up bbq sauce and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.28,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-3_seed-3/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "46af6f2125bd3545b2d2b78d71e7021b4b41ad37af25b9ea759449f02ce7d0ed",
+          "task_language": "pick up bbq sauce and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1271.52,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-3_seed-3/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 3,
+      "seed": 3,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "678a2b00b6121d382218b3d2a0c58a94e2fade580474b2324d3070c4761423b2",
+          "task_language": "Pick the bbq sauce and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 74.77,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-3_seed-3/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "678a2b00b6121d382218b3d2a0c58a94e2fade580474b2324d3070c4761423b2",
+          "task_language": "Pick the bbq sauce and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 758.52,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-3_seed-3/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 4,
+      "seed": 3,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "0e6f860a0ca7fe8ac5bdd06ce9c829ffe21988ce44997e990273773386930713",
+          "task_language": "lift ketchup and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 78.91,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-4_seed-3/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "0e6f860a0ca7fe8ac5bdd06ce9c829ffe21988ce44997e990273773386930713",
+          "task_language": "lift ketchup and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 391.54,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-4_seed-3/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 4,
+      "seed": 3,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "7c325466ec42ebe1f9371d26907f4696a01ffa3c2e37a65c2dbc2866ffeed9f5",
+          "task_language": "Pick the ketchup and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1003.38,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-4_seed-3/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "7c325466ec42ebe1f9371d26907f4696a01ffa3c2e37a65c2dbc2866ffeed9f5",
+          "task_language": "Pick the ketchup and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 835.68,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-4_seed-3/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 5,
+      "seed": 3,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "ce02216c8ca34865eed32cdf379319bf9df08e2bbb093463c6417ad8251b9554",
+          "task_language": "pick tomato sauce and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 73.92,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-5_seed-3/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "ce02216c8ca34865eed32cdf379319bf9df08e2bbb093463c6417ad8251b9554",
+          "task_language": "pick tomato sauce and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 559.39,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-5_seed-3/qwen/attempt-0002"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 5,
+      "seed": 3,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "10f791f9a3ffbc2f4da5730c78dd129d4de598815f355bdf81f9178c13377537",
+          "task_language": "Pick the tomato sauce and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 73.62,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-5_seed-3/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "10f791f9a3ffbc2f4da5730c78dd129d4de598815f355bdf81f9178c13377537",
+          "task_language": "Pick the tomato sauce and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 553.11,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-5_seed-3/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 6,
+      "seed": 3,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "abf14f644a697af750327c8aca10244274b14b8ce7f40a82feab4d88e1ff2205",
+          "task_language": "grab butter and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 78.14,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-6_seed-3/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "abf14f644a697af750327c8aca10244274b14b8ce7f40a82feab4d88e1ff2205",
+          "task_language": "grab butter and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1228.88,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-6_seed-3/qwen/attempt-0002"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 6,
+      "seed": 3,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "0c36191977113a26a1b9dbab1b64dffcda5a73340e6554c59d872b7c5f39b049",
+          "task_language": "Pick the butter and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 81.18,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-6_seed-3/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "0c36191977113a26a1b9dbab1b64dffcda5a73340e6554c59d872b7c5f39b049",
+          "task_language": "Pick the butter and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 571.41,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-6_seed-3/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 7,
+      "seed": 3,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "ee1f10efb8dd1d2fd1ecbc8644f171b8f193287288f154710913c2adde68461d",
+          "task_language": "grab milk and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 81.35,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-7_seed-3/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "ee1f10efb8dd1d2fd1ecbc8644f171b8f193287288f154710913c2adde68461d",
+          "task_language": "grab milk and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 496.11,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-7_seed-3/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 7,
+      "seed": 3,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "6c8174f38a22b442b92e3c6987f044fc4042dbf132872dcc72bf5e21d0cef627",
+          "task_language": "Pick the milk and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.96,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-7_seed-3/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "6c8174f38a22b442b92e3c6987f044fc4042dbf132872dcc72bf5e21d0cef627",
+          "task_language": "Pick the milk and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1285.04,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-7_seed-3/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 8,
+      "seed": 3,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "45d85adecbb241460d3441c6274bfcb34e268f69004566ab8083f450aefbeb43",
+          "task_language": "lift chocolate pudding and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 78.29,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-8_seed-3/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "45d85adecbb241460d3441c6274bfcb34e268f69004566ab8083f450aefbeb43",
+          "task_language": "lift chocolate pudding and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1276.15,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-8_seed-3/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 8,
+      "seed": 3,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "6a115087c42e55cc11a67974b43898073f59164d05299d0ffcc148c4299fc1ff",
+          "task_language": "Pick the chocolate pudding and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 78.18,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-8_seed-3/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "6a115087c42e55cc11a67974b43898073f59164d05299d0ffcc148c4299fc1ff",
+          "task_language": "Pick the chocolate pudding and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1327.12,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-8_seed-3/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 9,
+      "seed": 3,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "bf8172b8314af82fa4a985d8d1e9b13979624c122215d71b3bbad66ec1c0a074",
+          "task_language": "pick orange juice and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 78.18,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-9_seed-3/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "bf8172b8314af82fa4a985d8d1e9b13979624c122215d71b3bbad66ec1c0a074",
+          "task_language": "pick orange juice and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 423.38,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-9_seed-3/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 9,
+      "seed": 3,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "52ab43391298cdeb1e491b75fa1421972ab557f1d3fa304b94f1b18356839837",
+          "task_language": "Pick the orange juice and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.13,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-9_seed-3/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "52ab43391298cdeb1e491b75fa1421972ab557f1d3fa304b94f1b18356839837",
+          "task_language": "Pick the orange juice and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 384.61,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-9_seed-3/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 0,
+      "seed": 4,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "fc4cfc26032f013eaa797707ffac76b77b195072789a75b18e68fcba1c882b1e",
+          "task_language": "grab alphabet soup and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 910.32,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-0_seed-4/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "fc4cfc26032f013eaa797707ffac76b77b195072789a75b18e68fcba1c882b1e",
+          "task_language": "grab alphabet soup and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1285.17,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-0_seed-4/qwen/attempt-0002"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 0,
+      "seed": 4,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "08577ebac3cbcfe87105f4ab70852e0aca7c7eebf8fb7a45103c5a9010d22a88",
+          "task_language": "Pick the alphabet soup and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 80.46,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-0_seed-4/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "08577ebac3cbcfe87105f4ab70852e0aca7c7eebf8fb7a45103c5a9010d22a88",
+          "task_language": "Pick the alphabet soup and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1318.42,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-0_seed-4/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 1,
+      "seed": 4,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "f224e7fde709106cfbe4a5d3515d517b53e446a4e0e85dfa2e2f052874dc3635",
+          "task_language": "grab cream cheese and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 76.72,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-1_seed-4/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "f224e7fde709106cfbe4a5d3515d517b53e446a4e0e85dfa2e2f052874dc3635",
+          "task_language": "grab cream cheese and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 366.0,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-1_seed-4/qwen/attempt-0002"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 1,
+      "seed": 4,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "48f5d0c8ee294645ffd91a06e59020b1a419bcbe1f4c1878bdca4d5790529fe0",
+          "task_language": "Pick the cream cheese and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 81.39,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-1_seed-4/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "48f5d0c8ee294645ffd91a06e59020b1a419bcbe1f4c1878bdca4d5790529fe0",
+          "task_language": "Pick the cream cheese and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1313.64,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-1_seed-4/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 2,
+      "seed": 4,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "c28637d95509b281f4207deed676a3c6c7665dab4780f77f9b28c46d754a62b9",
+          "task_language": "grab salad dressing and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.1,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-2_seed-4/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "c28637d95509b281f4207deed676a3c6c7665dab4780f77f9b28c46d754a62b9",
+          "task_language": "grab salad dressing and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 534.68,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-2_seed-4/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 2,
+      "seed": 4,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "f26b76bf362494a632fe940e515059ac078d67d390efec6bb7656192c2dbbeee",
+          "task_language": "Pick the salad dressing and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.1,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-2_seed-4/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "f26b76bf362494a632fe940e515059ac078d67d390efec6bb7656192c2dbbeee",
+          "task_language": "Pick the salad dressing and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 393.41,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-2_seed-4/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 3,
+      "seed": 4,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "2c35cdf0622709ca1533c88d0a401d1a199f30fc1d9d984adb351782dc3cd46e",
+          "task_language": "pick up bbq sauce and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 81.16,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-3_seed-4/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "2c35cdf0622709ca1533c88d0a401d1a199f30fc1d9d984adb351782dc3cd46e",
+          "task_language": "pick up bbq sauce and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 636.89,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-3_seed-4/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 3,
+      "seed": 4,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "d6d60988f18750669a34f1ee7dfc1342d72e2745cfb766e0929cbf374af766dc",
+          "task_language": "Pick the bbq sauce and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.42,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-3_seed-4/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "d6d60988f18750669a34f1ee7dfc1342d72e2745cfb766e0929cbf374af766dc",
+          "task_language": "Pick the bbq sauce and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1272.84,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-3_seed-4/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 4,
+      "seed": 4,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "14646f5c96fcf018d6d474bb440f5101b34b36ac4092aa6e273c9a6c398fceb7",
+          "task_language": "lift ketchup and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 78.12,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-4_seed-4/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "14646f5c96fcf018d6d474bb440f5101b34b36ac4092aa6e273c9a6c398fceb7",
+          "task_language": "lift ketchup and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1272.72,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-4_seed-4/qwen/attempt-0002"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 4,
+      "seed": 4,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "f1cf74a792cd026bd9f738dccdbb9c7f07348f7b452b7f7c4b27f2adb2c3e787",
+          "task_language": "Pick the ketchup and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 934.26,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-4_seed-4/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "f1cf74a792cd026bd9f738dccdbb9c7f07348f7b452b7f7c4b27f2adb2c3e787",
+          "task_language": "Pick the ketchup and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1272.51,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-4_seed-4/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 5,
+      "seed": 4,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "365b7359b47e351db8a2cd8e2e066713f57f0f9e787a855bd644f472085bac85",
+          "task_language": "pick tomato sauce and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 73.93,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-5_seed-4/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "365b7359b47e351db8a2cd8e2e066713f57f0f9e787a855bd644f472085bac85",
+          "task_language": "pick tomato sauce and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1322.21,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-5_seed-4/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 5,
+      "seed": 4,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "f14e0bdac71b7394bad4ad59d4f106528f19a31a521e5708c8ffcf97b3eede6d",
+          "task_language": "Pick the tomato sauce and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 77.49,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-5_seed-4/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "f14e0bdac71b7394bad4ad59d4f106528f19a31a521e5708c8ffcf97b3eede6d",
+          "task_language": "Pick the tomato sauce and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1274.41,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-5_seed-4/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 6,
+      "seed": 4,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "245ce2e5aab63490771e0e1a585c4bded3cced1cbaea366e6c7762a1ee3b0035",
+          "task_language": "grab butter and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 77.35,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-6_seed-4/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "245ce2e5aab63490771e0e1a585c4bded3cced1cbaea366e6c7762a1ee3b0035",
+          "task_language": "grab butter and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 413.02,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-6_seed-4/qwen/attempt-0002"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 6,
+      "seed": 4,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "e319733ae002dbabeb9beafd1d5cc33946329e47087ae3b104bc644f29307bfb",
+          "task_language": "Pick the butter and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 77.72,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-6_seed-4/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "e319733ae002dbabeb9beafd1d5cc33946329e47087ae3b104bc644f29307bfb",
+          "task_language": "Pick the butter and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1279.01,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-6_seed-4/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 7,
+      "seed": 4,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "4c6cfa0a537f701a5859e6a6921ccca2a990573c994fe80b65ed4ff102d2746d",
+          "task_language": "grab milk and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 80.52,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-7_seed-4/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "4c6cfa0a537f701a5859e6a6921ccca2a990573c994fe80b65ed4ff102d2746d",
+          "task_language": "grab milk and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 547.3,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-7_seed-4/qwen/attempt-0002"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 7,
+      "seed": 4,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "7f59382f6c95fbeeada4110641920b4b2f62b56f6d2e0687305381649d5c9d76",
+          "task_language": "Pick the milk and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 83.4,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-7_seed-4/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "7f59382f6c95fbeeada4110641920b4b2f62b56f6d2e0687305381649d5c9d76",
+          "task_language": "Pick the milk and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 621.18,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-7_seed-4/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 8,
+      "seed": 4,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "fb6c6877bd3298ecc68e05c49f1741a1a15c0a07babf4e186f13a80085fd5bca",
+          "task_language": "lift chocolate pudding and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 83.67,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-8_seed-4/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "fb6c6877bd3298ecc68e05c49f1741a1a15c0a07babf4e186f13a80085fd5bca",
+          "task_language": "lift chocolate pudding and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 578.69,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-8_seed-4/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 8,
+      "seed": 4,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "05d5fed08c73bf93d11b0968a1f751170e5d1ffa5bb755d1801ceae8f9be0321",
+          "task_language": "Pick the chocolate pudding and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 81.33,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-8_seed-4/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "05d5fed08c73bf93d11b0968a1f751170e5d1ffa5bb755d1801ceae8f9be0321",
+          "task_language": "Pick the chocolate pudding and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 640.61,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-8_seed-4/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 9,
+      "seed": 4,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "2850c43de3e1a19a25f705d4a9f30570c9670d129ad756a220eb3f4d8d7ae249",
+          "task_language": "pick orange juice and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 87.15,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-9_seed-4/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "2850c43de3e1a19a25f705d4a9f30570c9670d129ad756a220eb3f4d8d7ae249",
+          "task_language": "pick orange juice and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 406.73,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-9_seed-4/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 9,
+      "seed": 4,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "a7d4629ffdc8cef9a7d4e02594d46c4146b1927cd87a3036b41186ee444cdbf7",
+          "task_language": "Pick the orange juice and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.16,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-9_seed-4/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "a7d4629ffdc8cef9a7d4e02594d46c4146b1927cd87a3036b41186ee444cdbf7",
+          "task_language": "Pick the orange juice and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 342.25,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-9_seed-4/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 0,
+      "seed": 5,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "14fe715199459c41df61bc86b75f8be4d110778e819780b27102a73820c104d8",
+          "task_language": "grab alphabet soup and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 80.04,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-0_seed-5/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "14fe715199459c41df61bc86b75f8be4d110778e819780b27102a73820c104d8",
+          "task_language": "grab alphabet soup and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1274.59,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-0_seed-5/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 0,
+      "seed": 5,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "93118b46cf68f4dc9d4e6ec25ebbc38dc90dec4aa2afafbd5eff75f4b5c479a4",
+          "task_language": "Pick the alphabet soup and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 784.94,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-0_seed-5/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "93118b46cf68f4dc9d4e6ec25ebbc38dc90dec4aa2afafbd5eff75f4b5c479a4",
+          "task_language": "Pick the alphabet soup and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1277.81,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-0_seed-5/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 1,
+      "seed": 5,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "f85426f1ef7d2008a49edfda72879017598c72bcf8335be85b2a17839fe25c8b",
+          "task_language": "grab cream cheese and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 76.96,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-1_seed-5/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "f85426f1ef7d2008a49edfda72879017598c72bcf8335be85b2a17839fe25c8b",
+          "task_language": "grab cream cheese and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 341.28,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-1_seed-5/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 1,
+      "seed": 5,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "2fd78e7bf48563868619fde4eb2622d0a4ca6f9c54a83dab4b77c29a5aa77ab2",
+          "task_language": "Pick the cream cheese and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 76.98,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-1_seed-5/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "2fd78e7bf48563868619fde4eb2622d0a4ca6f9c54a83dab4b77c29a5aa77ab2",
+          "task_language": "Pick the cream cheese and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1304.9,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-1_seed-5/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 2,
+      "seed": 5,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "d53cc067e997bf4e5a5b7cf405361e9fe4e05e0d21b39f8f5585ede7c0bfb45c",
+          "task_language": "grab salad dressing and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 73.86,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-2_seed-5/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "d53cc067e997bf4e5a5b7cf405361e9fe4e05e0d21b39f8f5585ede7c0bfb45c",
+          "task_language": "grab salad dressing and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 397.71,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-2_seed-5/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 2,
+      "seed": 5,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "4bb7d20efa40ca233b8dfbd45f3ae4193c0323bcef1a959dc27e30cf4a7fa325",
+          "task_language": "Pick the salad dressing and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 77.03,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-2_seed-5/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "4bb7d20efa40ca233b8dfbd45f3ae4193c0323bcef1a959dc27e30cf4a7fa325",
+          "task_language": "Pick the salad dressing and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 405.73,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-2_seed-5/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 3,
+      "seed": 5,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "13c4655e434d8c4eba1accb68f242de1ecfe89a6bb71d48554100622db6971df",
+          "task_language": "pick up bbq sauce and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 80.28,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-3_seed-5/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "13c4655e434d8c4eba1accb68f242de1ecfe89a6bb71d48554100622db6971df",
+          "task_language": "pick up bbq sauce and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1309.08,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-3_seed-5/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 3,
+      "seed": 5,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "3e43b44c1cab25c3781c82a8ea6626104183e401e4c52edf5c5cddfe0cc08b3a",
+          "task_language": "Pick the bbq sauce and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 77.58,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-3_seed-5/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "3e43b44c1cab25c3781c82a8ea6626104183e401e4c52edf5c5cddfe0cc08b3a",
+          "task_language": "Pick the bbq sauce and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 569.58,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-3_seed-5/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 4,
+      "seed": 5,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "90f3cc8095a2307d735ba52d832fb7cda689b0265f362e0e03633fb4f23da44d",
+          "task_language": "lift ketchup and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 83.41,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-4_seed-5/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "90f3cc8095a2307d735ba52d832fb7cda689b0265f362e0e03633fb4f23da44d",
+          "task_language": "lift ketchup and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1272.51,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-4_seed-5/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 4,
+      "seed": 5,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "ddfbe52d3c45e296ec822b1c12ad77b5f3e60371d3279ebe662c7bcacecf336b",
+          "task_language": "Pick the ketchup and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 940.15,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-4_seed-5/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "ddfbe52d3c45e296ec822b1c12ad77b5f3e60371d3279ebe662c7bcacecf336b",
+          "task_language": "Pick the ketchup and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 655.32,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-4_seed-5/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 5,
+      "seed": 5,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "c6fb0929442a91995f553adca475d2941574da0ba661fdda39c16e4a3e841a14",
+          "task_language": "pick tomato sauce and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 78.14,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-5_seed-5/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "c6fb0929442a91995f553adca475d2941574da0ba661fdda39c16e4a3e841a14",
+          "task_language": "pick tomato sauce and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 727.71,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-5_seed-5/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 5,
+      "seed": 5,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "8b6c54676e541a2e76bb8558c1f5bc722a720515b91b78326d4f381129075013",
+          "task_language": "Pick the tomato sauce and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 78.43,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-5_seed-5/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "8b6c54676e541a2e76bb8558c1f5bc722a720515b91b78326d4f381129075013",
+          "task_language": "Pick the tomato sauce and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1273.4,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-5_seed-5/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 6,
+      "seed": 5,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "099ebdca2dc694776468ad585a3d1a1bd5096ee8036befc014aebb2e7c7d4110",
+          "task_language": "grab butter and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 78.13,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-6_seed-5/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "099ebdca2dc694776468ad585a3d1a1bd5096ee8036befc014aebb2e7c7d4110",
+          "task_language": "grab butter and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 522.81,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-6_seed-5/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 6,
+      "seed": 5,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "eb0236665cecc78d6245b583facfd1072d961cd7ecf1aec05b47daaf90327252",
+          "task_language": "Pick the butter and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.2,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-6_seed-5/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "eb0236665cecc78d6245b583facfd1072d961cd7ecf1aec05b47daaf90327252",
+          "task_language": "Pick the butter and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 607.11,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-6_seed-5/qwen/attempt-0002"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 7,
+      "seed": 5,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "685dea645103017b016ff2a64c7abef3bf483f54065bc37d7526f8dffa542c73",
+          "task_language": "grab milk and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.13,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-7_seed-5/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "685dea645103017b016ff2a64c7abef3bf483f54065bc37d7526f8dffa542c73",
+          "task_language": "grab milk and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 540.81,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-7_seed-5/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 7,
+      "seed": 5,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "25370da2325a256678b5d2426b6d3ea377b410aae32b271397f58a753c483b68",
+          "task_language": "Pick the milk and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 78.13,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-7_seed-5/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "25370da2325a256678b5d2426b6d3ea377b410aae32b271397f58a753c483b68",
+          "task_language": "Pick the milk and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 525.43,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-7_seed-5/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 8,
+      "seed": 5,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "378f9ad792213bb1cb2ccd2ea45568bf2f76d873eaf8071bcf8134da15488de1",
+          "task_language": "lift chocolate pudding and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.15,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-8_seed-5/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "378f9ad792213bb1cb2ccd2ea45568bf2f76d873eaf8071bcf8134da15488de1",
+          "task_language": "lift chocolate pudding and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 655.22,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-8_seed-5/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 8,
+      "seed": 5,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "f7f9b944d5ee6d4cd0ce2564620c47a16d505d7b38f37fb7fd8e9c9bc737e2ec",
+          "task_language": "Pick the chocolate pudding and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 78.34,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-8_seed-5/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "f7f9b944d5ee6d4cd0ce2564620c47a16d505d7b38f37fb7fd8e9c9bc737e2ec",
+          "task_language": "Pick the chocolate pudding and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 282.92,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-8_seed-5/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 9,
+      "seed": 5,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "956d8ed62854970fda8261fea73885835dea44a119086df2a4f8d7be0ba1ae8d",
+          "task_language": "pick orange juice and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.19,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-9_seed-5/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "956d8ed62854970fda8261fea73885835dea44a119086df2a4f8d7be0ba1ae8d",
+          "task_language": "pick orange juice and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 400.05,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-9_seed-5/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 9,
+      "seed": 5,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "bf9f0cf604a3506bae80d35ea8fa14ee92bab18fdc4d1446cf961b499e92325e",
+          "task_language": "Pick the orange juice and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.18,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-9_seed-5/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "bf9f0cf604a3506bae80d35ea8fa14ee92bab18fdc4d1446cf961b499e92325e",
+          "task_language": "Pick the orange juice and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 300.53,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-9_seed-5/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 0,
+      "seed": 6,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "6a49332aca2fbd7a19aa54fdf9e9f0fc5c233961de17b9922e1950945b63254d",
+          "task_language": "grab alphabet soup and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 79.35,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-0_seed-6/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "6a49332aca2fbd7a19aa54fdf9e9f0fc5c233961de17b9922e1950945b63254d",
+          "task_language": "grab alphabet soup and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 428.12,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-0_seed-6/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 0,
+      "seed": 6,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "95cf577204a8ef66eac4eedeedc83f5dce1d2c82c02c2c9b89302137b6b38ef1",
+          "task_language": "Pick the alphabet soup and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 84.9,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-0_seed-6/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "95cf577204a8ef66eac4eedeedc83f5dce1d2c82c02c2c9b89302137b6b38ef1",
+          "task_language": "Pick the alphabet soup and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1274.11,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-0_seed-6/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 1,
+      "seed": 6,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "d734e50b35061c354c05f4dcc699743774aeac774b44831ad20dbdafce2346c0",
+          "task_language": "grab cream cheese and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.21,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-1_seed-6/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "d734e50b35061c354c05f4dcc699743774aeac774b44831ad20dbdafce2346c0",
+          "task_language": "grab cream cheese and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 937.81,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-1_seed-6/qwen/attempt-0002"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 1,
+      "seed": 6,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "47dcf530ad41960a50f0dec87f6c71f501896e2621e5bc3b66d367c9fc865720",
+          "task_language": "Pick the cream cheese and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 73.76,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-1_seed-6/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "47dcf530ad41960a50f0dec87f6c71f501896e2621e5bc3b66d367c9fc865720",
+          "task_language": "Pick the cream cheese and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 501.2,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-1_seed-6/qwen/attempt-0002"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 2,
+      "seed": 6,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "f81f1ce436cb84eec936f794fb6e7d5a309cdac01f325bc86416e10c6985c419",
+          "task_language": "grab salad dressing and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.24,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-2_seed-6/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "f81f1ce436cb84eec936f794fb6e7d5a309cdac01f325bc86416e10c6985c419",
+          "task_language": "grab salad dressing and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 461.17,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-2_seed-6/qwen/attempt-0002"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 2,
+      "seed": 6,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "6e5c7c0c28ac6438ba9917c873fd32b5e151d464a3b02e6d5d9549fa190718f3",
+          "task_language": "Pick the salad dressing and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 76.37,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-2_seed-6/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "6e5c7c0c28ac6438ba9917c873fd32b5e151d464a3b02e6d5d9549fa190718f3",
+          "task_language": "Pick the salad dressing and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 415.23,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-2_seed-6/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 3,
+      "seed": 6,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "b5e6ab70805e9ad1d078e70ff8d16551f5a263af6d1bfa1bb4770b86b15a05dd",
+          "task_language": "pick up bbq sauce and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 102.48,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-3_seed-6/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "b5e6ab70805e9ad1d078e70ff8d16551f5a263af6d1bfa1bb4770b86b15a05dd",
+          "task_language": "pick up bbq sauce and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 403.42,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-3_seed-6/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 3,
+      "seed": 6,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "8493186c7c60e7f0ca0a210f2faa557ad36b61075218b654b5abe3db014c86c4",
+          "task_language": "Pick the bbq sauce and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.12,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-3_seed-6/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "8493186c7c60e7f0ca0a210f2faa557ad36b61075218b654b5abe3db014c86c4",
+          "task_language": "Pick the bbq sauce and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1314.0,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-3_seed-6/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 4,
+      "seed": 6,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "c0187b8543f411a817b5c42779090414c4bf0f5146eb4f5c36eeafe02e2d7dbe",
+          "task_language": "lift ketchup and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 78.15,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-4_seed-6/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "c0187b8543f411a817b5c42779090414c4bf0f5146eb4f5c36eeafe02e2d7dbe",
+          "task_language": "lift ketchup and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1304.4,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-4_seed-6/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 4,
+      "seed": 6,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "8c1a6eb66a6441b16eebf1c98b42b91bc3c7f3d4a4e078eee8c1cbe51aa82a82",
+          "task_language": "Pick the ketchup and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 951.25,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-4_seed-6/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "8c1a6eb66a6441b16eebf1c98b42b91bc3c7f3d4a4e078eee8c1cbe51aa82a82",
+          "task_language": "Pick the ketchup and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 348.29,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-4_seed-6/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 5,
+      "seed": 6,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "bf7728899f9091a0d76e78ec77acc1782d3b200e543c771095c166cc52b76096",
+          "task_language": "pick tomato sauce and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 81.17,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-5_seed-6/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "bf7728899f9091a0d76e78ec77acc1782d3b200e543c771095c166cc52b76096",
+          "task_language": "pick tomato sauce and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 460.73,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-5_seed-6/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 5,
+      "seed": 6,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "bb2923429b94e3604f8b092d49d6623784ad7e2d9e527b543ca1587ca53ac0bb",
+          "task_language": "Pick the tomato sauce and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 72.17,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-5_seed-6/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "bb2923429b94e3604f8b092d49d6623784ad7e2d9e527b543ca1587ca53ac0bb",
+          "task_language": "Pick the tomato sauce and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 912.95,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-5_seed-6/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 6,
+      "seed": 6,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "ba5115ae862591f79cbb1d3f6d7a211e1314977a42144e0f96768be7ce2f6981",
+          "task_language": "grab butter and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 84.2,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-6_seed-6/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "ba5115ae862591f79cbb1d3f6d7a211e1314977a42144e0f96768be7ce2f6981",
+          "task_language": "grab butter and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 552.23,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-6_seed-6/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 6,
+      "seed": 6,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "134273f77d3d0ff00f88666513e4c92f141db92cb9d71f6f307a17eff18846fe",
+          "task_language": "Pick the butter and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 71.34,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-6_seed-6/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "134273f77d3d0ff00f88666513e4c92f141db92cb9d71f6f307a17eff18846fe",
+          "task_language": "Pick the butter and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1285.14,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-6_seed-6/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 7,
+      "seed": 6,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "5844dbea63828bc9e1910b4c06ca621d2fc584b26bb5968707cf603478f40785",
+          "task_language": "grab milk and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 78.26,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-7_seed-6/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "5844dbea63828bc9e1910b4c06ca621d2fc584b26bb5968707cf603478f40785",
+          "task_language": "grab milk and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 306.48,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-7_seed-6/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 7,
+      "seed": 6,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "e889cf859492fcdd1391693ed4302b2fcfa8b602e03aa0c707e89dce1ef78e09",
+          "task_language": "Pick the milk and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 78.57,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-7_seed-6/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "e889cf859492fcdd1391693ed4302b2fcfa8b602e03aa0c707e89dce1ef78e09",
+          "task_language": "Pick the milk and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1293.41,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-7_seed-6/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 8,
+      "seed": 6,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "087252ccf5f60abbfc150276e396e04d98f243d336778f05e6fd30c14fc6413e",
+          "task_language": "lift chocolate pudding and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 77.96,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-8_seed-6/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "087252ccf5f60abbfc150276e396e04d98f243d336778f05e6fd30c14fc6413e",
+          "task_language": "lift chocolate pudding and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1271.73,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-8_seed-6/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 8,
+      "seed": 6,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "5f7d0c1fcddeedacbe5fa13c1fad41cf4be3be8b4eed2016938e316489ace4b0",
+          "task_language": "Pick the chocolate pudding and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 74.5,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-8_seed-6/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "5f7d0c1fcddeedacbe5fa13c1fad41cf4be3be8b4eed2016938e316489ace4b0",
+          "task_language": "Pick the chocolate pudding and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 564.42,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-8_seed-6/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 9,
+      "seed": 6,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "f15519017c7fbfe8cda7d5771ddbc1f5728ce9369ce1ae3d914ceccbea7f05dd",
+          "task_language": "pick orange juice and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 72.19,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-9_seed-6/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "f15519017c7fbfe8cda7d5771ddbc1f5728ce9369ce1ae3d914ceccbea7f05dd",
+          "task_language": "pick orange juice and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 307.07,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-9_seed-6/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 9,
+      "seed": 6,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "244167bd148d28aec750f5773a36d27ead326365a61ac21bc5c239cead7cab0c",
+          "task_language": "Pick the orange juice and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.2,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-9_seed-6/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "244167bd148d28aec750f5773a36d27ead326365a61ac21bc5c239cead7cab0c",
+          "task_language": "Pick the orange juice and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1269.78,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-9_seed-6/qwen/attempt-0002"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 0,
+      "seed": 7,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "7b960de9ed8ed6095e5a7d77cfe2da27c70a6bd12e6db65f3c3355e591f7d722",
+          "task_language": "grab alphabet soup and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 81.46,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-0_seed-7/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "7b960de9ed8ed6095e5a7d77cfe2da27c70a6bd12e6db65f3c3355e591f7d722",
+          "task_language": "grab alphabet soup and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 690.03,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-0_seed-7/qwen/attempt-0002"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 0,
+      "seed": 7,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "23c88b3b99a0f43ac2c809d52cc906063d9b676e4876a2d5e7f4dd4f22019af8",
+          "task_language": "Pick the alphabet soup and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.24,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-0_seed-7/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "23c88b3b99a0f43ac2c809d52cc906063d9b676e4876a2d5e7f4dd4f22019af8",
+          "task_language": "Pick the alphabet soup and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1275.86,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-0_seed-7/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 1,
+      "seed": 7,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "aecdd34f438a4949969604d2353afbb58e407e86e33f7f2a9e3ea9b24dea343d",
+          "task_language": "grab cream cheese and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 69.21,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-1_seed-7/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "aecdd34f438a4949969604d2353afbb58e407e86e33f7f2a9e3ea9b24dea343d",
+          "task_language": "grab cream cheese and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 339.49,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-1_seed-7/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 1,
+      "seed": 7,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "033a84253ddb6275b1a981b666f52e12023558ef48f7957e58b3f142e470c263",
+          "task_language": "Pick the cream cheese and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 72.15,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-1_seed-7/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "033a84253ddb6275b1a981b666f52e12023558ef48f7957e58b3f142e470c263",
+          "task_language": "Pick the cream cheese and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 434.23,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-1_seed-7/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 2,
+      "seed": 7,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "741cf86aa3e453a15184367396c4c39ffea2647c0840ba9063e4734187e4265c",
+          "task_language": "grab salad dressing and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 72.17,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-2_seed-7/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "741cf86aa3e453a15184367396c4c39ffea2647c0840ba9063e4734187e4265c",
+          "task_language": "grab salad dressing and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 418.93,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-2_seed-7/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 2,
+      "seed": 7,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "583ff6591daeea7c3559430c19ee58d8d08bd02bb52e1f9e0b0ee058835c1e37",
+          "task_language": "Pick the salad dressing and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.91,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-2_seed-7/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "583ff6591daeea7c3559430c19ee58d8d08bd02bb52e1f9e0b0ee058835c1e37",
+          "task_language": "Pick the salad dressing and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 571.38,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-2_seed-7/qwen/attempt-0002"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 3,
+      "seed": 7,
+      "status": "matched",
+      "arms": {
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "d721c72ca758bd39fba9327a4edb85465c091ae22985bc25ddaba2ee28993651",
+          "task_language": "pick up bbq sauce and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1272.71,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-3_seed-7/qwen/attempt-0001"
+        },
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "d721c72ca758bd39fba9327a4edb85465c091ae22985bc25ddaba2ee28993651",
+          "task_language": "pick up bbq sauce and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 77.28,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-3_seed-7/pi05/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 3,
+      "seed": 7,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "395e299750cc32edc5bb009445055856029afe0822605944643f15efa0566fdc",
+          "task_language": "Pick the bbq sauce and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 77.23,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-3_seed-7/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "395e299750cc32edc5bb009445055856029afe0822605944643f15efa0566fdc",
+          "task_language": "Pick the bbq sauce and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1304.82,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-3_seed-7/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 4,
+      "seed": 7,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "f857b3b7c380f7f4b5614285a03c99552dc3d88791d0dd02b420136169007c3f",
+          "task_language": "lift ketchup and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 82.13,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-4_seed-7/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "f857b3b7c380f7f4b5614285a03c99552dc3d88791d0dd02b420136169007c3f",
+          "task_language": "lift ketchup and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 408.79,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-4_seed-7/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 4,
+      "seed": 7,
+      "status": "matched",
+      "arms": {
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "646193c368c0c264958cc981db53a2e732b2a65e5e09307c60d37ac0f4c765d9",
+          "task_language": "Pick the ketchup and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 477.62,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-4_seed-7/qwen/attempt-0001"
+        },
+        "pi05": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "646193c368c0c264958cc981db53a2e732b2a65e5e09307c60d37ac0f4c765d9",
+          "task_language": "Pick the ketchup and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 958.51,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-4_seed-7/pi05/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 5,
+      "seed": 7,
+      "status": "matched",
+      "arms": {
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "a575e56c1871fdc593c9b4ba2d577f92dd4ba2bc54eede80347ed0de06e010eb",
+          "task_language": "pick tomato sauce and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 606.64,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-5_seed-7/qwen/attempt-0001"
+        },
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "a575e56c1871fdc593c9b4ba2d577f92dd4ba2bc54eede80347ed0de06e010eb",
+          "task_language": "pick tomato sauce and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 78.2,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-5_seed-7/pi05/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 5,
+      "seed": 7,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "35af9a6440c79d23ff2d4efdd16066e78c04f57f306f0b04bd453afa7d6e5a0c",
+          "task_language": "Pick the tomato sauce and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 114.45,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-5_seed-7/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "35af9a6440c79d23ff2d4efdd16066e78c04f57f306f0b04bd453afa7d6e5a0c",
+          "task_language": "Pick the tomato sauce and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1276.09,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-5_seed-7/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 6,
+      "seed": 7,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "de52a69ce3b43f5dc0f6a25456cf9d0f634cbff095cb009749170c77c24b049f",
+          "task_language": "grab butter and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 78.13,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-6_seed-7/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "de52a69ce3b43f5dc0f6a25456cf9d0f634cbff095cb009749170c77c24b049f",
+          "task_language": "grab butter and put it into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 807.12,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-6_seed-7/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 6,
+      "seed": 7,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "e1bca63e3b67c884b02f51c6a7fa013683e169a0f5cbdb7d1ef93bf139759000",
+          "task_language": "Pick the butter and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.2,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-6_seed-7/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "e1bca63e3b67c884b02f51c6a7fa013683e169a0f5cbdb7d1ef93bf139759000",
+          "task_language": "Pick the butter and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1098.65,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-6_seed-7/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 7,
+      "seed": 7,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "1bb2df1c2be1e3e1d2a422ffe0625918bfa3e3fa96f23f7e29a1890ec39edd3a",
+          "task_language": "grab milk and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 81.23,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-7_seed-7/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "1bb2df1c2be1e3e1d2a422ffe0625918bfa3e3fa96f23f7e29a1890ec39edd3a",
+          "task_language": "grab milk and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 351.9,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-7_seed-7/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 7,
+      "seed": 7,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "82c06fc445fa968d99cace307b7c0e8ab38215018fc5762a71d645597a5a9f9d",
+          "task_language": "Pick the milk and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 78.2,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-7_seed-7/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "82c06fc445fa968d99cace307b7c0e8ab38215018fc5762a71d645597a5a9f9d",
+          "task_language": "Pick the milk and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1084.92,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-7_seed-7/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 8,
+      "seed": 7,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "166608878d0ef6c91c1e7d0811711f1b485a44c11f90c8d4de54a6d2a6f41f4f",
+          "task_language": "lift chocolate pudding and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 78.21,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-8_seed-7/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "166608878d0ef6c91c1e7d0811711f1b485a44c11f90c8d4de54a6d2a6f41f4f",
+          "task_language": "lift chocolate pudding and put it in basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 949.71,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-8_seed-7/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 8,
+      "seed": 7,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "1b5d2f01b9a52c1d327fe69f55e8ff739225294bcbc95d27bcf12abbbce19fcd",
+          "task_language": "Pick the chocolate pudding and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 75.21,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-8_seed-7/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "failure",
+          "initial_rgb_sha256": "1b5d2f01b9a52c1d327fe69f55e8ff739225294bcbc95d27bcf12abbbce19fcd",
+          "task_language": "Pick the chocolate pudding and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 1270.73,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-8_seed-7/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 9,
+      "seed": 7,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "d134597930c75b93f3ea94fa7670eea2e6891e6ed29c8d535f0a5cbd8ae28433",
+          "task_language": "pick orange juice and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 72.2,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-9_seed-7/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "d134597930c75b93f3ea94fa7670eea2e6891e6ed29c8d535f0a5cbd8ae28433",
+          "task_language": "pick orange juice and put into basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 303.32,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_lan/task-9_seed-7/qwen/attempt-0001"
+        }
+      }
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 9,
+      "seed": 7,
+      "status": "matched",
+      "arms": {
+        "pi05": {
+          "verdict": "success",
+          "initial_rgb_sha256": "0c6bd6d17841162513ea872ba0a1c4364c91f96122519cd1065f91c213d7446f",
+          "task_language": "Pick the orange juice and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 72.38,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-9_seed-7/pi05/attempt-0001"
+        },
+        "qwen": {
+          "verdict": "success",
+          "initial_rgb_sha256": "0c6bd6d17841162513ea872ba0a1c4364c91f96122519cd1065f91c213d7446f",
+          "task_language": "Pick the orange juice and place it in the basket",
+          "initial_rgb_size": [
+            256,
+            256
+          ],
+          "wall_s": 309.31,
+          "attempt": "/home/wjzh/project/RSIVLA/object_lan_object_seeds3-7/baseline/libero_object_object/task-9_seed-7/qwen/attempt-0001"
+        }
+      }
+    }
+  ]
+}

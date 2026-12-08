@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 58,
+  "input_sha256": "65ce4d9b823501a131912c9bbd1b88c3e60358d455297010eb275ae2b3827b3f",
+  "prior_count": {
+    "task": 85,
+    "action": 85
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_7_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_7_3/arm-5/attempt-0001/cell",
+      "run_id": "273c066b-0792-4ba0-bd79-a8207536ac91",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "73aba0446a6e36704aebcff6a54af8700473ad44d0409de480b3579c1eb86a1f",
+          "index": 1,
+          "seed": 1261783867,
+          "request_sha256": "47446579026f9c50a2c530b3999e1293dc915e69b33981260440482e774e6555",
+          "response_sha256": "b150982d3879927a77723bdcc9943fc9a8005e2aace30f5455b381ebea904c3d",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "87af108e7e48e2b4bec374f0106e3239d170b116adcb5d30313a2bfc910bf8c1",
+          "index": 2,
+          "seed": 471644405,
+          "request_sha256": "098eb977592c518e5dd58dceec8589fd9069a7159e5ed93e224ae7210862f43b",
+          "response_sha256": "9bcfe7300952cf1af2fd30c3e73d86b23e2f831ded5fb8c4065fda281c822b95",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_7_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_7_3/arm-5/attempt-0001/cell",
+      "run_id": "b9a1f7e9-83f7-40e3-9485-1b20cbfb55b2",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "4d6c3b26903474f41d3116f93ea0037441cb257b11a31eaa52a54de2f39fbf94",
+          "index": 1,
+          "seed": 581142789,
+          "request_sha256": "399217303c66295efb619c34d08accce18b439a7d5ce51b1e1e6e214e8d66f0a",
+          "response_sha256": "c5c4c7c008f7818ccd89075c9d1c104700c5611fd3a4adf2b78046cb7ea1cf40",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "8060a7acfe93ed43650c9449e231e356baf55d1b0404cf4af149ce7c29cfea3d",
+          "index": 2,
+          "seed": 979877819,
+          "request_sha256": "2b8e18b2fcbb7e156af338ee27294e6b48b195acb88a41367ab7651fa5096712",
+          "response_sha256": "4dae9370ae223f2b31b612a45d82c187688fbd001118c4b1c44625fcf580c1c2",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Transitioning from camera-based localization to a contact skill after establishing position enabled goal completion.",
+        "next_check": "Verify that the robot's pose estimate is stable before initiating the contact skill."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, persisting through repositioning cycles and switching to a contact-based skill can resolve placement tasks.",
+        "next_check": "Observe whether the object is secured or moved after the final contact skill execution."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "contact",
+        "assessment": "success",
+        "lesson": "A reported primitive success and finger separation do not independently confirm object possession or goal completion.",
+        "next_check": "Verify the object is held and moved toward the target location before declaring success."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that exhausts its chunk budget without completing descent indicates a failure to secure the object, requiring a re-localization and new approach rather than proceeding to transport.",
+        "next_check": "Verify that the descent phase completes and the gripper closes around the target before initiating any transport movement."
+      }
+    ]
+  }
+}

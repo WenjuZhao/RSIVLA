@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 44,
+  "input_sha256": "691a6abdb947e9c95c08dd1bec6e6f23551aca91ae9d461b9145a1e33b308b92",
+  "prior_count": {
+    "task": 61,
+    "action": 61
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_3_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_3_7/arm-6/attempt-0001/cell",
+      "run_id": "d00143df-4d32-4fe1-9402-7a711986dde4",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "7c7fc32af40df1fde7f2e730eec50b3d3d98ad2aac9326ff71f15861d99e0f6c",
+          "index": 1,
+          "seed": 1353095800,
+          "request_sha256": "c35c07ade10661975fbf6d2408287ef262db84947861ce389a5a2115db293d79",
+          "response_sha256": "9aca40c1a185489febc5b664bb78a401ee3cefa84ce7e611e64ba10e889bb1d2",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "c2300c9606c323386a5f9077d98d3c97c864f562ab26e21a8eeea2d6c276fd26",
+          "index": 2,
+          "seed": 188584152,
+          "request_sha256": "c2c77a353617a4e1c4ddd493d021836c08f527200c49988c2dd8d4c297c8b322",
+          "response_sha256": "7c12b3ff695cdb366c4772c14e31395ec9fee6271e3ac8ab316ee2868938aca7",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_3_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_3_7/arm-6/attempt-0001/cell",
+      "run_id": "048f9224-ec7a-4e8a-a417-d28dbe42b7e0",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "2252a3e68a6b6ca73f9bba0ba6cdf806ec13325defe81fcfa4014c9548ed72ad",
+          "index": 1,
+          "seed": 87747829,
+          "request_sha256": "c25105ba9280bf93a566afa952c7f7aac9e630fde28cfd0b311bd6ec6290c1f1",
+          "response_sha256": "2860bc245351d1f4a0c0dd8dd460311e11ac0397d1215228501ca2e1764a9e40",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "1c90345c6f9e1371594b017a9654442bd19a7292b91b3cb98f7fede9b5a71429",
+          "index": 2,
+          "seed": 307511184,
+          "request_sha256": "122ac1de617cbafb5d70655f5e64cea72d9e7e06737ef4628f5d808d85124aef",
+          "response_sha256": "e8df40f669fbe24f9db275634bbd6b339783544bd0b01acaaaeb9e75457f153d",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained reference review before localization helped establish a stable target prior that supported a single successful grasp attempt.",
+        "next_check": "Observe whether the robot maintains a consistent target hypothesis across multiple reference checks before initiating motion."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Persisting through multiple repositioning cycles after initial grasp failures can lead to successful object placement.",
+        "next_check": "Observe whether the object is securely held before initiating the release phase."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive that reports failure but achieves significant lift height may still have secured the object, so verify possession via visual confirmation before assuming failure.",
+        "next_check": "Check if the object remains attached to the gripper during the subsequent lift and transport phase."
+      },
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "When a back-projection step reports an error, immediately retry the operation to verify if the failure is transient or persistent before proceeding to motion planning.",
+        "next_check": "Confirm that the subsequent back-projection call returns a valid localization without error flags."
+      }
+    ]
+  }
+}

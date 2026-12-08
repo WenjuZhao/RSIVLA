@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 58,
+  "input_sha256": "ff98deb91948b9c9be08020c660da0871dd4c58ed57bd804d0d316f42885807b",
+  "prior_count": {
+    "task": 81,
+    "action": 81
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_7_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_7_3/arm-6/attempt-0002/cell",
+      "run_id": "e738fdaa-e677-41fa-9051-9ec0c7867e50",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "8ddaf1866a53cc7e25fe7722aead314b90e404c669f230347a9b82bedd0d4979",
+          "index": 1,
+          "seed": 1261783867,
+          "request_sha256": "5e1434b1193d5fde2943fd371a0102e83c06da2bdb7be22bd14945ffa540838c",
+          "response_sha256": "a1b04331e0387a89684f459b1a8c99459c634393b56c2517cbff35482979bd25",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "46876c8908cd6060e084f58ae3be46d8b9ef668baa1cbec5557a11919d76a6b9",
+          "index": 2,
+          "seed": 471644405,
+          "request_sha256": "dc684fdfa8cbe97d68986c447dd0b6402d788da440bad66d1dcf92f2d313024b",
+          "response_sha256": "9e03022962fb428bd63f35db143785bf9fb00d9269cd1830cabd0d465c6515b0",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_7_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_7_3/arm-6/attempt-0001/cell",
+      "run_id": "34f75261-eb7a-41e0-b527-9905d150c0c2",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "0bbed01691f043bea9a0dfd6fdbfee5c65c348f7808fbf61dcab45f8b07386b0",
+          "index": 1,
+          "seed": 581142789,
+          "request_sha256": "5a57e462373c9c94c728f7b127df27922126c14744fb37efde162e4c04459da9",
+          "response_sha256": "b22ad2b569a108b5e7f29a5d93e91ff8ce1b8b9324688d68f903e3cd76288865",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "c8a21c5a204dd4e4a70be26b21492dffbfda3f19cb507848425923f4573bb471",
+          "index": 2,
+          "seed": 979877819,
+          "request_sha256": "55a10ebfb6141f1519f0c33c93a5ea3dd55100508e74f08274f9075dc07065ad",
+          "response_sha256": "25f80fb56e2bf44d77e255df72f9eae5877989264de19258d0b5d7f71a5b077c",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When a grasp attempt fails, prioritize re-localizing the target from the camera before attempting another grasp rather than immediately repositioning the arm.",
+        "next_check": "Observe if the robot performs a camera-based localization step between consecutive failed grasp attempts."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, persisting with repeated grasp attempts without significant repositioning can lead to success if the object is eventually secured.",
+        "next_check": "Observe if the object is lifted after a sequence of grasp attempts."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that terminates without completing descent or achieving the lift threshold indicates a failed interaction, even if the overall episode goal is eventually met.",
+        "next_check": "Verify that the end-effector has fully descended and the object has lifted above the threshold before accepting a grasp as successful."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "When a grasp primitive exhausts its maximum chunk budget without completing descent, the attempt should be aborted and re-planned rather than continuing with an unverified state.",
+        "next_check": "Verify that the primitive reports a completed descent phase before proceeding to lift or transport actions."
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 55,
+  "input_sha256": "292d2a683ad94811db266556005a9b7781af1cd837588f92fc470208c2dde8d0",
+  "prior_count": {
+    "task": 75,
+    "action": 75
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_4_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_4_3/arm-6/attempt-0001/cell",
+      "run_id": "d68893a2-16d1-4367-89ce-ce0d89bf7af5",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "69efb3f25cb9a30ee069fe2171787f2815835f8ad88e40244e88c657491c942b",
+          "index": 1,
+          "seed": 1916016751,
+          "request_sha256": "106bff36932ec2b355b902877c7c8bb25d2a68c43e1d175a4c034acda45a98ed",
+          "response_sha256": "497009762dc733a4d23e5cfd5265bb8f056f3c0ba60ef1b3e4e6babfceaf6ccd",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "b54f8402895a833f03abee3ce0c275448bad8b45380bf2edb78b43d81de456ea",
+          "index": 2,
+          "seed": 1453216083,
+          "request_sha256": "2725cf0a4a1950bc34d1b9774c5b50b0a3a41a4d4ea205875e9d163f085b8ec1",
+          "response_sha256": "8a178d791ee3b2130d8a138d367aba35ea0c3c5c35809a44d13a21450c59d2d2",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_4_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_4_3/arm-6/attempt-0001/cell",
+      "run_id": "63e715c0-8570-4a77-a51b-da492c13d96c",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "9d2432d3a8ab2a0b250fff67ccb674d9b775abe31da474d35733f839267427af",
+          "index": 1,
+          "seed": 1934681751,
+          "request_sha256": "99995fd6e0760318a1517b124ff985caf9f277d8999c15f7547e9374c93a3938",
+          "response_sha256": "6f87ec49a29d35b4a117d57a3335974934b959b114974cd263ed25950c7a46c1",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "da1f42496f10de326bf55581a0470a5b529ae7ce0f47778fdf95cafb7283f3d6",
+          "index": 2,
+          "seed": 416274436,
+          "request_sha256": "61f3d6446a6b195ea8f030f20a6b8941aea8bc481f7984fc76dbed834787fee9",
+          "response_sha256": "8aedab19a4e9610dd6a4be2225f38ba93069294fefed89b4620682e9b7304564",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly reviewing reference records before inspecting the scene can delay progress if the reference does not resolve the current uncertainty.",
+        "next_check": "Observe whether the agent transitions to scene inspection after the first failed reference review."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extending the review of reference records before localizing from the camera helped establish a stable target prior for the subsequent approach.",
+        "next_check": "Observe whether the localization phase begins immediately after a sustained review phase without an intervening scene inspection."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "failure",
+        "lesson": "A reported error during back-projection indicates a failure to convert 2D segmentation into 3D coordinates, which must be resolved before attempting a grasp.",
+        "next_check": "Verify that the back-projection tool returns a valid 3D point without error before initiating the grasp primitive."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive that reports failure and indicates incomplete descent may still result in successful object possession if subsequent lifting and transport actions succeed.",
+        "next_check": "Verify object possession by observing the object's vertical displacement relative to the end-effector during the lift phase, rather than relying solely on the primitive's success flag."
+      }
+    ]
+  }
+}

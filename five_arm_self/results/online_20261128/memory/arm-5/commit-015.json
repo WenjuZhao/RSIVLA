@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 15,
+  "input_sha256": "cde4eb412035a1ac2d180f8db1b90237687d9257f836ede2fe8635ec9e3a0652",
+  "prior_count": {
+    "task": 23,
+    "action": 23
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_4_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_4_4/arm-5/attempt-0001/cell",
+      "run_id": "17e2c3e1-c185-4c76-977c-88af1df91688",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "10f4a27342df6de5d543d7387ebbb9b5d40a7bbd45d10a844234043dcbb0c297",
+          "index": 1,
+          "seed": 895040048,
+          "request_sha256": "fd29aefc54938f117940c9bf659a2a4200c8b492814e74c629ad6c539ecd4705",
+          "response_sha256": "6b55faf8aa2aee5db250599fc39df9b5abd914c6ce11e6a35c4e3914e349b485",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "f7318278f1ac662c2622eb080476692a93893d6268962739cea9ac7e6decbc39",
+          "index": 2,
+          "seed": 1263005459,
+          "request_sha256": "70a585ad0f23ca1ce897a5d438eb8dcc8fc48bc1d442352264fa82389da06eb1",
+          "response_sha256": "7160d08a55328d028fa8061e8e7dd0d7184fe9656d0e6f9e782accbcd7528491",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_4_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_4_4/arm-5/attempt-0001/cell",
+      "run_id": "f04d28b0-1e35-46aa-a71e-6b58e7f16fbd",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "6a1170a3ffad0d4db4d46b9cc47d04efc5f634dc84824a76e5140c742b8cf20e",
+          "index": 1,
+          "seed": 89303932,
+          "request_sha256": "eeafb865fd6f2b0c9904bd14a87c6aa798244a78a15d9c99d38972b4971314ad",
+          "response_sha256": "74421b58b0c946e2c081b533317182bd03e83612c782e2e83e79668a1feff8f2",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "03aa0a5776250cf4b03d15e70881903774b4e9ffceffd10b041504abc97ebf48",
+          "index": 2,
+          "seed": 1313947086,
+          "request_sha256": "ab4fe66a8925aad0188368a56f6155a0b1aacad4de8a463af53ddae1bda4162a",
+          "response_sha256": "f6621eabf6b2377e78ce719f5dd4beda9552a13cabd57d348a469c350499c994",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp and release attempts fail, persisting with repositioning and repeated grasp attempts can eventually lead to success.",
+        "next_check": "Observe if the object is successfully grasped and released after multiple repositioning and grasp attempts."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained reference review before scene localization helped establish a stable target hypothesis that supported successful execution.",
+        "next_check": "Observe whether the agent commits to a single target hypothesis before initiating physical approach."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "contact",
+        "assessment": "failure",
+        "lesson": "Contact primitives that exhaust their maximum chunk budget without reporting success indicate a failure to achieve the intended interaction, requiring a change in approach or verification of the target state.",
+        "next_check": "Verify if the object moved or changed orientation after the contact attempt before proceeding."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp primitive can report success and achieve significant lift even if the descent phase is not explicitly marked as complete, provided the lift exceeds the threshold and the gripper remains closed.",
+        "next_check": "Verify that the post-grasp lift height exceeds the defined lift threshold and the gripper opening remains below the closure threshold to confirm object possession."
+      }
+    ]
+  }
+}

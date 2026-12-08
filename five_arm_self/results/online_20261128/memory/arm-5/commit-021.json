@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 21,
+  "input_sha256": "ab3b4098e878b9c15d7b98337c1b30a4918da56450e7ed85ae160507fe6105bc",
+  "prior_count": {
+    "task": 31,
+    "action": 31
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_0_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_0_5/arm-5/attempt-0001/cell",
+      "run_id": "4710c682-38a0-4b16-a36d-ba78107e1171",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "370f8e3831655c5b7db0c3208c1e547b3e8c26350bb0067e8d9137b1ad3550bd",
+          "index": 1,
+          "seed": 1792229683,
+          "request_sha256": "beec348825624bfea8e5590498370f1fec1c619232c10369ef04043518e32563",
+          "response_sha256": "aebd0eeae847c4dcb75777838ef53bdf6fb38a1f3e4faccfc78b660d8323e227",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "c41d0adf4e4585d0b02a41ad1661f39857bc35666af1b7e5dc8938bf0ec5c554",
+          "index": 2,
+          "seed": 1912776790,
+          "request_sha256": "2de369390251af6fd781f721f729aa8b6109d194377861ace78247ec238e101e",
+          "response_sha256": "ddb481acd53b4b0bba271eed003cf3971d1971f27371ceb28c6367718a006000",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_0_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_0_5/arm-5/attempt-0001/cell",
+      "run_id": "6072f33d-aaf1-4291-9bd1-187d5948711d",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "caecf34932266268b23a5f105adfbab02bc6ed290194215d551bdd392bd0d025",
+          "index": 1,
+          "seed": 458207498,
+          "request_sha256": "6b3f3265f3d213c3a89d8e2a655fcd75f43c97b73436fca0fadd5ba4f9eced77",
+          "response_sha256": "d9a2d71dafdf606ac9a5eca3c18893a397e06b219c920cc6cdfdedc1bf7f62ac",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "a635960b271f3604f9c5dfe2131d215ad870b898a175e8b082509dd152fb004c",
+          "index": 2,
+          "seed": 696133484,
+          "request_sha256": "93715e3487d0ca1c045094b8b50a93326ad0bba1cc3c7fcd27ca5b26a3ff3817",
+          "response_sha256": "2d927ec5c44ab7b31758e6aab5e182cbd19b01688ccd249bde2b4dbdc42f105b",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly reviewing reference records before localizing the target can delay the transition to active scene inspection.",
+        "next_check": "Observe whether the agent proceeds to camera-based localization after the first reference review without additional record checks."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick-and-place sequence.",
+        "next_check": "Verify that the object remains visually tracked and stable in the camera feed immediately before initiating the grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "Retrying segmentation after an initial failure with a low confidence score can yield a usable localization for subsequent actions.",
+        "next_check": "Verify that the segmentation mask score exceeds a reliable threshold before proceeding to grasp."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp primitive that reports success with a post-min ascent above the lift threshold indicates the object was likely secured, but this should be verified by observing the object's position relative to the gripper before proceeding.",
+        "next_check": "After a successful grasp report, visually confirm the object is held in the gripper before initiating transport moves."
+      }
+    ]
+  }
+}

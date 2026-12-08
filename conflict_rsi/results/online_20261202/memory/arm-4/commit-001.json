@@ -1,0 +1,56 @@
+{
+  "arm": 4,
+  "wave": 1,
+  "input_sha256": "8455c5aca0d0ccbaf7f1812b2b1c9a868c1463138579d0ac3e1c717ed3cb9cff",
+  "prior_active_count": 0,
+  "prior_raw_count": 0,
+  "sources": [
+    {
+      "cell": "libero_object_task_0_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_task_0_3/arm-4/attempt-0002/cell",
+      "run_id": null,
+      "verdict": "inconclusive",
+      "status": "skipped",
+      "reason": "infrastructure_attempts_exhausted"
+    },
+    {
+      "cell": "libero_object_swap_0_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_swap_0_3/arm-4/attempt-0003/cell",
+      "run_id": "b48aa602-0221-4f7f-942a-056e259cd419",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "72a3cc6db6c944194c501fc1b0e86e439f7b7a5c55dd9791bbff8e12f8f602ec",
+      "request_sha256": "92e0be2f9fb1d0c20c029684779e51e55efe126e73febf2d291855a079245858",
+      "response_sha256": "e4e110d602de6f8347e3ae796c840c94b3b4df27afa053ca2839fd4ad92c2e80",
+      "seed": 881505025,
+      "raw_id": 1
+    }
+  ],
+  "raw_lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without closing the gripper below the threshold indicates a failed contact or slip, not a successful hold.",
+      "next_check": "Verify that the gripper opening decreases significantly during the descent phase before attempting lift."
+    }
+  ],
+  "resolution": {
+    "raw_count": 1,
+    "effective_count": 1,
+    "withheld_ids": [],
+    "groups": [
+      {
+        "context": "failed_grasp",
+        "condition": "the last completed operation was a failed grasp whose ascent or lift threshold is unavailable",
+        "source_ids": [
+          1
+        ],
+        "disposition": "representative",
+        "representative_id": 1,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": []
+      }
+    ]
+  }
+}

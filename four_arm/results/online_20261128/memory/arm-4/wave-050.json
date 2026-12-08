@@ -1,0 +1,479 @@
+{
+  "task": [],
+  "action": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without closing the gripper below the threshold indicates a failed contact or slip, not a successful hold.",
+      "next_check": "Verify that the gripper opening decreases significantly during the descent phase before attempting lift."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure despite significant end-effector ascent may still result in successful object transport if the object remains attached during subsequent motion.",
+      "next_check": "Verify object presence in the gripper via visual segmentation or weight sensing immediately after the ascent phase of a failed grasp report."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "Retrying segmentation after an initial failure with a low mask score can yield a usable localization for subsequent actions.",
+      "next_check": "Verify that a retry produces a mask score sufficient to enable localization before proceeding to grasp."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive success report and end-effector ascent do not confirm object possession if the final gripper opening remains wide.",
+      "next_check": "Verify that the gripper opening decreases significantly below the pre-grasp separation during the lift phase."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive can report success and achieve significant lift even if the descent phase is not explicitly marked as complete, provided the lift exceeds the threshold and the gripper remains closed.",
+      "next_check": "Verify that the post-grasp lift height exceeds the defined lift threshold and the gripper opening remains below the closure threshold to confirm object possession."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure and shows no descent completion may still result in possession if the object is later released at the target, so verify possession via post-grasp lift or visual confirmation rather than relying solely on primitive success flags.",
+      "next_check": "Check if the object moves with the end-effector during the ascent phase after the grasp attempt."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move that exhausts its step budget without reaching the target distance indicates a failed approach, requiring a re-localization or strategy change before attempting the next action.",
+      "next_check": "Verify that the final distance to the target is within the acceptable tolerance before proceeding to the next step."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move action exhausts its step budget without reaching the commanded tolerance, the subsequent release may occur at an incorrect position, risking object displacement.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating a release action."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move command exhausts its step budget without reaching the commanded tolerance, the robot should re-localize the target before attempting further motion rather than proceeding to release.",
+      "next_check": "Verify that the final distance after a truncated move exceeds the commanded tolerance and that a new localization step follows before the next action."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports failure with a wide final gripper opening indicates the object was not secured, requiring a re-localization and re-grasp attempt rather than proceeding to release.",
+      "next_check": "Verify the gripper opening remains below the closure threshold after the lift phase before initiating any transport or release motion."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive reporting success with a stable, non-increasing gripper opening during ascent indicates a secure hold.",
+      "next_check": "Verify that the gripper opening remains constant or decreases slightly during the lift phase."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A high peak lift combined with a final gripper opening wider than the minimum indicates the object was released during the ascent phase.",
+      "next_check": "Verify that the gripper remains closed throughout the entire ascent trajectory after the initial lift."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A reported grasp success with minimal post-ascent lift does not confirm the object is securely held.",
+      "next_check": "Verify the object moves with the end-effector during the first transport step."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "When a grasp primitive reports failure with minimal lift and incomplete descent, the object was likely not secured, requiring a re-localization and re-approach rather than immediate release.",
+      "next_check": "Verify that the gripper opening remains stable and the end-effector lifts above the threshold before attempting to move the object."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move command that exhausts its step budget without meeting the commanded tolerance indicates a localization or path-planning failure that should be flagged before proceeding.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating the next action."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "failure",
+      "lesson": "A failed segmentation attempt with a low mask score indicates the current visual approach is insufficient for target identification.",
+      "next_check": "Verify if the target is visible in the current camera frame before attempting segmentation."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive can report success and terminate the episode even if the final gripper opening exceeds the closure threshold, indicating the object may not be securely held.",
+      "next_check": "Verify that the final gripper opening is below the closure threshold before accepting the grasp as successful."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move command that exhausts its maximum step budget without meeting the commanded tolerance indicates a localization or path-planning failure that should be re-evaluated before proceeding.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance after any move that uses all available steps."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move command exhausts its step limit without reaching the commanded tolerance, the end-effector is likely not positioned for the subsequent release, requiring a corrective re-approach.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating a release action."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "Retrying segmentation after an initial failure with a low confidence score can yield a valid localization for subsequent actions.",
+      "next_check": "Verify that a second segmentation attempt produces a high-confidence mask when the first attempt fails."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without achieving the required lift height indicates a failure to secure the object, regardless of initial descent completion.",
+      "next_check": "Verify that the end-effector rises above the defined lift threshold after the gripper closes to confirm object possession."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "failure",
+      "lesson": "When segmentation fails to find a mask, the system should not proceed to back-projection or grasp without re-localizing the target.",
+      "next_check": "Verify that a valid mask is obtained before attempting to grasp or move the object."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure and does not complete descent may still result in a successful episode if the object is secured by subsequent actions or initial conditions.",
+      "next_check": "Verify object possession by checking for sustained end-effector ascent with the object, not just gripper closure."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move command that exhausts its step budget without reaching the commanded tolerance indicates a localization or path-planning failure that should be re-evaluated before proceeding.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating the next primitive."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that exhausts its maximum chunks without reporting success indicates the object was not secured, requiring a re-localization and re-approach rather than proceeding to transport.",
+      "next_check": "Verify that the primitive reports success and the object moves with the end-effector before initiating a transport move."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive that reports success with a post-min ascent above the lift threshold indicates the object was likely secured before transport.",
+      "next_check": "Verify that the end-effector rises a measurable distance after the gripper closes before initiating the next move."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without achieving the required lift height indicates a failed acquisition, even if the descent phase completed.",
+      "next_check": "Verify that the end-effector achieves the minimum lift height threshold before proceeding to transport."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive can report success with a stable, non-zero finger separation, but this alone does not confirm the object is securely held.",
+      "next_check": "Verify that the end-effector's vertical position rises significantly above the initial contact point while maintaining a consistent, non-zero finger separation."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive that reports success with a stable post-lift height and closed gripper indicates the object was likely secured, but visual confirmation is still required to rule out slippage.",
+      "next_check": "Verify the object remains attached to the end-effector during the first movement after lifting."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move command exhausts its step budget without reaching the commanded tolerance, the end-effector may be significantly displaced from the intended target, risking misplacement during subsequent release.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating a release action."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure with minimal lift and unchanged gripper opening may still result in possession if subsequent movement maintains a closed state.",
+      "next_check": "Verify if the object moves with the end-effector during the first transport step after a failed grasp report."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move command that exhausts its step budget without meeting the commanded tolerance indicates a navigation or control failure that should be flagged before proceeding.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating the next action."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive that reports success with a post-min ascent above the lift threshold indicates the object was likely secured, but this should be confirmed by observing the object's position relative to the gripper before proceeding.",
+      "next_check": "Verify the object is visually attached to the gripper during the ascent phase before initiating the transport move."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "Retrying segmentation after an initial failure with a low confidence score can yield a usable localization for subsequent actions.",
+      "next_check": "Verify that a subsequent localization attempt produces a higher confidence score and a valid mask before proceeding to motion planning."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "Exhausting the maximum chunk budget without completing the descent phase indicates the grasp primitive failed to engage the target, requiring a re-localization and approach rather than a forced closure.",
+      "next_check": "Verify that the descent phase completes and the gripper opening reduces below the closure threshold before attempting to lift."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive reporting failure despite significant end-effector ascent does not confirm object loss if the subsequent release action successfully terminates the goal.",
+      "next_check": "Verify whether the object remains in the gripper or on the target surface after a failed grasp report by checking the final release state."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive reporting success with a lift above the threshold and stable gripper closure indicates the object was likely secured.",
+      "next_check": "Verify that the end-effector ascends with the object before initiating transport moves."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive failure report with high post-min ascent does not confirm possession if descent completion is unobserved.",
+      "next_check": "Verify that the descent phase completed before evaluating lift height as evidence of grasp success."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move that exhausts its step budget without meeting the commanded tolerance indicates a local navigation or alignment failure that should be detected before proceeding to release.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating the release action."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without completing descent indicates a failure to reach the target, requiring a re-localization or approach adjustment before retrying.",
+      "next_check": "Verify that the end-effector reaches the intended contact height before initiating the closing motion."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a positioning move exhausts its step budget without meeting the commanded tolerance, the subsequent release may occur at a suboptimal location, risking a drop or misplacement.",
+      "next_check": "Verify that the end-effector distance to the target is within the commanded tolerance before initiating the release action."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports failure despite significant lift height indicates the object was not securely held, requiring a re-grasp rather than proceeding to placement.",
+      "next_check": "Verify the object remains in the gripper by checking for a drop in lift height or a change in the object's position relative to the end-effector before moving."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "uncertain",
+      "lesson": "A failed segmentation attempt during the transport phase may indicate temporary occlusion or lighting changes rather than target loss.",
+      "next_check": "Verify if subsequent localization attempts successfully reacquire the target mask after a failed detection."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive report of failure combined with a completed ascent does not confirm whether the object was actually secured or dropped.",
+      "next_check": "Verify object possession via a post-lift visual observation before proceeding to the release step."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive reported failure with incomplete descent and high peak lift does not confirm object possession, especially when the episode outcome is success.",
+      "next_check": "Verify object presence in the gripper via a post-lift visual observation before proceeding to placement."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "failure",
+      "lesson": "When segmentation fails to detect the target, immediately switch to an alternative localization method rather than relying on the failed mask.",
+      "next_check": "Verify that a fallback localization method is triggered when the primary segmentation mask score is low or no mask is found."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports failure due to insufficient lift height should trigger a re-localization and re-approach rather than proceeding to transport.",
+      "next_check": "Verify that the object's vertical position changes relative to the gripper after the lift phase before initiating a move command."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a movement primitive exhausts its maximum step budget without reaching the target distance, the approach is likely obstructed or misaligned, requiring a re-localization or strategy change rather than continued execution.",
+      "next_check": "Verify if the final distance after a maxed-out move step is significantly larger than previous successful approaches to detect obstruction."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "uncertain",
+      "lesson": "A single localization tool error did not prevent the episode from succeeding, but it indicates a potential fragility in the perception pipeline that could cause failure in other contexts.",
+      "next_check": "Verify if the localization error was transient or if a fallback strategy was implicitly used to recover the target pose."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive failure report during grasping does not necessarily indicate a failed pick if the object is subsequently released at the target location.",
+      "next_check": "Verify object presence at the release site after a failed grasp report."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure despite significant end-effector ascent and closed fingers may still have secured the object, so verify possession via a secondary check before assuming failure.",
+      "next_check": "After a failed grasp report with ascent, perform a small lift-and-hold test to confirm the object remains attached."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "failure",
+      "lesson": "A segmentation failure with a low mask score indicates the target was not visually isolated, requiring a fallback localization strategy before proceeding.",
+      "next_check": "Verify if an alternative localization method, such as back-projection from a different viewpoint, was attempted immediately after the segmentation error."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive failure report during grasping does not necessarily indicate a lack of possession if the object is subsequently moved and released successfully.",
+      "next_check": "Verify object possession by observing a change in the object's position relative to the environment after the grasp attempt."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure and shows no descent completion may still result in a successful episode if subsequent moves and release succeed, indicating the failure flag may not reflect actual possession.",
+      "next_check": "Verify whether the object is physically held by checking for consistent end-effector load or object co-movement during the subsequent transport move."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure and does not complete descent may still result in a successful episode if subsequent actions compensate, but the initial grasp state is unverified.",
+      "next_check": "Verify object possession via a lift test or visual confirmation before proceeding to placement."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "When a segmentation attempt fails, re-attempting localization after a state change or re-observation can recover a high-confidence mask.",
+      "next_check": "Verify that a subsequent segmentation call returns a mask score above the previous failure threshold."
+    },
+    {
+      "action_class": "contact",
+      "assessment": "failure",
+      "lesson": "Contact primitives that exhaust their maximum chunk budget without reporting success indicate a failure to achieve the intended interaction, requiring a change in approach rather than repetition.",
+      "next_check": "Verify if the contact primitive reports success before the maximum chunk limit is reached."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move command that exhausts its step budget without reaching the commanded tolerance indicates a localization or path-planning failure that should be re-evaluated before attempting release.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before proceeding to the next action."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports failure despite significant end-effector ascent and closed fingers indicates the object was not securely held, requiring a re-grasp attempt.",
+      "next_check": "Verify that the object remains attached to the gripper after the ascent phase before proceeding to the next move."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive reporting failure despite significant end-effector ascent does not confirm object loss if the subsequent release action successfully terminates the goal.",
+      "next_check": "Verify the object's presence in the gripper via a visual observation immediately after the ascent phase before concluding the grasp failed."
+    },
+    {
+      "action_class": "contact",
+      "assessment": "failure",
+      "lesson": "A contact primitive that exhausts its maximum chunk budget without reporting success indicates the interaction failed to achieve the intended physical effect.",
+      "next_check": "Verify whether the object's position or orientation changed after the contact attempt to confirm if the force was sufficient."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "Retrying segmentation after an initial failure can yield a usable localization signal.",
+      "next_check": "Verify that a subsequent segmentation attempt produces a valid mask before proceeding to grasp."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move command exhausts its step budget while remaining far from the target, the controller should abort and re-localize rather than continuing to issue further long-horizon moves.",
+      "next_check": "Verify that the system triggers a re-localization or error state when a move action reaches its maximum steps without meeting the commanded tolerance."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure and shows no descent completion cannot be assumed to have secured the object, even if the episode later succeeds.",
+      "next_check": "Verify that the object's position changes relative to the gripper after the lift attempt before proceeding to release."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that exhausts its maximum chunk budget without completing descent indicates a failed approach or occlusion, requiring a re-localization before retrying.",
+      "next_check": "Verify that the descent phase completes within the allocated chunk budget before attempting lift."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without completing descent indicates a failure to secure the object, requiring a re-localization or approach adjustment rather than a release.",
+      "next_check": "Verify if the gripper completed the descent phase before the chunk limit was reached."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "failure",
+      "lesson": "Repeatedly executing identical localization operations without verifying target identity or updating the plan leads to inefficient resource consumption.",
+      "next_check": "Confirm that each localization step yields a distinct, valid target coordinate before proceeding to the next."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "When initial segmentation fails, retrying the segmentation operation can yield a valid mask and enable localization.",
+      "next_check": "Verify that a subsequent segmentation attempt returns a mask score above the success threshold after an initial failure."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move command that exhausts its step budget without reaching the commanded tolerance indicates a localization or path-planning failure that should be re-evaluated before proceeding.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance after any move command that uses its maximum allowed steps."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure and indicates descent was not completed may still result in object possession if subsequent movement succeeds.",
+      "next_check": "Verify object possession via visual confirmation or weight sensing after a failed grasp report before proceeding to placement."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "When initial segmentation fails, retrying segmentation can yield a valid mask for localization.",
+      "next_check": "Verify that a subsequent segmentation attempt produces a mask with sufficient confidence before proceeding to grasp."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move action exhausts its step budget without terminating, the resulting position error may be too large for subsequent precise actions, requiring a re-localization or corrective move before proceeding.",
+      "next_check": "Verify that the final distance to the target is within the tolerance required for the next action before attempting it."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports success without completing descent or achieving lift height indicates a failed interaction, not a successful hold.",
+      "next_check": "Verify that the end-effector descends to the target and lifts above the threshold before accepting a grasp as successful."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move command exhausts its step budget without reaching the commanded tolerance, the subsequent action should be aborted or re-planned rather than proceeding to release or contact.",
+      "next_check": "Verify that the final distance is within the commanded tolerance before initiating a release or contact primitive."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without achieving the required lift height indicates a failed manipulation, even if the descent phase completed.",
+      "next_check": "Verify that the end-effector achieves the minimum lift height before concluding the grasp is successful."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive reporting success with minimal lift height and terminated status indicates the object was not securely lifted.",
+      "next_check": "Verify that the end-effector ascent exceeds the lift threshold and the object remains attached before proceeding."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive that reports success with a post-min ascent above the lift threshold indicates the object was likely secured, but visual confirmation of the object in the gripper is still required to rule out a false positive.",
+      "next_check": "Verify the object is visible within the gripper's field of view after the lift phase."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive report of failure combined with a completed ascent does not confirm whether the object was actually secured or dropped.",
+      "next_check": "Verify object possession by checking if the object's position moves with the end-effector during the lift phase."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a navigation move exhausts its maximum step budget without reaching the target distance, the subsequent action should verify the current position rather than continuing the same trajectory.",
+      "next_check": "Check if the final distance after a maxed-out move is significantly larger than the target threshold."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 38,
+  "input_sha256": "29aeb5634a9888ef7fb67ada8440dc4348a5a2777259db83a61ef7a3c4fce57a",
+  "prior_count": {
+    "task": 52,
+    "action": 52
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_7_6/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_7_6/arm-6/attempt-0001/cell",
+      "run_id": "0c747c44-0791-4c88-b232-3fcef95ab17d",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_7_6/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_7_6/arm-6/attempt-0002/cell",
+      "run_id": "731e9ddf-643d-4882-ac46-bfa92f4e6f64",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "a07b2ff9e95d06aa9a2b21f43995e998cc0a0c1c54e2fb73ecc0b827e4b28c8c",
+          "index": 1,
+          "seed": 105631524,
+          "request_sha256": "bd0b47e14d18df37a9519f2c631562b906d39911596d90771b191f518eae9517",
+          "response_sha256": "34d1343df8353c8029276f7157bf520520c0fc86ada484aed6f74b13ab7aa63f",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "f99748d6d4bfe8b1562332b82d3e112e427a5c08a68f5dc7ed67b1b948cd4656",
+          "index": 2,
+          "seed": 1745166798,
+          "request_sha256": "c45f7d7af4d92f8da2f740b781b308624a5ff88dd9392beac827cf17181f8a8e",
+          "response_sha256": "e4f9735133654325b8587a74871df4204cc550d7284869b6187ae044f5bf3284",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before the first grasp attempt provided the necessary spatial context to execute a successful pick.",
+        "next_check": "Verify that the object's position is confirmed via visual feedback before initiating the first grasp motion."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a move command exhausts its step budget without reaching the commanded tolerance, the subsequent release action is likely to fail or be ineffective.",
+        "next_check": "Verify that the final distance is within the commanded tolerance before initiating a release or contact action."
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "arm": 3,
+  "wave": 5,
+  "input_sha256": "3f383c1c1af3e16f316c10e63471c41473a63e5bc973baf75c3a21b87a096306",
+  "prior_active_count": 2,
+  "prior_raw_count": 4,
+  "sources": [
+    {
+      "cell": "libero_object_task_4_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_task_4_3/arm-3/attempt-0001/cell",
+      "run_id": "594c9113-3d59-4852-8f93-d45939ee1a00",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "c7c481ff4c00c505e145235c296a9b5b853771233071f106128258f2989bc190",
+      "request_sha256": "b63a90bac206a876339b80cca0adcf454db6619d01d510467ce1fdb3fb80840f",
+      "response_sha256": "b851e13eaf4cdb728464561ac2b62c8c93a3712ecf19f95223a385b438c0de29",
+      "seed": 1267484151,
+      "raw_id": 5
+    },
+    {
+      "cell": "libero_object_swap_4_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_swap_4_3/arm-3/attempt-0001/cell",
+      "run_id": "336026ea-443e-43cd-823f-87767e7f28dc",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "845fc6273ddbee8aeaac79067f41dc83cd7234e6610a6ce498b67109af12bdb3",
+      "request_sha256": "0d443f4a2eda96fa55877518341481ad6c99ec520866d956ff856edb8f011cc1",
+      "response_sha256": "e6bc78cc55bf867d2bc2bd35cfc034d206df458b47c3c2150b8d6759ada6678c",
+      "seed": 1289512460,
+      "raw_id": 6
+    }
+  ],
+  "raw_lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a release attempt is followed by multiple repositioning actions, verify the object's final state before concluding the task is complete.",
+      "next_check": "Confirm the object is stationary and within the target region after the final repositioning sequence."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before physical interaction supports successful localization and grasping.",
+      "next_check": "Verify that the object is clearly identified and localized before initiating any physical approach."
+    }
+  ],
+  "resolution": {
+    "raw_count": 6,
+    "effective_count": 2,
+    "withheld_ids": [
+      3,
+      4,
+      5
+    ],
+    "groups": [
+      {
+        "context": "references",
+        "condition": "no physical attempt has occurred and the requested object's identity is unclear",
+        "source_ids": [
+          2,
+          4,
+          6
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "review": [
+            2,
+            6
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          4
+        ]
+      },
+      {
+        "context": "initial",
+        "condition": "before the first physical attempt, with the requested object's identity established",
+        "source_ids": [
+          1,
+          3,
+          5
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "visual": [
+            1
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          3,
+          5
+        ]
+      }
+    ]
+  }
+}

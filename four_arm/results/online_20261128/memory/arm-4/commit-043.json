@@ -1,0 +1,44 @@
+{
+  "wave": 43,
+  "arm": 4,
+  "input_sha256": "8ffb25979890e065d64606efb3a0e71fb9bbfee581c10692c5408904ba57e36b",
+  "prior_count": 68,
+  "sources": [
+    {
+      "cell": "libero_object_task_2_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_2_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "b3ff9595-24b1-442a-b7fe-73c466e499b8",
+      "status": "ok",
+      "reflection_sha256": "74bbcc668da503a479c43dc2096bb10986a379bfb707ca792744cd4c40072c5b",
+      "request_sha256": "ea5701367994de451d974f15960af0be2e7d245da73be12d1bca31f3af645953",
+      "response_sha256": "53919770b39ad30fca127fbc832183c393a97a44829c836a2342f22a576c1048",
+      "seed": 993678924
+    },
+    {
+      "cell": "libero_object_swap_2_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_2_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "e60612fe-e2b8-4932-b1fc-fef94df43c7a",
+      "status": "ok",
+      "reflection_sha256": "b62a6440553ece84abf836b9b0b459df197bb8d7035bd74076caa3c0be7769f8",
+      "request_sha256": "627f5a81893413233bdd4e2ad32ac26eff8132bd4cf65477864a63d8279aff95",
+      "response_sha256": "2fb61c5265b94c6a5f523b4ec4f4fb9fa8af2db6c603f6c842ed2c7b341d733b",
+      "seed": 1325667775
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move command that exhausts its step budget without reaching the commanded tolerance indicates a localization or path-planning failure that should be re-evaluated before proceeding.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance after any move command that uses its maximum allowed steps."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure and indicates descent was not completed may still result in object possession if subsequent movement succeeds.",
+      "next_check": "Verify object possession via visual confirmation or weight sensing after a failed grasp report before proceeding to placement."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 17,
+  "input_sha256": "8e02450eed5bdccfd728e783b071b10d03abbc638ee7f2f3bb3b9fd23628083c",
+  "prior_count": {
+    "task": 26,
+    "action": 26
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_6_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_6_4/arm-6/attempt-0002/cell",
+      "run_id": null,
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_6_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_6_4/arm-6/attempt-0001/cell",
+      "run_id": "36198a0a-fd2e-46f1-bda4-aba6fea8621d",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "48c19bb56fa3f4dabf93f0dbe7e06fd2dc7dfad42d0aacdb464c594bcbd5eae7",
+          "index": 1,
+          "seed": 2064741621,
+          "request_sha256": "d58ef332273de6196bd1a8110814e4e3c08351dd224f5b0f0d99ed5ca3e47d82",
+          "response_sha256": "9f64fad3b0efb897f62ceb92335fc3aa7fdfbc72a893d97783b43b80bc43f0ab",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "371025a782be3496bb93e79a0abec3c96df280f593c91a26284caa96e680dc3e",
+          "index": 2,
+          "seed": 933366854,
+          "request_sha256": "4abbaf846ec0a0d2dbf8622b995226a20c748a1b62b0d84144aaa269b27a3126",
+          "response_sha256": "15cd265c497e0da13229bf719c40e081641789b2c17dfc2ebae90ac4866154cf",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, persisting with repositioning and repeated grasp cycles can eventually secure the object.",
+        "next_check": "Observe if the object is lifted after the final grasp attempt in the sequence."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that fails to descend or lift indicates the object was not secured, requiring a re-localization and re-approach rather than immediate release.",
+        "next_check": "Verify that the gripper has descended to the object and lifted it before proceeding to the next step."
+      }
+    ]
+  }
+}

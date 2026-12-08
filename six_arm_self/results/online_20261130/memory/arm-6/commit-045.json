@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 45,
+  "input_sha256": "983594d5e2c948892b2eefa49172c879be4086605da7633bde223b08317b0393",
+  "prior_count": {
+    "task": 63,
+    "action": 63
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_4_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_4_7/arm-6/attempt-0001/cell",
+      "run_id": "dde47a73-a8d7-4a09-a5ec-9d94feda2e74",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "31bbd622baae952abd83db5ff8711703a587d8e0e0433f3ba21d6c5e43881b3c",
+          "index": 1,
+          "seed": 800574172,
+          "request_sha256": "5f972c7f7b9675ad4848bfd6f89c4a6ad8f3149ee1d31102a2cc35170095cf95",
+          "response_sha256": "377d7bddd4ec3e08f7d4423eeffd897a9fea8722be86c730f51338e52a2541a6",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "503b012dfb017811465b50734b4dcfc8a17d4327f44df38332507ab1d278a243",
+          "index": 2,
+          "seed": 1468433082,
+          "request_sha256": "41f775ef12939f11c727f22ba5840e356c1f2ddebaf1627bedb1615542ee7ca5",
+          "response_sha256": "f6f5fa8cdc1c5d184929fa26d92121b78bfb85cab47e3557a24be679a37621b6",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_4_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_4_7/arm-6/attempt-0001/cell",
+      "run_id": "ff7afdbe-86ae-4774-8efb-003b2ee9048f",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "35ffd992a6d2bb186dca4f684a60ab1506e1d2221f5f1c6f43ce82a48f8c6442",
+          "index": 1,
+          "seed": 1830156964,
+          "request_sha256": "c0103da81b1380887f07a59b4355533e56eebeea30c7f3ec0f6ec98abe19be79",
+          "response_sha256": "cc07f798bb0d207927f6b5c546135b81fbcd0084a657a75d49fb1c6189768c86",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "b671bfadab30e705a1cb85b955dd4f619671f8b5df868b335d7f6afbdf3b2c0b",
+          "index": 2,
+          "seed": 759320768,
+          "request_sha256": "c94334baf449492378b0450532e5a5c2a04dcef533274a8b7d90479e8d1cf7bf",
+          "response_sha256": "786337f462fbf25c0ff7336ad52d02f267b466edc3bc0296ce108446e6f5380b",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When a grasp attempt is followed by significant repositioning and a second grasp attempt, the initial approach likely failed to secure the object, so the planner should verify grip stability before committing to transport.",
+        "next_check": "Observe whether the object remains attached to the end-effector after the first repositioning phase following a grasp attempt."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization attempts followed by a single grasp attempt and immediate repositioning indicate that precise visual alignment is a prerequisite for successful manipulation.",
+        "next_check": "Verify if the object's position relative to the gripper changed after the repositioning step."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports failure due to insufficient lift height should be treated as a failed possession, not a success.",
+        "next_check": "Verify that the end-effector ascent exceeds the lift threshold before proceeding to transport."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive that terminates with high lift and open gripper may indicate a failed hold rather than a successful release.",
+        "next_check": "Verify object presence in the gripper via vision or force feedback before moving to the target location."
+      }
+    ]
+  }
+}

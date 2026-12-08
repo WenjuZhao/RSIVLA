@@ -1,0 +1,59 @@
+{
+  "task": [],
+  "action": [
+    {
+      "action_class": "localize",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was segmentation and returned no usable target mask. Apply the first matching branch. If the intended object has an unambiguous target pixel in the current calibrated view, back-project that pixel. If a new view or a corrected target prompt supplies new localization evidence, retry segmentation with that evidence. If segmentation has repeatedly failed despite a corrected view or prompt, switch to an independent localization method. If the intended target pixel is ambiguous, obtain a clearer observation before computing a position. Otherwise, use the observation check before acting.",
+      "next_check": "Check whether the requested object can be identified at an unambiguous pixel in the current calibrated view."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was localization and the failed-mask condition does not apply. The accumulated descriptions do not establish a single reliable next action. Use the observation check.",
+      "next_check": "Check the identity, visibility and confidence of the localized target."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was a failed grasp with measured ascent at or above its lift threshold. The accumulated descriptions do not establish a single reliable next action. Use the observation check.",
+      "next_check": "Check whether the target actually moved with the gripper after ascent."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was a failed grasp with measured ascent below its lift threshold. The accumulated descriptions do not establish a single reliable next action. Use the observation check.",
+      "next_check": "Check the descent, measured lift and gripper opening."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was a failed grasp whose ascent or lift threshold is unavailable. Apply the first matching branch. If the target is visibly free, localize it before a new grasp. If possession is unclear, inspect the object's movement relative to the gripper. Otherwise, use the observation check before acting.",
+      "next_check": "Check the actual grasp state before another physical action."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was a grasp reporting success. The accumulated descriptions do not establish a single reliable next action. Use the observation check.",
+      "next_check": "Check the object's motion relative to the gripper against the reported grasp result."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was a grasp and its success flag is unavailable. The accumulated descriptions do not establish a single reliable next action. Use the observation check.",
+      "next_check": "Check the observed grasp state."
+    },
+    {
+      "action_class": "move",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was move. Apply the first matching branch. If the commanded tolerance was not achieved, verify the reached pose before a subsequent manipulation. Otherwise, use the observation check before acting.",
+      "next_check": "Check actual end-effector position against the commanded pose and tolerance."
+    },
+    {
+      "action_class": "contact",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last completed operation was contact. The accumulated descriptions do not establish a single reliable next action. Use the observation check.",
+      "next_check": "Check where the target moved relative to the intended contact."
+    }
+  ]
+}

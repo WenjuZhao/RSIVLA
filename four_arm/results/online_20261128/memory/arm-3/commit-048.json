@@ -1,0 +1,44 @@
+{
+  "wave": 48,
+  "arm": 3,
+  "input_sha256": "74f0035174a8a27f539174b900b89ff0d4e17d617337d12a2ce4272cda6c3a61",
+  "prior_count": 72,
+  "sources": [
+    {
+      "cell": "libero_object_task_7_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_7_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "0d96a311-bd29-4a85-be06-17034ae95164",
+      "status": "ok",
+      "reflection_sha256": "0a674c3de7fb0ffe7a5aa5fc3f5ffcd041df66681bbc0e8b496c40f32c3460f0",
+      "request_sha256": "b83df6104ba446176d8de62a6d6c21690d57f872034bcad4617aa4f17aa1355d",
+      "response_sha256": "8cb36586f94a2cb5b9c1cc453d4521bd4ba8237fd1a4e50fad416c660463274d",
+      "seed": 17909823
+    },
+    {
+      "cell": "libero_object_swap_7_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_7_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "6c67d06b-75cb-458e-a89e-58f88a9eeb4e",
+      "status": "ok",
+      "reflection_sha256": "c360b32c8d693d8e83a366521a0471e021bcce216f710333d1c2f4cf8277dabd",
+      "request_sha256": "dd04af7ce4084f3830aee5394a14f3b2b7854923f06bb8c5705b140b82a7d002",
+      "response_sha256": "b29b0fc9fe05b9080a0892a7d65f79aef72415fd547e1780befd8dccf0a10db2",
+      "seed": 1936583716
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization phases were necessary to resolve object position before successful manipulation.",
+      "next_check": "Verify that localization phases precede grasp attempts and that grasp success correlates with the duration of prior localization."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained repositioning after a grasp attempt can successfully align the object for release when the initial placement was unstable.",
+      "next_check": "Verify that the object remains stationary after the final repositioning step before attempting release."
+    }
+  ]
+}

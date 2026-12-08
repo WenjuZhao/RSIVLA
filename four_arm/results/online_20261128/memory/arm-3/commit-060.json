@@ -1,0 +1,44 @@
+{
+  "wave": 60,
+  "arm": 3,
+  "input_sha256": "f8416c7833af3270f16a95d2581776be1dd97b2995d3ae3066bd53032f5aaf0f",
+  "prior_count": 88,
+  "sources": [
+    {
+      "cell": "libero_object_lan_9_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_9_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "95332405-2bfb-4f0a-90ba-f144484c8f77",
+      "status": "ok",
+      "reflection_sha256": "936bcc82a0deb6d2fc053fe782a4ca846a828de94539b3dcb61e066f41278bab",
+      "request_sha256": "5801858f9ee5bd6b7ce8e95d6f9ed1fdefaebb09fa47244cee95b2acbacecb84",
+      "response_sha256": "fe9ffbb5baae5fa457971e1c19d88f435bcb1b3231a54c4d6aa5f6c80fdd5e51",
+      "seed": 1722160333
+    },
+    {
+      "cell": "libero_object_object_9_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_9_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "dd3dc5d9-c380-44a5-b8e8-ae0ca500b362",
+      "status": "ok",
+      "reflection_sha256": "388cd8a32240f92c4261a71b3908e7c348778b20a9fc6269e26e8f93ecc991d2",
+      "request_sha256": "01ee6925f5e577032a0a5a6192d8d65edc9205cbd66c77e2e5197330c89c3383",
+      "response_sha256": "851d5ff0424fae2a607d8b622aafa431d6247ac17ffee014b8ebbf8be970f6d6",
+      "seed": 1333195103
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp attempt is followed by an extended repositioning phase, verify the object's state before attempting release to ensure the grasp was successful.",
+      "next_check": "Confirm the object is securely held after repositioning and before initiating the release action."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before physical repositioning supports successful grasp execution.",
+      "next_check": "Verify that multiple localization attempts precede the first physical approach."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "task": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: before the first physical attempt, with the requested object's identity established. Sustained camera-based localization before and between grasp attempts supports successful manipulation when initial positioning is uncertain.",
+      "next_check": "Observe whether the agent re-localizes from camera after a failed grasp before attempting again."
+    }
+  ],
+  "action": []
+}

@@ -1,0 +1,37 @@
+{
+  "3-2": {
+    "paired_scenes": 200,
+    "baseline_success": 146,
+    "variant_success": 116,
+    "successes_gained": 30,
+    "successes_lost": 60,
+    "baseline_watchdogs": 48,
+    "variant_watchdogs": 34,
+    "verdict_transitions": {
+      "failure_to_inconclusive": 3,
+      "inconclusive_to_inconclusive": 21,
+      "inconclusive_to_success": 30,
+      "success_to_failure": 1,
+      "success_to_inconclusive": 59,
+      "success_to_success": 86
+    }
+  },
+  "4-2": {
+    "paired_scenes": 200,
+    "baseline_success": 140,
+    "variant_success": 110,
+    "successes_gained": 29,
+    "successes_lost": 59,
+    "baseline_watchdogs": 51,
+    "variant_watchdogs": 29,
+    "verdict_transitions": {
+      "failure_to_failure": 1,
+      "failure_to_success": 5,
+      "inconclusive_to_failure": 1,
+      "inconclusive_to_inconclusive": 29,
+      "inconclusive_to_success": 24,
+      "success_to_inconclusive": 59,
+      "success_to_success": 81
+    }
+  }
+}

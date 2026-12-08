@@ -1,0 +1,30 @@
+{
+  "libero_object_task_0_3/arm-1": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/four_arm_20261128_seed20261128/episodes/libero_object_task_0_3/arm-1/attempt-0001/cell",
+    "run_id": "a2b0866a-ae0a-4a3a-bc24-99b5d04fc9cb",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false
+  },
+  "libero_object_task_1_3/arm-3": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/four_arm_20261128_seed20261128/episodes/libero_object_task_1_3/arm-3/attempt-0001/cell",
+    "run_id": "c89df49c-c2a0-4e8d-833f-eeea41468e85",
+    "gpu": {
+      "uuid": "GPU-4b1e3505-03ab-fa25-ac27-0b5eed35341a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false
+  }
+}

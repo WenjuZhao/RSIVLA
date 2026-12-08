@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 25,
+  "input_sha256": "8acce946f38f11aad8a7d0cf227d27a33e56db1f94cb6d99deaffdc77489c99b",
+  "prior_count": {
+    "task": 36,
+    "action": 36
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_4_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_4_5/arm-5/attempt-0001/cell",
+      "run_id": "cae85b89-77b6-494e-9371-218ed706889a",
+      "verdict": "failure",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "81a877d190113def0f71a13da1b5fc5ebb70e1e2e4d8afdc32a4c07964217c7b",
+          "index": 1,
+          "seed": 1330219013,
+          "request_sha256": "63392a5044a4d090852279d918a9ea6b9f56b0e34207bcb5fbc581487514386f",
+          "response_sha256": "464f5b48b5a33d81898dcbf5a8da76f1a0315582d0f5d0ce4090a15b094bb39c",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "e5611eb72aaa96c4f81b9f8919979c1f70a2a16d40bf67d5f220be93af5d1fb0",
+          "index": 2,
+          "seed": 974599677,
+          "request_sha256": "1f1f7053e35a281458514be4ab128fb5ef1ea82518fc8f417d4da1150a7a63f7",
+          "response_sha256": "70ce62fafcee46634b8c79569cea28094a0a118bad7b061b1572d01c2349826a",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_4_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_4_5/arm-5/attempt-0001/cell",
+      "run_id": "b945abd2-f1cb-4d9a-862f-167fac6ce9f9",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "eb1ea6da03fbd544054b78d631f04adbc7c71f9dcdf744a4fd7d04f591a788a2",
+          "index": 1,
+          "seed": 788453726,
+          "request_sha256": "3fcab49345f086ae39b9474ea054ea44d3f3b665001ce6f963cadcbca521f5fd",
+          "response_sha256": "5653cdb024ee944a811339e967de9acec48c7f47562fb40cea5185493b75d755",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "e2ba93ad13ba826808a31519e8ef7451a9caab99872ceb65724ae03f10e113ee",
+          "index": 2,
+          "seed": 262007744,
+          "request_sha256": "7b31ed6105ba71c868bd5d20b794209dd0f38fd6c8c07431a46fa73c0d954da0",
+          "response_sha256": "2d433fe1f2704d3cfef7450b48dbe26407689b6c1d1255750579e059c1c3b5de",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "failure",
+        "lesson": "When a single approach strategy yields no progress across many consecutive repositioning steps, the planner should switch to a fundamentally different manipulation strategy rather than continuing to refine the same approach.",
+        "next_check": "Observe whether the planner changes its high-level approach (e.g., from grasping to pushing) after a defined number of failed repositioning attempts."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and scene inspection before localization helped establish a stable plan for the pick-and-place task.",
+        "next_check": "Observe whether the robot proceeds to localization only after completing a sufficient number of reference review and inspection steps."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that fails to complete the descent phase indicates the end-effector did not reach the intended contact point, likely due to incorrect localization or approach trajectory.",
+        "next_check": "Verify that the end-effector's final position before the grasp primitive aligns with the projected target coordinates within a small tolerance."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A reported grasp success with incomplete descent and final gripper opening above the closure threshold does not confirm object possession.",
+        "next_check": "Verify that the object moves with the end-effector during ascent before proceeding to placement."
+      }
+    ]
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "arm": 4,
+  "wave": 24,
+  "input_sha256": "5e6bdf41a975acc544d8831bfb7533c27afac47b2d740aaba883750995b7d72c",
+  "prior_active_count": 7,
+  "prior_raw_count": 33,
+  "sources": [
+    {
+      "cell": "libero_object_task_3_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_task_3_5/arm-4/attempt-0002/cell",
+      "run_id": "f8a7c85c-d976-4692-9949-476f38c8e585",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "4aebb937a682e4d5b08942bd0238675fff08d71f288c4871aae3ba0e8902d1f5",
+      "request_sha256": "fbd604b635cf3168da0d706b09bc4e455fa750a403a9c6beeccdd4053b17b47c",
+      "response_sha256": "78f44c55ee393b0c9fa4d306d969742f35e06af64366bfe800b3d53a5513454c",
+      "seed": 1634489326,
+      "raw_id": 34
+    },
+    {
+      "cell": "libero_object_swap_3_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_swap_3_5/arm-4/attempt-0001/cell",
+      "run_id": "6baee7ff-f3b8-41e4-9870-8e62394ccd21",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "e2c8d867312275b720ea4eb0d8123514e6b7e8ec8fc4884047cd54f3ce20d674",
+      "request_sha256": "2d1590164c56c804451563a1b6ed115ac459c0fba5986e127bc0190a9e0389dc",
+      "response_sha256": "51e0ccde5eed11ac0781385bdc120e029bbcab1966c7f308305e90586003eb0d",
+      "seed": 247962472,
+      "raw_id": 35
+    }
+  ],
+  "raw_lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "High lift metrics during a grasp primitive do not guarantee object possession if the primitive reports failure and descent is incomplete.",
+      "next_check": "Verify that the primitive success flag is true and descent is complete before proceeding to transport."
+    },
+    {
+      "action_class": "contact",
+      "assessment": "failure",
+      "lesson": "A contact primitive that exhausts its maximum chunk budget without reporting success indicates a failed placement attempt that requires re-localization and a new approach.",
+      "next_check": "Verify that the contact primitive reports success before proceeding to the next task step."
+    }
+  ],
+  "resolution": {
+    "raw_count": 35,
+    "effective_count": 8,
+    "withheld_ids": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      9,
+      11,
+      15,
+      17,
+      18,
+      21,
+      22,
+      24,
+      25,
+      28,
+      29,
+      30,
+      32,
+      34
+    ],
+    "groups": [
+      {
+        "context": "mask",
+        "condition": "the last completed operation was segmentation and returned no usable target mask",
+        "source_ids": [
+          3,
+          19,
+          27
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "retry_mask": [
+            3,
+            27
+          ],
+          "project": [
+            19
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "failed_lift",
+        "condition": "the last completed operation was a failed grasp with measured ascent at or above its lift threshold",
+        "source_ids": [
+          17,
+          18,
+          32,
+          34
+        ],
+        "disposition": "verify",
+        "representative_id": null,
+        "branch_sources": {
+          "regrasp": [
+            17
+          ],
+          "check_hold": [
+            18,
+            32
+          ]
+        },
+        "prohibition_ids": [
+          34
+        ],
+        "withheld_ids": [
+          17,
+          18,
+          32,
+          34
+        ]
+      },
+      {
+        "context": "failed_low",
+        "condition": "the last completed operation was a failed grasp with measured ascent below its lift threshold",
+        "source_ids": [
+          7,
+          8,
+          13,
+          16,
+          23,
+          25,
+          28,
+          29
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "approach": [
+            8,
+            13,
+            16,
+            23
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          7,
+          25,
+          28,
+          29
+        ]
+      },
+      {
+        "context": "failed_grasp",
+        "condition": "the last completed operation was a failed grasp whose ascent or lift threshold is unavailable",
+        "source_ids": [
+          1,
+          10,
+          12,
+          21,
+          30
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "inspect": [
+            10,
+            12
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          1,
+          21,
+          30
+        ]
+      },
+      {
+        "context": "success_grasp",
+        "condition": "the last completed operation was a grasp reporting success",
+        "source_ids": [
+          4,
+          5,
+          6,
+          9,
+          11,
+          15,
+          22,
+          24
+        ],
+        "disposition": "verify",
+        "representative_id": null,
+        "branch_sources": {
+          "verify": [
+            4,
+            11,
+            22
+          ]
+        },
+        "prohibition_ids": [
+          4,
+          22
+        ],
+        "withheld_ids": [
+          4,
+          5,
+          6,
+          9,
+          11,
+          15,
+          22,
+          24
+        ]
+      },
+      {
+        "context": "grasp",
+        "condition": "the last completed operation was a grasp and its success flag is unavailable",
+        "source_ids": [
+          20
+        ],
+        "disposition": "representative",
+        "representative_id": 20,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "move",
+        "condition": "the last completed operation was move",
+        "source_ids": [
+          2,
+          14,
+          26,
+          31,
+          33
+        ],
+        "disposition": "representative",
+        "representative_id": 33,
+        "branch_sources": {
+          "position": [
+            2,
+            14,
+            26,
+            31,
+            33
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "contact",
+        "condition": "the last completed operation was contact",
+        "source_ids": [
+          35
+        ],
+        "disposition": "representative",
+        "representative_id": 35,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": []
+      }
+    ]
+  }
+}

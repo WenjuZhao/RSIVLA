@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 51,
+  "input_sha256": "812758ce91ebe02a22f88aa5b423fdf455c6ca7f2ea155b75af2514a4c045b4a",
+  "prior_count": {
+    "task": 69,
+    "action": 69
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_0_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_0_3/arm-6/attempt-0001/cell",
+      "run_id": "41f82d6e-988b-49eb-afdc-35725fc3eb57",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "42eda8b21b9e175819d144dac68913605e7f431a9ba6b521b6e18b22526a4000",
+          "index": 1,
+          "seed": 1133433692,
+          "request_sha256": "8b998d869bc8fc6e10c4008d7b1633618e6753105a276bd20b9975914a974c88",
+          "response_sha256": "bb994b5fa43fd0860d6d3d52da23f29beb02912b213c17f96ceae18e12b6021c",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "ea25632a24d76ae7846f6035217b670f3a76c4fb566e821bdccb0d69ae5b1d18",
+          "index": 2,
+          "seed": 587415982,
+          "request_sha256": "2af7be946f5888c9fe4fa777abbf5409fb1f9cdd83b9d14e935d228cec52cfb4",
+          "response_sha256": "5ce0465598692a69bdc0bfa9398b3ea7ab251713c867a41466e1135e6ea150fd",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_0_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_0_3/arm-6/attempt-0002/cell",
+      "run_id": null,
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before and after repositioning enabled a successful grasp when the target was not immediately accessible.",
+        "next_check": "Verify that localization attempts precede each grasp attempt and follow any repositioning."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive reporting failure despite significant end-effector ascent does not confirm object loss, as the ascent may be due to compliance or sensor noise rather than successful lifting.",
+        "next_check": "Verify object possession by checking if the object's visual segment moves with the end-effector during ascent, rather than relying solely on the primitive's success flag or lift height."
+      }
+    ]
+  }
+}

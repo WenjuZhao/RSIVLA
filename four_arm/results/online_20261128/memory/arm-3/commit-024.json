@@ -1,0 +1,35 @@
+{
+  "wave": 24,
+  "arm": 3,
+  "input_sha256": "d448314a5e7576fec980146a6c2944a4d3c0e3f1b50f8f465376bb1aa233e1f7",
+  "prior_count": 36,
+  "sources": [
+    {
+      "cell": "libero_object_task_3_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_3_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "b0915636-a7a1-42e6-a2dc-af2b29dfdde3",
+      "status": "ok",
+      "reflection_sha256": "6a999371217df659a718d73874bc49bca4ad6daf1ccb9a3b1c83860c174ab1cd",
+      "request_sha256": "51c8d9e6ed4aa8082c85b860d9a1cec01ec358fb29b70716819da148f42fc33d",
+      "response_sha256": "7ffb7e06e2570e09078002d2ea4f66582d2452760e6a679a76113daf99e99a44",
+      "seed": 1634489326
+    },
+    {
+      "cell": "libero_object_swap_3_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_3_5/arm-3/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "8bdf8bcc-037f-4f92-8dd1-17d5988f1dd9",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization dominated the planning effort, indicating that visual confirmation of the target's position was the critical bottleneck before physical interaction could begin.",
+      "next_check": "Observe whether the agent transitions to physical approach actions only after a stable visual lock is achieved, rather than attempting to move based on initial, unverified estimates."
+    }
+  ]
+}

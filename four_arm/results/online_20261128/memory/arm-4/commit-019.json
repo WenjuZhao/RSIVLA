@@ -1,0 +1,44 @@
+{
+  "wave": 19,
+  "arm": 4,
+  "input_sha256": "2a84fd2319ad68988696739ccf8cbe6bd5688c4266f82dc0c33c37468b78d85f",
+  "prior_count": 30,
+  "sources": [
+    {
+      "cell": "libero_object_task_8_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_8_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "fc2e7178-38f6-4da3-bf7e-7c9e43049813",
+      "status": "ok",
+      "reflection_sha256": "6038a5de872a00412088ad1b03559f016b9916f8fe638bb46c8e9e04398b8665",
+      "request_sha256": "e94d076443c38125e1b556266b109847144f28a72fc34bb36027cb4ed4ae1e31",
+      "response_sha256": "852d74ea2179c57e964925b8f7e148e90b170a72032504deafd80f679310aad8",
+      "seed": 1522458539
+    },
+    {
+      "cell": "libero_object_swap_8_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_8_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "f8016041-87cc-4943-a6de-9dcc8946d01e",
+      "status": "ok",
+      "reflection_sha256": "c996fe7198efe8ed75f4da72a267732cea0f119cf4ac72ef213ea4bff23ef86b",
+      "request_sha256": "f32cdbf2122c4187e4b2346fab39496d136e1200400139ef96edb3b1a8f77d6b",
+      "response_sha256": "2569a41a47bbbc602520912336c06b93d9e73d8df193a6d530cb65b0598e44ea",
+      "seed": 2059152075
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure with minimal lift and unchanged gripper opening may still result in possession if subsequent movement maintains a closed state.",
+      "next_check": "Verify if the object moves with the end-effector during the first transport step after a failed grasp report."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move command that exhausts its step budget without meeting the commanded tolerance indicates a navigation or control failure that should be flagged before proceeding.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating the next action."
+    }
+  ]
+}

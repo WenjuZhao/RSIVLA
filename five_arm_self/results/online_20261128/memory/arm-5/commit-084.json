@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 84,
+  "input_sha256": "b50bcf127dc07cf1a561e035273d6afe2c3bea5fb9e739e49bacf587baa46c13",
+  "prior_count": {
+    "task": 122,
+    "action": 122
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_3_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_3_6/arm-5/attempt-0001/cell",
+      "run_id": "8eb472c0-6259-4531-af3f-874f83126aa5",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "919e02fdb4d8672b78c6876fab00433340f55e55c034e7422e15ead6cbca9ca9",
+          "index": 1,
+          "seed": 1187108309,
+          "request_sha256": "3674d781a18802f2cb6bad38159ced64d3e8857da29838518d61e5592da2edda",
+          "response_sha256": "0aec74f5daeaeb54f0c7e3334cbd3b2255496e9308ce47befb1c0d1d4c501978",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "305421b88af304b8db54928d4844b90549f87ce47ae4071c470a4f6dc1f536c3",
+          "index": 2,
+          "seed": 584857319,
+          "request_sha256": "3f6217f12ae04fe14e9c7deca85a1722645ae0e5f4da7ed3e152f58c0cd18c5a",
+          "response_sha256": "1d94248794d0c5e252be462280025729574c3565ec81a4d47b49837670474833",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_3_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_3_6/arm-5/attempt-0001/cell",
+      "run_id": "c5a2fe68-35e6-43e2-a6fb-fb556603d250",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained repositioning after a grasp attempt can be an effective strategy to align for release when the initial placement is not yet correct.",
+        "next_check": "Observe whether the object remains securely held during the repositioning phase before attempting release."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that fails to lift the object above the threshold should trigger a re-localization and re-approach rather than proceeding to the next stage.",
+        "next_check": "Verify that the object is no longer in the gripper before initiating a new approach."
+      }
+    ]
+  }
+}

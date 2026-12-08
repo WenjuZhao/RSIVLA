@@ -1,0 +1,35 @@
+{
+  "wave": 80,
+  "arm": 4,
+  "input_sha256": "8f57ef9c60505c7c88268b26dbd9d717bf7b728cf14f34ea017d3283033b8dd1",
+  "prior_count": 117,
+  "sources": [
+    {
+      "cell": "libero_object_lan_9_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_9_5/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "c34d767b-64bb-471f-a935-3e923cd79ff7",
+      "status": "ok",
+      "reflection_sha256": "3c3b01668e78c52483301b428dba0047e6c20234eb27a9eeef7a4e669cf53ff4",
+      "request_sha256": "419c8abda88127c0df500c4e0f520d9fb2085b7b6cfd45dccb8e09bb589be10d",
+      "response_sha256": "bdfbe758fd494bf6f6f0937efbc4003243b7178094428cab1ee0b0a884719427",
+      "seed": 1906467324
+    },
+    {
+      "cell": "libero_object_object_9_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_9_5/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "5842fef5-92a3-4c70-aa8b-606a9332d208",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move command that exhausts its maximum step budget without reaching the commanded tolerance indicates a navigation or control failure that should be treated as a local execution error, not a successful transition.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before proceeding to the next action."
+    }
+  ]
+}

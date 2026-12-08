@@ -1,0 +1,44 @@
+{
+  "wave": 29,
+  "arm": 4,
+  "input_sha256": "72069f956763adf7bffb867412d2eb331054780ec195bba5bb53d01595ea9f9b",
+  "prior_count": 45,
+  "sources": [
+    {
+      "cell": "libero_object_task_8_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_8_5/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "997b217a-cffc-49e2-9069-056db90d0eb2",
+      "status": "ok",
+      "reflection_sha256": "80173706220454c2851c930b7984fec9cb7d7e82ef0ab2f502ec5e1da91fb119",
+      "request_sha256": "5fc7f8ea1e0e5ba725d2697a0900acbf3b8648235e8509e842d8999d958f8e25",
+      "response_sha256": "af80afd09be27aeadbd09776db7650a1c9e6c22dc1a271c1d358085207baa4a1",
+      "seed": 2025507538
+    },
+    {
+      "cell": "libero_object_swap_8_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_8_5/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "ba24217f-d3d1-4651-a77d-8e078eab58b2",
+      "status": "ok",
+      "reflection_sha256": "5078437679dd2c968f048d16bf0c8acaef4b5864b1effa2eaa311028f6ec9dd2",
+      "request_sha256": "06fa9874b8166f11bf00fb1446ee7c15987abf246e26c60804392d934a12e037",
+      "response_sha256": "18dff789021a434afacba41392b7e75ac8560ce5500061c750880f66d3d7c707",
+      "seed": 1881226665
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "localize",
+      "assessment": "failure",
+      "lesson": "When segmentation fails to detect the target, immediately switch to an alternative localization method rather than relying on the failed mask.",
+      "next_check": "Verify that a fallback localization method is triggered when the primary segmentation mask score is low or no mask is found."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports failure due to insufficient lift height should trigger a re-localization and re-approach rather than proceeding to transport.",
+      "next_check": "Verify that the object's vertical position changes relative to the gripper after the lift phase before initiating a move command."
+    }
+  ]
+}

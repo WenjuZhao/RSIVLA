@@ -1,0 +1,98 @@
+{
+  "arm": 4,
+  "wave": 2,
+  "input_sha256": "96ec8b9ab5fde8b3bcf3e5b82f1972aae28eb60f20a6285aa5124401cc2f6350",
+  "prior_active_count": 1,
+  "prior_raw_count": 1,
+  "sources": [
+    {
+      "cell": "libero_object_task_1_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_task_1_3/arm-4/attempt-0001/cell",
+      "run_id": "e3ca6b91-86c4-49e8-8f7d-ea7ee1ba284e",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "dba5915dc870594cf3241d12de42d9128922458f9208c0622f74a041597d932b",
+      "request_sha256": "53788ea48edbd6be4ef460f990880d5231852b2054dca9238c0434c622a93e92",
+      "response_sha256": "db42848f07ca750194edd2fe7a62019a1dcb1acd7a1c02c9532543854dc16878",
+      "seed": 154579952,
+      "raw_id": 2
+    },
+    {
+      "cell": "libero_object_swap_1_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_swap_1_3/arm-4/attempt-0002/cell",
+      "run_id": "edc1ed82-37ab-4606-9a47-26e2c974cec5",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "b31dc20ac89e738108244b0c22c4aa5de6b902de87d94cf6e7144c9e78b3e098",
+      "request_sha256": "f50047b530f414e7500f4df9ae5de1eaae0076b0add381c008c17ef848f6643c",
+      "response_sha256": "a4069015663c86e112f305bc7c55a832e0daf6968ae517f8d31e6fbc4fc1aec9",
+      "seed": 157496100,
+      "raw_id": 3
+    }
+  ],
+  "raw_lessons_added": [
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move command exhausts its step budget without reaching the commanded tolerance, the robot should verify its current position relative to the target before attempting subsequent actions.",
+      "next_check": "Check if the final distance from the target exceeds the commanded tolerance after a move command terminates."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "Retrying segmentation after an initial failure with a low confidence score can yield a usable localization for subsequent actions.",
+      "next_check": "Verify that a subsequent localization attempt produces a higher confidence score than the failed attempt."
+    }
+  ],
+  "resolution": {
+    "raw_count": 3,
+    "effective_count": 3,
+    "withheld_ids": [],
+    "groups": [
+      {
+        "context": "mask",
+        "condition": "the last completed operation was segmentation and returned no usable target mask",
+        "source_ids": [
+          3
+        ],
+        "disposition": "representative",
+        "representative_id": 3,
+        "branch_sources": {
+          "retry_mask": [
+            3
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "failed_grasp",
+        "condition": "the last completed operation was a failed grasp whose ascent or lift threshold is unavailable",
+        "source_ids": [
+          1
+        ],
+        "disposition": "representative",
+        "representative_id": 1,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "move",
+        "condition": "the last completed operation was move",
+        "source_ids": [
+          2
+        ],
+        "disposition": "representative",
+        "representative_id": 2,
+        "branch_sources": {
+          "position": [
+            2
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      }
+    ]
+  }
+}

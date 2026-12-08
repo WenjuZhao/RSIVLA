@@ -1,0 +1,44 @@
+{
+  "wave": 23,
+  "arm": 3,
+  "input_sha256": "86fa9a466594b34a3d4a4e9b52c37e26a16da19dc2db95dd1ce1c47c8a7f5989",
+  "prior_count": 34,
+  "sources": [
+    {
+      "cell": "libero_object_task_2_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_2_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "93c10c14-66e5-4ad2-ab3e-b4d707f379a6",
+      "status": "ok",
+      "reflection_sha256": "81b88c2f914308888ab973bef862ff003e0d07f076f5b2039b7676219dd40398",
+      "request_sha256": "0f048e98b994a9016aeec5d766330ff3c89ed415170db4385e71cc8facf0a05a",
+      "response_sha256": "5e0cd0d47d95a49ad89aa30d123b50f4b4d4b3d3e574f89d76f076829a84cad4",
+      "seed": 529588454
+    },
+    {
+      "cell": "libero_object_swap_2_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_2_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "07955a03-ead4-45f9-b21e-e3f4d021bcbd",
+      "status": "ok",
+      "reflection_sha256": "d197b56fc5e2a7fd53f76331b2fa4cfefb3cae3247adb92f79aa657547318b56",
+      "request_sha256": "a73cdb70d302b4af7cfc0890cce79fe3107dbf6014933960a069182d170f85b3",
+      "response_sha256": "93c0199d3bc7c106990e4c772653693b544f6131b5a3356432626b08a460f5fa",
+      "seed": 956956956
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization and repositioning phases before and after grasp attempts support successful manipulation when initial alignment is insufficient.",
+      "next_check": "Observe whether the robot completes a grasp after multiple repositioning cycles following an initial failed attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization immediately preceding a single contact attempt indicates that visual confirmation was the critical prerequisite for successful execution.",
+      "next_check": "Verify that the final visual localization phase directly precedes the successful physical interaction without intervening replanning steps."
+    }
+  ]
+}

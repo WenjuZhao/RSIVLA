@@ -1,0 +1,35 @@
+{
+  "wave": 67,
+  "arm": 3,
+  "input_sha256": "653c547464cd5a227c523f8ac1c19f920adcad691884d0a60c9107034dbd88c9",
+  "prior_count": 98,
+  "sources": [
+    {
+      "cell": "libero_object_lan_6_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_6_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "27c3b64a-3937-4f57-9a24-fd83f78a28c0",
+      "status": "ok",
+      "reflection_sha256": "101130da3ffedc08086084be8bf01f01c61699e0dc0d1c885af70d3a84dea3f4",
+      "request_sha256": "fec714c0c43b689a686b7800d817caeb7ba9ce45128cfde9a12e99106728aacb",
+      "response_sha256": "08305d3b384ea3f60c665503a97bf0cf09c9297b1c0792140434532444577601",
+      "seed": 1018609232
+    },
+    {
+      "cell": "libero_object_object_6_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_6_4/arm-3/attempt-0002/cell",
+      "verdict": "inconclusive",
+      "run_id": null,
+      "status": "skipped",
+      "reason": "infrastructure_attempts_exhausted"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a long sequence of repositioning and grasp attempts fails to secure the object, explicitly re-localizing the target from the camera before the next grasp attempt can resolve persistent misalignment.",
+      "next_check": "Observe whether the robot pauses to re-localize the target after multiple failed grasp attempts before succeeding."
+    }
+  ]
+}

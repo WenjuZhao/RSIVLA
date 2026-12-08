@@ -1,0 +1,35 @@
+{
+  "wave": 64,
+  "arm": 3,
+  "input_sha256": "692ceec3d1d0bd53c824efadb645549056ef50b597937300ee05998d1726177f",
+  "prior_count": 94,
+  "sources": [
+    {
+      "cell": "libero_object_lan_3_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_3_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "7e602251-b45c-45da-9229-fd824f555585",
+      "status": "ok",
+      "reflection_sha256": "6bbd20cf8a0206b9dab202c88acc0de6cd2c64a0aa6f5f5e95dc51c584644d8a",
+      "request_sha256": "b073226de7080f28344f7360b7f8ed00c27b73e2c016ce1a1a0d95596fd6bd90",
+      "response_sha256": "aa70a2f3c2895c3e02470edffee2a7dc9cc3639fc43b7aa9a3462a5070f0bbd7",
+      "seed": 2129873531
+    },
+    {
+      "cell": "libero_object_object_3_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_3_4/arm-3/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "5b687f4d-6ff1-4a4c-9ce1-b823386930a6",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp attempt is followed by multiple repositioning steps before a release, verify that the object is actually secured before committing to the transport phase.",
+      "next_check": "Observe whether the object moves with the end-effector during the repositioning steps immediately following a grasp attempt."
+    }
+  ]
+}

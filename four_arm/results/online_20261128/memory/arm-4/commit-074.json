@@ -1,0 +1,35 @@
+{
+  "wave": 74,
+  "arm": 4,
+  "input_sha256": "0140e47cbc4fc856c987afc5f0a726b6b0c80d1adf31102ac80c2fc8eb6c2aef",
+  "prior_count": 110,
+  "sources": [
+    {
+      "cell": "libero_object_lan_3_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_3_5/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "c09aff61-4193-4a01-9a26-2a10a384e973",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    },
+    {
+      "cell": "libero_object_object_3_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_3_5/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "2180c123-b920-4b9a-91c2-4aaf83cea7a8",
+      "status": "ok",
+      "reflection_sha256": "66b57c264e2bea1da9a98c6d9a5218bd635e904e9e1231c639ee5ff03efa92da",
+      "request_sha256": "4c14d080260ae4be35f5f91bd2c3f7ffdc3160f22b1fba6445eeeecb008889ed",
+      "response_sha256": "12815a294ae14ff810a3a2203c6eaace82fd815f0f284eb2ac45adbf71aa2dc5",
+      "seed": 2056538369
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without achieving the lift threshold indicates a failed interaction, even if the gripper closed.",
+      "next_check": "Verify that the end-effector ascends above the lift threshold after the gripper closes to confirm object possession."
+    }
+  ]
+}

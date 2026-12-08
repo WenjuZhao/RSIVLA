@@ -1,0 +1,44 @@
+{
+  "wave": 94,
+  "arm": 4,
+  "input_sha256": "9579d9f8c21a72831e5dec1bad092e7c796252a40c366281bfae31284b14716b",
+  "prior_count": 137,
+  "sources": [
+    {
+      "cell": "libero_object_lan_3_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_3_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "a790327a-6298-41cb-8c07-58015c5c5e8e",
+      "status": "ok",
+      "reflection_sha256": "7fc5e97bc21d1834bb18df14267b83c0bc6aa936b569398244fba14dba4b7950",
+      "request_sha256": "88b9c899607553eef833c80964a52748759a15f56f548e573a4330be8edd91d1",
+      "response_sha256": "33c3a06fb2299099c68048bb3e880879adbf1efedf565fd055b62a462a8237de",
+      "seed": 639008590
+    },
+    {
+      "cell": "libero_object_object_3_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_3_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "82b6fe4d-faf7-4cd1-a50b-518b94ecf203",
+      "status": "ok",
+      "reflection_sha256": "012a6b038634bd40428d592c1d7e5d0336595053df12678178bc94872a17efec",
+      "request_sha256": "5e8430bc83b30aaba2c17ee805ba05204de457794ad1aa9f527b02bc5a4d9b6d",
+      "response_sha256": "280ad0648c1f474f734f870a4490dcf6b58ba973c6bed090f70d634421dcee2c",
+      "seed": 758444037
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive reporting success with sufficient lift height and closed gripper indicates the object was likely secured for transport.",
+      "next_check": "Verify the object remains attached to the end-effector during the subsequent transport move."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports failure with incomplete descent should trigger a re-localization and re-approach rather than an immediate release.",
+      "next_check": "Verify that the gripper fully descends and the primitive reports success before attempting to lift or release."
+    }
+  ]
+}

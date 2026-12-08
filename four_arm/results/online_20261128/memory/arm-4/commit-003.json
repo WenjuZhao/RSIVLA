@@ -1,0 +1,44 @@
+{
+  "wave": 3,
+  "arm": 4,
+  "input_sha256": "aa55aca3591698ee45b70122d0175c1d5a904854f56dda116f90856bf21e69e8",
+  "prior_count": 3,
+  "sources": [
+    {
+      "cell": "libero_object_task_2_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_2_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "f320de34-1059-4060-8235-c5148ba33fc5",
+      "status": "ok",
+      "reflection_sha256": "787ce4550460f3ded96378743da69daecb14e1cdad135762dbe53e9dd4fd3bb8",
+      "request_sha256": "e4d19891d28adb66db42aa752a62ec5c6098a7f5b24a422e96ec0f848f0450a5",
+      "response_sha256": "ba07a86cc05c4b8609ad4ed476b50778f87ad51a14feed26e01800c003cf5d99",
+      "seed": 1451873199
+    },
+    {
+      "cell": "libero_object_swap_2_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_2_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "b93e46c5-9885-465a-a48b-386f31a3e5bd",
+      "status": "ok",
+      "reflection_sha256": "84fb5f7fd780675be824bf1e4c9d3863551d73855294d362eaddf99029163e2d",
+      "request_sha256": "68cf339cc40110f8dec7a505cf75319e78d31a506fdcd4cd0e1ca805d531b2b4",
+      "response_sha256": "4fb4ea127d456175dcce634447dbf6fc8d437301e85e97a4cb6d217f7cea0811",
+      "seed": 648004194
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive success report and end-effector ascent do not confirm object possession if the final gripper opening remains wide.",
+      "next_check": "Verify that the gripper opening decreases significantly below the pre-grasp separation during the lift phase."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive can report success and achieve significant lift even if the descent phase is not explicitly marked as complete, provided the lift exceeds the threshold and the gripper remains closed.",
+      "next_check": "Verify that the post-grasp lift height exceeds the defined lift threshold and the gripper opening remains below the closure threshold to confirm object possession."
+    }
+  ]
+}

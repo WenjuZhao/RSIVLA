@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 48,
+  "input_sha256": "d380b1b6121ed621537996f40ce65affe4de75cf499bb790016e1ce6c5f81686",
+  "prior_count": {
+    "task": 73,
+    "action": 73
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_7_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_7_7/arm-5/attempt-0001/cell",
+      "run_id": "c907b61e-e125-4d4f-b743-5ca4299ace55",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "c2d5751158ed66c19f4d722c20c9cc93bc6bf255932033240cea99c16a5b3f0f",
+          "index": 1,
+          "seed": 17909823,
+          "request_sha256": "fef1bc49b43efa381556882fb16b7663f99b41066557a2a7b6f30fd85104bd42",
+          "response_sha256": "cc5d9b7e4e7442171b1d785b598dccd6c1e180e19672cba3b8e63f694bf8699d",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "a82e04a7984b46bf33e2a59fb195d6fd02804870ac769863e267525aea3bab6c",
+          "index": 2,
+          "seed": 786315590,
+          "request_sha256": "ce19e162c1a98db9bf04b63579097337f83039c0c2fe54a721363e488de1eedd",
+          "response_sha256": "45966a84bd698060145f5bc270daec2a48a1c8926b6b71689041aeb35e843063",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_7_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_7_7/arm-5/attempt-0001/cell",
+      "run_id": "c7ce07a8-16d0-4ea0-8d2b-0d835eff6b1e",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "65cb47c3f44cb7ee79f3d94eee9e305f78b9b9a25c2ea0479e09ebbf5f496c65",
+          "index": 1,
+          "seed": 1936583716,
+          "request_sha256": "fff623b18a05daa68dd058c3a12b8013ad8b76fa39a61ed99ab56657df0219f8",
+          "response_sha256": "72d1d42b48959b26f913ded38c83d6adf291073851fffdd2d8b4b9e259066afc",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "d33289133716d7a0c3e576330906d47ce6f585fbddace606d8181809ce0749f0",
+          "index": 2,
+          "seed": 1375199640,
+          "request_sha256": "4059ce7a637059584e3c58f50a5692349cf8cb03befd9b2fa6aa79b711ef05f0",
+          "response_sha256": "1feab8d4ea293bdfd1a878a9ed7f4456fc369aeddf65487e83ad2917989f9360",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly re-localizing the target from the camera between grasp attempts helped maintain alignment when the initial approach was insufficient.",
+        "next_check": "Observe whether the robot re-acquires the target's position after each failed grasp before attempting again."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive reference review before localization can delay the transition to physical interaction, but proceeding to grasp once the target is localized maintains task progress.",
+        "next_check": "Observe whether the agent initiates physical approach actions immediately after confirming target localization."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive reporting success with minimal lift and no completed descent indicates the object was not secured.",
+        "next_check": "Verify that the end-effector ascends significantly after closure and that the gripper opening remains constrained during lift."
+      },
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "A move command that exhausts its step budget without reaching the commanded tolerance indicates a navigation or control failure that should be detected before proceeding.",
+        "next_check": "Verify that the final distance to the target is within the commanded tolerance before issuing the next action."
+      }
+    ]
+  }
+}

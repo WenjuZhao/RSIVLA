@@ -1,0 +1,2335 @@
+{
+  "suites": [
+    "libero_object_lan",
+    "libero_object_object"
+  ],
+  "seeds": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "waves": [
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 0,
+        "seed": 3
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 0,
+        "seed": 3
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 1,
+        "seed": 3
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 1,
+        "seed": 3
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 2,
+        "seed": 3
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 2,
+        "seed": 3
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 3,
+        "seed": 3
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 3,
+        "seed": 3
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 4,
+        "seed": 3
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 4,
+        "seed": 3
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 5,
+        "seed": 3
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 5,
+        "seed": 3
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 6,
+        "seed": 3
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 6,
+        "seed": 3
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 7,
+        "seed": 3
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 7,
+        "seed": 3
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 8,
+        "seed": 3
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 8,
+        "seed": 3
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 9,
+        "seed": 3
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 9,
+        "seed": 3
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 0,
+        "seed": 4
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 0,
+        "seed": 4
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 1,
+        "seed": 4
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 1,
+        "seed": 4
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 2,
+        "seed": 4
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 2,
+        "seed": 4
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 3,
+        "seed": 4
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 3,
+        "seed": 4
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 4,
+        "seed": 4
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 4,
+        "seed": 4
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 5,
+        "seed": 4
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 5,
+        "seed": 4
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 6,
+        "seed": 4
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 6,
+        "seed": 4
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 7,
+        "seed": 4
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 7,
+        "seed": 4
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 8,
+        "seed": 4
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 8,
+        "seed": 4
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 9,
+        "seed": 4
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 9,
+        "seed": 4
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 0,
+        "seed": 5
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 0,
+        "seed": 5
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 1,
+        "seed": 5
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 1,
+        "seed": 5
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 2,
+        "seed": 5
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 2,
+        "seed": 5
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 3,
+        "seed": 5
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 3,
+        "seed": 5
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 4,
+        "seed": 5
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 4,
+        "seed": 5
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 5,
+        "seed": 5
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 5,
+        "seed": 5
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 6,
+        "seed": 5
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 6,
+        "seed": 5
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 7,
+        "seed": 5
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 7,
+        "seed": 5
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 8,
+        "seed": 5
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 8,
+        "seed": 5
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 9,
+        "seed": 5
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 9,
+        "seed": 5
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 0,
+        "seed": 6
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 0,
+        "seed": 6
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 1,
+        "seed": 6
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 1,
+        "seed": 6
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 2,
+        "seed": 6
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 2,
+        "seed": 6
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 3,
+        "seed": 6
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 3,
+        "seed": 6
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 4,
+        "seed": 6
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 4,
+        "seed": 6
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 5,
+        "seed": 6
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 5,
+        "seed": 6
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 6,
+        "seed": 6
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 6,
+        "seed": 6
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 7,
+        "seed": 6
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 7,
+        "seed": 6
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 8,
+        "seed": 6
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 8,
+        "seed": 6
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 9,
+        "seed": 6
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 9,
+        "seed": 6
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 0,
+        "seed": 7
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 0,
+        "seed": 7
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 1,
+        "seed": 7
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 1,
+        "seed": 7
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 2,
+        "seed": 7
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 2,
+        "seed": 7
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 3,
+        "seed": 7
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 3,
+        "seed": 7
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 4,
+        "seed": 7
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 4,
+        "seed": 7
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 5,
+        "seed": 7
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 5,
+        "seed": 7
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 6,
+        "seed": 7
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 6,
+        "seed": 7
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 7,
+        "seed": 7
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 7,
+        "seed": 7
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 8,
+        "seed": 7
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 8,
+        "seed": 7
+      }
+    ],
+    [
+      {
+        "suite": "libero_object_lan",
+        "task": 9,
+        "seed": 7
+      },
+      {
+        "suite": "libero_object_object",
+        "task": 9,
+        "seed": 7
+      }
+    ]
+  ],
+  "initial_case_count": {
+    "task": 100,
+    "action": 100
+  },
+  "initial_experience": [
+    {
+      "suite": "libero_object_task",
+      "task": 0,
+      "seed": 3,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-0_seed-3/task/attempt-0001",
+      "reflection_sha256": "4dc4780e0115e1ef0589cd64fd7881454fa8273fc647fed62d25913d9972ed37"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 3,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-0_seed-3/task/attempt-0001",
+      "reflection_sha256": "a7ded929606c670d0475e7d7a0da3f95961a93874299d9023ec3c564ee54188a"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 0,
+      "seed": 3,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-0_seed-3/action/attempt-0001",
+      "reflection_sha256": "7734e88e291d2947b0de176d7b368e756500feeea47dfb35fcf8aa5a13d8e6a0"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 3,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-0_seed-3/action/attempt-0001",
+      "reflection_sha256": "2ef73a9a1d39143172864647f14467a7df8c2674d27dc87b371a7256535238b6"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 1,
+      "seed": 3,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-1_seed-3/task/attempt-0003",
+      "reflection_sha256": "9378d68233afbc65379042937135e0fde6d31fbcda55c7e30efb3ec47c594515"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 1,
+      "seed": 3,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-1_seed-3/task/attempt-0002",
+      "reflection_sha256": "b6be7680566215dcc75734024496ff11024d605235f9f7419210f3f4c1b36d10"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 1,
+      "seed": 3,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-1_seed-3/action/attempt-0001",
+      "reflection_sha256": "dda423f91e020d3ee3272c462284476c965bae3e4a0ae64e5cbbae6e0f01eeb2"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 1,
+      "seed": 3,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-1_seed-3/action/attempt-0002",
+      "reflection_sha256": "8b3a6708267ab317e99c25c4976fdd12a149897583382160c0beebfe2c5e0dcb"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 2,
+      "seed": 3,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-2_seed-3/task/attempt-0001",
+      "reflection_sha256": "338f6089ba767e773ae60dd31103c6033e0dd99ad5cfdd11b52eb245bc328fb6"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 3,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-2_seed-3/task/attempt-0001",
+      "reflection_sha256": "69c451070819851446ddb2e9a7a873eef52efead65c5ea908cc3842c3ba789d3"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 2,
+      "seed": 3,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-2_seed-3/action/attempt-0001",
+      "reflection_sha256": "410f21a1df94e8cade53c8a91ea03af57cb248d757bc4862f10bd59495b92d9c"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 3,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-2_seed-3/action/attempt-0001",
+      "reflection_sha256": "32c1bf92afbe9b40c326dcf311cd46135207fbb723edd27f84ce563e4e492821"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 3,
+      "seed": 3,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-3_seed-3/task/attempt-0001",
+      "reflection_sha256": "84efad5bdfec772088ef2adcc60668b2bc537224f898ca585a62d97ca4b4b76d"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 3,
+      "seed": 3,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-3_seed-3/task/attempt-0001",
+      "reflection_sha256": "2decdadebc10720cf74c4df72d4113bbba3fec30de1e77358de16874184ec02e"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 3,
+      "seed": 3,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-3_seed-3/action/attempt-0002",
+      "reflection_sha256": "c3b0b3a821a8d857c0c564bee10abfa5508ee47c4883d3f6a2710073470e9147"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 3,
+      "seed": 3,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-3_seed-3/action/attempt-0001",
+      "reflection_sha256": "45ce1b83cd274b0151d9b91a7877cfeeec924ccfaa6927fafec9a98be46d0632"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 4,
+      "seed": 3,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-4_seed-3/task/attempt-0005",
+      "reflection_sha256": "68506a6d483f99efc5672868be099507ff820d2ee2fda694974e5d3c715052b2"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 3,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-4_seed-3/task/attempt-0001",
+      "reflection_sha256": "aebcd531b8fb9ecdcd26da060bccc4911984baaec7ce6eeb47530fd3a167e6e9"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 4,
+      "seed": 3,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-4_seed-3/action/attempt-0001",
+      "reflection_sha256": "5325dab7b546faea118084f775f29316e81792a1604148a412acf32fb2295c9b"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 3,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-4_seed-3/action/attempt-0001",
+      "reflection_sha256": "99b64ee3662353746983d6f54b4ab566e4375cc046a47e935c12f3f8d7ecc85f"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 5,
+      "seed": 3,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-5_seed-3/task/attempt-0001",
+      "reflection_sha256": "2db5a301984e7616586c8b855ddecf9641035b7c09ed2a25800b83e14a195d34"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 5,
+      "seed": 3,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-5_seed-3/task/attempt-0001",
+      "reflection_sha256": "c25e24fa8fd6f0d6d344e1ed56902daf7988311db9da574cb910356f6504239d"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 5,
+      "seed": 3,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-5_seed-3/action/attempt-0001",
+      "reflection_sha256": "3c52c0fb8da87d18f46dc2b6a234dffa5471d17034d95fc361f94f1b41599126"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 5,
+      "seed": 3,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-5_seed-3/action/attempt-0001",
+      "reflection_sha256": "b523a4f3cd375635beee51b42f53294412f98204d474279b2f0f0c8634f1bed6"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 6,
+      "seed": 3,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-6_seed-3/task/attempt-0001",
+      "reflection_sha256": "7cfdb5d26885f6f1518a0fa3174d561f6916dcf6d2a77bc6cb8bb133867b6018"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 3,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-6_seed-3/task/attempt-0001",
+      "reflection_sha256": "9f44f631e0393be759a2d768155324dd7e3946744c726858a195f0ae7808d0aa"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 6,
+      "seed": 3,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-6_seed-3/action/attempt-0001",
+      "reflection_sha256": "21cfb0037076802d7d558a28b948486d3f883eefecee6c32575977b7a9e1a807"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 3,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-6_seed-3/action/attempt-0001",
+      "reflection_sha256": "f572f7bddafa475cdff5b25ae192d638539cdef526749f09f4891684b132b1a3"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 7,
+      "seed": 3,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-7_seed-3/task/attempt-0001",
+      "reflection_sha256": "ebd10133d62de50dcb6dfa727350ad1afc3dc19d00e124cc957efd39c4117bf0"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 7,
+      "seed": 3,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-7_seed-3/task/attempt-0001",
+      "reflection_sha256": "a5f1d47138d0566f2679b8c43d33d82092c50201d1feb327ac051859b356edda"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 7,
+      "seed": 3,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-7_seed-3/action/attempt-0001",
+      "reflection_sha256": "46e37552b4eed6efed2f6f3b26b4145f15500c8581c85e2a17e3946cb4f10a06"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 7,
+      "seed": 3,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-7_seed-3/action/attempt-0001",
+      "reflection_sha256": "d8e935536bf428333f41cae0456c1a024366cd73d00707911abb8613bad44195"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 8,
+      "seed": 3,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-8_seed-3/task/attempt-0001",
+      "reflection_sha256": "b5c3ab150bc23a9f07e5558643dc87dbdf1cb74d6ce6a2345040139082c5b916"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 8,
+      "seed": 3,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-8_seed-3/task/attempt-0001",
+      "reflection_sha256": "37348bade697e9adfd3377a4ffeef26632fa362327537d6ef934f2f738ddae96"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 8,
+      "seed": 3,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-8_seed-3/action/attempt-0001",
+      "reflection_sha256": "83745f4899917261867ec425a5819249d0061fd477e4db14ca87865db77f802a"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 8,
+      "seed": 3,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-8_seed-3/action/attempt-0001",
+      "reflection_sha256": "597f6364b10603d82c17456635924a74aa4319ad0c213de283b3c9a10739770a"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 9,
+      "seed": 3,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-9_seed-3/task/attempt-0001",
+      "reflection_sha256": "56ab8c5bda694adbd44da2014c7e0cb0f38f6b3ed9d979d2097f6b5acaf92abf"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 9,
+      "seed": 3,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-9_seed-3/task/attempt-0001",
+      "reflection_sha256": "52a86cab7e886824ed75e16e0861d8c93b65eccd83f2d64f68f1a7517136447b"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 9,
+      "seed": 3,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-9_seed-3/action/attempt-0001",
+      "reflection_sha256": "678e507532e7dfa2a3175dff8b696153634514e721d8e23f2d944f356f7d5913"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 9,
+      "seed": 3,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-9_seed-3/action/attempt-0002",
+      "reflection_sha256": "3d5cfbb9a835ce9da38f1ff7c0ee245c2f9e8e0a0e1c325420b18060e280431e"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 0,
+      "seed": 4,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-0_seed-4/task/attempt-0002",
+      "reflection_sha256": "890648e18db5e93bfbba98faf924452bbd722f74088c28b8fd9ffb64693c4ce4"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 4,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-0_seed-4/task/attempt-0001",
+      "reflection_sha256": "ab31d7e61a7f6f6b6d989b875b33f0a7384137085906b75e6d102643f0c98b0d"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 0,
+      "seed": 4,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-0_seed-4/action/attempt-0001",
+      "reflection_sha256": "604b267764d0f43af567adc395f136ee726bdf0c59fd82854fb7ef1367c3f84b"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 4,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-0_seed-4/action/attempt-0001",
+      "reflection_sha256": "b48bc457a9a85b05c915ec9880bd52cf746e797c45f248647dd4f925b9901bd7"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 1,
+      "seed": 4,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-1_seed-4/task/attempt-0001",
+      "reflection_sha256": "8a9bb442991e52736a54671609228268491bacda39673ed82c0ba28c7351331d"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 1,
+      "seed": 4,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-1_seed-4/task/attempt-0001",
+      "reflection_sha256": "c46fa95df84f738846f617d72c61080c8871278eb3201f5e46ddcf224b8c5548"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 1,
+      "seed": 4,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-1_seed-4/action/attempt-0001",
+      "reflection_sha256": "a89776a2e79601b545378e55d19504d5dae1667be92a6bec8d9f694e9f8da7dc"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 1,
+      "seed": 4,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-1_seed-4/action/attempt-0001",
+      "reflection_sha256": "5ee60e4fe38026a24adcb42b2b9a8fa07513189abdcd9563a40b89418ccb9500"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 2,
+      "seed": 4,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-2_seed-4/task/attempt-0001",
+      "reflection_sha256": "754d2d158a2c4881632a51892d3bbfd2714d8d1a42b5909efa89ea895816140b"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 4,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-2_seed-4/task/attempt-0001",
+      "reflection_sha256": "ba17c10793ee141ebda3209c27ddc25e457c05de04906ae5cf09f8037f8c62a3"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 2,
+      "seed": 4,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-2_seed-4/action/attempt-0001",
+      "reflection_sha256": "00ac3038417fc98675159bc583a71628fcd7be5a67108ab10d080a46c95b118f"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 4,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-2_seed-4/action/attempt-0001",
+      "reflection_sha256": "006d864bbc98f2b8d171481131736f82564ed28159220244b9cfe46b607aba7f"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 3,
+      "seed": 4,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-3_seed-4/task/attempt-0001",
+      "reflection_sha256": "edb8422090fc6b2b7c83493f53b446c45d6a1c2c79b217ca00ecf2f8af6124ef"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 3,
+      "seed": 4,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-3_seed-4/task/attempt-0001",
+      "reflection_sha256": "d975229d5b432446e6102282b8de99aa6ad87512bdf459830b307f2ffbbd1bdb"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 3,
+      "seed": 4,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-3_seed-4/action/attempt-0001",
+      "reflection_sha256": "fbd2f17c65e8264f3426d37e29d1a29276eb86d6fd326217dfb5bef32cc6a7d9"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 3,
+      "seed": 4,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-3_seed-4/action/attempt-0001",
+      "reflection_sha256": "2f97188ee42b50bbc0bdf6ac4c8ca4e07bbdbc11e9b929e16d0767bf87a681ec"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 4,
+      "seed": 4,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-4_seed-4/task/attempt-0001",
+      "reflection_sha256": "8f4658ffebdfe6819eb8077e95ea1f6ce0ddfd9a70a05ea0c0974c3e56904bcb"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 4,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-4_seed-4/task/attempt-0001",
+      "reflection_sha256": "1e9dd5c60cb444bcc0948a95ef60cd9df912b3739ee8549deb5785d04e29316e"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 4,
+      "seed": 4,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-4_seed-4/action/attempt-0001",
+      "reflection_sha256": "28b6c90734570b5fbbc349ad28460856426e297335716c03890b6a8e75c0cf26"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 4,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-4_seed-4/action/attempt-0001",
+      "reflection_sha256": "1d7f651f9bc9524ddc3342ee21f156bce2aa0e312a5d8b164312e3ea6bc38ba1"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 5,
+      "seed": 4,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-5_seed-4/task/attempt-0001",
+      "reflection_sha256": "9c2fed0131b75269e2527f6bd2d885b9a9779edf5845795ee3fd44321f9448b8"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 5,
+      "seed": 4,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-5_seed-4/task/attempt-0001",
+      "reflection_sha256": "6876fc485196c9ec09435a1cf6a686f3bb29713b97510c64394065f794765f4a"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 5,
+      "seed": 4,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-5_seed-4/action/attempt-0001",
+      "reflection_sha256": "f00b3fac4d4a637e7c063f15fd58612aa093ad87f13703511b15d8cdb0fd020b"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 5,
+      "seed": 4,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-5_seed-4/action/attempt-0001",
+      "reflection_sha256": "8481d292e437d2a7bf4c863ad7cbb1a91a8be4930cb457ad2e2a073e7c738f4c"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 6,
+      "seed": 4,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-6_seed-4/task/attempt-0001",
+      "reflection_sha256": "a5e7996d5f9a26deaa51e5d3efa0c8fd30dbad63f6a0d4ab965526024c9a005f"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 4,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-6_seed-4/task/attempt-0001",
+      "reflection_sha256": "332bc78d404030ac84e99d1c5c390d84ba1786914cb7f6b1d0a5e8aa0f94d71b"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 6,
+      "seed": 4,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-6_seed-4/action/attempt-0001",
+      "reflection_sha256": "34d32361ed8864aca33ac116a6c2c7f0b559fbbcfbd8e2342f86a0baf1f92549"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 4,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-6_seed-4/action/attempt-0001",
+      "reflection_sha256": "4d4bc1075653ad049fab1b2e3c6032851020ccac75468b8a5b06d9f1b7a5de10"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 7,
+      "seed": 4,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-7_seed-4/task/attempt-0001",
+      "reflection_sha256": "bc87d5dfc9657756896480f949ed7927f7fef8664b389598de551bcb14b25bdc"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 7,
+      "seed": 4,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-7_seed-4/task/attempt-0001",
+      "reflection_sha256": "4b70b9eb50f81ead9ed3d19a988d944bc0f044b2b96e410eb70a69b1c6e8fb5a"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 7,
+      "seed": 4,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-7_seed-4/action/attempt-0001",
+      "reflection_sha256": "087853b3221f0d22adc4e23172ccac66e6f20c52457b82f882beea19fa22b959"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 7,
+      "seed": 4,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-7_seed-4/action/attempt-0001",
+      "reflection_sha256": "ee1bd112982848575cfb4c2b19a26b56c73ff6a86612e99de8ee705fcff989a8"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 8,
+      "seed": 4,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-8_seed-4/task/attempt-0001",
+      "reflection_sha256": "b8a5845afc684eb8d3a294c4d3ae93ef37314548debd75fe34d09be5952dcb0c"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 8,
+      "seed": 4,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-8_seed-4/task/attempt-0001",
+      "reflection_sha256": "080fecf78bc1b2c747f00e8026462800a800e97648795b942745ff1dca93798e"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 8,
+      "seed": 4,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-8_seed-4/action/attempt-0001",
+      "reflection_sha256": "a0c476b9a71bb51e4673333ff8d86c8a40c20f9feb22b58ae9b29361898c981a"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 8,
+      "seed": 4,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-8_seed-4/action/attempt-0001",
+      "reflection_sha256": "3805fd4ce0947db51949975f1c43691a346f7f7391842055d24865341f1c9f3a"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 9,
+      "seed": 4,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-9_seed-4/task/attempt-0001",
+      "reflection_sha256": "857ca9276eb533fdac202a44dd5ab11d5ef5aa2a577874c5b832e837dfabd3c2"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 9,
+      "seed": 4,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-9_seed-4/task/attempt-0001",
+      "reflection_sha256": "0e905a4c583ef5ffe7477f71758f888108927ce5bbc5a6442c880f1a0d934d56"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 9,
+      "seed": 4,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_task/task-9_seed-4/action/attempt-0001",
+      "reflection_sha256": "ac831b3249a91b72c40292653a80a323441468ea6a2ca22a4775219d013e0fbb"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 9,
+      "seed": 4,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/rsi_object_40pairs_20261123_run01/libero_object_swap/task-9_seed-4/action/attempt-0001",
+      "reflection_sha256": "5fdaafc5ee81df196015e4735f8d6e10e2a899137182a1f76b98d68a923bdf87"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 0,
+      "seed": 5,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_task/task-0_seed-5/task/attempt-0001",
+      "reflection_sha256": "1434b3d1864691cf8538860561c6f2dcf43c340684d6563115e3bb0f2bece77d"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 5,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_swap/task-0_seed-5/task/attempt-0001",
+      "reflection_sha256": "a6970cb847fcbe5e6104ba94d23f4c15acfa7fdb708a7f7e6f848d74631a1cbc"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 0,
+      "seed": 5,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_task/task-0_seed-5/action/attempt-0001",
+      "reflection_sha256": "1538c81515189f555882c7e7091bed507d63b4fc203cbb84deb268767668c5d8"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 5,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_swap/task-0_seed-5/action/attempt-0001",
+      "reflection_sha256": "05d130b9ecb18e14fa7803478086056c7294d4dcbc226a447585b18925a6b904"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 1,
+      "seed": 5,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_task/task-1_seed-5/task/attempt-0001",
+      "reflection_sha256": "d9f60a53232ab9c3542cba1e55daddb08103caacf624d7f33329e92a4b6adbd3"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 1,
+      "seed": 5,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_swap/task-1_seed-5/task/attempt-0001",
+      "reflection_sha256": "380ee6bb7d1e52b4d0c94f59b392f1bad59b2c95a3842997a264afcae54f7069"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 1,
+      "seed": 5,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_task/task-1_seed-5/action/attempt-0001",
+      "reflection_sha256": "6991c34507888a0a1e786c6453b24b4606f326b0d04b043543a6ab9176ee77e8"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 1,
+      "seed": 5,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_swap/task-1_seed-5/action/attempt-0001",
+      "reflection_sha256": "ab11e3c92a87a7321ede897c578b764e254db3735cdee8f25cbda271a5a12072"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 2,
+      "seed": 5,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_task/task-2_seed-5/task/attempt-0001",
+      "reflection_sha256": "d0602c8b4506dfb75bce5a71a08e3180d3acbb051f267346c5c7dd835a294a7f"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 5,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_swap/task-2_seed-5/task/attempt-0001",
+      "reflection_sha256": "1b7a353353e6c9ae12531adbb6fd0f79f81c631ccb58f8d7409ad20b2b0ce525"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 2,
+      "seed": 5,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_task/task-2_seed-5/action/attempt-0001",
+      "reflection_sha256": "4e024ae3b567f4fd681f097d1fa439ddbed022623fe478c4ca485624a242835c"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 5,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_swap/task-2_seed-5/action/attempt-0001",
+      "reflection_sha256": "f49167f4ed4de551b77aa18b473c929b65ef4e9a8201ba79f1bbd4530e9d9eea"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 3,
+      "seed": 5,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_task/task-3_seed-5/task/attempt-0001",
+      "reflection_sha256": "d9f98f3ae21652926e8d5fb0029f1026472bba4728176e5070d7861223abee85"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 3,
+      "seed": 5,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_swap/task-3_seed-5/task/attempt-0001",
+      "reflection_sha256": "7847c62e0b0153e88890f901bfd907f5a6c92ff250e91be8055e13539dc68bcd"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 3,
+      "seed": 5,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_task/task-3_seed-5/action/attempt-0001",
+      "reflection_sha256": "9f9fbb00e221f94086f886a9b2fd8e4194e4bc543925240289ec5fe64c21d4c1"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 3,
+      "seed": 5,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_swap/task-3_seed-5/action/attempt-0001",
+      "reflection_sha256": "3c93769e761d3cdb47c1e2851e1dff58bee4855a9bcf5c1f7ad5f84202a1e8cf"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 4,
+      "seed": 5,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_task/task-4_seed-5/task/attempt-0001",
+      "reflection_sha256": "88ed1865c95ad6c868d1dcb32640ea104957b3462c04767c9dc166bc2bbd8780"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 5,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_swap/task-4_seed-5/task/attempt-0001",
+      "reflection_sha256": "43907c16a8225ff8f8535e79d7fbde2147195c865ab1a3adb008de531b1cf1fb"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 4,
+      "seed": 5,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_task/task-4_seed-5/action/attempt-0001",
+      "reflection_sha256": "4b2462fdd293994e3a75c69ff78d6367284ee2eaa336b9309ab526471304a901"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 5,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_swap/task-4_seed-5/action/attempt-0001",
+      "reflection_sha256": "c15c2f617937a4e362020049a832f222fcebe3e332c04434ce9c6c9a53fbd542"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 5,
+      "seed": 5,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_task/task-5_seed-5/task/attempt-0001",
+      "reflection_sha256": "ba76ab6c0050418ff1b4c660b3d60d303bf06790f2bc4b871915427057afad01"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 5,
+      "seed": 5,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_swap/task-5_seed-5/task/attempt-0001",
+      "reflection_sha256": "6a39c63de29f132904c372b2f22e9db2827c69f03a5da678ed98e4e58603cd80"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 5,
+      "seed": 5,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_task/task-5_seed-5/action/attempt-0001",
+      "reflection_sha256": "f07c92352a04621bc9729f4480dd6bface41d87f094a43863422e2c5f3cd1bdb"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 5,
+      "seed": 5,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_swap/task-5_seed-5/action/attempt-0002",
+      "reflection_sha256": "73fde31eb635fe481dfb9f99865f4757208de47083b1c6d95e95d5840093b2db"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 6,
+      "seed": 5,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_task/task-6_seed-5/task/attempt-0001",
+      "reflection_sha256": "f1883f6e75a9812f405db5f78190e16691f3fab0e8f0a84632571eadde574a3b"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 5,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_swap/task-6_seed-5/task/attempt-0001",
+      "reflection_sha256": "ab0cd14fb3cc619d24055025b6bf2e0bcbb4434364cf9bb7d0064badd640a4f6"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 6,
+      "seed": 5,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_task/task-6_seed-5/action/attempt-0001",
+      "reflection_sha256": "c0261ec5374386bbfd4cf694f65f65a52662ecbb66df00a1ec1a92dc8226c3c6"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 5,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_swap/task-6_seed-5/action/attempt-0003",
+      "reflection_sha256": "a4a0a396965fa9bbea83292663cc42ffeb073e18394de944be59c8f055e9e191"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 7,
+      "seed": 5,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_task/task-7_seed-5/task/attempt-0001",
+      "reflection_sha256": "ad1adbc1e15eef562175ef272ec24e1d676dee7e4c7d7dfc9db458ec1dc54264"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 7,
+      "seed": 5,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_swap/task-7_seed-5/task/attempt-0001",
+      "reflection_sha256": "5128b34281bdc2ca41dc25b63b16abba5fef488d13afe3de4427c9e4ece9e29a"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 7,
+      "seed": 5,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_task/task-7_seed-5/action/attempt-0001",
+      "reflection_sha256": "15d390f56ca79f7a56d1d468b8d7b27e0fba7856041f762a6f6f9b1a2e4efbff"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 7,
+      "seed": 5,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_swap/task-7_seed-5/action/attempt-0001",
+      "reflection_sha256": "92afadb25ad3a259b34a68c27cd9436c0609a8c5b2ea776ef8005dc81f02a008"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 8,
+      "seed": 5,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_task/task-8_seed-5/task/attempt-0001",
+      "reflection_sha256": "d01631c4bac374558730af68bc6e43b2fd9edd65ebb60a9a4181ab248230b050"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 8,
+      "seed": 5,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_swap/task-8_seed-5/task/attempt-0001",
+      "reflection_sha256": "03c38a610da85cd00e5c3a1cfc39a52d83244a2bfa3ed68b51b32b5ac3682c59"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 8,
+      "seed": 5,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_task/task-8_seed-5/action/attempt-0001",
+      "reflection_sha256": "1f2c828a3a9520f54daa1b6f15d178b363b6da35ba34dcbc1d1da46930c051a4"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 8,
+      "seed": 5,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_swap/task-8_seed-5/action/attempt-0001",
+      "reflection_sha256": "41bff2f5b7d7d5afb65719f42f6178998d88516413eff5b403cb43f40acb5027"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 9,
+      "seed": 5,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_task/task-9_seed-5/task/attempt-0001",
+      "reflection_sha256": "cb6654eadb3a927662a0a91b98dba873ebf59f8468df6c74a5619682ad2768f6"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 9,
+      "seed": 5,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_swap/task-9_seed-5/task/attempt-0001",
+      "reflection_sha256": "5f6a3b47525ad8352daf9ae4925172ff48e2c6bdca3cfdb235fe6e932e09944a"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 9,
+      "seed": 5,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_task/task-9_seed-5/action/attempt-0001",
+      "reflection_sha256": "fa51ae6a54b483f5687ad3184020b9953b023e1d76758e62a501640579ccd92a"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 9,
+      "seed": 5,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed5_20261124_run01/libero_object_swap/task-9_seed-5/action/attempt-0001",
+      "reflection_sha256": "a357716c02e28534a231d7cb5ee5af05d2a334bf8c3262b7033049d9bf952722"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 0,
+      "seed": 6,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_task/task-0_seed-6/task/attempt-0001",
+      "reflection_sha256": "7d28cf22252a4c70f60baa1db004d0e66c4576a1064e887861f3f3b7dc7fa99d"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 6,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_swap/task-0_seed-6/task/attempt-0001",
+      "reflection_sha256": "c4cf139dc55895aa76bae536eab793a7a06a5ce7ceb1d3baf23cf6731c51794b"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 0,
+      "seed": 6,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_task/task-0_seed-6/action/attempt-0001",
+      "reflection_sha256": "06735ef531e427456d3990f183c34f8e76babb8d7bfa35ea5a058342af5255a6"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 6,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_swap/task-0_seed-6/action/attempt-0002",
+      "reflection_sha256": "2fdf8b16f3920685c805495627fd147bb34420f2da5a5037d18c8a0f19de6802"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 1,
+      "seed": 6,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_task/task-1_seed-6/task/attempt-0001",
+      "reflection_sha256": "f3ffc4c2ead0058e4e06dd62ab74e8510d9991b044efe1eedbfd4192c0f2326c"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 1,
+      "seed": 6,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_swap/task-1_seed-6/task/attempt-0002",
+      "reflection_sha256": "55e805b732697de5b153b34d28151f059e3dd9a2485596eb3c17bb63d16ec91e"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 1,
+      "seed": 6,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_task/task-1_seed-6/action/attempt-0001",
+      "reflection_sha256": "0407e0b001c4c168ea89c563b8407f0e555c0041ab732c387b0dbdc37abb0b59"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 1,
+      "seed": 6,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_swap/task-1_seed-6/action/attempt-0001",
+      "reflection_sha256": "92cfda5565f16e8cdb186fd9214af1bb4d7a4d3c303537c9090a0ad9221d0643"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 2,
+      "seed": 6,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_task/task-2_seed-6/task/attempt-0001",
+      "reflection_sha256": "0b7fc204560f845eb2ba5233f72476ef91c892246e10752884003f44452c9a4e"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 6,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_swap/task-2_seed-6/task/attempt-0002",
+      "reflection_sha256": "2927f522d7f8fc166bdf8f4568ff0764ff51ee590f19805d68eaa09d7a76973c"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 2,
+      "seed": 6,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_task/task-2_seed-6/action/attempt-0001",
+      "reflection_sha256": "6a9046176180da85460135cefbc9db35c1b7c0eed1cf4b13147b04464660572d"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 6,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_swap/task-2_seed-6/action/attempt-0002",
+      "reflection_sha256": "23add90f82789de018fa795c615f863840e205969354040264b4ab8eb23e6e6f"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 3,
+      "seed": 6,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_task/task-3_seed-6/task/attempt-0002",
+      "reflection_sha256": "ad0e626b214e1241e593625907aa4399c46e35bb6ed0fdb836663013977d278f"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 3,
+      "seed": 6,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_swap/task-3_seed-6/task/attempt-0001",
+      "reflection_sha256": "6206c3d3da6eec00ad8f4b7a63ea1c8c838b2ebb68351a41b78c7ffd60485718"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 3,
+      "seed": 6,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_task/task-3_seed-6/action/attempt-0001",
+      "reflection_sha256": "193490513c38fb69a5f5d99e4b420c7917c502cec4c83999686d1150d0a26167"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 3,
+      "seed": 6,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_swap/task-3_seed-6/action/attempt-0002",
+      "reflection_sha256": "cc568d9529bed8b35df4a30e1a15c4e89ad5baae36168ad5c16e30fd06bde6bc"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 4,
+      "seed": 6,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_task/task-4_seed-6/task/attempt-0001",
+      "reflection_sha256": "fa9539c2f5826306a2bec5804f6321be8be9905315b64783ed124f3b84bd7119"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 6,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_swap/task-4_seed-6/task/attempt-0001",
+      "reflection_sha256": "6af7b85a905ca455fb9c17162ebb0906105b29805a8b4f72fa083ca740f610ee"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 4,
+      "seed": 6,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_task/task-4_seed-6/action/attempt-0003",
+      "reflection_sha256": "193e5ce993fe80ce776f616ff03b100d4cc89a450a2c5ba465a1968ddbefc3ce"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 6,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_swap/task-4_seed-6/action/attempt-0002",
+      "reflection_sha256": "04ab42643f9211be8ffec2ef638f28699463ea350a76f41afdeb1c7a7b4baf8e"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 5,
+      "seed": 6,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_task/task-5_seed-6/task/attempt-0001",
+      "reflection_sha256": "d546f39eebd6049b643e452763213e2a0d1274559fb256667d56ca7dd3c4f163"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 5,
+      "seed": 6,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_swap/task-5_seed-6/task/attempt-0002",
+      "reflection_sha256": "fb9da457e56261966ff132856293a10cff409416fbb973a99d3bc86e8a5d519a"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 5,
+      "seed": 6,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_task/task-5_seed-6/action/attempt-0001",
+      "reflection_sha256": "0f8e94bbc909a2a77851d6c6564c741a92d31b6254ad5dead7325d2c30634a67"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 5,
+      "seed": 6,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_swap/task-5_seed-6/action/attempt-0003",
+      "reflection_sha256": "4ce057cacd6cf912e5ecc50308dc8a4bdd032fa76e658076318548520fe5765a"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 6,
+      "seed": 6,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_task/task-6_seed-6/task/attempt-0001",
+      "reflection_sha256": "b9ff4aaf9d7a72c64b2035edb0173245d1876aef1c0cce879c2b7782439071ec"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 6,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_swap/task-6_seed-6/task/attempt-0001",
+      "reflection_sha256": "bc39cdf1eae315ee99e6114822d41705070e4c5cdd73fa8d30df1bafcfdcfa84"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 6,
+      "seed": 6,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_task/task-6_seed-6/action/attempt-0001",
+      "reflection_sha256": "7affbf742942b7b36f003e1901321298d7b1c44ae1effdaa2f244345551584bb"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 6,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_swap/task-6_seed-6/action/attempt-0002",
+      "reflection_sha256": "cad941cf2cbcc07453ea2f50fbbc74440643bcebc236c9eb7831e74b5a3a738b"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 7,
+      "seed": 6,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_task/task-7_seed-6/task/attempt-0001",
+      "reflection_sha256": "76c052c243ca2af3c31c4af4a25e6139b9966588fb5898c688d2cf58a818c676"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 7,
+      "seed": 6,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_swap/task-7_seed-6/task/attempt-0001",
+      "reflection_sha256": "9b5411f58b7588485880325c924fa9df16844fb8079832155036fcb9a0dcaa0b"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 7,
+      "seed": 6,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_task/task-7_seed-6/action/attempt-0001",
+      "reflection_sha256": "3eb4a15f92c4a500e4a9ec7c1af1190aff0bc2dbe00b7a5e78e00efe7a903174"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 7,
+      "seed": 6,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_swap/task-7_seed-6/action/attempt-0001",
+      "reflection_sha256": "9536cdadd1b97a79f2b570dc90343e44a5835e5edd57888e4e85ec7260d9d3f2"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 8,
+      "seed": 6,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_task/task-8_seed-6/task/attempt-0001",
+      "reflection_sha256": "bbeb10509660c50b3200abba8236c7345610e2ddebedb8d9e8b71e2bfe9b1b1e"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 8,
+      "seed": 6,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_swap/task-8_seed-6/task/attempt-0001",
+      "reflection_sha256": "2f0250408e6aafd589fbf839bdbdc91eb387565e45496a51524be767ed860891"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 8,
+      "seed": 6,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_task/task-8_seed-6/action/attempt-0001",
+      "reflection_sha256": "753d34eddba6f8ed85b981ff0e55f7b9aa5a8f6b113bf93220c65abd7c6ba175"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 8,
+      "seed": 6,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_swap/task-8_seed-6/action/attempt-0001",
+      "reflection_sha256": "b8ae31fe008cb1885f3298ef301908aaae92b00e36e72285e0ca59320aea5ff4"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 9,
+      "seed": 6,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_task/task-9_seed-6/task/attempt-0001",
+      "reflection_sha256": "78f4c83544cafefa555eab9fdd9374e2c719f5c11d42aead9741928c6397dfc1"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 9,
+      "seed": 6,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_swap/task-9_seed-6/task/attempt-0001",
+      "reflection_sha256": "b299e00a89617f2127bd59d272e0d551216e4200be7d0ceb92219fd6f80e112a"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 9,
+      "seed": 6,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_task/task-9_seed-6/action/attempt-0001",
+      "reflection_sha256": "687828f4bae9ac8eea502bfe8f88b5561f15a2ec894a2eb8bff69addbceaa051"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 9,
+      "seed": 6,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed6_20261124_run01/libero_object_swap/task-9_seed-6/action/attempt-0001",
+      "reflection_sha256": "b0d8072fb5df66a379b6c978f215884ac9c1f74837e1badfedab828807bdd81b"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 0,
+      "seed": 7,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_task/task-0_seed-7/task/attempt-0001",
+      "reflection_sha256": "2799a633283e583aa14a99abf15b43e1cdfc100027c52fb918171f846823ed62"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 7,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_swap/task-0_seed-7/task/attempt-0001",
+      "reflection_sha256": "24e87467d7a2db696463587efdb108fcba5722f9a7e78ef8dfc7462e037881f2"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 0,
+      "seed": 7,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_task/task-0_seed-7/action/attempt-0001",
+      "reflection_sha256": "c60aed683dd0306d6ce61c05f29dcbe97d0c248f6c398ba0f8af08762324f26e"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 7,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_swap/task-0_seed-7/action/attempt-0001",
+      "reflection_sha256": "f4142fb22a1d391143c7389b2b6b19d7f5bb654a5810a142e03f7284997872db"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 1,
+      "seed": 7,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_task/task-1_seed-7/task/attempt-0001",
+      "reflection_sha256": "f9c1fe4e4a2db93c192d1ebbaeafa64359c08635b4a1161964f71d42f8729438"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 1,
+      "seed": 7,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_swap/task-1_seed-7/task/attempt-0001",
+      "reflection_sha256": "1c1bcbf73347ea1c00923d63ccdecfcccd0c6ab3e1f955e5b65737e1a88de1cc"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 1,
+      "seed": 7,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_task/task-1_seed-7/action/attempt-0001",
+      "reflection_sha256": "aed70523a69e3ad078d034655bf2c4ebf3eeed74d5f582960411d532a0db7694"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 1,
+      "seed": 7,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_swap/task-1_seed-7/action/attempt-0001",
+      "reflection_sha256": "5e15610ba24bae081b2ec32d805f957010c17812904e660b9686f7c67c02f0a1"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 2,
+      "seed": 7,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_task/task-2_seed-7/task/attempt-0001",
+      "reflection_sha256": "83c7cf2e2ebfbf64e3b0f4e389a4a40fa7317990126e39a05741c038662ea30f"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 7,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_swap/task-2_seed-7/task/attempt-0001",
+      "reflection_sha256": "927ad77ae91ab55b4a2f08e09e7d119bbca7eb0a419ca39902f429421b3b39d2"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 2,
+      "seed": 7,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_task/task-2_seed-7/action/attempt-0001",
+      "reflection_sha256": "3ab23182f4fc73de5e7d73155af2d857bc9e677a23d04375fde5edbc60757d1f"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 7,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_swap/task-2_seed-7/action/attempt-0001",
+      "reflection_sha256": "008f96dd37ef2ea1e022d6f547970b7d083809aa1e072f69ad142458268f89a9"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 3,
+      "seed": 7,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_task/task-3_seed-7/task/attempt-0001",
+      "reflection_sha256": "1acad7c0d432aa8a5e1c295576e341c96205c7df3496b3f6c72d6edb4d9ef2ab"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 3,
+      "seed": 7,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_swap/task-3_seed-7/task/attempt-0002",
+      "reflection_sha256": "a653c3875e47516c6e11a4717a8a50c3ac07da2f7db40391e8ae2f1c9f2d19ec"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 3,
+      "seed": 7,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_task/task-3_seed-7/action/attempt-0001",
+      "reflection_sha256": "06914d70489a527e142d472ed711f9d467331f1610b16a431a4e419bea88ce83"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 3,
+      "seed": 7,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_swap/task-3_seed-7/action/attempt-0001",
+      "reflection_sha256": "813a49c70379eb04d8ad1a29ed77cde5d13d43537501a4fb0255af0c367d5799"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 4,
+      "seed": 7,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_task/task-4_seed-7/task/attempt-0001",
+      "reflection_sha256": "59d7613e10837846a6d4f4e1e28fb2054e2355bccfa6be001cf97a253d8aea94"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 7,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_swap/task-4_seed-7/task/attempt-0001",
+      "reflection_sha256": "26c8524e8f3ef2bc4eb43ec7f8495de16b4772b169b2dc3ab06c957ad196458f"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 4,
+      "seed": 7,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_task/task-4_seed-7/action/attempt-0001",
+      "reflection_sha256": "e5f2178e336bb2193103816715b98b80f15a033ae58f08b6f84243a38f315f5f"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 7,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_swap/task-4_seed-7/action/attempt-0001",
+      "reflection_sha256": "f94ab82aade53a51134abdf159c3355fcc179cf4afa82e207c974cba6454fa73"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 5,
+      "seed": 7,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_task/task-5_seed-7/task/attempt-0001",
+      "reflection_sha256": "239d2ee6a32dd88db130a14e51fd87d60bb74ebc322e65705d039bd08fba75c5"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 5,
+      "seed": 7,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_swap/task-5_seed-7/task/attempt-0002",
+      "reflection_sha256": "be3301af490c876e3df7da71381e86117efdc5b5ed858d87f64962369154da60"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 5,
+      "seed": 7,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_task/task-5_seed-7/action/attempt-0002",
+      "reflection_sha256": "1425ec9d5f32565f967efc3a9900beb1d6e815354b21e7037d73036ff0ebfcf4"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 5,
+      "seed": 7,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_swap/task-5_seed-7/action/attempt-0002",
+      "reflection_sha256": "6fed6a38bd2db24329dd03c32e6503bde501863899324239079977147fc56a5b"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 6,
+      "seed": 7,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_task/task-6_seed-7/task/attempt-0001",
+      "reflection_sha256": "ba26e389e11d6fcf95bb8354d84182282330e21515f5d39e602c108495367c0e"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 7,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_swap/task-6_seed-7/task/attempt-0001",
+      "reflection_sha256": "18de8bcc2e78d7f32e387a72fed3417967d5d526d8fc617dc36cd86cf2ad9dd9"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 6,
+      "seed": 7,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_task/task-6_seed-7/action/attempt-0001",
+      "reflection_sha256": "f27298f4373dbfc240a4b6c24041e66d0269f859de50ed304229bfed510dafe6"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 7,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_swap/task-6_seed-7/action/attempt-0001",
+      "reflection_sha256": "94a9b71f099a7c954e1f18675892425f50d11010cbf20fe939609100e1fa03a8"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 7,
+      "seed": 7,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_task/task-7_seed-7/task/attempt-0001",
+      "reflection_sha256": "a70a5e860c38cf38343b44c5ad0d7e8eac3380c867a3fb19e604a9a3924bf8eb"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 7,
+      "seed": 7,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_swap/task-7_seed-7/task/attempt-0001",
+      "reflection_sha256": "5c849ca25cbb6dfc897d457a2e534681d1addb475459a45c69b5a7cc35cd142c"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 7,
+      "seed": 7,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_task/task-7_seed-7/action/attempt-0001",
+      "reflection_sha256": "e9fd75104bbb332129da981858e1104fa63dc4d7f567993684355b1b1a8a14d9"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 7,
+      "seed": 7,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_swap/task-7_seed-7/action/attempt-0001",
+      "reflection_sha256": "20336f4ac0771370edb4ca8d01e8736695060090de82a8bf591a9a91f14eae44"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 8,
+      "seed": 7,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_task/task-8_seed-7/task/attempt-0001",
+      "reflection_sha256": "b40d3c6de251dffda3987051a106ac2e4d6b9cd625607bc8fcb7812c1d7633d3"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 8,
+      "seed": 7,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_swap/task-8_seed-7/task/attempt-0001",
+      "reflection_sha256": "65b361d982ad635cebcd65aa5a4343f5a27ac0fa21d36e2cdead033ed1056961"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 8,
+      "seed": 7,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_task/task-8_seed-7/action/attempt-0001",
+      "reflection_sha256": "75933a180c9205074225e39afe06de41fc32afa192b92d816561e9e9118ab312"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 8,
+      "seed": 7,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_swap/task-8_seed-7/action/attempt-0004",
+      "reflection_sha256": "7657082a6686ec0c5afea196196e228312f32146d6ef206e5f3b2950911fdf3a"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 9,
+      "seed": 7,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_task/task-9_seed-7/task/attempt-0001",
+      "reflection_sha256": "426a855b667195cebd4d0ef7185e9972a534ee14b520082730175563ee03aba5"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 9,
+      "seed": 7,
+      "scheme": "task",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_swap/task-9_seed-7/task/attempt-0002",
+      "reflection_sha256": "672348f72beef33beaaf92d465234c92676c4424760a73994b97c0de2b480fb4"
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 9,
+      "seed": 7,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_task/task-9_seed-7/action/attempt-0001",
+      "reflection_sha256": "5005b0d1d1db78311baed5c74886ad09baad14894db0a3ae10e95626fff56dbe"
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 9,
+      "seed": 7,
+      "scheme": "action",
+      "attempt": "/disk1/wjzh/LLMDM/runs/harness-vla/object_extension_20pairs_seed7_20261125_run01/libero_object_swap/task-9_seed-7/action/attempt-0001",
+      "reflection_sha256": "14c3fbccd78bb36cdc10312a5079193c09b10132d561ad3795daf5eac54d0b7a"
+    }
+  ],
+  "worker_sha256": {
+    "planner_memory.py": "f09b0bd605559ee9aec1d9bfa495131e463f6cb0430fe4c24c7dcd2cc98ac6fa",
+    "reflection.py": "5885be0dd2190c7351b85dd98d43b3813a23ee5f2abed3c3a99f85bc1b6d38db",
+    "run_episode.py": "c6c05c5b161ced716b5e834a3f158057e053b35419dbc53f420208f0fe6917a3"
+  },
+  "coordinator_sha256": "9c8831691efbcbcac0e3623184410cec579ab55119ad5925bc90d2aadd513844",
+  "baseline_protocol": {
+    "adapter_sha256": {
+      "compact_history.py": "925b99e235287fc0820a860493548cf50c2ba8766f4006e193bc05548bc6b545",
+      "eval_files.py": "d9e2808e5e245e6499ee7857bb93f018301f201ffab30c5fe6808938e78dc0bc",
+      "limit_history.py": "47fa1f9ab3117a24908855bf5ee03d78f30676ee3388e4651ae1442fe2d4395b",
+      "ondemand_sam3.py": "8f45ab631eb7b345c50cc799990216f04d0582a58ff5bcbcf4f385ad65e0bea5",
+      "requirements-vla.txt": "f11946a6ec3520c5a10bc8185b1e3ead4b4630f3141c06f17e692ab0d3dfc35f",
+      "run_direct.py": "5228292e7e1b21f6b11e68ac14ea55023f3b8b499a0ae1fd5f5ecc3aff64db8f",
+      "run_one.py": "1247c2b0c02b7a46e9601b2be0c2e0498ea950028a7cd6b62b02ac7a7aa48d50",
+      "run_paired.py": "ed838a51961a8b25ff558327a83adb81169e6cfe2e53dfeae7e33eac48544057",
+      "run_qwen.py": "22f8936bdc063283ab3212034df84f3b9d2ce18406f1f41445f1fe93927bf0e8",
+      "run_sim.py": "39ea49ad4822c539a4298399c2f80ffd6e465a64f26a2b68d19178e5068d1040",
+      "run_vla_ondemand.py": "2e0c24dcc09c54cf705ee9eb3557ac32fa3817fee4e4e39aba6f09a613fcedc6",
+      "setup_qwen.sh": "a13a8c1285b751c5de99b1df254b1aceae95a24c83792f2a6ba8dc7461a6dc0b",
+      "setup_vla.sh": "036a5d1c36c46938af0f40b2a27f93557a07f55dd01e109d83816d7fb11fee6d",
+      "sim_render_idle.py": "72e16785a7dad2613d1eec4f2d5145085b722d33db094e911973a06c15470da0",
+      "start_qwen.sh": "2eb8e88573f8100a9e093c88c3120845fb87fcdd60913ffb599050767444e8fa",
+      "start_sam3.sh": "28bebb7ce0e832ee6fd4cddc26a910ba3aea5176c4a8edc046d3b5526e2ba47e",
+      "start_sim.sh": "76e263674cd6bc5b2e3c044bcf6e859ca482d842bf33261ac513855ee3d7d002",
+      "start_vla.sh": "c6e8bdad744ee3ba0c4c3ea2c1356a56875a0ec920b830276eba7412fa23b5de",
+      "verify_episode.py": "16fbfb2499e92618ca57d2b8d00c21b55f45699a9973e9cdde563bc10c88e02a"
+    },
+    "adapter_symlinks": {
+      "compact_history.py": "../../context_retry/reproduction/compact_history.py",
+      "eval_files.py": "../../reproduction/eval_files.py",
+      "ondemand_sam3.py": "../../reproduction/ondemand_sam3.py",
+      "requirements-vla.txt": "../../reproduction/requirements-vla.txt",
+      "run_direct.py": "../../reproduction/run_direct.py",
+      "run_sim.py": "../../reproduction/run_sim.py",
+      "run_vla_ondemand.py": "../../reproduction/run_vla_ondemand.py",
+      "setup_qwen.sh": "../../reproduction/setup_qwen.sh",
+      "setup_vla.sh": "../../reproduction/setup_vla.sh",
+      "sim_render_idle.py": "../../reproduction/sim_render_idle.py",
+      "start_qwen.sh": "../../reproduction/start_qwen.sh",
+      "start_sam3.sh": "../../reproduction/start_sam3.sh",
+      "start_sim.sh": "../../reproduction/start_sim.sh",
+      "start_vla.sh": "../../reproduction/start_vla.sh",
+      "verify_episode.py": "../../reproduction/verify_episode.py"
+    },
+    "rpent_commit": "cfd6a3ad8be4d155b6b5a6a0fc671ab0d3350ab7",
+    "rpent_worktree_sha256": "37d2741496f6b7fcbe42065461372916bc03e8dc97f8d1c40925eff886ca0fa7",
+    "runtime_settings": {
+      "QWEN_MAX_MODEL_LEN": "65536",
+      "QWEN_GPU_MEMORY_UTILIZATION": "0.76",
+      "QWEN_RUNTIME": "/disk1/wjzh/LLMDM/runtimes/qwen38-vllm0191",
+      "VLA_PYTHON": "/home/wjzh/project/VLA_Tra/.venvs/hime-pi05/bin/python",
+      "LIBERO_ROBOT_BASE": null,
+      "ROBOT_PLATFORM": "LIBERO"
+    },
+    "planner": {
+      "model": "Qwen3.8-27B",
+      "max_turns": 100,
+      "planner_timeout_s": 1200,
+      "max_tokens": 8192,
+      "retained_images": 4,
+      "enable_thinking": false,
+      "history_compaction": {
+        "trigger": "ModelContextWindowExceededError",
+        "same_request_retries": 1,
+        "keep_reduced_history": true
+      }
+    },
+    "checkpoints": {
+      "QWEN_CHECKPOINT": {
+        "path": "/disk1/wjzh/LLMDM/models/Qwen3.8-27B",
+        "files": 32,
+        "sha256_manifest": "9a6c085909fb77984e5ed6866bdb5da4cb7e01374cebb1db9c835b59a3356940"
+      },
+      "PI05_CHECKPOINT_PATH": {
+        "path": "/disk1/wjzh/LLMDM/models/RLinf-Pi05-LIBERO-130-fullshot-SFT",
+        "files": 3,
+        "sha256_manifest": "46ddbe4ee46c98ad07fb75b0cddba181a16cab2a5c829bc124d4485ea3451445"
+      },
+      "SAM3_CHECKPOINT_PATH": {
+        "path": "/disk1/wjzh/LLMDM/models/sam3/sam3.pt",
+        "files": 1,
+        "sha256_manifest": "3dd8be281cd01cb9d772340ead645da8caf78b1e898c42b5e6e53db9ec21cf9f"
+      }
+    },
+    "pi_tokenizer": {
+      "path": "/home/wjzh/project/RSIVLA/Harness VLA/reproduction/.vla-runtime/openpi/big_vision",
+      "files": 1,
+      "sha256_manifest": "9006bf952077523a0f8ccb14245f569ad28e2e2ef66c279d02aeeae4cb170747"
+    },
+    "memory": {
+      "path": "/disk1/wjzh/LLMDM/datasets/RPent-memory/551fc3157b3e56b40a3d3a3b4c7ff81721ebe89b/libero",
+      "files": 206,
+      "sha256_manifest": "e165725524b2215ac747b5886995a8b8bab6b69addcc7e44e11324f5abb8274b"
+    },
+    "sim_config_sha256": "e49da9eb3fa30106c5258d8118f39e3f70772de633966560f2682b2a84289945",
+    "simulation_inputs": {
+      "bddl_files": {
+        "path": "/home/wjzh/project/RSIVLA/Harness VLA/reproduction/.venv/lib/python3.11/site-packages/liberopro/liberopro/bddl_files",
+        "files": 771,
+        "sha256_manifest": "ea736642c213f1627113cfa47d4d2dd0887dfd293dd4557845c578fb12fc9239"
+      },
+      "init_states": {
+        "path": "/home/wjzh/project/RSIVLA/Harness VLA/reproduction/.venv/lib/python3.11/site-packages/liberopro/liberopro/init_files",
+        "files": 848,
+        "sha256_manifest": "6d0c4c8e729a963160d40bb9354b73dee3630777394924449d215d31ebb2e813"
+      },
+      "assets": {
+        "path": "/disk1/wjzh/LLMDM/datasets/LIBERO-Pro/assets",
+        "files": 864,
+        "sha256_manifest": "fd225553af6d79ab8aa37553803afe9cf5e9c3606117eab5d7f8d867f32dd67c"
+      }
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 33,
+  "input_sha256": "515c9d383002f68fa06b4a29d324d52e0724a735038ec375894bb4ccadeb9d65",
+  "prior_count": {
+    "task": 50,
+    "action": 50
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_2_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_2_6/arm-5/attempt-0001/cell",
+      "run_id": "ac4b93fb-1247-4b25-8dcb-53b91fec403e",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "6f28f18c6fd4b5578b73d130807c879794acd7e2c9656be00c36eee22c181041",
+          "index": 1,
+          "seed": 1101698147,
+          "request_sha256": "1eea21e1acfb42cd113fb1fab4ce57392ed24f75357341ea6d6a3df9feee9fd4",
+          "response_sha256": "895c450190f9f60d6316934a5d4bfaf4b139adf035bf47f4d3dd8d47fe3a696f",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "3f2066a0a96f1df0a16e893538f9edd367673fb2994055a49a7b1fbabcb77e01",
+          "index": 2,
+          "seed": 1046835663,
+          "request_sha256": "03cbc2b6fd788d1ba90ee9d18ddb9f9ced2dce7aaa3f2d84d1ef653a122cea89",
+          "response_sha256": "e2437b3da09b3c1e66e20fbbc0cda09c225bccf21c4cb3de7b8c6a2e4bc689e3",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_2_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_2_6/arm-5/attempt-0001/cell",
+      "run_id": "6a93bb3e-aa20-4d93-8b3c-2db6507ed1c6",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "28bc5a72660793801d43bf5f1d19bc020c3299e762d6a409ff12d95635ba683c",
+          "index": 1,
+          "seed": 1479242174,
+          "request_sha256": "319f10c2f10fa76c5169bc0298ffb5a90cfd5a8f462019778246509eea32d0df",
+          "response_sha256": "12628d542ed40daafe983fe430e791e161da39da354e73821f504cd2837b9082",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "55fe0e2c5d5439a2ca31795c21a9058019b7b942bf2111778acdcde98da203ad",
+          "index": 2,
+          "seed": 715878574,
+          "request_sha256": "bcf3fa1cfd9bedd1c3f6f2ece03420ef4a10607d1cd51b02a5a7940806adcd51",
+          "response_sha256": "0b11d5a8264a847e1693180441c86fdb02cf8a3adc0a3948d494e86ecd162066",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and scene localization before the first physical attempt supported a successful outcome.",
+        "next_check": "Verify that the object's location is confirmed via camera before initiating the first grasp attempt."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly re-localizing the target from the camera after failed grasp or release attempts helped maintain spatial awareness and allowed the planner to adjust approach angles effectively.",
+        "next_check": "Observe whether the robot re-acquires the target's position in the camera view after each failed manipulation attempt before attempting the next grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports failure despite significant lift height indicates the object was not securely held, requiring a re-grasp attempt.",
+        "next_check": "Verify that the gripper opening remains below the closure threshold during the lift phase to confirm secure possession."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "Repeated grasp failures with high lift but no confirmed possession indicate the object was not securely held during ascent.",
+        "next_check": "Verify that the object remains in the gripper after lift by checking for consistent end-effector load or visual confirmation before proceeding."
+      }
+    ]
+  }
+}

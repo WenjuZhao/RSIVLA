@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 6,
+  "input_sha256": "0f15a8189960447f07ede42f0df64c7b23f6b54ff07ce1f2f7338a847108071b",
+  "prior_count": {
+    "task": 8,
+    "action": 8
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_5_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_5_3/arm-6/attempt-0001/cell",
+      "run_id": "b72b3cfe-070b-4e63-b9f6-6e821badb0b5",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "15b919fe57207c351ae06c824d05feaccfabaf37f0dedde56c71ef4306a6f03d",
+          "index": 1,
+          "seed": 673710553,
+          "request_sha256": "03356c83316882ed9422417c9d541b53f893b3e9bbac78b406386351b2d9a78b",
+          "response_sha256": "a8e1573a1541184a5019d73b2e259cf4252b3c2b012ec2474a19284a754d7398",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "9daaaf5e3f2fe3b4d0fcd6d6bf87a10a19461b28d990d1fa39116d75045309af",
+          "index": 2,
+          "seed": 323744727,
+          "request_sha256": "adaa31d65f1064b07a03cd4af83ad1ecccef1f2ec9e323ca6341b1d53c73746d",
+          "response_sha256": "eb1db3397f1fb3736cf2ebe948258c9165812a9e5a3900950f8558cf565d0734",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_5_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_5_3/arm-6/attempt-0001/cell",
+      "run_id": "c3b50baf-4571-4949-a921-0dff670c658a",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "add48eca5a44c803c4624ead474a63fa6cc13f6718885301d036a90ef278bf51",
+          "index": 1,
+          "seed": 248458029,
+          "request_sha256": "c5d83764b25918755f594b2198267cd22018f15b667bf3318d7b98c48928eb19",
+          "response_sha256": "435d51fa066fa6fa0519474272c504c934d09f77f5e1d65c62ef66850b23be0d",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "5e1bd5a3484c296d067609ff3cd62c41385bedecdca55d997417b64ee8d28513",
+          "index": 2,
+          "seed": 825779116,
+          "request_sha256": "c146868a5642ed4b5499d2e0d5ff8e04d6fee3582a3f7e8056433aefc27d4f80",
+          "response_sha256": "99e983e230cd6d1dc2baa63484a2ab955fe09dfbfd0fe281d8377400e592e5b5",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extending the review of reference records before localizing the target helped align the subsequent approach with the required placement context.",
+        "next_check": "Observe whether the robot confirms the target's location relative to the destination before initiating the grasp."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and scene inspection before the first grasp attempt supported successful localization and execution.",
+        "next_check": "Verify that the object is clearly visible and unoccluded before initiating the first grasp attempt."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp is only confirmed when the end-effector ascends beyond the lift threshold after closure, not merely when the gripper closes.",
+        "next_check": "Verify that post-closure ascent exceeds the defined lift threshold before proceeding."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive reporting success with a minimal lift and unchanged gripper opening does not confirm object possession.",
+        "next_check": "Verify that the gripper opening decreases significantly below the pre-grasp value and that the end-effector lifts the object above the surface before proceeding."
+      }
+    ]
+  }
+}

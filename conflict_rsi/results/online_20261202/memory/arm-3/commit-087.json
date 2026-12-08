@@ -1,0 +1,387 @@
+{
+  "arm": 3,
+  "wave": 87,
+  "input_sha256": "31f3fe3d6a366a96aa8f98946cff806756239f5c3f45d76bc309bd1632c9c911",
+  "prior_active_count": 6,
+  "prior_raw_count": 97,
+  "sources": [
+    {
+      "cell": "libero_object_lan_6_6/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_lan_6_6/arm-3/attempt-0001/cell",
+      "run_id": "9912ddf7-3184-4302-bb1f-c66a775defaf",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "2ce9ce543546aa68706be17a53891c4bf300149190a0da420b03c8f1402e6230",
+      "request_sha256": "fae24e3b7a74baf60a02849ea5cec59bb98d80a498c9b4478c248ec389f51d2e",
+      "response_sha256": "c8e7515d1c3b170edaed35a2a86161c5a9cfcc94edf6f5b871a37201b36d37d6",
+      "seed": 535588988,
+      "raw_id": 98
+    },
+    {
+      "cell": "libero_object_object_6_6/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_object_6_6/arm-3/attempt-0001/cell",
+      "run_id": "3e3d2cfc-3642-4bd0-a1c7-c5606c4d3d83",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "2b731d9570ba1e6cbfe5e72aa811e59d55c751ba7fac110332c9251e486d8272",
+      "request_sha256": "3fc6e987d968a44bea8d7548d229645e5182ed80f4bb9455a610922536a34da8",
+      "response_sha256": "9df5bb265671d1fd31ad21f4518215fbd3f777703f6a2ab78f9d02a5cc9fea64",
+      "seed": 851960453,
+      "raw_id": 99
+    }
+  ],
+  "raw_lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization and repositioning phases indicate that precise alignment required iterative refinement rather than a single attempt.",
+      "next_check": "Observe whether the robot pauses to verify alignment before committing to a grasp or release."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp attempt fails, prioritize re-localizing the target from the camera before attempting a second grasp rather than immediately repositioning the arm blindly.",
+      "next_check": "Verify that a camera-based localization step occurs between the first failed grasp and the second grasp attempt."
+    }
+  ],
+  "resolution": {
+    "raw_count": 99,
+    "effective_count": 6,
+    "withheld_ids": [
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      15,
+      16,
+      19,
+      22,
+      24,
+      29,
+      31,
+      32,
+      33,
+      36,
+      37,
+      38,
+      43,
+      47,
+      51,
+      52,
+      53,
+      56,
+      57,
+      60,
+      61,
+      63,
+      64,
+      65,
+      66,
+      68,
+      69,
+      71,
+      73,
+      79,
+      81,
+      82,
+      88,
+      89,
+      90,
+      94,
+      96,
+      98
+    ],
+    "groups": [
+      {
+        "context": "release",
+        "condition": "the last physical attempt was a release and placement is unresolved",
+        "source_ids": [
+          9,
+          16,
+          37,
+          51,
+          73,
+          96
+        ],
+        "disposition": "verify",
+        "representative_id": null,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": [
+          9,
+          16,
+          37,
+          51,
+          73,
+          96
+        ]
+      },
+      {
+        "context": "references",
+        "condition": "no physical attempt has occurred and the requested object's identity is unclear",
+        "source_ids": [
+          2,
+          4,
+          6,
+          11,
+          12,
+          14,
+          20,
+          21,
+          26,
+          27,
+          28,
+          32,
+          35,
+          42,
+          48,
+          49,
+          50,
+          55,
+          57,
+          58,
+          60,
+          62,
+          64,
+          65,
+          66,
+          69,
+          72,
+          75,
+          76,
+          78,
+          82,
+          90,
+          91,
+          92,
+          93,
+          95
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "review": [
+            2,
+            6,
+            27,
+            35,
+            42,
+            49,
+            50,
+            62,
+            76,
+            78,
+            91,
+            92,
+            93,
+            95
+          ],
+          "inspect_scene": [
+            12,
+            14,
+            20,
+            21,
+            26,
+            28,
+            48,
+            55,
+            58,
+            72,
+            75,
+            93
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          4,
+          11,
+          32,
+          57,
+          60,
+          64,
+          65,
+          66,
+          69,
+          82,
+          90
+        ]
+      },
+      {
+        "context": "initial",
+        "condition": "before the first physical attempt, with the requested object's identity established",
+        "source_ids": [
+          1,
+          3,
+          5,
+          13,
+          17,
+          22,
+          23,
+          24,
+          34,
+          39,
+          45,
+          46,
+          47,
+          54,
+          56,
+          59,
+          61,
+          67,
+          79,
+          83,
+          87,
+          89,
+          94
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "visual": [
+            1,
+            13,
+            17,
+            23,
+            34,
+            39,
+            45,
+            46,
+            54,
+            59,
+            67,
+            83,
+            87
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          3,
+          5,
+          22,
+          24,
+          47,
+          56,
+          61,
+          79,
+          89,
+          94
+        ]
+      },
+      {
+        "context": "retry_grasp",
+        "condition": "the most recent physical action was a grasp reporting failure",
+        "source_ids": [
+          7,
+          10,
+          15,
+          19,
+          25,
+          29,
+          31,
+          33,
+          36,
+          41,
+          44,
+          53,
+          68,
+          70,
+          71,
+          74,
+          80,
+          84,
+          85,
+          86,
+          88,
+          97,
+          99
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "inspect": [
+            7,
+            44,
+            74,
+            84,
+            86,
+            99
+          ],
+          "reposition": [
+            25,
+            41,
+            70,
+            80,
+            85,
+            97
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          10,
+          15,
+          19,
+          29,
+          31,
+          33,
+          36,
+          53,
+          68,
+          71,
+          88
+        ]
+      },
+      {
+        "context": "held",
+        "condition": "the most recent physical action was a grasp reporting success",
+        "source_ids": [
+          18,
+          30,
+          40,
+          43,
+          52,
+          63,
+          77,
+          81
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "confirm": [
+            18,
+            30,
+            40,
+            77
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          43,
+          52,
+          63,
+          81
+        ]
+      },
+      {
+        "context": "task_other",
+        "condition": "none of the more specific active task contexts applies",
+        "source_ids": [
+          8,
+          38,
+          98
+        ],
+        "disposition": "verify",
+        "representative_id": null,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": [
+          8,
+          38,
+          98
+        ]
+      }
+    ]
+  }
+}

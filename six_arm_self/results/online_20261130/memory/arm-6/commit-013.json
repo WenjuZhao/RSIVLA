@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 13,
+  "input_sha256": "48ad1e2e6e49e148eec64da4db774eaf42f99e21623176d8c9b1bf2d2be74c1a",
+  "prior_count": {
+    "task": 18,
+    "action": 18
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_2_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_2_4/arm-6/attempt-0001/cell",
+      "run_id": "46875d57-e767-495f-8cd5-d63f428a0f5d",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "e209757fa28b363147da7ff61e5b6cf63332b1053e7dcf890e56fa5841b239f5",
+          "index": 1,
+          "seed": 1679725544,
+          "request_sha256": "6cc31826d5bb4d9d76106f090042342ac9177119655ee4736c77023339cf38c5",
+          "response_sha256": "51450bcbef5a25121754e634c64d03640ec3ca9b39603c71ac429d70793fbab1",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "c43468786ab898b0edfab30cb88d0ca4c2416f02690797c1646ac9d9d300180a",
+          "index": 2,
+          "seed": 265396798,
+          "request_sha256": "1125eb9323658a61ff6b38e1bb7d468f290e480131b547a482d8d12b8eb14edc",
+          "response_sha256": "818460a71def0194545738cb19424b137772bb1b55e8b923aba70b780e49cde7",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_2_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_2_4/arm-6/attempt-0001/cell",
+      "run_id": "7822e764-464c-42d7-babc-db4cd38dd701",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "088050e555f5d9047c63266934080944ed63b7857ead4bde4dda4b8a0ad399fe",
+          "index": 1,
+          "seed": 368337612,
+          "request_sha256": "9c8569037bb49188aabbc936bfd0d38114d33ec244c5486c1b57d8e94e3f60d2",
+          "response_sha256": "5e5de6c108070fb548f818e46e5076c70595a098a4cff4a700ff21d50c5c1e19",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "79bbacc79619770f319f4a22b277955bf9a694b7139106709732561d2869b75a",
+          "index": 2,
+          "seed": 1099648241,
+          "request_sha256": "5f66c43678a5e4eac3f88ab8dc3e1bdf6e73d4af1c9da8f477081bff040550bf",
+          "response_sha256": "e7888c169914846dc089e677628f45e6520858b74ac270a46b19eeb7459fce14",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Returning to camera-based localization immediately after a grasp attempt allows for rapid verification and correction of the object's position relative to the gripper.",
+        "next_check": "Observe if the system re-queries visual localization data within the same turn or immediately following a failed or uncertain grasp event."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and localization before the first grasp attempt established a stable baseline that supported subsequent recovery from grasp failures.",
+        "next_check": "Verify that the object's position is confirmed via camera localization before initiating the first physical interaction."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A primitive report of failure during a grasp with significant lift does not necessarily indicate a failed pick, especially if the episode ultimately succeeds.",
+        "next_check": "Verify object possession via a subsequent successful placement or a dedicated verification step rather than relying solely on the grasp primitive's success flag."
+      },
+      {
+        "action_class": "localize",
+        "assessment": "uncertain",
+        "lesson": "When segmentation fails with low confidence scores, verify target visibility and adjust camera angle or lighting before attempting further localization.",
+        "next_check": "Confirm the target is within the camera's field of view and not occluded by other objects."
+      }
+    ]
+  }
+}

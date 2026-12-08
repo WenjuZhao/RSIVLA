@@ -1,0 +1,35 @@
+{
+  "wave": 8,
+  "arm": 3,
+  "input_sha256": "46cdafec04fd7f292f8682a16538772a163758fb32cb4e070d789cf3bdf0c7f9",
+  "prior_count": 11,
+  "sources": [
+    {
+      "cell": "libero_object_task_7_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_7_3/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "9ca98093-680d-46e6-8037-02525a1079ee",
+      "status": "ok",
+      "reflection_sha256": "4481a540b282c94122668f3c93a82ccddfcef3148b7b9ae2e7dfa64b2732a51e",
+      "request_sha256": "be870db06d03f24abbb92f40379bea7a85071926e4867eb5a2aa1c1a8dc8733c",
+      "response_sha256": "08b597c757ef4501500890a3d3521fbed94f7dc839bc26372ef054c329e57f7c",
+      "seed": 1801074498
+    },
+    {
+      "cell": "libero_object_swap_7_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_7_3/arm-3/attempt-0002/cell",
+      "verdict": "inconclusive",
+      "run_id": null,
+      "status": "skipped",
+      "reason": "infrastructure_attempts_exhausted"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Persisting through multiple repositioning cycles after a failed grasp attempt can lead to successful placement when the initial approach is insufficient.",
+      "next_check": "Observe whether the robot continues to adjust its position and retry grasping after the first failure rather than terminating the task."
+    }
+  ]
+}

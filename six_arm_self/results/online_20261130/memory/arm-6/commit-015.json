@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 15,
+  "input_sha256": "03f064bbad65639aecbf14785ff82c100967ceb05282090c0036108fec9bf007",
+  "prior_count": {
+    "task": 22,
+    "action": 22
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_4_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_4_4/arm-6/attempt-0001/cell",
+      "run_id": "734f7dd4-2535-4023-8e89-9ede7f466199",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "3d8e2f44cc046a17a554abf131285103b15a07918c1090c891ffca82b2f4067d",
+          "index": 1,
+          "seed": 895040048,
+          "request_sha256": "287cf9c4d2595a61d1011af36b956885c7837be67bc153f8232f12ed7dfaf49b",
+          "response_sha256": "8c117623cfabfdcce8c80a171b0cccffc0af90946ddd10098042632291f12902",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "f9ae359b3b3a7c1464400def15013c9e40ca3734cc1cb3aa6fc73682c3a7341c",
+          "index": 2,
+          "seed": 1263005459,
+          "request_sha256": "ef0c34343a2c3c304c43806002dd0de38b8dbcfebe3db8a0b048356e8a7030db",
+          "response_sha256": "78b08f9f6ca613e16b49b0c3f19e2dbd842e9499de6279c782d0314fd7a6e8c5",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_4_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_4_4/arm-6/attempt-0001/cell",
+      "run_id": "d61b50a2-5fd6-40ed-903d-7e38a809342c",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "27b57a8f45387813ffb7fe3e9ad5c6bf9bcd78c7e5703838fe361d9115c9d21c",
+          "index": 1,
+          "seed": 89303932,
+          "request_sha256": "4847eedda89fbee35144d60d8fd986f834a31e8c40860d68433f8173e3b089fe",
+          "response_sha256": "fc6d7e83c965ac13d60984a263fc6e6bbfd5195149f4245764a76a9a8a6fb36a",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "6c639930690a5f396e0dd9378a71a9451c2e294b7920846f396601868b7e003d",
+          "index": 2,
+          "seed": 1313947086,
+          "request_sha256": "2ec26b1fee247219dd702fb0b1c490ed83929cb319d2de996c0580bc03f40f0d",
+          "response_sha256": "c311d05b3d314d4bc6a7f0bcd259d3049a43dd2d6529d669408009f257ce50c4",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, persisting with repeated grasp and reposition cycles rather than switching to a different manipulation strategy can still lead to success if the object remains accessible.",
+        "next_check": "Observe whether the object is still within the workspace and not obstructed before deciding to continue grasping or switch strategies."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Alternating between reviewing reference records and actively looking for references before inspecting the scene helped establish a stable target prior without premature physical commitment.",
+        "next_check": "Observe whether the agent completes at least one full cycle of reference review and active search before initiating scene inspection or physical approach."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that exhausts its maximum chunk budget without achieving the lift threshold indicates a failed manipulation, requiring a re-localization and new approach rather than immediate retry.",
+        "next_check": "Verify if the object's pose was re-estimated after a failed grasp before initiating the next attempt."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A high peak lift and closed gripper state can indicate successful possession even if the descent phase is not explicitly confirmed in the primitive report.",
+        "next_check": "Verify that the object remains attached during the initial ascent phase after the gripper closes."
+      }
+    ]
+  }
+}

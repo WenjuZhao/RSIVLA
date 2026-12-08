@@ -1,0 +1,25 @@
+{
+  "wave": 32,
+  "arm": 3,
+  "input_sha256": "9ce861ae1ccc16419bff5168adafa850cb326896dbbe6499ed96f31c0ad69949",
+  "prior_count": 49,
+  "sources": [
+    {
+      "cell": "libero_object_task_1_6/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_1_6/arm-3/attempt-0002/cell",
+      "verdict": "inconclusive",
+      "run_id": "1dfd6602-3869-4e4b-a2f2-c90b8d36d968",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    },
+    {
+      "cell": "libero_object_swap_1_6/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_1_6/arm-3/attempt-0002/cell",
+      "verdict": "inconclusive",
+      "run_id": "d21bd374-8032-41da-b7db-4b48de5b2bb5",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": []
+}

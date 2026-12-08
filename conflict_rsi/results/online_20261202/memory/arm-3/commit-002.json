@@ -1,0 +1,91 @@
+{
+  "arm": 3,
+  "wave": 2,
+  "input_sha256": "8291c30432f591c2c07e6f7c363fd99554da1e3e7dbb0cd18bcca825ca022c73",
+  "prior_active_count": 1,
+  "prior_raw_count": 1,
+  "sources": [
+    {
+      "cell": "libero_object_task_1_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_task_1_3/arm-3/attempt-0001/cell",
+      "run_id": "591ff793-7648-4ae6-875c-cba514f6b25d",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "447bc333347604694cd0d5687e9ec21ecb429fb73f3a5d41aa9bd653703f9ba6",
+      "request_sha256": "0691b0240dc9db942f28b86f2fbf6b239415733c80a1814ec8551048035041f7",
+      "response_sha256": "e42469773e0f2f320eb03fa2f25df76e43b86ca76d54c940a51f399c8f49dba1",
+      "seed": 154579952,
+      "raw_id": 2
+    },
+    {
+      "cell": "libero_object_swap_1_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_swap_1_3/arm-3/attempt-0001/cell",
+      "run_id": "e8117b05-47aa-4de6-a8ed-77ce35765e71",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "090cfa7c623e51a5d3d9ddcb307e7558b4e663f6509aa6aec94d19dab7985847",
+      "request_sha256": "736351367d41714188e21363d15ce31c3f60ed1212010a0e93e37b8b72a2bba9",
+      "response_sha256": "d4760b91615f45515b5728b3cc5a5a9f683e5693e2124184a539443b65ba0c59",
+      "seed": 157496100,
+      "raw_id": 3
+    }
+  ],
+  "raw_lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before physical interaction supports successful localization and grasp planning.",
+      "next_check": "Verify that the object is clearly identified and its location confirmed before initiating the first approach."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization followed by a single grasp attempt and subsequent repositioning indicates that precise alignment is a critical prerequisite for successful manipulation.",
+      "next_check": "Verify if the object remains stable and visible after the repositioning phase before attempting the next grasp."
+    }
+  ],
+  "resolution": {
+    "raw_count": 3,
+    "effective_count": 2,
+    "withheld_ids": [
+      3
+    ],
+    "groups": [
+      {
+        "context": "references",
+        "condition": "no physical attempt has occurred and the requested object's identity is unclear",
+        "source_ids": [
+          2
+        ],
+        "disposition": "representative",
+        "representative_id": 2,
+        "branch_sources": {
+          "review": [
+            2
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "initial",
+        "condition": "before the first physical attempt, with the requested object's identity established",
+        "source_ids": [
+          1,
+          3
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "visual": [
+            1
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          3
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "wave": 42,
+  "arm": 3,
+  "input_sha256": "232b28dd5765871227d29b1be93b5cc8f9100b362277d07cf988c0332074ef99",
+  "prior_count": 61,
+  "sources": [
+    {
+      "cell": "libero_object_task_1_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_1_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "008f8708-a829-4011-af62-949ffb22eeff",
+      "status": "ok",
+      "reflection_sha256": "ed0c629c622e8d23411333cbc90a1716249f8d1b7ac7ac8d8291db5e3fed9170",
+      "request_sha256": "6522256263dd4e0bb01445801e2a10a2ea4319c066f9405b31c914b089ca4647",
+      "response_sha256": "de8cf7c1382818f911a83f68f1b3e1782e7da713e5c64fc0c62fcf7b77186646",
+      "seed": 127819960
+    },
+    {
+      "cell": "libero_object_swap_1_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_1_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "41eefdd6-1f58-4e32-9608-3659470511f5",
+      "status": "ok",
+      "reflection_sha256": "28cd8db6cff61bef8ef2d4c6f2f8e14a719700596aab7ddf23194141020cbf72",
+      "request_sha256": "ff56d6beb2c54b362566a0801c452b472b1c4329ab8d5459d398aee41635f618",
+      "response_sha256": "ca717874b9170cafa51f2f9657472feae005bcf63e6b88f32e1350da4d7d5198",
+      "seed": 873524867
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repeated localization and repositioning cycles can eventually lead to a successful grasp and release.",
+      "next_check": "Observe if the robot successfully grasps and releases the target object after multiple repositioning attempts."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repositioning and repeated grasp cycles is a viable strategy to eventually secure the object.",
+      "next_check": "Observe if the object is lifted after a sequence of repositioning and grasp attempts."
+    }
+  ]
+}

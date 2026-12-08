@@ -1,0 +1,44 @@
+{
+  "wave": 12,
+  "arm": 3,
+  "input_sha256": "f3ba46e78276b42477c7aa8e13c765871da16f526de6b2483ee96f28d2ada2e5",
+  "prior_count": 18,
+  "sources": [
+    {
+      "cell": "libero_object_task_1_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_1_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "352c52aa-6446-46f0-ba62-a058a46a8d70",
+      "status": "ok",
+      "reflection_sha256": "c7d5694d945b91e65d8b8a5e30176b13bcfec9b94d99d94886a459ca2801338f",
+      "request_sha256": "b9ec691edfe2a8dbab6c6b9b5e33bf1e7212c6717ebc223f8e619d81025de118",
+      "response_sha256": "f91710cd3d7db771b2fb0793799865f10b1723323e7dfe59e508da2ab1b9f751",
+      "seed": 1671517060
+    },
+    {
+      "cell": "libero_object_swap_1_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_1_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "3260c143-28e6-4480-bcb2-057ace759760",
+      "status": "ok",
+      "reflection_sha256": "7971b1c7cb850751c864df25f2d9b7dd8a63c2d6f542cdf543dea4e8f7c6ccc2",
+      "request_sha256": "d33287ad3eaa2de51b9a6f50bc9a10c17e875c1450eabd9fe709217c4a92e3e6",
+      "response_sha256": "b97ace2056c7cdf4b9511e3d8f27847f4a4049d54ea2b0dae510a0a35241ec25",
+      "seed": 1612853080
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and camera localization before the first physical attempt established a stable baseline for subsequent manipulation.",
+      "next_check": "Verify that the object's position is confirmed via visual feedback before initiating the first grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial placement attempts fail, persisting with repositioning and repeated release attempts can eventually achieve the goal.",
+      "next_check": "Observe whether the object is securely placed after the final release attempt."
+    }
+  ]
+}

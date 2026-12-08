@@ -1,0 +1,990 @@
+{
+  "task": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt provided a stable basis for subsequent repositioning cycles.",
+      "next_check": "Verify that the robot maintains a consistent visual lock on the target before initiating the first physical interaction."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before and between grasp attempts supports successful manipulation when initial positioning is uncertain.",
+      "next_check": "Observe whether the agent re-localizes from camera after a failed grasp before attempting again."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before physical interaction helped establish a stable plan for the pick-and-place task.",
+      "next_check": "Observe whether the agent completes a full scene localization phase before initiating the first grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing reference records before localizing the target can delay the transition to active scene inspection and grasping.",
+      "next_check": "Observe whether the agent proceeds to camera-based localization after a limited number of reference reviews."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization immediately preceding a grasp attempt supports successful object acquisition.",
+      "next_check": "Verify that the final localization phase directly precedes the grasp attempt without intervening repositioning."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before grasping and after grip adjustment supports successful placement when the target is not immediately stable.",
+      "next_check": "Observe whether the robot maintains visual tracking of the target through the grasp and release sequence without losing the object from view."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before a single grasp attempt supported successful execution without replanning.",
+      "next_check": "Observe whether the agent maintains a consistent localization phase before initiating the first physical interaction."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection preceded the first physical attempt, suggesting that establishing a clear spatial map before acting reduced the need for corrective replanning later.",
+      "next_check": "Observe whether the robot proceeds to physical manipulation without additional reference review after the initial inspection phase."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt provided a stable basis for the subsequent successful pick sequence.",
+      "next_check": "Verify that the object's position is confirmed via visual feedback before initiating the first grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before a single grasp attempt allowed the task to complete without replanning.",
+      "next_check": "Observe whether the robot maintains a stable localization phase before initiating the first physical interaction."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When an initial grasp attempt is followed by repositioning and a subsequent successful grasp, the repositioning phase serves as a necessary corrective step rather than a failure of the initial approach.",
+      "next_check": "Observe whether the object is secured in the gripper after the repositioning phase concludes."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, returning to camera-based localization before retrying the grasp helps re-establish a reliable pose estimate.",
+      "next_check": "Observe whether the robot re-localizes the target object from the camera view after a failed grasp before attempting another grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive camera-based localization before the first grasp attempt helped establish a stable reference for subsequent repositioning after a failed grasp.",
+      "next_check": "Observe whether the robot performs multiple localization steps before the first grasp attempt in a new episode."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repositioning and repeated grasp attempts rather than abandoning the task can lead to eventual success.",
+      "next_check": "Observe whether the robot continues to adjust its position and retry grasping after the first two failures."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial localization is followed by a grasp attempt and subsequent repositioning, verify that the repositioning is driven by observed grasp failure rather than assumed misalignment.",
+      "next_check": "Confirm whether the repositioning phase was triggered by a visible grasp failure or a proactive adjustment."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly alternating between reviewing references and looking for references before inspecting the scene indicates a lack of confidence in the initial plan or scene understanding.",
+      "next_check": "Observe if the agent commits to a single verification method (e.g., direct scene inspection) after the first reference check to reduce redundant planning cycles."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp is secured but the subsequent release or placement fails, prioritize re-localizing the target container before attempting further contact skills.",
+      "next_check": "Verify that the camera feed clearly identifies the target container's position before initiating the next approach."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive reference review before camera-based localization can delay the transition to active scene inspection.",
+      "next_check": "Observe whether the agent initiates camera localization after a limited number of reference reviews rather than after prolonged review."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt helped establish a stable reference for subsequent manipulation.",
+      "next_check": "Observe whether the robot performs multiple localization steps before initiating the first grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained reference review followed by camera-based localization enabled a direct grasp without replanning.",
+      "next_check": "Verify that the object remains visible and stationary after the localization phase before initiating the grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection preceded successful localization, suggesting that establishing a clear spatial map before attempting manipulation reduces uncertainty.",
+      "next_check": "Verify that the object's location is confirmed via camera before initiating the approach phase."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive reference review followed by sustained camera-based localization enabled successful execution without replanning.",
+      "next_check": "Observe whether the agent transitions from reference review to active localization before attempting physical interaction."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Interleaving repeated camera localization with repositioning phases allowed the agent to refine its grasp strategy after initial attempts.",
+      "next_check": "Observe whether the agent pauses to re-localize the target after a failed or uncertain grasp attempt before retrying."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp and release attempts fail, persisting with repositioning and repeated grasp attempts can eventually lead to success.",
+      "next_check": "Observe if the object is successfully grasped and released after multiple repositioning and grasp attempts."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained reference review before scene localization helped establish a stable target hypothesis that supported successful execution.",
+      "next_check": "Observe whether the agent commits to a single target hypothesis before initiating physical approach."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When an initial grasp attempt is followed by a scene inspection, verify whether the object state changed before re-localizing.",
+      "next_check": "Confirm if the object remains in the gripper or has shifted position after the first grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before localization helped establish a stable plan for the pick-and-place task.",
+      "next_check": "Observe whether the robot completes the reference review phase before initiating localization in a new task."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization across multiple phases was effective for identifying the target before attempting manipulation.",
+      "next_check": "Verify that the target remains visible and stable in the camera feed before initiating a grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial release attempts fail, alternate between repositioning and grip adjustments rather than repeating the same release motion.",
+      "next_check": "Observe if the object remains attached after the first release attempt to trigger a repositioning phase."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization across multiple phases was necessary to maintain target tracking before and during manipulation.",
+      "next_check": "Verify that the target remains visible and tracked in the camera feed before initiating a grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt helped establish a stable reference for subsequent repositioning and contact actions.",
+      "next_check": "Observe whether the robot maintains a consistent localization phase before initiating the first physical interaction."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing reference records before localizing the target can delay the transition to active scene inspection.",
+      "next_check": "Observe whether the agent proceeds to camera-based localization after the first reference review without additional record checks."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick-and-place sequence.",
+      "next_check": "Verify that the object remains visually tracked and stable in the camera feed immediately before initiating the grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before the first grasp attempt supported successful localization and execution.",
+      "next_check": "Verify that the object is clearly identified and localized before initiating the first physical approach."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Persisting with repositioning after a successful grasp attempt can be necessary to stabilize the object before transport.",
+      "next_check": "Verify if the object remains securely held during the subsequent movement phase."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When an initial grasp attempt fails, re-localizing the target before the second attempt is more effective than immediately repositioning without new visual data.",
+      "next_check": "Verify that a fresh camera localization step occurs between consecutive failed grasp attempts."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "failure",
+      "lesson": "When a single approach strategy yields no progress across many consecutive repositioning steps, the planner should switch to a fundamentally different manipulation strategy rather than continuing to refine the same approach.",
+      "next_check": "Observe whether the planner changes its high-level approach (e.g., from grasping to pushing) after a defined number of failed repositioning attempts."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before localization helped establish a stable plan for the pick-and-place task.",
+      "next_check": "Observe whether the robot proceeds to localization only after completing a sufficient number of reference review and inspection steps."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a release attempt fails to secure the object in the target, immediately re-localize the object's position before attempting another grasp rather than repeating the release motion.",
+      "next_check": "Verify that the object is no longer in the gripper and has settled in the target location after each release attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When an initial grasp attempt is followed by grip adjustment and a second attempt, the strategy of re-localizing and repositioning between attempts supports successful object acquisition.",
+      "next_check": "Observe whether the object is securely held after the second grasp attempt before proceeding to release."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, returning to camera-based localization before retrying the grasp helps refine the approach trajectory.",
+      "next_check": "Observe whether a new localization step occurs between consecutive failed grasp attempts."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing reference records before localizing the target can delay the transition to active scene inspection.",
+      "next_check": "Observe whether the agent proceeds to camera-based localization after the first reference review without additional record checks."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repeated repositioning and grasp cycles rather than switching to a different manipulation strategy can eventually succeed if the object remains accessible.",
+      "next_check": "Observe whether the object is still visible and reachable after multiple failed grasp attempts before deciding to continue or switch strategies."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Alternating between reference review and camera-based localization before physical action helped resolve target ambiguity in a cluttered scene.",
+      "next_check": "Observe whether the agent pauses to re-verify target identity after initial localization before committing to a grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repositioning and repeated grasp cycles is more effective than immediately switching to a different manipulation strategy.",
+      "next_check": "Observe whether the robot continues to adjust its position and retry grasping after the first failure rather than abandoning the current approach."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt provided a stable basis for the subsequent repositioning and successful manipulation.",
+      "next_check": "Verify that the object's position is confirmed via visual feedback before initiating the first physical contact."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive reference review before localization can be efficient if it directly precedes successful camera-based localization without requiring replanning.",
+      "next_check": "Observe whether the transition from reference review to localization occurs without intervening failed attempts or returns to earlier phases."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before and after the initial grasp attempt supported successful recovery and completion.",
+      "next_check": "Verify that repeated localization calls occur both before the first grasp and immediately after a failed or partial grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick-and-place sequence.",
+      "next_check": "Verify that the object remains visually tracked and stable in the camera feed immediately before initiating the grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive camera-based localization before the first grasp attempt helped establish a stable reference for subsequent repositioning.",
+      "next_check": "Observe whether the robot performs multiple localization steps before initiating the first physical interaction."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene localization before the first physical attempt supported a successful outcome.",
+      "next_check": "Verify that the object's location is confirmed via camera before initiating the first grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly re-localizing the target from the camera after failed grasp or release attempts helped maintain spatial awareness and allowed the planner to adjust approach angles effectively.",
+      "next_check": "Observe whether the robot re-acquires the target's position in the camera view after each failed manipulation attempt before attempting the next grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before physical repositioning enabled a single successful grasp attempt.",
+      "next_check": "Verify that the final grasp attempt follows a sequence of multiple localization calls without intervening physical actions."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained repositioning followed by a fresh grasp attempt can recover from earlier failed manipulations when the scene is re-localized.",
+      "next_check": "Verify that the object is securely held after the final grasp before attempting release."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repositioning and repeated grasping rather than abandoning the task leads to eventual success.",
+      "next_check": "Observe whether the robot continues to adjust its position and retry grasping after the first two failures."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Prioritizing reference review and scene inspection before physical interaction establishes a stable context for subsequent localization and grasping.",
+      "next_check": "Verify that the initial planning phase includes explicit reference or scene inspection steps before any movement commands are issued."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing references before inspecting the scene can delay localization without adding necessary context.",
+      "next_check": "Observe whether the agent transitions to scene inspection after a single reference review cycle."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp-release cycle fails to secure the object, re-localize the target from the camera before attempting a new grasp rather than relying on previous positional estimates.",
+      "next_check": "Verify that a fresh camera-based localization step occurs between a failed release and the subsequent grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repositioning and retrying the grasp is more effective than abandoning the approach early.",
+      "next_check": "Observe whether the robot continues to adjust its position and retry grasping after the first failure."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before and after grasp attempts supports successful placement when the target is not immediately visible.",
+      "next_check": "Verify that the object remains visible in the camera feed before initiating the final placement motion."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp or release phase involves multiple consecutive repositioning steps, verify the object's current state before initiating a new grasp attempt to avoid redundant cycles.",
+      "next_check": "Confirm the object is securely held or released before transitioning to the next major action phase."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repositioning and grip adjustments rather than abandoning the object leads to eventual success.",
+      "next_check": "Observe whether the robot continues to adjust its approach after the first two failed grasp attempts."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick-and-place sequence.",
+      "next_check": "Verify that the object is clearly visible and stable in the camera feed before initiating the grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review before scene inspection can delay localization but may be necessary if the target is not immediately visible.",
+      "next_check": "Observe whether the first scene inspection occurs after multiple reference reviews or immediately after a single check."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repositioning and retrying the grasp rather than abandoning the object leads to eventual success.",
+      "next_check": "Observe whether the agent continues to adjust its position and retry grasping after the first failure."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene localization before the first physical attempt supported a successful outcome.",
+      "next_check": "Verify that the object's location is confirmed via camera before initiating the first grasp attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before physical interaction enabled a single successful grasp attempt.",
+      "next_check": "Verify that the object remains visible and stable in the camera feed before initiating the grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, persisting with repeated grasp cycles and repositioning can eventually succeed if the object remains accessible.",
+      "next_check": "Observe whether the object is still within the workspace and not obstructed after multiple failed grasp attempts."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization and repositioning phases indicate that initial grasp or release attempts may require iterative refinement rather than immediate success.",
+      "next_check": "Observe whether the robot adjusts its position or grip after a failed attempt before retrying."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization before the first grasp attempt helped establish a stable reference for subsequent manipulation.",
+      "next_check": "Observe whether the robot completes a consistent localization sequence before initiating the first grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a long sequence of repositioning attempts fails to secure a grasp, switching to a fresh camera localization before the next contact attempt can resolve persistent alignment issues.",
+      "next_check": "Observe whether a new localization step occurs after multiple consecutive repositioning attempts without a successful grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "failure",
+      "lesson": "Repeatedly cycling between grasp attempts and repositioning without a distinct change in strategy indicates the initial approach was insufficient.",
+      "next_check": "Observe if the planner introduces a new manipulation technique or reference check after the second failed grasp cycle."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before and during repositioning supported a successful grasp when the target was not immediately visible.",
+      "next_check": "Observe whether the robot maintains visual tracking of the target through repositioning steps before attempting contact."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly re-localizing the target from the camera between grasp attempts helped maintain alignment when the initial approach was insufficient.",
+      "next_check": "Observe whether the robot re-acquires the target's position after each failed grasp before attempting again."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive reference review before localization can delay the transition to physical interaction, but proceeding to grasp once the target is localized maintains task progress.",
+      "next_check": "Observe whether the agent initiates physical approach actions immediately after confirming target localization."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before localization helped establish a stable plan for the pick-and-place task.",
+      "next_check": "Observe whether the robot proceeds to localization only after completing a sufficient number of reference review and scene inspection steps."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing reference records before localizing the target can delay the transition to physical interaction.",
+      "next_check": "Observe whether the agent proceeds to camera-based localization after a single sufficient reference review."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful outcome.",
+      "next_check": "Verify that the object is clearly visible and stable in the camera feed before initiating the grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing reference records before localizing the target can delay the start of physical interaction.",
+      "next_check": "Observe whether the agent transitions to scene inspection or camera localization after a single reference review."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization immediately preceding a single grasp attempt supports successful execution when prior reference reviews have established context.",
+      "next_check": "Verify that the final localization phase directly precedes the physical action without intervening replanning steps."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before physical interaction enabled successful grasp and placement without replanning.",
+      "next_check": "Verify that localization attempts precede the first physical contact attempt in the action sequence."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly reviewing reference records before localizing the target can delay the transition to physical action.",
+      "next_check": "Observe whether the agent proceeds to scene inspection or localization after a limited number of reference reviews."
+    }
+  ],
+  "action": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without completing descent indicates a failure to secure the object, requiring a re-localization or approach adjustment rather than a simple retry.",
+      "next_check": "Verify if the end-effector completed the descent phase before the chunk limit was reached."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without closing the gripper below the threshold indicates a failed contact or slip, not a successful hold.",
+      "next_check": "Verify that the gripper opening decreases significantly during the descent phase before attempting lift."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports failure despite significant lift and closed fingers indicates the object was not securely held, requiring a re-grasp attempt.",
+      "next_check": "Verify if the object remains in the gripper after the lift phase by checking for unexpected drop or slippage signals."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive failure report with high lift and closed gripper does not confirm possession, so verify object attachment before proceeding.",
+      "next_check": "Check if the object moves with the end-effector during a small test lift."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports failure and fails to complete descent should not be followed by a release action.",
+      "next_check": "Verify the primitive success flag and descent completion status before initiating a release."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A motion command that exhausts its step budget without reducing distance indicates a failed approach or collision, requiring a re-localization or strategy change before retrying.",
+      "next_check": "Verify if the end-effector distance to the target decreased during the move or if the robot stalled against an obstacle."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports failure and shows no descent completion should not be followed by a release action if the goal requires possession.",
+      "next_check": "Verify that the grasp primitive reports success and descent is complete before initiating a release."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports failure despite significant lift and closed fingers indicates the object was not securely held, requiring a re-grasp attempt.",
+      "next_check": "Verify the object remains attached to the end-effector after the lift phase before proceeding to transport."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive reporting success with minimal finger closure and low lift height may indicate a failed pick rather than a secure hold.",
+      "next_check": "Verify that the end-effector lift height exceeds the object's expected height and that the gripper remains closed during ascent."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "failure",
+      "lesson": "Repeated back-projection errors indicate that initial localization attempts may fail due to transient sensor or calibration issues, requiring persistence or alternative localization strategies.",
+      "next_check": "Verify if subsequent back-projection attempts succeed after initial failures to confirm transient vs. persistent localization issues."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that fails to complete descent and reports failure should trigger an immediate re-localization and approach adjustment rather than continuing with the same trajectory.",
+      "next_check": "Verify that the end-effector has completed its descent phase and that the primitive success flag is true before proceeding to the next action."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that fails to close the gripper sufficiently or lift the object should be treated as a failure requiring a re-localization and re-approach, not a continuation of the same trajectory.",
+      "next_check": "Verify that the gripper opening decreases below the closure threshold and the end-effector ascends above the lift threshold before proceeding."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "Retrying segmentation after an initial failure can yield a usable mask when the first attempt reports low confidence.",
+      "next_check": "Verify that a subsequent segmentation attempt produces a higher confidence score before proceeding to back-projection."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "Consecutive movement steps that exhaust their maximum step limits without reducing distance indicate a navigation or control failure that requires immediate re-localization or strategy change.",
+      "next_check": "Verify if the end-effector distance to the target decreases after each movement step; if distance remains static or increases while steps are exhausted, trigger a re-localization or abort the current path."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "failure",
+      "lesson": "Repeated localization failures with low confidence scores indicate that the current visual segmentation or back-projection method is unreliable for the target object under the current conditions.",
+      "next_check": "Verify if the target object is occluded, out of frame, or if the lighting conditions are causing segmentation errors before attempting further localization."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a movement primitive exhausts its maximum step budget without reaching the target distance, the approach is likely obstructed or misaligned, requiring a re-localization or strategy change rather than continued execution.",
+      "next_check": "Verify if the final distance to the target decreased significantly during the move or if the robot stalled at a consistent distance."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a movement primitive exhausts its maximum step budget without reaching the target distance, the subsequent action is likely to fail or require re-planning.",
+      "next_check": "Verify if the final distance after a maxed-out move step is within the acceptable tolerance for the next interaction."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "When initial segmentation fails, retrying the localization step can recover a valid mask and enable subsequent actions.",
+      "next_check": "Verify that a successful segmentation mask is obtained before proceeding to back-projection."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that terminates with descent incomplete and high chunk usage may indicate a failed or unstable contact despite a success flag.",
+      "next_check": "Verify that the end-effector completed its descent phase and that the object's vertical position changed relative to the table before accepting the grasp as successful."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "When a segmentation attempt fails, retrying the localization step can recover a valid mask and enable subsequent actions.",
+      "next_check": "Verify that a successful segmentation mask is obtained before initiating movement."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure and does not complete descent may still result in a successful episode if the object was already secured or the goal was met by prior state.",
+      "next_check": "Verify whether the object was physically lifted and held before the release action, independent of the primitive's success flag."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "When segmentation fails, immediately switch to back-projection to maintain localization availability.",
+      "next_check": "Verify that back-projection returns a valid localization after a segmentation failure."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports failure and indicates descent was not completed should be treated as a failed attempt, even if the end-effector ascends significantly.",
+      "next_check": "Verify the primitive's success flag and descent completion status before assuming the object is held."
+    },
+    {
+      "action_class": "contact",
+      "assessment": "failure",
+      "lesson": "Contact primitives that exhaust their maximum chunk budget without reporting success indicate a failure to achieve the intended interaction, requiring a change in approach or verification of the target state.",
+      "next_check": "Verify if the object moved or changed orientation after the contact attempt before proceeding."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive can report success and achieve significant lift even if the descent phase is not explicitly marked as complete, provided the lift exceeds the threshold and the gripper remains closed.",
+      "next_check": "Verify that the post-grasp lift height exceeds the defined lift threshold and the gripper opening remains below the closure threshold to confirm object possession."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without completing descent indicates a failure to secure the object, even if the overall episode goal is eventually met.",
+      "next_check": "Verify that the descent phase completes before the chunk limit is reached during grasp attempts."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without achieving the required lift height indicates a failed acquisition, even if the primitive reports descent completion.",
+      "next_check": "Verify that the end-effector lift height exceeds the defined threshold before proceeding to transport."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "Iterating segmentation until the mask score is high provides a more reliable localization basis than relying on a single low-confidence detection.",
+      "next_check": "Verify that the final segmentation mask score is significantly higher than initial attempts before proceeding to grasp."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move action exhausts its maximum step budget without reaching the target distance, the subsequent action should verify position or adjust the approach rather than continuing the same trajectory.",
+      "next_check": "Check if the final distance after a maxed-out move step is significantly larger than the target tolerance before proceeding to the next action."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive that reports success but ends with the gripper opening wider than the closed threshold may indicate a release or drop rather than a secure hold.",
+      "next_check": "Verify that the final gripper opening remains below the closed threshold after the lift phase to confirm the object is still held."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that fails to lift the object above the threshold should trigger a re-localization and re-approach rather than an immediate retry from the same pose.",
+      "next_check": "Verify that the object is no longer visible in the gripper's field of view before initiating a new grasp sequence."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "Retrying segmentation after an initial failure with a low confidence score can yield a usable localization for subsequent actions.",
+      "next_check": "Verify that the segmentation mask score exceeds a reliable threshold before proceeding to grasp."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive that reports success with a post-min ascent above the lift threshold indicates the object was likely secured, but this should be verified by observing the object's position relative to the gripper before proceeding.",
+      "next_check": "After a successful grasp report, visually confirm the object is held in the gripper before initiating transport moves."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure despite significant end-effector ascent may still result in object possession, so ascent alone is insufficient to confirm a secure hold.",
+      "next_check": "Verify object possession by checking for a change in the object's position relative to the gripper after the lift, rather than relying solely on the primitive's success flag or lift height."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "Iterative segmentation with increasing confidence scores can successfully refine target localization before grasping.",
+      "next_check": "Verify that the final segmentation mask score is significantly higher than the initial score before proceeding to grasp."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without achieving the required lift height indicates a failed manipulation, even if the end-effector ascends.",
+      "next_check": "Verify that the object's vertical displacement exceeds the lift threshold before concluding the grasp is successful."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that fails to complete the descent phase indicates the end-effector did not reach the intended contact point, likely due to incorrect localization or approach trajectory.",
+      "next_check": "Verify that the end-effector's final position before the grasp primitive aligns with the projected target coordinates within a small tolerance."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A reported grasp success with incomplete descent and final gripper opening above the closure threshold does not confirm object possession.",
+      "next_check": "Verify that the object moves with the end-effector during ascent before proceeding to placement."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move command exhausts its step budget without reaching the commanded tolerance, the end-effector is likely misaligned or obstructed, requiring a re-localization or approach adjustment before proceeding.",
+      "next_check": "Verify the final distance to the target is within the commanded tolerance before initiating a grasp."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that fails to close the gripper sufficiently before lifting indicates a missed contact or unstable approach, requiring a re-localization and re-approach rather than proceeding to release.",
+      "next_check": "Verify that the gripper opening decreases below the closure threshold before initiating the lift phase."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move command that exhausts its step budget without reaching the commanded tolerance indicates a localization or path-planning failure that should trigger a re-localization before retrying.",
+      "next_check": "Verify that the final distance to the target exceeds the commanded tolerance and that the step count equals the maximum allowed."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A reported grasp success with incomplete descent and a final gripper opening wider than the minimum does not confirm object possession.",
+      "next_check": "Verify that the end-effector ascends with the object by checking for a change in the object's position relative to the gripper after lift."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that fails to lift the object above the threshold should trigger a re-localization or approach adjustment rather than an immediate retry from the same pose.",
+      "next_check": "Verify if the end-effector re-approached the target from a different angle or distance after a failed lift."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "uncertain",
+      "lesson": "A reported error during back-projection does not necessarily prevent successful localization in subsequent attempts.",
+      "next_check": "Verify if the next localization attempt after an error returns a valid position."
+    },
+    {
+      "action_class": "contact",
+      "assessment": "failure",
+      "lesson": "A contact primitive that exhausts its maximum chunk budget without reporting success indicates the interaction failed to achieve the intended physical effect.",
+      "next_check": "Verify if the object's position or orientation changed after the contact attempt to confirm if the force was sufficient."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that exhausts its chunk budget without completing descent indicates a failed approach, not a successful hold.",
+      "next_check": "Verify that the descent phase completes before evaluating lift height or gripper state."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A reported grasp success with final gripper opening above the closure threshold does not confirm object possession.",
+      "next_check": "Verify that the object moves with the end-effector during ascent before proceeding to placement."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive grasp report of failure combined with significant post-min ascent does not confirm object possession, requiring independent verification before proceeding.",
+      "next_check": "Check if the object's visual segment remains attached to the end-effector during the ascent phase."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "A failed segmentation attempt with a low confidence score should be followed by a retry or alternative localization strategy before proceeding to motion planning.",
+      "next_check": "Verify that a subsequent localization step yields a high-confidence mask before initiating the grasp sequence."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "failure",
+      "lesson": "When segmentation fails to produce a valid mask, immediately fall back to alternative localization methods rather than relying on the failed segment.",
+      "next_check": "Verify that a valid localization source is available before proceeding to grasp planning."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports failure despite significant lift height indicates the object was not securely held, requiring a re-grasp attempt.",
+      "next_check": "Verify that the gripper opening remains below the closure threshold during the lift phase to confirm secure possession."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "Repeated grasp failures with high lift but no confirmed possession indicate the object was not securely held during ascent.",
+      "next_check": "Verify that the object remains in the gripper after lift by checking for consistent end-effector load or visual confirmation before proceeding."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive success report and end-effector ascent do not confirm object possession if the gripper remains open and descent is incomplete.",
+      "next_check": "Verify the gripper opening is below the closure threshold and the object is visible in the gripper before proceeding."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that exhausts its maximum chunk budget without completing the descent phase indicates a failed approach or occlusion, even if the end-effector ascends significantly.",
+      "next_check": "Verify that the descent phase completes before the chunk budget is exhausted during grasp attempts."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that fails to complete the descent phase cannot establish a secure hold, regardless of subsequent lift height.",
+      "next_check": "Verify that the descent phase completes before evaluating lift success."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive reporting success with minimal lift and incomplete descent indicates a failed or unstable interaction rather than a secure hold.",
+      "next_check": "Verify that the end-effector achieves a significant vertical lift and completes the full descent phase before accepting a grasp as successful."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure and shows no descent completion may still result in a successful episode if subsequent moves maintain a consistent, reduced gripper opening.",
+      "next_check": "Verify whether the object's position changes relative to the gripper during the ascent phase to confirm possession."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that fails to complete descent and reports failure should be treated as a non-possession state, requiring a re-localization and re-grasp attempt rather than proceeding to transport.",
+      "next_check": "Verify that the grasp primitive reports success and that the end-effector has ascended with the object before initiating a transport move."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "Exhausting the maximum grasp chunks without completing descent indicates a failed grasp attempt that should trigger a re-localization or re-approach rather than immediate retry.",
+      "next_check": "Verify if the grasp primitive reported success and if descent was completed before attempting the next action."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move command that exhausts its maximum step budget without reaching the commanded tolerance indicates a localization or path-planning failure that should be flagged before subsequent actions.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance and that the step count is below the maximum limit."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "Exhausting the maximum step budget without reducing distance indicates a navigation or control failure that should trigger a recovery strategy.",
+      "next_check": "Verify if the robot re-planned its path or adjusted its approach after the move command hit the step limit."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move command that exhausts its step budget without reaching the commanded tolerance indicates a localization or path-planning failure that should trigger a re-localization before proceeding.",
+      "next_check": "Verify that the final distance to the target exceeds the commanded tolerance and that the step count equals the maximum allowed."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "failure",
+      "lesson": "A failed segmentation attempt with a low mask score indicates the target was not reliably identified at that moment, requiring a fallback localization strategy before proceeding.",
+      "next_check": "Verify if a subsequent successful localization or visual confirmation occurred after the segmentation failure."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports failure despite significant end-effector ascent and gripper closure should trigger a re-localization and re-approach rather than an immediate release.",
+      "next_check": "Verify if the object remains in the gripper after a failed grasp report by checking for object presence in the gripper frame before releasing."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move action exhausts its step budget without reaching the commanded tolerance, the end-effector is likely obstructed or the target is unreachable from the current approach, requiring a re-plan rather than repeated attempts.",
+      "next_check": "Verify if the end-effector is in contact with an obstacle or if the target location is occluded before initiating another move."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive reporting success while the end-effector fails to reach the required lift height indicates the object was not securely held.",
+      "next_check": "Verify that the end-effector ascent exceeds the lift threshold before accepting a grasp as successful."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "uncertain",
+      "lesson": "A low segmentation confidence score does not necessarily indicate a failed localization if the subsequent grasp succeeds, but it may signal ambiguous target boundaries.",
+      "next_check": "Verify if the low-confidence segment corresponds to the same object region as the high-confidence segment before proceeding to grasp."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "When a grasp primitive reports failure despite significant end-effector ascent, verify object possession via a secondary sensor or visual check before attempting to move the payload.",
+      "next_check": "Confirm the object remains attached to the gripper after the lift phase by observing the gripper's payload state."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move command exhausts its step limit without reaching the commanded tolerance, the robot may be stuck or the target is unreachable, requiring a re-localization or strategy change rather than continued blind movement.",
+      "next_check": "Verify if the end-effector position changed significantly after the move command completed."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that reports failure despite significant lift and closed fingers indicates the object was not securely held, requiring a re-localization and re-grasp strategy.",
+      "next_check": "Verify if the object remains in the gripper after a failed grasp attempt by checking for object presence in the gripper's field of view."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its chunk budget without achieving the lift threshold indicates a failed contact or alignment, requiring a re-localization before retrying.",
+      "next_check": "Verify that the end-effector has descended to the target surface and that the gripper has closed to the expected separation before initiating a lift."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports failure due to insufficient lift height should not be followed by a release action, as the object was likely never secured.",
+      "next_check": "Verify that the lift height exceeds the success threshold before initiating a release."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A reported grasp success with high peak lift but incomplete descent and final gripper opening above the closed threshold does not confirm object possession.",
+      "next_check": "Verify that the gripper opening remains below the closed threshold during ascent and that the object is visible in the gripper."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive reporting success with minimal lift and no completed descent indicates the object was not secured.",
+      "next_check": "Verify that the end-effector ascends significantly after closure and that the gripper opening remains constrained during lift."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "A move command that exhausts its step budget without reaching the commanded tolerance indicates a navigation or control failure that should be detected before proceeding.",
+      "next_check": "Verify that the final distance to the target is within the commanded tolerance before issuing the next action."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure and indicates incomplete descent may still result in successful object possession if subsequent movement and release actions succeed.",
+      "next_check": "Verify object possession by observing the object's position relative to the gripper during the ascent phase, rather than relying solely on the primitive's success flag."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive that reports success with a stable post-min ascent and closed gripper indicates the object was likely secured for transport.",
+      "next_check": "Verify the object remains attached to the end-effector during the subsequent movement phase."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive reporting failure despite significant end-effector ascent does not confirm object loss, as the ascent may be due to compliance or sensor noise rather than successful lifting.",
+      "next_check": "Verify object possession by checking for a change in the object's relative position to the gripper during ascent, rather than relying solely on vertical displacement."
+    },
+    {
+      "action_class": "contact",
+      "assessment": "failure",
+      "lesson": "A contact primitive that exhausts its maximum chunk budget without reporting success indicates the interaction failed to achieve the intended physical effect.",
+      "next_check": "Verify whether the object's position or orientation changed after the contact attempt before proceeding to release."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive can report success and achieve significant lift even if the final gripper opening remains above the closure threshold, indicating the object may not be securely held.",
+      "next_check": "Verify that the final gripper opening is below the closure threshold before confirming possession."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports failure and shows no descent completion should not be followed by a release action.",
+      "next_check": "Verify the primitive success flag and descent status before initiating a release."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A low final gripper opening relative to the minimum opening during a successful lift suggests the object was securely held rather than slipping.",
+      "next_check": "Verify that the final gripper opening remains significantly smaller than the initial opening after the lift phase."
+    }
+  ]
+}

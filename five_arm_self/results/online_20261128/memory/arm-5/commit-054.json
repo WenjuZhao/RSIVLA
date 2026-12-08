@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 54,
+  "input_sha256": "6fc89f47d0a11c4cfce44304e1544a5e04fbd694ae3f6aa4d6d54b3558016ea8",
+  "prior_count": {
+    "task": 80,
+    "action": 80
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_3_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_3_3/arm-5/attempt-0001/cell",
+      "run_id": "9c4b3cd2-faf9-4750-b3f9-d3da5dc78812",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "a266672279dfac3ae7171d59c88f93b93b9bb61eb21d919cc64d0d1b46ebdec0",
+          "index": 1,
+          "seed": 145050473,
+          "request_sha256": "aaa7e033dfd69d2f989e7d67e6e87e73d68b09338e8efe3ec7c3a8e575902f00",
+          "response_sha256": "17d6eff786378dff248739c4508b0ecd61c279bf97c3a8dff58a2ca2910db207",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "b9da1c1648dcbf51676069c197d10129f920c372d0f355738de33c5f99d1db55",
+          "index": 2,
+          "seed": 660210968,
+          "request_sha256": "176460924ff2d1eaaf467f28046944780b18732b47641c4068d0f5743dc56d81",
+          "response_sha256": "46b2a512ad768696039d5d65e9aa8d4ba47416e6fafda8c696f55b6750e78ad1",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_3_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_3_3/arm-5/attempt-0001/cell",
+      "run_id": "8597ddc6-0a20-4139-9d0a-4f454bd8e68b",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before physical interaction enabled successful grasp and placement without replanning.",
+        "next_check": "Verify that localization attempts precede the first physical contact attempt in the action sequence."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports failure and shows no descent completion should not be followed by a release action.",
+        "next_check": "Verify the primitive success flag and descent status before initiating a release."
+      }
+    ]
+  }
+}

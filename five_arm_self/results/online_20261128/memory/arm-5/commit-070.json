@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 70,
+  "input_sha256": "aeaac8888cb943a473f84ce211bbc3a83de28509e1e36fa7a5effde947fc3c27",
+  "prior_count": {
+    "task": 104,
+    "action": 104
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_9_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_9_4/arm-5/attempt-0001/cell",
+      "run_id": "264a2e0e-cfbc-4946-aafe-6e06d1ca08b4",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_9_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_9_4/arm-5/attempt-0001/cell",
+      "run_id": "39fa9ba2-5e80-4e42-af12-da77faf4011b",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "3f6895c035c55ac0fd4d9ecf74e0e50e8517ebb8c5f710fbd5aa20f63bc31134",
+          "index": 1,
+          "seed": 2029646161,
+          "request_sha256": "56e2100ccc4e0660fb372ab6feb5df4e658786e4c83fb1e8e2941b4dbc75cded",
+          "response_sha256": "d7725979dbdfb3c36a6e6eb34a73f17359bd3f63f0d6392cc8d4d87e8acb4e5f",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "b3cc87869046b1fa3570552c460b4cf6785889edd3071e7ae69bb18741558012",
+          "index": 2,
+          "seed": 678128174,
+          "request_sha256": "4c16f8be2f0dc0dbe5b3ae413c24cc18ea72902445591597cf8670842fcb5f3b",
+          "response_sha256": "7b01fd7afaff3a8f23063b54e33e7abb100a1c790af824e72c6291e51b86dfd1",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive pre-grasp reference review and post-attempt repositioning can be effective when the initial grasp attempt requires adjustment before release.",
+        "next_check": "Observe whether the object is securely held after the repositioning phase before attempting release."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "uncertain",
+        "lesson": "A move that exhausts its step budget without meeting the commanded tolerance may indicate a persistent tracking error or an unreachable target pose.",
+        "next_check": "Verify whether the end-effector position error remains above the tolerance after the step limit is reached."
+      }
+    ]
+  }
+}

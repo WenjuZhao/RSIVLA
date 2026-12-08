@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 100,
+  "input_sha256": "df59e2584843014bc8c3f867770a7cda351a08f5e5728fb5563620d5f8191ad5",
+  "prior_count": {
+    "task": 139,
+    "action": 139
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_9_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_9_7/arm-5/attempt-0001/cell",
+      "run_id": "b47c0b85-1ca9-48a4-b34c-558e3f21521f",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "123ae3471c8ddd086ca2ebb965fff76db8c57be037c8d06974398a4c117080b6",
+          "index": 1,
+          "seed": 2087549973,
+          "request_sha256": "1f97a53895b96e657432cc48ea29f561a5813049b25e04bdd439a0b5155ffa4d",
+          "response_sha256": "ee604f7b44f61cddceee5cd3d7fe7e614a59ffc9bd39102b34c66e227d6d0ec9",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "748b4a567062b03347d7e97d498bed3745468060f2370bc014d5b12cd732aec9",
+          "index": 2,
+          "seed": 67159275,
+          "request_sha256": "0ae0c6867fe9b7df3b4254c447ad79036b04c6eee08057b5452655ac4acfbd07",
+          "response_sha256": "e3babb47c52413d5be07bc98bf5ff233fed18af0f7800ec825b82f146d1e0c66",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_9_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_9_7/arm-5/attempt-0001/cell",
+      "run_id": "2d7c1357-4bbc-48d0-b3de-facbdd1ec359",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "932e89b892e301fadb485d354fc3d2a5685c8e6177812701b210135a3ab8aadb",
+          "index": 1,
+          "seed": 1113202692,
+          "request_sha256": "bc3610dd5346f757471df2f21067fe1744f2008c7e68e30809a625ae12cbe150",
+          "response_sha256": "2c927aff17544416722c26e63969d2e0b4b2a9f20adbc467991dda28aaa2d323",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "642f6a9526df8c12758e809beae93a083905d700627d55e60b8dc504a3aecd05",
+          "index": 2,
+          "seed": 1728916530,
+          "request_sha256": "50762c43e2dfccc2c5610459c4cf0644deecf2a14ebfa3611682f8c95aa7cec5",
+          "response_sha256": "468681a8de6099ee683c73d452655b3370254202ccdae293b46613f934c560fd",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and scene inspection before physical action supports successful localization and grasp execution.",
+        "next_check": "Verify that the robot completes a full scene inspection and reference review before initiating the first physical movement."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization followed by a single approach and grasp attempt efficiently resolved the task without replanning.",
+        "next_check": "Observe whether the robot transitions directly from localization to physical interaction without returning to reference review."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "When a segmentation attempt fails, retrying the localization step can recover a valid mask and enable subsequent positioning.",
+        "next_check": "Verify that a subsequent segmentation attempt yields a mask score above the success threshold after an initial failure."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A reported grasp success with a final gripper opening wider than the closure threshold does not confirm object possession.",
+        "next_check": "Verify that the object's visual position moves with the end-effector during ascent."
+      }
+    ]
+  }
+}

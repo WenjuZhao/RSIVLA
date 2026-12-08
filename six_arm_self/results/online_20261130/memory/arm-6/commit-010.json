@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 10,
+  "input_sha256": "3a86317150b6eeb1ae8a3c3353febca8c156aa61ff08bf425d35265429c7529f",
+  "prior_count": {
+    "task": 13,
+    "action": 13
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_9_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_9_3/arm-6/attempt-0001/cell",
+      "run_id": "c549e952-08da-4bf6-bf8f-6b189ca3be18",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "2ee4065cc7e20210b94c0e81a74d4ea9e91378550318c0eb06a88352e38a37fa",
+          "index": 1,
+          "seed": 227432034,
+          "request_sha256": "9afa53865e4f7a460c6f7aad4faa1b0f49295e81e8e272b8b61599d73f3bbfe0",
+          "response_sha256": "c7dae6eccd99a9166c875e383f0942afecb1a84da9cdf603f8376357e3099e0c",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "16618216f4872342345b287f93e1fcb84f2a51fc49eb9503bb6fa64ee9b21ff6",
+          "index": 2,
+          "seed": 1885989549,
+          "request_sha256": "bc0274d894ecc1a389fd5f0a25e083503ecaeecc2dc65be47609587f6d9167cf",
+          "response_sha256": "055b307abaacd32c178330410ce1d17c66a47f347bb0e994da9c3364f4473a83",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_9_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_9_3/arm-6/attempt-0001/cell",
+      "run_id": "95b6767f-1661-4010-942e-01d79748b5b9",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "7a1d51eee398262bfa757bf010da1cd890d7de192f008265a94f6e6b9729558a",
+          "index": 1,
+          "seed": 1066831251,
+          "request_sha256": "53aa22db3769a3037af8d1f76a66a7b884ad1dacb98208b0a04745099a8a779c",
+          "response_sha256": "4909278f73f535a76f4f258e82dd3a3686593f325eaee73af8fde114d03cea0f",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "4e0d50e9bfae96613aa3f8e451450d00a0dc4ca4dfccd838814c0d742d141e6c",
+          "index": 2,
+          "seed": 80433160,
+          "request_sha256": "c57cb04c265fadf5a625b3b9896f0d61dce7bc94f419c9901a009dcb1cd78a06",
+          "response_sha256": "5277e5d9214204988a11b77acbdf8429d480f0ede8a6a4805077679750588104",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, persisting with repositioning and grip adjustments rather than abandoning the object leads to eventual success.",
+        "next_check": "Observe whether the agent continues to refine its approach after the first failed grasp attempt."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick despite the long observation sequence.",
+        "next_check": "Verify that the object's position estimate remains stable across multiple camera frames before initiating the grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a move command exhausts its step budget without reaching the commanded tolerance, the end-effector may be significantly displaced from the intended target, risking misplacement during subsequent release.",
+        "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating a release action."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp primitive reporting success with a stable post-lift height and closed gripper indicates the object was likely secured, but this should be verified by observing the object's position relative to the end-effector before proceeding.",
+        "next_check": "Confirm the object remains attached to the gripper during the initial ascent phase."
+      }
+    ]
+  }
+}

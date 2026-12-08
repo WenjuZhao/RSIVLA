@@ -1,0 +1,35 @@
+{
+  "wave": 73,
+  "arm": 3,
+  "input_sha256": "86f2e8ecc9a7f4b0225c5f65dbb1b354457ed980e07765151dc8a6d79abd713a",
+  "prior_count": 105,
+  "sources": [
+    {
+      "cell": "libero_object_lan_2_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_2_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "36f99611-c327-4b13-b4d7-6d377bb75872",
+      "status": "ok",
+      "reflection_sha256": "2d1d8f56004c421ff1dfdc3e87b9432eaebe5ed46f01287ff341dfca07207917",
+      "request_sha256": "c93f2ee1a0e8f59fcef77c3c5c6b5877b9c260852c66377dfda7c240891512a4",
+      "response_sha256": "5f619de8cc3bbc9d821062aed5cc5bdcfc255db0ae632a1daedee5c855d0f72d",
+      "seed": 1749179947
+    },
+    {
+      "cell": "libero_object_object_2_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_2_5/arm-3/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "ad46e141-fedd-4732-88e8-926a1abe2e2c",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Prioritizing reference review and scene inspection before localization reduced the need for repeated replanning during the grasp attempt.",
+      "next_check": "Verify that the object's location is confirmed via visual inspection before initiating the first grasp motion."
+    }
+  ]
+}

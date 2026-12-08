@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 76,
+  "input_sha256": "46745dd31f240b40419e01e001e6cdcee19c36ca96dc3a3d3f167c2a8fef4c06",
+  "prior_count": {
+    "task": 109,
+    "action": 109
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_5_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_5_5/arm-5/attempt-0001/cell",
+      "run_id": "32394781-9fac-4b10-8dce-7d9a2834c0a3",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "962e31dbf6770caa861040a157f58d7c562e5f8e56c6f45896fce4bcb4ff23ec",
+          "index": 1,
+          "seed": 1671095149,
+          "request_sha256": "2b015db4b30f57dc8b5789af1f2ab5e2d67830b259462a7abc3436f980081b2c",
+          "response_sha256": "c5767f52b4925c3925b58a45072dc85a2316f20511fb4f796525717cb13496d4",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "fe1c63726a91575bf5ecf7655db0ed6d9a97f824df7835b88b5a44b26489f10e",
+          "index": 2,
+          "seed": 351623432,
+          "request_sha256": "7b09719918cdde86cf745f9e1f5971f6c4fc5c93d3b444e91e58654812e522ef",
+          "response_sha256": "d30d5c928d2d906b4e481c8b24bd00e49e8bb53f9a1da69d5b8dba0eb66581f9",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_5_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_5_5/arm-5/attempt-0001/cell",
+      "run_id": "90fe027e-5e7f-4995-b859-ad977372954c",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "839ca72b046230841f8396283656eab74057f1b23348d9c088cadd77386fc744",
+          "index": 1,
+          "seed": 973924076,
+          "request_sha256": "a15c3733fa05e53b90f8cbe5654fbefe2477f9819d1344420bd5e76b1c6ec88f",
+          "response_sha256": "6faa259c78fd9cd9d0529c92459f8bccf09e2b9bd34a8d10dec1b0a41d2e80fc",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "9f17020d949702164c2e7d1279b87fd54a3340da9f189714e660f17e4ac08b21",
+          "index": 2,
+          "seed": 924607287,
+          "request_sha256": "d3121f2c4bd5ec46a20028e31799e58a3371ec3518510a0bfe396750110c6c89",
+          "response_sha256": "40f9b9dc0fab9ff07d7eb7dca07eeb6c6663879caeb8d9be0068c97defe2ebd4",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick-and-place sequence.",
+        "next_check": "Verify that the object remains visible and tracked in the camera feed immediately before initiating the grasp."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick-and-place sequence.",
+        "next_check": "Verify that the object remains visible and stable in the camera feed immediately before initiating the grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "Segmentation confidence alone does not confirm target identity, so verify the localized object matches the goal before grasping.",
+        "next_check": "Confirm the segmented mask corresponds to the intended object class before initiating grasp."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive that reports failure but achieves significant lift height may still have secured the object, so the reported success flag should not be the sole determinant of possession.",
+        "next_check": "Verify object possession by observing the object's vertical displacement relative to the table surface after the lift phase."
+      }
+    ]
+  }
+}

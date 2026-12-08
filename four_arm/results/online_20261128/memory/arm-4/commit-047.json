@@ -1,0 +1,44 @@
+{
+  "wave": 47,
+  "arm": 4,
+  "input_sha256": "68a593271460260a3c0afc4ab90e90f32b06c969585aace6fead0c37be2523f4",
+  "prior_count": 75,
+  "sources": [
+    {
+      "cell": "libero_object_task_6_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_6_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "9b7d79cb-e08c-47d0-ab8b-7c69c06f53b4",
+      "status": "ok",
+      "reflection_sha256": "544bfd5fa100b1d99536cee61357024d91a2f34a9a12487cb4f55b8d8c866fce",
+      "request_sha256": "b2b20a2d56f5a4fcb80db0df04de7c4bf72693cc3651e6cf4d9b593f87455525",
+      "response_sha256": "e2ad526d32c54f7463f524d1ef0de0db8d684a6f384546437a11bee184202de1",
+      "seed": 1454323016
+    },
+    {
+      "cell": "libero_object_swap_6_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_6_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "1469765b-2a5e-4b4b-bef6-d82ebeecaefb",
+      "status": "ok",
+      "reflection_sha256": "66100d6b70a99f50ef64e7bc1d9e38418a06bf8037306f1ce70b9b5b9b66b4a2",
+      "request_sha256": "874a659a9630fda5096fcbad664dd1bfa067b7b8cc65d61ac649f50c085b30d7",
+      "response_sha256": "4a38fa56556399ca6441d4c075f7118c244bf8da13692071039acf413a411f60",
+      "seed": 1459639403
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive reporting success with minimal lift height and terminated status indicates the object was not securely lifted.",
+      "next_check": "Verify that the end-effector ascent exceeds the lift threshold and the object remains attached before proceeding."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive that reports success with a post-min ascent above the lift threshold indicates the object was likely secured, but visual confirmation of the object in the gripper is still required to rule out a false positive.",
+      "next_check": "Verify the object is visible within the gripper's field of view after the lift phase."
+    }
+  ]
+}

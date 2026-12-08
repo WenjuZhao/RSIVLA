@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 49,
+  "input_sha256": "106f7543588c82f9b3859ada7f29f09af62bb5f286fbce3af23d9d0660505b3d",
+  "prior_count": {
+    "task": 67,
+    "action": 67
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_8_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_8_7/arm-6/attempt-0001/cell",
+      "run_id": "373f18c6-b72c-4a3d-9fbc-8bb0b3794949",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "3c954a0eb40bf8faa944c74314737476213311476750c38002cbc77ab0bb0fa7",
+          "index": 1,
+          "seed": 96790204,
+          "request_sha256": "e9f63adb0aabf2a70ee46bd23096d031c512a4c866e84345c6599bb0a6f12c11",
+          "response_sha256": "292dd7f6782b4ba651be1927f0eef92bd1dac490b40abdcf43a3d7ad894fdab8",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "f9295f3c754f7a9c6f23c0e77671a5d1d4dacc5705ba4b2a35c36b16ccf9f935",
+          "index": 2,
+          "seed": 1354578367,
+          "request_sha256": "af9cfe1729b520a9a004b61aedf87707850bcafae98d29167979cd14da364d64",
+          "response_sha256": "d25558bb4989376164fc39e618f30775b30626fbf7559aa768453a998c8c5140",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_8_7/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_8_7/arm-6/attempt-0002/cell",
+      "run_id": "38e12d72-11b2-4151-a0f9-692835a4c221",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly reviewing reference records before localizing the target can delay the transition to active scene inspection.",
+        "next_check": "Observe whether the agent proceeds to camera-based localization after the first reference review without additional record checks."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A primitive failure report during grasping does not necessarily indicate a failed lift if the object is subsequently released successfully.",
+        "next_check": "Verify object possession by observing a change in the object's position relative to the environment after the lift attempt."
+      }
+    ]
+  }
+}

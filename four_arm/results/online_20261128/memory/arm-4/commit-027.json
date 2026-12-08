@@ -1,0 +1,44 @@
+{
+  "wave": 27,
+  "arm": 4,
+  "input_sha256": "9583f6b9cd7ea1b378ccdadbc4f769ea848c47f1aa6fa68cfc84ed218346bcdf",
+  "prior_count": 42,
+  "sources": [
+    {
+      "cell": "libero_object_task_6_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_6_5/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "81868a2a-08f8-42f4-a925-626a7a9fad84",
+      "status": "ok",
+      "reflection_sha256": "e57ec19b5bc84a2108f784ea787990125b6c0405bc1b728ca7c9ef4c76978ef8",
+      "request_sha256": "db3e02f6b226220f87f22f6c4d3be311c25c1aae8874b80a4957a490f639a372",
+      "response_sha256": "69ec11f18b47e48a8ae93898e5947221f13f5f126e76075d8403caee9ee294fb",
+      "seed": 428519678
+    },
+    {
+      "cell": "libero_object_swap_6_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_6_5/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "10d14416-1d36-459f-aee6-90de09b1cde0",
+      "status": "ok",
+      "reflection_sha256": "1057ed540a06f48600396666974b1edd6a9160d8bbc96345ce09e6e534164313",
+      "request_sha256": "c692061ee31755221eb66bfa21ca9523c1891497b1ef65821805b4dc7526e65d",
+      "response_sha256": "fc38fa7f6e588aa26d63dbe4e2c0cea61da0ef3544c8942f7d8ad1fb1539d14e",
+      "seed": 1855377372
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "localize",
+      "assessment": "uncertain",
+      "lesson": "A failed segmentation attempt during the transport phase may indicate temporary occlusion or lighting changes rather than target loss.",
+      "next_check": "Verify if subsequent localization attempts successfully reacquire the target mask after a failed detection."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive report of failure combined with a completed ascent does not confirm whether the object was actually secured or dropped.",
+      "next_check": "Verify object possession via a post-lift visual observation before proceeding to the release step."
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "arm": 4,
+  "wave": 4,
+  "input_sha256": "43fc53f9e875ca2afb8693c205e10441c2e222ab383a209f6c14d89d4ba8eabc",
+  "prior_active_count": 3,
+  "prior_raw_count": 3,
+  "sources": [
+    {
+      "cell": "libero_object_task_3_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_task_3_3/arm-4/attempt-0001/cell",
+      "run_id": "850b3fef-f2ce-4d36-b57e-a2c5ae857b9e",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "68cb191cd2a30ac19fe1896f3261942d545e9995c516c67e6a693772d6bf43c2",
+      "request_sha256": "f77bf5cefaf7c2d9fde9bb44b8eaf868d7cb19e809f4d8b2e81943033f43c871",
+      "response_sha256": "27341ccbae2a48bf9464b5b95a431c66846e1946e8cb968447c6783ed642465c",
+      "seed": 1527238787,
+      "raw_id": 4
+    },
+    {
+      "cell": "libero_object_swap_3_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_swap_3_3/arm-4/attempt-0001/cell",
+      "run_id": "51a40dae-c61f-4fa6-8904-be411bbe27fa",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "d7439b76e38fcee1ddae4281a89915105e3cbea0a42ab83666a0a09039cdfa07",
+      "request_sha256": "1b65a538b3726749ce5cc416b0550314429fbbcfde0cfcf43c1f559af456830b",
+      "response_sha256": "629fc2a32282c226f47cfd25b4ad418ff9866d41920c2918cf78f373f0c42ea4",
+      "seed": 88997853,
+      "raw_id": 5
+    }
+  ],
+  "raw_lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "Primitive success and ascent do not confirm possession if the gripper reopens significantly after the minimum opening.",
+      "next_check": "Verify the gripper remains closed or the object weight is detected during the lift phase."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive reporting success without completing descent or closing the gripper does not guarantee object possession.",
+      "next_check": "Verify that the gripper opening decreases below the closure threshold and the end-effector ascends with the object before proceeding."
+    }
+  ],
+  "resolution": {
+    "raw_count": 5,
+    "effective_count": 4,
+    "withheld_ids": [
+      4,
+      5
+    ],
+    "groups": [
+      {
+        "context": "mask",
+        "condition": "the last completed operation was segmentation and returned no usable target mask",
+        "source_ids": [
+          3
+        ],
+        "disposition": "representative",
+        "representative_id": 3,
+        "branch_sources": {
+          "retry_mask": [
+            3
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "failed_grasp",
+        "condition": "the last completed operation was a failed grasp whose ascent or lift threshold is unavailable",
+        "source_ids": [
+          1
+        ],
+        "disposition": "representative",
+        "representative_id": 1,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "success_grasp",
+        "condition": "the last completed operation was a grasp reporting success",
+        "source_ids": [
+          4,
+          5
+        ],
+        "disposition": "verify",
+        "representative_id": null,
+        "branch_sources": {
+          "verify": [
+            4
+          ]
+        },
+        "prohibition_ids": [
+          4
+        ],
+        "withheld_ids": [
+          4,
+          5
+        ]
+      },
+      {
+        "context": "move",
+        "condition": "the last completed operation was move",
+        "source_ids": [
+          2
+        ],
+        "disposition": "representative",
+        "representative_id": 2,
+        "branch_sources": {
+          "position": [
+            2
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      }
+    ]
+  }
+}

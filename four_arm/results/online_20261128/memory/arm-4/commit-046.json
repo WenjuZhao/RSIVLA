@@ -1,0 +1,44 @@
+{
+  "wave": 46,
+  "arm": 4,
+  "input_sha256": "1339169c649738c1dc78fe131e0bc3f763191c8ce36d1653eefeb192f1988707",
+  "prior_count": 73,
+  "sources": [
+    {
+      "cell": "libero_object_task_5_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_5_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "d153b6d2-1dc9-4ecb-8c82-fded22c6b032",
+      "status": "ok",
+      "reflection_sha256": "11389b86e742ff33f1b2a7ec9a74166db652c4fe58076d3cd5bf71d26fd05717",
+      "request_sha256": "65da8e67c84d1b83b6e5ab1c605023bdff02e80a688745874a5cf2c6387fa00d",
+      "response_sha256": "e4ba12020bf2e255947258dc81af5015de015ebc5827b624932e4a20d61648ef",
+      "seed": 1340921979
+    },
+    {
+      "cell": "libero_object_swap_5_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_5_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "4b283c0b-8fc9-45ba-ba62-217d073f1da4",
+      "status": "ok",
+      "reflection_sha256": "1530390784be8662ffedbb5ec17cf6faaccd72dc5e2b87dd38d868b242f210b6",
+      "request_sha256": "ce317f60ea7e8acc085e7e4880d9249e5a12fcff99995b343e76e8d970bf897d",
+      "response_sha256": "43686b30d1c147477060c9afef059a9ccf8623eb1f8d56e72c84e6ee286c27cb",
+      "seed": 1297547098
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move command exhausts its step budget without reaching the commanded tolerance, the subsequent action should be aborted or re-planned rather than proceeding to release or contact.",
+      "next_check": "Verify that the final distance is within the commanded tolerance before initiating a release or contact primitive."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without achieving the required lift height indicates a failed manipulation, even if the descent phase completed.",
+      "next_check": "Verify that the end-effector achieves the minimum lift height before concluding the grasp is successful."
+    }
+  ]
+}

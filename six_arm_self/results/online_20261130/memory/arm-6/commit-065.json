@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 65,
+  "input_sha256": "54ef7e8b819168fd3d4bfa668948ace1fafbba10c6676a4585765ce8bff779d0",
+  "prior_count": {
+    "task": 93,
+    "action": 93
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_4_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_4_4/arm-6/attempt-0001/cell",
+      "run_id": "c0f3c579-bd5d-4a54-9970-ff746671d5b3",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_4_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_4_4/arm-6/attempt-0001/cell",
+      "run_id": "33503227-e864-4a43-990b-cd2e3e3ed5bc",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "08ebf42f98a750332961d2f95bede0a732f213462378507d570535abcfbc40f3",
+          "index": 1,
+          "seed": 318829471,
+          "request_sha256": "8f8a4fdc986013a5c288ad41cf16917c20d8ca326f3f4d1b01360899d55f9dce",
+          "response_sha256": "7df504ff2accee83e084020c2f2b824712d6d3b69a64262e359fb1fc426d961c",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "27b89c5b777adb287522dd1e98f2c10562e09dc599d8b44d7dc17a1d88cf4168",
+          "index": 2,
+          "seed": 1999710540,
+          "request_sha256": "29d0a055104b2fd3fd67a4c1f3f87598509819b3edefbd4521a661b251896dc5",
+          "response_sha256": "cadc049f7343a6b81f6079fdbda885e77ca1640f1429e516da81ce8f9786975d",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly reviewing reference records before inspecting the scene can delay progress if the goal is already defined.",
+        "next_check": "Observe whether the agent proceeds to scene inspection after the first reference review."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp primitive can report success based on lift height and gripper closure even if the descent phase is not explicitly confirmed as complete in the log.",
+        "next_check": "Verify that the object's vertical position increases relative to the table surface after the gripper closes."
+      }
+    ]
+  }
+}

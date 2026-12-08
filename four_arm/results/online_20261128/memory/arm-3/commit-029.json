@@ -1,0 +1,44 @@
+{
+  "wave": 29,
+  "arm": 3,
+  "input_sha256": "c3fb65ad62275ff6c57e601ea4f9a39f2cf032bc777cd542d6a52241d450d9ae",
+  "prior_count": 43,
+  "sources": [
+    {
+      "cell": "libero_object_task_8_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_8_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "dabb5e9c-5487-44fa-b002-5b5cb206b5b9",
+      "status": "ok",
+      "reflection_sha256": "ecdf9ffd926909bf26e4fd1b773fa62ccaf49a13e8321582fa383497c4a01832",
+      "request_sha256": "53333c585e15dab2e7108cf0ad2cf2a12c9a4a96f2bad850376acf68372e9760",
+      "response_sha256": "a850b2105c15546546837b27cbbae7fb5e3994424fd0ea5fc506bbc84b8d1b0a",
+      "seed": 2025507538
+    },
+    {
+      "cell": "libero_object_swap_8_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_8_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "230f7850-b5e3-41b6-bfd7-4435ccc5d8ed",
+      "status": "ok",
+      "reflection_sha256": "c3ea44d9cc0da96d41227aea5f826946391266a0e562e11c4c3627d18d634a68",
+      "request_sha256": "d1675589880020491f4195a1fc9aa74ada78191def6432e7bea1657da7b17a87",
+      "response_sha256": "5cbf2d43f9b77b744aae107787d9de9227684218b13d5aeeed649bc43a719a1c",
+      "seed": 1881226665
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive initial reference review and scene inspection before localization helped establish a stable plan for the pick-and-place task.",
+      "next_check": "Observe whether the robot completes the reference review and scene inspection phases before initiating localization."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When a grasp attempt is followed by a long sequence of repositioning, verify that the object is securely held before initiating the transport phase.",
+      "next_check": "Confirm the object remains attached to the end-effector during the first movement after the repositioning sequence."
+    }
+  ]
+}

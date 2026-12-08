@@ -1,0 +1,44 @@
+{
+  "wave": 95,
+  "arm": 3,
+  "input_sha256": "3646609ac159110054b2d90178df9df1a03ceee62bf91fc8787cebc24385e5f6",
+  "prior_count": 138,
+  "sources": [
+    {
+      "cell": "libero_object_lan_4_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_4_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "a143be47-927f-441c-8195-a1663b6bab27",
+      "status": "ok",
+      "reflection_sha256": "2da36e1cd032afb7588e120334f0d37546e136eb6c4dbe56300cadb34ca10b30",
+      "request_sha256": "6a15d4f929f921b9277edd64c66f7b4c3af9dd0a6bed1a03583545bd675030d4",
+      "response_sha256": "41c984b38ef5d4c9f9cf0bcb07d51af8c0145961ce293fb989ccf5ca2ae68fc0",
+      "seed": 1901329908
+    },
+    {
+      "cell": "libero_object_object_4_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_4_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "af612eb3-fc8e-4c14-ae9e-cd5a7c9339fb",
+      "status": "ok",
+      "reflection_sha256": "45232119b0a3c18e9b349563bf03e2cb7a2c84f39873592123600829b3a13ac2",
+      "request_sha256": "889a1d7856f64ab08a3a9824f08549127219dd0c940594552a77ef2705362d72",
+      "response_sha256": "db19d44de567506cb9d0b51d28bed67ce4840afb781ee9a67d79d0ffb9687695",
+      "seed": 301294631
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization followed by a single repositioning step before grasping effectively resolved spatial uncertainty for the final action.",
+      "next_check": "Verify that the final grasp attempt occurs only after a dedicated repositioning phase following extended localization."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly consulting reference records before and during localization helped maintain alignment with the goal despite multiple inspection steps.",
+      "next_check": "Observe whether the agent re-checks the reference after a failed localization or before initiating a new approach."
+    }
+  ]
+}

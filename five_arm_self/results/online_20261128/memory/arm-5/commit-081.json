@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 81,
+  "input_sha256": "561f824fc352d7b84dfcdd655da5f98fb14b6f843953ff0d17f9fbaca363ad00",
+  "prior_count": {
+    "task": 118,
+    "action": 118
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_0_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_0_6/arm-5/attempt-0001/cell",
+      "run_id": "835e5580-51b1-43f9-bee6-d47e83a36e65",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "493c268e39fed3f79596790519863b5b6cae25d520dcf74ec1b3f3d2f227104d",
+          "index": 1,
+          "seed": 2006383428,
+          "request_sha256": "18b1788085400c166d5a1139e20e629d0bba1f82543b72165108a751093e94a3",
+          "response_sha256": "87c2698cc8690467beb50471a6e9de6f697981e2fcb4ba0d8dfdefc61dca05db",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "da8d0d326c4659d797d16d49e496004b0008914b9b3b0ff9fdc602e6efc82f77",
+          "index": 2,
+          "seed": 837028504,
+          "request_sha256": "d078f9825039056b3f2ad532b0b0403a9aab72f2cfac64e6c6afe5847c216ad4",
+          "response_sha256": "b75258741dced0f6dc9b9eb6ce51047206e4a98a78971b9ca3772d653ffba3f9",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_0_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_0_6/arm-5/attempt-0001/cell",
+      "run_id": "2a226da5-6002-4811-83ca-b888040b2fee",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "0787ffec8604e1bcdb25dc1c68dd2566fbe2e4aca46809cb12dbd92bd4b41be9",
+          "index": 1,
+          "seed": 1606679593,
+          "request_sha256": "9c5f5e0d7ae99bc83f443a8f2e6446c14696ee180d8d9cf10c550e2f4e5ed19d",
+          "response_sha256": "3b0e262bf28018bdb3bd6d857a27483235c208c7d6248a1c7ccc1d8ff2d97f74",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "5c67f6cc4959f2945235762792324c173bdca5a5520a917cc7d98dd31dd6eb0f",
+          "index": 2,
+          "seed": 262427154,
+          "request_sha256": "ba83da8aa200a0e6c41c251ca959982b75f73b620860e8e69c64241a8c2d3825",
+          "response_sha256": "70f3da30643b07acf12e369c56ec792f4477cdbe2d5b89d50c5f22896649be34",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When a grasp is secured but the object is not yet at the target, prioritize repositioning over repeated grasp attempts to avoid destabilizing the hold.",
+        "next_check": "Verify that the object remains in the gripper during the repositioning phase before attempting release."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and scene inspection before the first grasp attempt supported successful localization and execution.",
+        "next_check": "Verify that sufficient scene context is gathered before initiating the first physical interaction."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive that reports failure despite significant lift and closed fingers may still have secured the object, so verify possession via subsequent movement stability rather than trusting the primitive flag alone.",
+        "next_check": "Observe whether the object remains attached to the end-effector during the first transport move after a failed grasp report."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that exhausts its maximum chunk budget without completing descent indicates a failure to secure the object, requiring a re-localization and re-approach strategy.",
+        "next_check": "Verify if the gripper completed the descent phase before the chunk limit was reached."
+      }
+    ]
+  }
+}

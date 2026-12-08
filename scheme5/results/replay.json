@@ -1,0 +1,2464 @@
+{
+  "planner_sha256": "d000ebf725877d0cd7d160358724bd1020c7ad72046108172ee874c14114c5a8",
+  "source": "arm four native primitive results matched to returned tools in run.log; cutoff at native termination",
+  "groups": {
+    "success/success": {
+      "cases": 118,
+      "triggered_cases": 0,
+      "total_alarms": 0,
+      "reasons": {}
+    },
+    "success/failure": {
+      "cases": 34,
+      "triggered_cases": 12,
+      "total_alarms": 12,
+      "reasons": {
+        "grasp_repeated_below_required_lift": 12
+      }
+    },
+    "failure/success": {
+      "cases": 40,
+      "triggered_cases": 0,
+      "total_alarms": 0,
+      "reasons": {}
+    },
+    "failure/failure": {
+      "cases": 8,
+      "triggered_cases": 3,
+      "total_alarms": 3,
+      "reasons": {
+        "grasp_repeated_below_required_lift": 3
+      }
+    }
+  },
+  "rows": [
+    {
+      "suite": "libero_object_task",
+      "task": 0,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 9,
+      "returned_actions": 9,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 10,
+      "returned_actions": 10,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 1,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 17,
+      "returned_actions": 17,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 1,
+      "seed": 3,
+      "group": "success/failure",
+      "preterminal_actions": 43,
+      "returned_actions": 43,
+      "missing_tool_returns": [],
+      "alarms": [
+        {
+          "step": 16,
+          "line": 154,
+          "subsequent_tool_calls": 43,
+          "seconds_until_last_logged_activity": 743.0,
+          "reason": "grasp_repeated_below_required_lift",
+          "memory_index": 1,
+          "lesson": "When initial grasp attempts fail, persisting with repositioning and repeated grasp trials can eventually secure the object.",
+          "next_check": "Observe if the object is lifted after the second or third grasp attempt following repositioning.",
+          "evidence": {
+            "grasp_steps_lifts_targets": [
+              [
+                15,
+                0.0,
+                0.05
+              ],
+              [
+                16,
+                0.0,
+                0.05
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 2,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 4,
+      "returned_actions": 4,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 3,
+      "group": "success/failure",
+      "preterminal_actions": 39,
+      "returned_actions": 38,
+      "missing_tool_returns": [
+        39
+      ],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 3,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 4,
+      "returned_actions": 4,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 3,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 9,
+      "returned_actions": 9,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 4,
+      "seed": 3,
+      "group": "success/failure",
+      "preterminal_actions": 12,
+      "returned_actions": 12,
+      "missing_tool_returns": [],
+      "alarms": [
+        {
+          "step": 6,
+          "line": 253,
+          "subsequent_tool_calls": 18,
+          "seconds_until_last_logged_activity": 518.0,
+          "reason": "grasp_repeated_below_required_lift",
+          "memory_index": 1,
+          "lesson": "When initial grasp attempts fail, persisting with repositioning and repeated grasp trials can eventually secure the object.",
+          "next_check": "Observe if the object is lifted after the second or third grasp attempt following repositioning.",
+          "evidence": {
+            "grasp_steps_lifts_targets": [
+              [
+                3,
+                0.0,
+                0.99
+              ],
+              [
+                6,
+                0.0,
+                0.05
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 3,
+      "group": "failure/success",
+      "preterminal_actions": 17,
+      "returned_actions": 17,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 5,
+      "seed": 3,
+      "group": "success/failure",
+      "preterminal_actions": 38,
+      "returned_actions": 38,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 5,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 8,
+      "returned_actions": 8,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 6,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 7,
+      "returned_actions": 7,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 3,
+      "group": "failure/success",
+      "preterminal_actions": 11,
+      "returned_actions": 11,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 7,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 10,
+      "returned_actions": 10,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 7,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 1,
+      "returned_actions": 1,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 8,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 1,
+      "returned_actions": 1,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 8,
+      "seed": 3,
+      "group": "failure/success",
+      "preterminal_actions": 17,
+      "returned_actions": 17,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 9,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 24,
+      "returned_actions": 24,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 9,
+      "seed": 3,
+      "group": "success/failure",
+      "preterminal_actions": 29,
+      "returned_actions": 28,
+      "missing_tool_returns": [
+        29
+      ],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 0,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 8,
+      "returned_actions": 8,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 8,
+      "returned_actions": 8,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 1,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 7,
+      "returned_actions": 7,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 1,
+      "seed": 4,
+      "group": "success/failure",
+      "preterminal_actions": 8,
+      "returned_actions": 8,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 2,
+      "seed": 4,
+      "group": "success/failure",
+      "preterminal_actions": 26,
+      "returned_actions": 26,
+      "missing_tool_returns": [],
+      "alarms": [
+        {
+          "step": 6,
+          "line": 77,
+          "subsequent_tool_calls": 30,
+          "seconds_until_last_logged_activity": 843.0,
+          "reason": "grasp_repeated_below_required_lift",
+          "memory_index": 17,
+          "lesson": "When repeated grasp attempts fail despite frequent re-localization, the planner should switch to a different approach strategy rather than continuing to cycle between localization and grasping.",
+          "next_check": "Observe whether the planner changes its approach strategy after multiple failed grasp attempts.",
+          "evidence": {
+            "grasp_steps_lifts_targets": [
+              [
+                4,
+                0.00366385281085968,
+                0.05
+              ],
+              [
+                6,
+                0.004476793110370636,
+                0.05
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 4,
+      "group": "success/failure",
+      "preterminal_actions": 31,
+      "returned_actions": 31,
+      "missing_tool_returns": [],
+      "alarms": [
+        {
+          "step": 22,
+          "line": 186,
+          "subsequent_tool_calls": 21,
+          "seconds_until_last_logged_activity": 432.0,
+          "reason": "grasp_repeated_below_required_lift",
+          "memory_index": 17,
+          "lesson": "When repeated grasp attempts fail despite frequent re-localization, the planner should switch to a different approach strategy rather than continuing to cycle between localization and grasping.",
+          "next_check": "Observe whether the planner changes its approach strategy after multiple failed grasp attempts.",
+          "evidence": {
+            "grasp_steps_lifts_targets": [
+              [
+                17,
+                0.0,
+                0.99
+              ],
+              [
+                20,
+                0.13584714010357857,
+                0.99
+              ],
+              [
+                22,
+                0.0,
+                0.05
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 3,
+      "seed": 4,
+      "group": "success/failure",
+      "preterminal_actions": 25,
+      "returned_actions": 25,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 3,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 12,
+      "returned_actions": 12,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 4,
+      "seed": 4,
+      "group": "failure/success",
+      "preterminal_actions": 7,
+      "returned_actions": 7,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 14,
+      "returned_actions": 14,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 5,
+      "seed": 4,
+      "group": "success/failure",
+      "preterminal_actions": 35,
+      "returned_actions": 35,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 5,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 25,
+      "returned_actions": 25,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 6,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 7,
+      "returned_actions": 7,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 1,
+      "returned_actions": 1,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 7,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 6,
+      "returned_actions": 6,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 7,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 15,
+      "returned_actions": 15,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 8,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 7,
+      "returned_actions": 7,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 8,
+      "seed": 4,
+      "group": "success/failure",
+      "preterminal_actions": 38,
+      "returned_actions": 38,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 9,
+      "seed": 4,
+      "group": "success/failure",
+      "preterminal_actions": 42,
+      "returned_actions": 42,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 9,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 29,
+      "returned_actions": 29,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 0,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 14,
+      "returned_actions": 14,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 16,
+      "returned_actions": 16,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 1,
+      "seed": 5,
+      "group": "failure/success",
+      "preterminal_actions": 1,
+      "returned_actions": 1,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 1,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 7,
+      "returned_actions": 7,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 2,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 4,
+      "returned_actions": 4,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 7,
+      "returned_actions": 7,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 3,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 9,
+      "returned_actions": 9,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 3,
+      "seed": 5,
+      "group": "failure/success",
+      "preterminal_actions": 11,
+      "returned_actions": 11,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 4,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 19,
+      "returned_actions": 19,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 7,
+      "returned_actions": 7,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 5,
+      "seed": 5,
+      "group": "success/failure",
+      "preterminal_actions": 48,
+      "returned_actions": 47,
+      "missing_tool_returns": [
+        48
+      ],
+      "alarms": [
+        {
+          "step": 12,
+          "line": 132,
+          "subsequent_tool_calls": 42,
+          "seconds_until_last_logged_activity": 875.0,
+          "reason": "grasp_repeated_below_required_lift",
+          "memory_index": 17,
+          "lesson": "When repeated grasp attempts fail despite frequent re-localization, the planner should switch to a different approach strategy rather than continuing to cycle between localization and grasping.",
+          "next_check": "Observe whether the planner changes its approach strategy after multiple failed grasp attempts.",
+          "evidence": {
+            "grasp_steps_lifts_targets": [
+              [
+                10,
+                0.0,
+                0.05
+              ],
+              [
+                12,
+                0.004871726036071777,
+                0.05
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 5,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 10,
+      "returned_actions": 10,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 6,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 8,
+      "returned_actions": 8,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 6,
+      "returned_actions": 6,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 7,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 6,
+      "returned_actions": 6,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 7,
+      "seed": 5,
+      "group": "failure/success",
+      "preterminal_actions": 8,
+      "returned_actions": 8,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 8,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 2,
+      "returned_actions": 2,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 8,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 9,
+      "returned_actions": 9,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 9,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 13,
+      "returned_actions": 13,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 9,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 24,
+      "returned_actions": 24,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 0,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 9,
+      "returned_actions": 9,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 5,
+      "returned_actions": 5,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 1,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 6,
+      "returned_actions": 6,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 1,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 8,
+      "returned_actions": 8,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 2,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 2,
+      "returned_actions": 2,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 6,
+      "group": "success/failure",
+      "preterminal_actions": 28,
+      "returned_actions": 28,
+      "missing_tool_returns": [],
+      "alarms": [
+        {
+          "step": 20,
+          "line": 221,
+          "subsequent_tool_calls": 10,
+          "seconds_until_last_logged_activity": 335.0,
+          "reason": "grasp_repeated_below_required_lift",
+          "memory_index": 54,
+          "lesson": "When an initial grasp attempt is followed by repositioning and a subsequent successful grasp, the planner should treat the repositioning as a necessary correction rather than a failure of the grasp strategy itself.",
+          "next_check": "Observe whether the object is securely held after the second grasp attempt following repositioning.",
+          "evidence": {
+            "grasp_steps_lifts_targets": [
+              [
+                9,
+                0.005700625479221344,
+                0.03
+              ],
+              [
+                20,
+                0.0,
+                0.03
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 3,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 3,
+      "returned_actions": 3,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 3,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 7,
+      "returned_actions": 7,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 4,
+      "seed": 6,
+      "group": "success/failure",
+      "preterminal_actions": 36,
+      "returned_actions": 35,
+      "missing_tool_returns": [
+        36
+      ],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 3,
+      "returned_actions": 3,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 5,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 12,
+      "returned_actions": 12,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 5,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 17,
+      "returned_actions": 17,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 6,
+      "seed": 6,
+      "group": "failure/success",
+      "preterminal_actions": 21,
+      "returned_actions": 21,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 1,
+      "returned_actions": 1,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 7,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 7,
+      "returned_actions": 7,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 7,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 2,
+      "returned_actions": 2,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 8,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 7,
+      "returned_actions": 7,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 8,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 27,
+      "returned_actions": 27,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 9,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 11,
+      "returned_actions": 11,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 9,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 6,
+      "returned_actions": 6,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 0,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 8,
+      "returned_actions": 8,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 0,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 5,
+      "returned_actions": 5,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 1,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 1,
+      "returned_actions": 1,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 1,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 33,
+      "returned_actions": 33,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 2,
+      "seed": 7,
+      "group": "success/failure",
+      "preterminal_actions": 27,
+      "returned_actions": 27,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 2,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 8,
+      "returned_actions": 8,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 3,
+      "seed": 7,
+      "group": "success/failure",
+      "preterminal_actions": 36,
+      "returned_actions": 35,
+      "missing_tool_returns": [
+        36
+      ],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 3,
+      "seed": 7,
+      "group": "success/failure",
+      "preterminal_actions": 29,
+      "returned_actions": 28,
+      "missing_tool_returns": [
+        29
+      ],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 4,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 8,
+      "returned_actions": 8,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 4,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 9,
+      "returned_actions": 9,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 5,
+      "seed": 7,
+      "group": "failure/success",
+      "preterminal_actions": 3,
+      "returned_actions": 3,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 5,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 15,
+      "returned_actions": 15,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 6,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 6,
+      "returned_actions": 6,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 6,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 4,
+      "returned_actions": 4,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 7,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 6,
+      "returned_actions": 6,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 7,
+      "seed": 7,
+      "group": "failure/success",
+      "preterminal_actions": 18,
+      "returned_actions": 18,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 8,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 1,
+      "returned_actions": 1,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 8,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 7,
+      "returned_actions": 7,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_task",
+      "task": 9,
+      "seed": 7,
+      "group": "success/failure",
+      "preterminal_actions": 30,
+      "returned_actions": 30,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_swap",
+      "task": 9,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 8,
+      "returned_actions": 8,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 0,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 1,
+      "returned_actions": 1,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 0,
+      "seed": 3,
+      "group": "failure/success",
+      "preterminal_actions": 30,
+      "returned_actions": 30,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 1,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 14,
+      "returned_actions": 14,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 1,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 14,
+      "returned_actions": 14,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 2,
+      "seed": 3,
+      "group": "failure/success",
+      "preterminal_actions": 8,
+      "returned_actions": 8,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 2,
+      "seed": 3,
+      "group": "failure/success",
+      "preterminal_actions": 10,
+      "returned_actions": 10,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 3,
+      "seed": 3,
+      "group": "failure/success",
+      "preterminal_actions": 10,
+      "returned_actions": 10,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 3,
+      "seed": 3,
+      "group": "failure/success",
+      "preterminal_actions": 24,
+      "returned_actions": 24,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 4,
+      "seed": 3,
+      "group": "failure/success",
+      "preterminal_actions": 3,
+      "returned_actions": 3,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 4,
+      "seed": 3,
+      "group": "success/failure",
+      "preterminal_actions": 32,
+      "returned_actions": 32,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 5,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 9,
+      "returned_actions": 9,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 5,
+      "seed": 3,
+      "group": "failure/success",
+      "preterminal_actions": 30,
+      "returned_actions": 30,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 6,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 19,
+      "returned_actions": 19,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 6,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 8,
+      "returned_actions": 8,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 7,
+      "seed": 3,
+      "group": "failure/success",
+      "preterminal_actions": 1,
+      "returned_actions": 1,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 7,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 1,
+      "returned_actions": 1,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 8,
+      "seed": 3,
+      "group": "failure/success",
+      "preterminal_actions": 29,
+      "returned_actions": 29,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 8,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 5,
+      "returned_actions": 5,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 9,
+      "seed": 3,
+      "group": "success/success",
+      "preterminal_actions": 4,
+      "returned_actions": 4,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 9,
+      "seed": 3,
+      "group": "failure/failure",
+      "preterminal_actions": 22,
+      "returned_actions": 22,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 0,
+      "seed": 4,
+      "group": "success/failure",
+      "preterminal_actions": 29,
+      "returned_actions": 29,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 0,
+      "seed": 4,
+      "group": "failure/success",
+      "preterminal_actions": 8,
+      "returned_actions": 8,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 1,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 33,
+      "returned_actions": 33,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 1,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 4,
+      "returned_actions": 4,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 2,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 10,
+      "returned_actions": 10,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 2,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 3,
+      "returned_actions": 3,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 3,
+      "seed": 4,
+      "group": "success/failure",
+      "preterminal_actions": 31,
+      "returned_actions": 31,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 3,
+      "seed": 4,
+      "group": "success/failure",
+      "preterminal_actions": 20,
+      "returned_actions": 20,
+      "missing_tool_returns": [],
+      "alarms": [
+        {
+          "step": 14,
+          "line": 133,
+          "subsequent_tool_calls": 10,
+          "seconds_until_last_logged_activity": 357.0,
+          "reason": "grasp_repeated_below_required_lift",
+          "memory_index": 111,
+          "lesson": "When repositioning after a grasp attempt is repeated multiple times without a successful grasp, the planner should switch to a different approach rather than continuing to reposition.",
+          "next_check": "Observe whether the robot changes its approach after multiple failed repositioning attempts.",
+          "evidence": {
+            "grasp_steps_lifts_targets": [
+              [
+                12,
+                0.0493057556450367,
+                0.05
+              ],
+              [
+                13,
+                0.03515865281224251,
+                0.05
+              ],
+              [
+                14,
+                0.006142854690551758,
+                0.04
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 4,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 11,
+      "returned_actions": 11,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 4,
+      "seed": 4,
+      "group": "failure/success",
+      "preterminal_actions": 4,
+      "returned_actions": 4,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 5,
+      "seed": 4,
+      "group": "failure/success",
+      "preterminal_actions": 18,
+      "returned_actions": 18,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 5,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 2,
+      "returned_actions": 2,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 6,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 23,
+      "returned_actions": 23,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 6,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 9,
+      "returned_actions": 9,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 7,
+      "seed": 4,
+      "group": "success/failure",
+      "preterminal_actions": 44,
+      "returned_actions": 44,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 7,
+      "seed": 4,
+      "group": "failure/success",
+      "preterminal_actions": 1,
+      "returned_actions": 1,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 8,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 9,
+      "returned_actions": 9,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 8,
+      "seed": 4,
+      "group": "failure/success",
+      "preterminal_actions": 29,
+      "returned_actions": 29,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 9,
+      "seed": 4,
+      "group": "success/success",
+      "preterminal_actions": 7,
+      "returned_actions": 7,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 9,
+      "seed": 4,
+      "group": "failure/failure",
+      "preterminal_actions": 52,
+      "returned_actions": 52,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 0,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 13,
+      "returned_actions": 13,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 0,
+      "seed": 5,
+      "group": "success/failure",
+      "preterminal_actions": 23,
+      "returned_actions": 22,
+      "missing_tool_returns": [
+        23
+      ],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 1,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 7,
+      "returned_actions": 7,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 1,
+      "seed": 5,
+      "group": "failure/failure",
+      "preterminal_actions": 34,
+      "returned_actions": 34,
+      "missing_tool_returns": [],
+      "alarms": [
+        {
+          "step": 13,
+          "line": 156,
+          "subsequent_tool_calls": 31,
+          "seconds_until_last_logged_activity": 700.0,
+          "reason": "grasp_repeated_below_required_lift",
+          "memory_index": 111,
+          "lesson": "When repositioning after a grasp attempt is repeated multiple times without a successful grasp, the planner should switch to a different approach rather than continuing to reposition.",
+          "next_check": "Observe whether the robot changes its approach after multiple failed repositioning attempts.",
+          "evidence": {
+            "grasp_steps_lifts_targets": [
+              [
+                6,
+                0.0,
+                0.05
+              ],
+              [
+                13,
+                0.0,
+                0.04
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 2,
+      "seed": 5,
+      "group": "failure/success",
+      "preterminal_actions": 1,
+      "returned_actions": 1,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 2,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 5,
+      "returned_actions": 5,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 3,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 3,
+      "returned_actions": 3,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 3,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 6,
+      "returned_actions": 6,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 4,
+      "seed": 5,
+      "group": "success/failure",
+      "preterminal_actions": 42,
+      "returned_actions": 41,
+      "missing_tool_returns": [
+        42
+      ],
+      "alarms": [
+        {
+          "step": 18,
+          "line": 142,
+          "subsequent_tool_calls": 28,
+          "seconds_until_last_logged_activity": 679.0,
+          "reason": "grasp_repeated_below_required_lift",
+          "memory_index": 111,
+          "lesson": "When repositioning after a grasp attempt is repeated multiple times without a successful grasp, the planner should switch to a different approach rather than continuing to reposition.",
+          "next_check": "Observe whether the robot changes its approach after multiple failed repositioning attempts.",
+          "evidence": {
+            "grasp_steps_lifts_targets": [
+              [
+                9,
+                0.0,
+                0.05
+              ],
+              [
+                18,
+                0.0,
+                0.05
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 4,
+      "seed": 5,
+      "group": "failure/success",
+      "preterminal_actions": 6,
+      "returned_actions": 6,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 5,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 7,
+      "returned_actions": 7,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 5,
+      "seed": 5,
+      "group": "failure/success",
+      "preterminal_actions": 3,
+      "returned_actions": 3,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 6,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 18,
+      "returned_actions": 18,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 6,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 4,
+      "returned_actions": 4,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 7,
+      "seed": 5,
+      "group": "failure/failure",
+      "preterminal_actions": 43,
+      "returned_actions": 42,
+      "missing_tool_returns": [
+        43
+      ],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 7,
+      "seed": 5,
+      "group": "success/success",
+      "preterminal_actions": 15,
+      "returned_actions": 15,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 8,
+      "seed": 5,
+      "group": "failure/failure",
+      "preterminal_actions": 22,
+      "returned_actions": 21,
+      "missing_tool_returns": [
+        22
+      ],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 8,
+      "seed": 5,
+      "group": "success/failure",
+      "preterminal_actions": 33,
+      "returned_actions": 32,
+      "missing_tool_returns": [
+        33
+      ],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 9,
+      "seed": 5,
+      "group": "failure/success",
+      "preterminal_actions": 2,
+      "returned_actions": 2,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 9,
+      "seed": 5,
+      "group": "failure/success",
+      "preterminal_actions": 3,
+      "returned_actions": 3,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 0,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 4,
+      "returned_actions": 4,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 0,
+      "seed": 6,
+      "group": "success/failure",
+      "preterminal_actions": 39,
+      "returned_actions": 38,
+      "missing_tool_returns": [
+        39
+      ],
+      "alarms": [
+        {
+          "step": 35,
+          "line": 322,
+          "subsequent_tool_calls": 4,
+          "seconds_until_last_logged_activity": 124.0,
+          "reason": "grasp_repeated_below_required_lift",
+          "memory_index": 159,
+          "lesson": "When repositioning after a grasp attempt consumes a large share of the remaining budget without a successful grasp, the planner should switch to a different approach rather than continuing the same repositioning loop.",
+          "next_check": "Observe whether the number of consecutive repositioning calls after a failed grasp exceeds a small fraction of the remaining time budget before the next grasp attempt.",
+          "evidence": {
+            "grasp_steps_lifts_targets": [
+              [
+                12,
+                0.04890364408493042,
+                0.05
+              ],
+              [
+                23,
+                0.014985427260398865,
+                0.05
+              ],
+              [
+                35,
+                0.0035387277603149414,
+                0.05
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 1,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 8,
+      "returned_actions": 8,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 1,
+      "seed": 6,
+      "group": "failure/success",
+      "preterminal_actions": 1,
+      "returned_actions": 1,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 2,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 2,
+      "returned_actions": 2,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 2,
+      "seed": 6,
+      "group": "failure/failure",
+      "preterminal_actions": 51,
+      "returned_actions": 51,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 3,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 11,
+      "returned_actions": 11,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 3,
+      "seed": 6,
+      "group": "failure/failure",
+      "preterminal_actions": 32,
+      "returned_actions": 32,
+      "missing_tool_returns": [],
+      "alarms": [
+        {
+          "step": 26,
+          "line": 267,
+          "subsequent_tool_calls": 9,
+          "seconds_until_last_logged_activity": 160.0,
+          "reason": "grasp_repeated_below_required_lift",
+          "memory_index": 159,
+          "lesson": "When repositioning after a grasp attempt consumes a large share of the remaining budget without a successful grasp, the planner should switch to a different approach rather than continuing the same repositioning loop.",
+          "next_check": "Observe whether the number of consecutive repositioning calls after a failed grasp exceeds a small fraction of the remaining time budget before the next grasp attempt.",
+          "evidence": {
+            "grasp_steps_lifts_targets": [
+              [
+                15,
+                0.0,
+                0.05
+              ],
+              [
+                17,
+                0.01711457222700119,
+                0.05
+              ],
+              [
+                26,
+                0.00024709105491638184,
+                0.05
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 4,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 2,
+      "returned_actions": 2,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 4,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 2,
+      "returned_actions": 2,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 5,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 8,
+      "returned_actions": 8,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 5,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 1,
+      "returned_actions": 1,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 6,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 18,
+      "returned_actions": 18,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 6,
+      "seed": 6,
+      "group": "failure/success",
+      "preterminal_actions": 4,
+      "returned_actions": 4,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 7,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 2,
+      "returned_actions": 2,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 7,
+      "seed": 6,
+      "group": "failure/success",
+      "preterminal_actions": 8,
+      "returned_actions": 8,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 8,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 24,
+      "returned_actions": 24,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 8,
+      "seed": 6,
+      "group": "failure/failure",
+      "preterminal_actions": 21,
+      "returned_actions": 21,
+      "missing_tool_returns": [],
+      "alarms": [
+        {
+          "step": 20,
+          "line": 384,
+          "subsequent_tool_calls": 1,
+          "seconds_until_last_logged_activity": 41.0,
+          "reason": "grasp_repeated_below_required_lift",
+          "memory_index": 159,
+          "lesson": "When repositioning after a grasp attempt consumes a large share of the remaining budget without a successful grasp, the planner should switch to a different approach rather than continuing the same repositioning loop.",
+          "next_check": "Observe whether the number of consecutive repositioning calls after a failed grasp exceeds a small fraction of the remaining time budget before the next grasp attempt.",
+          "evidence": {
+            "grasp_steps_lifts_targets": [
+              [
+                16,
+                0.008593786507844925,
+                0.05
+              ],
+              [
+                20,
+                0.0034946389496326447,
+                0.05
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 9,
+      "seed": 6,
+      "group": "success/failure",
+      "preterminal_actions": 34,
+      "returned_actions": 34,
+      "missing_tool_returns": [],
+      "alarms": [
+        {
+          "step": 14,
+          "line": 118,
+          "subsequent_tool_calls": 27,
+          "seconds_until_last_logged_activity": 672.0,
+          "reason": "grasp_repeated_below_required_lift",
+          "memory_index": 159,
+          "lesson": "When repositioning after a grasp attempt consumes a large share of the remaining budget without a successful grasp, the planner should switch to a different approach rather than continuing the same repositioning loop.",
+          "next_check": "Observe whether the number of consecutive repositioning calls after a failed grasp exceeds a small fraction of the remaining time budget before the next grasp attempt.",
+          "evidence": {
+            "grasp_steps_lifts_targets": [
+              [
+                11,
+                0.0,
+                0.99
+              ],
+              [
+                14,
+                0.0,
+                999
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 9,
+      "seed": 6,
+      "group": "success/success",
+      "preterminal_actions": 2,
+      "returned_actions": 2,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 0,
+      "seed": 7,
+      "group": "failure/success",
+      "preterminal_actions": 3,
+      "returned_actions": 3,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 0,
+      "seed": 7,
+      "group": "success/failure",
+      "preterminal_actions": 26,
+      "returned_actions": 26,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 1,
+      "seed": 7,
+      "group": "failure/success",
+      "preterminal_actions": 23,
+      "returned_actions": 23,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 1,
+      "seed": 7,
+      "group": "failure/success",
+      "preterminal_actions": 5,
+      "returned_actions": 5,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 2,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 6,
+      "returned_actions": 6,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 2,
+      "seed": 7,
+      "group": "failure/success",
+      "preterminal_actions": 10,
+      "returned_actions": 10,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 3,
+      "seed": 7,
+      "group": "success/failure",
+      "preterminal_actions": 36,
+      "returned_actions": 36,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 3,
+      "seed": 7,
+      "group": "failure/success",
+      "preterminal_actions": 8,
+      "returned_actions": 8,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 4,
+      "seed": 7,
+      "group": "success/failure",
+      "preterminal_actions": 37,
+      "returned_actions": 36,
+      "missing_tool_returns": [
+        37
+      ],
+      "alarms": [
+        {
+          "step": 26,
+          "line": 209,
+          "subsequent_tool_calls": 15,
+          "seconds_until_last_logged_activity": 444.0,
+          "reason": "grasp_repeated_below_required_lift",
+          "memory_index": 182,
+          "lesson": "When repeated repositioning and grasping cycles fail to secure the object, the planner should switch to a different contact strategy rather than continuing the same approach-reposition-grasp loop.",
+          "next_check": "Observe whether the robot changes its contact method (e.g., from grasping to pushing or scooping) after multiple failed grasp attempts.",
+          "evidence": {
+            "grasp_steps_lifts_targets": [
+              [
+                1,
+                0.18923573195934296,
+                0.99
+              ],
+              [
+                13,
+                0.01023884303867817,
+                0.05
+              ],
+              [
+                26,
+                0.014533445239067078,
+                0.05
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 4,
+      "seed": 7,
+      "group": "failure/success",
+      "preterminal_actions": 11,
+      "returned_actions": 11,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 5,
+      "seed": 7,
+      "group": "failure/success",
+      "preterminal_actions": 2,
+      "returned_actions": 2,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 5,
+      "seed": 7,
+      "group": "success/failure",
+      "preterminal_actions": 36,
+      "returned_actions": 35,
+      "missing_tool_returns": [
+        36
+      ],
+      "alarms": [
+        {
+          "step": 25,
+          "line": 219,
+          "subsequent_tool_calls": 11,
+          "seconds_until_last_logged_activity": 307.0,
+          "reason": "grasp_repeated_below_required_lift",
+          "memory_index": 182,
+          "lesson": "When repeated repositioning and grasping cycles fail to secure the object, the planner should switch to a different contact strategy rather than continuing the same approach-reposition-grasp loop.",
+          "next_check": "Observe whether the robot changes its contact method (e.g., from grasping to pushing or scooping) after multiple failed grasp attempts.",
+          "evidence": {
+            "grasp_steps_lifts_targets": [
+              [
+                18,
+                0.00034878402948379517,
+                0.05
+              ],
+              [
+                25,
+                0.007663659751415253,
+                0.05
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 6,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 1,
+      "returned_actions": 1,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 6,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 10,
+      "returned_actions": 10,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 7,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 10,
+      "returned_actions": 10,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 7,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 1,
+      "returned_actions": 1,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 8,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 12,
+      "returned_actions": 12,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 8,
+      "seed": 7,
+      "group": "success/success",
+      "preterminal_actions": 10,
+      "returned_actions": 10,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_lan",
+      "task": 9,
+      "seed": 7,
+      "group": "success/failure",
+      "preterminal_actions": 18,
+      "returned_actions": 18,
+      "missing_tool_returns": [],
+      "alarms": []
+    },
+    {
+      "suite": "libero_object_object",
+      "task": 9,
+      "seed": 7,
+      "group": "failure/success",
+      "preterminal_actions": 8,
+      "returned_actions": 8,
+      "missing_tool_returns": [],
+      "alarms": []
+    }
+  ]
+}

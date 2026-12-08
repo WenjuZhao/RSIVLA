@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 34,
+  "input_sha256": "d922f19d8ca24961aac60c777fe2faf63f242c04e149e65c745a2599cb666e58",
+  "prior_count": {
+    "task": 48,
+    "action": 48
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_3_6/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_3_6/arm-6/attempt-0001/cell",
+      "run_id": "95506399-1802-4a4c-a8b1-374c76c82f32",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "d5d5a7f5686e244af25a0a312d35f9ad66ebca1484b0811f15d096701842242f",
+          "index": 1,
+          "seed": 852415100,
+          "request_sha256": "4d9bb7f06841ff8745b21b5fada30d594d1af78b85a2631665fda6208e0876d3",
+          "response_sha256": "fe5273e0e21195dd99c8e3f67716a2072a593e0b15edb568fe5dcf15763f5a01",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "4663680fe630b626b659640fc6af9b1cd92e5044647307f5615ac1766a7ad329",
+          "index": 2,
+          "seed": 1393009153,
+          "request_sha256": "a4a42d899bff699d9faeab242d9f608770621e2efa4b6a97870c92b715ad5bf0",
+          "response_sha256": "3ad5a0634ac271b14913832e603641afcb1b3bade62617c7a72033656c915f17",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_3_6/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_3_6/arm-6/attempt-0001/cell",
+      "run_id": "5ef0779f-12e3-4812-a51f-75499e6bb521",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive reference review before localization can delay the first physical attempt, but proceeding to grasp after sufficient scene inspection supports task completion.",
+        "next_check": "Observe whether the first grasp attempt occurs after a clear transition from reference review to camera-based localization."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that exhausts its maximum chunks without completing descent or achieving the required lift height indicates a failed acquisition, even if the overall episode later succeeds.",
+        "next_check": "Verify that the descent phase completes and the lift height exceeds the threshold before proceeding to transport."
+      }
+    ]
+  }
+}

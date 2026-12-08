@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 72,
+  "input_sha256": "d390fd232dc846ea21b501569aa41af6608cd0c7901e6b85f319a4d6c8d14af1",
+  "prior_count": {
+    "task": 103,
+    "action": 103
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_1_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_1_5/arm-6/attempt-0001/cell",
+      "run_id": "ccd033a5-a9e9-49dd-b579-b4fff1f4c731",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_1_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_1_5/arm-6/attempt-0001/cell",
+      "run_id": "ce1f1e0e-256f-4d14-920f-d21e1e87faf8",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "a542abe547c89c97cbdd74c91fa375e024c66489acdd32e671055c58dc9e5a8a",
+          "index": 1,
+          "seed": 593643102,
+          "request_sha256": "0a4875fdee98860025951125c70b324c36ea2bef986b61339e15cb0b7bdb46d7",
+          "response_sha256": "74fe99718e7f8ba387e474985c891071a9516c30b46ed856c475ac886814be98",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "b373aa23d92b46cbede7f6f580772344f25e6950ba08d46fdfaffbeb72953577",
+          "index": 2,
+          "seed": 1381909518,
+          "request_sha256": "92535924686de522b904249d7f18592abb17de74f52da101dea2ef390b3309c1",
+          "response_sha256": "6862494260c582dae6e9eeb608685a81c40f8da83ff1c0e49e0611ead05b414f",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, persisting with repositioning and repeated grasping can eventually secure the object.",
+        "next_check": "Observe if the object is lifted after a sequence of repositioning and grasp attempts."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that fails to lift the object despite full descent and closure indicates a lack of secure contact or insufficient grip force.",
+        "next_check": "Verify that the gripper fingers fully enclose the target and that the object rises with the end-effector before proceeding."
+      }
+    ]
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "arm": 4,
+  "wave": 11,
+  "input_sha256": "bdba85a67932000f9d394e50d6fa2cb8d0200124089e0469079c30cf3bb6c561",
+  "prior_active_count": 5,
+  "prior_raw_count": 15,
+  "sources": [
+    {
+      "cell": "libero_object_task_0_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_task_0_4/arm-4/attempt-0001/cell",
+      "run_id": "b5bb20e9-fb84-41d3-ae02-1345f3cff28b",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "763195a0e71c59902b53eacfa4bd37f40eb2075b0d2872790ef48a1cc9f2e1be",
+      "request_sha256": "8236000794a1316b5f57fb6aa1172cdd84ca2528d8c307196d40e0571ea004b3",
+      "response_sha256": "d7c6461c4b660dcb4d69eb621bcf150ffa24006e9cd4558489e44aa1de4e97e9",
+      "seed": 1775721210,
+      "raw_id": 16
+    },
+    {
+      "cell": "libero_object_swap_0_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_swap_0_4/arm-4/attempt-0001/cell",
+      "run_id": "0636fffb-92e0-46fe-bc43-6895271f05a2",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "d110a0e23a93f08fa23b7aa62c36b54bf8c1e29a0a94f7abf058c60627643632",
+      "request_sha256": "0ef13e9a8d9e0de793e8e546dc0ce60102fea6f5a777c672c99585706f5959c7",
+      "response_sha256": "4fe90c1f6c6a44636a624b3af3e09a1af04ad227314a57587dd960e9580a2f2d",
+      "seed": 2049208766,
+      "raw_id": 17
+    }
+  ],
+  "raw_lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without achieving the lift threshold indicates a failed acquisition, requiring a re-localization and retry rather than proceeding.",
+      "next_check": "Verify that the end-effector has lifted above the defined threshold before initiating a transport move."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A high lift height during a failed grasp attempt indicates the object was not securely held, requiring a re-grasp rather than continued transport.",
+      "next_check": "Verify the object remains in the gripper after the initial lift before initiating transport moves."
+    }
+  ],
+  "resolution": {
+    "raw_count": 17,
+    "effective_count": 6,
+    "withheld_ids": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      9,
+      11,
+      15
+    ],
+    "groups": [
+      {
+        "context": "mask",
+        "condition": "the last completed operation was segmentation and returned no usable target mask",
+        "source_ids": [
+          3
+        ],
+        "disposition": "representative",
+        "representative_id": 3,
+        "branch_sources": {
+          "retry_mask": [
+            3
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "failed_lift",
+        "condition": "the last completed operation was a failed grasp with measured ascent at or above its lift threshold",
+        "source_ids": [
+          17
+        ],
+        "disposition": "representative",
+        "representative_id": 17,
+        "branch_sources": {
+          "regrasp": [
+            17
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "failed_low",
+        "condition": "the last completed operation was a failed grasp with measured ascent below its lift threshold",
+        "source_ids": [
+          7,
+          8,
+          13,
+          16
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "approach": [
+            8,
+            13,
+            16
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          7
+        ]
+      },
+      {
+        "context": "failed_grasp",
+        "condition": "the last completed operation was a failed grasp whose ascent or lift threshold is unavailable",
+        "source_ids": [
+          1,
+          10,
+          12
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "inspect": [
+            10,
+            12
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          1
+        ]
+      },
+      {
+        "context": "success_grasp",
+        "condition": "the last completed operation was a grasp reporting success",
+        "source_ids": [
+          4,
+          5,
+          6,
+          9,
+          11,
+          15
+        ],
+        "disposition": "verify",
+        "representative_id": null,
+        "branch_sources": {
+          "verify": [
+            4,
+            11
+          ]
+        },
+        "prohibition_ids": [
+          4
+        ],
+        "withheld_ids": [
+          4,
+          5,
+          6,
+          9,
+          11,
+          15
+        ]
+      },
+      {
+        "context": "move",
+        "condition": "the last completed operation was move",
+        "source_ids": [
+          2,
+          14
+        ],
+        "disposition": "representative",
+        "representative_id": 14,
+        "branch_sources": {
+          "position": [
+            2,
+            14
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "wave": 16,
+  "arm": 4,
+  "input_sha256": "c2eff442a90ea8b26f44235ee449521240761ef739c5a8e630ec5699a125ace1",
+  "prior_count": 26,
+  "sources": [
+    {
+      "cell": "libero_object_task_5_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_5_4/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "64bed9ca-c4a6-484a-8ce5-a08036a2b198",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    },
+    {
+      "cell": "libero_object_swap_5_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_5_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "6eb3fe5a-2565-4e66-8cf0-85bfd444f501",
+      "status": "ok",
+      "reflection_sha256": "d1500970ff5f55132ff9acd29c7cacd1e78dae713abbc09aa097485b2cf3cc4b",
+      "request_sha256": "d32d1d4761dfe14ae14da2e310a9f459a65fa8c14660dec00fbbf400d6a2b5a8",
+      "response_sha256": "4c16dc872ae4933eb54efe4245bf6c587447c51e198b19ed014fdbe1a2681e4f",
+      "seed": 1472030941
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without achieving the required lift height indicates a failed acquisition, even if the descent phase completed.",
+      "next_check": "Verify that the end-effector achieves the minimum lift height threshold before proceeding to transport."
+    }
+  ]
+}

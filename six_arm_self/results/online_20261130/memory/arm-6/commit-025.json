@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 25,
+  "input_sha256": "770dda071e6619ce0244a8dfc583834a6006959c94dc36cd09ef5f345cc4b912",
+  "prior_count": {
+    "task": 36,
+    "action": 36
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_4_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_4_5/arm-6/attempt-0001/cell",
+      "run_id": "ecbae672-18e5-480b-a006-09d67b28afad",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "8ac8983d3902a856ff21384f67da3506fe868702d0b91f285a75ffc13e4bb672",
+          "index": 1,
+          "seed": 1330219013,
+          "request_sha256": "da29dfc00a64c96b4f3abd5a48e97fc6a4d0c29cefdb5ab704df56659e17c57a",
+          "response_sha256": "33bd8a99073bdd34362c6531b0265ebcab7d3a4b187e078c63b484c95404c498",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "85e3504257bfb86ea54bbc34ad65f0b3508e6e652e78af6c18e2a311dc361639",
+          "index": 2,
+          "seed": 974599677,
+          "request_sha256": "ce02eaf0bd7a6f10441560079e4f460d5762177df4652edfd3cf0aa50ab752c2",
+          "response_sha256": "826ae9838f9e597ace9707e1fa3ae42103b3da50c5ca55712be0e571767df855",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_4_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_4_5/arm-6/attempt-0001/cell",
+      "run_id": "834a4025-6f39-4aaf-b865-2603b8eeed3a",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp and release cycles fail to secure the object, shifting to a contact-based manipulation strategy before retrying the grasp can resolve the stall.",
+        "next_check": "Observe if the object's position or orientation changes after the contact skill is applied, indicating a successful repositioning for the subsequent grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports failure and fails to complete descent should be treated as a failed attempt, even if the end-effector ascends significantly.",
+        "next_check": "Verify that the primitive reports success and descent is completed before proceeding to transport."
+      }
+    ]
+  }
+}

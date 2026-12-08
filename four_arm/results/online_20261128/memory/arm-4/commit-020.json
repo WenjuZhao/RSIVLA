@@ -1,0 +1,35 @@
+{
+  "wave": 20,
+  "arm": 4,
+  "input_sha256": "e303bcc9d3e68c27217e36ec7444a386fa4aadaf338237b9dae5a6db02fda6c2",
+  "prior_count": 32,
+  "sources": [
+    {
+      "cell": "libero_object_task_9_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_9_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "bdc3968c-3568-4c49-8cd0-12685e5e0d36",
+      "status": "ok",
+      "reflection_sha256": "82c10145fa7ba5718e5193e11c4fb8b505b8166dcb5196969f7568ac361f37cf",
+      "request_sha256": "15fb66254b5e71f64cb518df77949940f3afc42cf1b8c0fc6c683c91c77a20d8",
+      "response_sha256": "49818deff9d9d88a1371c8892e5a2daf65f01d466661b414ab9cbfd257396943",
+      "seed": 579799749
+    },
+    {
+      "cell": "libero_object_swap_9_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_9_4/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "74d286c0-e750-49cd-ae1e-3903368b4070",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive that reports success with a post-min ascent above the lift threshold indicates the object was likely secured, but this should be confirmed by observing the object's position relative to the gripper before proceeding.",
+      "next_check": "Verify the object is visually attached to the gripper during the ascent phase before initiating the transport move."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "arm": 3,
+  "wave": 3,
+  "input_sha256": "a59a0051f1cf2fd620168527fbec8fe70f68c2576e32382df0c3ac5058ec5d7c",
+  "prior_active_count": 2,
+  "prior_raw_count": 3,
+  "sources": [
+    {
+      "cell": "libero_object_task_2_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_task_2_3/arm-3/attempt-0004/cell",
+      "run_id": null,
+      "verdict": "inconclusive",
+      "status": "skipped",
+      "reason": "infrastructure_attempts_exhausted"
+    },
+    {
+      "cell": "libero_object_swap_2_3/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_swap_2_3/arm-3/attempt-0002/cell",
+      "run_id": null,
+      "verdict": "inconclusive",
+      "status": "skipped",
+      "reason": "infrastructure_attempts_exhausted"
+    }
+  ],
+  "raw_lessons_added": [],
+  "resolution": {
+    "raw_count": 3,
+    "effective_count": 2,
+    "withheld_ids": [
+      3
+    ],
+    "groups": [
+      {
+        "context": "references",
+        "condition": "no physical attempt has occurred and the requested object's identity is unclear",
+        "source_ids": [
+          2
+        ],
+        "disposition": "representative",
+        "representative_id": 2,
+        "branch_sources": {
+          "review": [
+            2
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": []
+      },
+      {
+        "context": "initial",
+        "condition": "before the first physical attempt, with the requested object's identity established",
+        "source_ids": [
+          1,
+          3
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "visual": [
+            1
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          3
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,3069 @@
+{
+  "libero_object_task_0_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_0_3/arm-6/attempt-0001/cell",
+    "run_id": "1f1c343b-ac4f-4063-a7c5-73848d229b5d",
+    "gpu": {
+      "uuid": "GPU-23220d93-38a7-7638-c699-e9c1c4690722",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 1,
+    "snapshot_sha256": "8455c5aca0d0ccbaf7f1812b2b1c9a868c1463138579d0ac3e1c717ed3cb9cff"
+  },
+  "libero_object_swap_0_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_0_3/arm-6/attempt-0001/cell",
+    "run_id": "c60a5ea5-128c-4276-b7f7-86fb9bb2457d",
+    "gpu": {
+      "uuid": "GPU-23220d93-38a7-7638-c699-e9c1c4690722",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 1,
+    "snapshot_sha256": "8455c5aca0d0ccbaf7f1812b2b1c9a868c1463138579d0ac3e1c717ed3cb9cff"
+  },
+  "libero_object_task_1_3/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_1_3/arm-6/attempt-0001/cell",
+    "run_id": "0d5bb9d6-fa00-4fe5-854f-b9bd0bfa8319",
+    "gpu": {
+      "uuid": "GPU-23220d93-38a7-7638-c699-e9c1c4690722",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 2,
+    "snapshot_sha256": "58057d10d576754bcfe6baaeff89287f110f6ede46236a7f9ab8141f2360e45e"
+  },
+  "libero_object_swap_1_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_1_3/arm-6/attempt-0001/cell",
+    "run_id": "151bc3ec-738f-4b71-9b16-2e7743a20c2e",
+    "gpu": {
+      "uuid": "GPU-4b1e3505-03ab-fa25-ac27-0b5eed35341a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 2,
+    "snapshot_sha256": "58057d10d576754bcfe6baaeff89287f110f6ede46236a7f9ab8141f2360e45e"
+  },
+  "libero_object_task_2_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_2_3/arm-6/attempt-0001/cell",
+    "run_id": "e658c984-4477-4b47-9ea1-80e45228eb73",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 3,
+    "snapshot_sha256": "a9781a5d798b93b10aaa44f750999fade77b4a0f5d80dad4fba00890cbac379a"
+  },
+  "libero_object_swap_2_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_2_3/arm-6/attempt-0001/cell",
+    "run_id": "c3e31e47-0399-4b63-b246-7a1c25145bc9",
+    "gpu": {
+      "uuid": "GPU-6d4c0ab9-4326-4dbb-c7b8-7f112f29ab68",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 3,
+    "snapshot_sha256": "a9781a5d798b93b10aaa44f750999fade77b4a0f5d80dad4fba00890cbac379a"
+  },
+  "libero_object_task_3_3/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_3_3/arm-6/attempt-0001/cell",
+    "run_id": "18736558-1a2b-413a-b13b-5f012f4e0916",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 4,
+    "snapshot_sha256": "9396dbffa4ebbcad709628b2c25444461168cea0c1283d641e266622102ae7cd"
+  },
+  "libero_object_swap_3_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_3_3/arm-6/attempt-0001/cell",
+    "run_id": "28399188-d8bb-4e93-91d9-8c318a1531c6",
+    "gpu": {
+      "uuid": "GPU-6d4c0ab9-4326-4dbb-c7b8-7f112f29ab68",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 4,
+    "snapshot_sha256": "9396dbffa4ebbcad709628b2c25444461168cea0c1283d641e266622102ae7cd"
+  },
+  "libero_object_task_4_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_4_3/arm-6/attempt-0001/cell",
+    "run_id": "a62b3551-1b70-4d89-a610-0663568e858d",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 5,
+    "snapshot_sha256": "fb16df22fdba4080454aa9ae4fe517f2aeaa7e22920bce8f8b7d7aba5a16ffb8"
+  },
+  "libero_object_swap_4_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_4_3/arm-6/attempt-0001/cell",
+    "run_id": "4945d19e-4c1d-4a86-8a20-69da899db58d",
+    "gpu": {
+      "uuid": "GPU-6d4c0ab9-4326-4dbb-c7b8-7f112f29ab68",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 5,
+    "snapshot_sha256": "fb16df22fdba4080454aa9ae4fe517f2aeaa7e22920bce8f8b7d7aba5a16ffb8"
+  },
+  "libero_object_task_5_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_5_3/arm-6/attempt-0001/cell",
+    "run_id": "b72b3cfe-070b-4e63-b9f6-6e821badb0b5",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 6,
+    "snapshot_sha256": "0f15a8189960447f07ede42f0df64c7b23f6b54ff07ce1f2f7338a847108071b"
+  },
+  "libero_object_swap_5_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_5_3/arm-6/attempt-0001/cell",
+    "run_id": "c3b50baf-4571-4949-a921-0dff670c658a",
+    "gpu": {
+      "uuid": "GPU-6d4c0ab9-4326-4dbb-c7b8-7f112f29ab68",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 6,
+    "snapshot_sha256": "0f15a8189960447f07ede42f0df64c7b23f6b54ff07ce1f2f7338a847108071b"
+  },
+  "libero_object_task_6_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_6_3/arm-6/attempt-0001/cell",
+    "run_id": "eda21c00-1e70-4743-b1e0-941ae8bdfbdb",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 7,
+    "snapshot_sha256": "fa6a5928ec983c55bb4c2ea6e69139e0b791f2e4a54e6dd63de2224f4b32aeda"
+  },
+  "libero_object_swap_6_3/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_6_3/arm-6/attempt-0001/cell",
+    "run_id": "3d58ecce-920f-4c64-88d7-e59ae3104016",
+    "gpu": {
+      "uuid": "GPU-6d4c0ab9-4326-4dbb-c7b8-7f112f29ab68",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 7,
+    "snapshot_sha256": "fa6a5928ec983c55bb4c2ea6e69139e0b791f2e4a54e6dd63de2224f4b32aeda"
+  },
+  "libero_object_task_7_3/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_7_3/arm-6/attempt-0001/cell",
+    "run_id": "33dad766-3506-4a30-b528-b58b80dd3315",
+    "gpu": {
+      "uuid": "GPU-6d4c0ab9-4326-4dbb-c7b8-7f112f29ab68",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 8,
+    "snapshot_sha256": "b9617e2ba9d0ac74cd8e2c62082d48a6c886767e6dc7192752d727a75c07caca"
+  },
+  "libero_object_swap_7_3/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_7_3/arm-6/attempt-0001/cell",
+    "run_id": "6f68e0d1-3558-4ed3-a6b3-61527fb312aa",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 8,
+    "snapshot_sha256": "b9617e2ba9d0ac74cd8e2c62082d48a6c886767e6dc7192752d727a75c07caca"
+  },
+  "libero_object_task_8_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_8_3/arm-6/attempt-0001/cell",
+    "run_id": "bda0dc77-e140-4717-b8c2-86e5decdc248",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 9,
+    "snapshot_sha256": "b9617e2ba9d0ac74cd8e2c62082d48a6c886767e6dc7192752d727a75c07caca"
+  },
+  "libero_object_swap_8_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_8_3/arm-6/attempt-0001/cell",
+    "run_id": "e7d5aeeb-bc00-452d-a029-a6880f2fb1cb",
+    "gpu": {
+      "uuid": "GPU-6d4c0ab9-4326-4dbb-c7b8-7f112f29ab68",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 9,
+    "snapshot_sha256": "b9617e2ba9d0ac74cd8e2c62082d48a6c886767e6dc7192752d727a75c07caca"
+  },
+  "libero_object_task_9_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_9_3/arm-6/attempt-0001/cell",
+    "run_id": "c549e952-08da-4bf6-bf8f-6b189ca3be18",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 10,
+    "snapshot_sha256": "3a86317150b6eeb1ae8a3c3353febca8c156aa61ff08bf425d35265429c7529f"
+  },
+  "libero_object_swap_9_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_9_3/arm-6/attempt-0001/cell",
+    "run_id": "95b6767f-1661-4010-942e-01d79748b5b9",
+    "gpu": {
+      "uuid": "GPU-6d4c0ab9-4326-4dbb-c7b8-7f112f29ab68",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 10,
+    "snapshot_sha256": "3a86317150b6eeb1ae8a3c3353febca8c156aa61ff08bf425d35265429c7529f"
+  },
+  "libero_object_task_0_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_0_4/arm-6/attempt-0001/cell",
+    "run_id": "f3e1b96e-9743-4323-8c40-9f756c4e3c68",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 11,
+    "snapshot_sha256": "feb6cdfa7cb0df3bde0d2720af37b6d9848c0a7e6c85ed5803544da2c4477770"
+  },
+  "libero_object_swap_0_4/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_0_4/arm-6/attempt-0001/cell",
+    "run_id": "4fb8fea8-dc6c-4503-8c4c-1414c710d110",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 11,
+    "snapshot_sha256": "feb6cdfa7cb0df3bde0d2720af37b6d9848c0a7e6c85ed5803544da2c4477770"
+  },
+  "libero_object_task_1_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_1_4/arm-6/attempt-0001/cell",
+    "run_id": "0c2e2e1f-2f8f-43ef-a75c-8e4a793ad9b8",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 12,
+    "snapshot_sha256": "fc3e0eeb896814f55c1e75a96f8bffc3a7652adfe6f21a038708b8a6f10b28c3"
+  },
+  "libero_object_swap_1_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_1_4/arm-6/attempt-0001/cell",
+    "run_id": "f196cf89-7453-4a18-a3a2-b66e38188b16",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 12,
+    "snapshot_sha256": "fc3e0eeb896814f55c1e75a96f8bffc3a7652adfe6f21a038708b8a6f10b28c3"
+  },
+  "libero_object_task_2_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_2_4/arm-6/attempt-0001/cell",
+    "run_id": "46875d57-e767-495f-8cd5-d63f428a0f5d",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 13,
+    "snapshot_sha256": "48ad1e2e6e49e148eec64da4db774eaf42f99e21623176d8c9b1bf2d2be74c1a"
+  },
+  "libero_object_swap_2_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_2_4/arm-6/attempt-0001/cell",
+    "run_id": "7822e764-464c-42d7-babc-db4cd38dd701",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 13,
+    "snapshot_sha256": "48ad1e2e6e49e148eec64da4db774eaf42f99e21623176d8c9b1bf2d2be74c1a"
+  },
+  "libero_object_task_3_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_3_4/arm-6/attempt-0001/cell",
+    "run_id": "7cd065c2-61c7-4c95-ba7a-abf80d06912a",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 14,
+    "snapshot_sha256": "da151a475cd42ee6bda482e7146abb4750d1305e10939565f1d9ee26ca6a359b"
+  },
+  "libero_object_swap_3_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_3_4/arm-6/attempt-0001/cell",
+    "run_id": "1aa89f42-5f99-416e-a04d-9ce59536a0fe",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 14,
+    "snapshot_sha256": "da151a475cd42ee6bda482e7146abb4750d1305e10939565f1d9ee26ca6a359b"
+  },
+  "libero_object_task_4_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_4_4/arm-6/attempt-0001/cell",
+    "run_id": "734f7dd4-2535-4023-8e89-9ede7f466199",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 15,
+    "snapshot_sha256": "03f064bbad65639aecbf14785ff82c100967ceb05282090c0036108fec9bf007"
+  },
+  "libero_object_swap_4_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_4_4/arm-6/attempt-0001/cell",
+    "run_id": "d61b50a2-5fd6-40ed-903d-7e38a809342c",
+    "gpu": {
+      "uuid": "GPU-6d4c0ab9-4326-4dbb-c7b8-7f112f29ab68",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 15,
+    "snapshot_sha256": "03f064bbad65639aecbf14785ff82c100967ceb05282090c0036108fec9bf007"
+  },
+  "libero_object_task_5_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_5_4/arm-6/attempt-0001/cell",
+    "run_id": "53cc2fc3-e213-48d3-ae9a-5e3f9cc38f20",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 16,
+    "snapshot_sha256": "9ccb154112c640dcac0a17ac7d65a68ce27758b9f955765248178dadbe150ab7"
+  },
+  "libero_object_swap_5_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_5_4/arm-6/attempt-0001/cell",
+    "run_id": "b9d91db1-b6e8-4f86-b189-51413911624e",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 16,
+    "snapshot_sha256": "9ccb154112c640dcac0a17ac7d65a68ce27758b9f955765248178dadbe150ab7"
+  },
+  "libero_object_task_6_4/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "infrastructure_attempts_exhausted",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_6_4/arm-6/attempt-0002/cell",
+    "attempts": 2,
+    "verified": false,
+    "wave": 17,
+    "snapshot_sha256": "8e02450eed5bdccfd728e783b071b10d03abbc638ee7f2f3bb3b9fd23628083c"
+  },
+  "libero_object_swap_6_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_6_4/arm-6/attempt-0001/cell",
+    "run_id": "36198a0a-fd2e-46f1-bda4-aba6fea8621d",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 17,
+    "snapshot_sha256": "8e02450eed5bdccfd728e783b071b10d03abbc638ee7f2f3bb3b9fd23628083c"
+  },
+  "libero_object_task_7_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_7_4/arm-6/attempt-0001/cell",
+    "run_id": "91807434-d5af-4f18-9f6b-61b04388d4ed",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 18,
+    "snapshot_sha256": "3ec25404b1236d5d5d54750eb0160db1f7be8497cfcbad70b8661e83d1bc4710"
+  },
+  "libero_object_swap_7_4/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_7_4/arm-6/attempt-0001/cell",
+    "run_id": "92de4c58-efc6-4761-a1ad-46bf2d51f5d3",
+    "gpu": {
+      "uuid": "GPU-6d4c0ab9-4326-4dbb-c7b8-7f112f29ab68",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 18,
+    "snapshot_sha256": "3ec25404b1236d5d5d54750eb0160db1f7be8497cfcbad70b8661e83d1bc4710"
+  },
+  "libero_object_task_8_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_8_4/arm-6/attempt-0001/cell",
+    "run_id": "aba8a46c-039d-4682-87af-9cfeb4b68456",
+    "gpu": {
+      "uuid": "GPU-6d4c0ab9-4326-4dbb-c7b8-7f112f29ab68",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 19,
+    "snapshot_sha256": "8c0d3b137c4f8b991c611f0045543a9ec813dde01f1c81108b52c6c9c40e0c7a"
+  },
+  "libero_object_swap_8_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_8_4/arm-6/attempt-0001/cell",
+    "run_id": "f97afb33-fdaf-4db7-8ae3-17426622ee38",
+    "gpu": {
+      "uuid": "GPU-23220d93-38a7-7638-c699-e9c1c4690722",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 19,
+    "snapshot_sha256": "8c0d3b137c4f8b991c611f0045543a9ec813dde01f1c81108b52c6c9c40e0c7a"
+  },
+  "libero_object_task_9_4/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_9_4/arm-6/attempt-0001/cell",
+    "run_id": "a2599c55-eb4a-44b0-b053-0049aaa29fce",
+    "gpu": {
+      "uuid": "GPU-6d4c0ab9-4326-4dbb-c7b8-7f112f29ab68",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 20,
+    "snapshot_sha256": "792612598d168857647f41880e06da3ad2ca06f19766880c7ee1ac3f2eec7a80"
+  },
+  "libero_object_swap_9_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_9_4/arm-6/attempt-0001/cell",
+    "run_id": "adda699f-7551-4570-9f94-64ab9e4c5f7b",
+    "gpu": {
+      "uuid": "GPU-23220d93-38a7-7638-c699-e9c1c4690722",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 20,
+    "snapshot_sha256": "792612598d168857647f41880e06da3ad2ca06f19766880c7ee1ac3f2eec7a80"
+  },
+  "libero_object_task_0_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_0_5/arm-6/attempt-0001/cell",
+    "run_id": "00e8417e-4aca-4009-a408-d4cbc9e7c926",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 21,
+    "snapshot_sha256": "40ac46624c12f565a258eef50aa6df0e75e626969b66da62e0364e7cbdfb0442"
+  },
+  "libero_object_swap_0_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_0_5/arm-6/attempt-0001/cell",
+    "run_id": "f847ac56-3cbe-4ac6-be55-da072f3c5b22",
+    "gpu": {
+      "uuid": "GPU-6d4c0ab9-4326-4dbb-c7b8-7f112f29ab68",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 21,
+    "snapshot_sha256": "40ac46624c12f565a258eef50aa6df0e75e626969b66da62e0364e7cbdfb0442"
+  },
+  "libero_object_task_1_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_1_5/arm-6/attempt-0001/cell",
+    "run_id": "61f6801d-5bac-4fe2-83ae-3c112b8a18ef",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 22,
+    "snapshot_sha256": "f004f5436b5073d12e93704ce2aa39cc1e061fcffb37859099d94e188e6f15f9"
+  },
+  "libero_object_swap_1_5/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_1_5/arm-6/attempt-0001/cell",
+    "run_id": "7ef3a3c7-ae2b-408e-8742-2b72f7a173ff",
+    "gpu": {
+      "uuid": "GPU-23220d93-38a7-7638-c699-e9c1c4690722",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 22,
+    "snapshot_sha256": "f004f5436b5073d12e93704ce2aa39cc1e061fcffb37859099d94e188e6f15f9"
+  },
+  "libero_object_task_2_5/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_2_5/arm-6/attempt-0001/cell",
+    "run_id": "0bb968b7-4c28-474c-911f-cc36135f257f",
+    "gpu": {
+      "uuid": "GPU-23220d93-38a7-7638-c699-e9c1c4690722",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 23,
+    "snapshot_sha256": "18f979e81452ce8338ef120df484c4ab12df162ab89370075fcc3f935e7dc1f8"
+  },
+  "libero_object_swap_2_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_2_5/arm-6/attempt-0001/cell",
+    "run_id": "c5fac229-17fc-4f93-9ac3-1aaea43b328d",
+    "gpu": {
+      "uuid": "GPU-4b1e3505-03ab-fa25-ac27-0b5eed35341a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 23,
+    "snapshot_sha256": "18f979e81452ce8338ef120df484c4ab12df162ab89370075fcc3f935e7dc1f8"
+  },
+  "libero_object_task_3_5/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_3_5/arm-6/attempt-0001/cell",
+    "run_id": "b3140eb4-83f8-4c09-a385-df33dbca141e",
+    "gpu": {
+      "uuid": "GPU-23220d93-38a7-7638-c699-e9c1c4690722",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 24,
+    "snapshot_sha256": "7f63de821e16eec89bad15d1a143c0c614d241ba4f5460b952fa9eae5c807eac"
+  },
+  "libero_object_swap_3_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_3_5/arm-6/attempt-0001/cell",
+    "run_id": "6a252e3f-56d0-4343-b553-5d597536d788",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 24,
+    "snapshot_sha256": "7f63de821e16eec89bad15d1a143c0c614d241ba4f5460b952fa9eae5c807eac"
+  },
+  "libero_object_task_4_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_4_5/arm-6/attempt-0001/cell",
+    "run_id": "ecbae672-18e5-480b-a006-09d67b28afad",
+    "gpu": {
+      "uuid": "GPU-23220d93-38a7-7638-c699-e9c1c4690722",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 25,
+    "snapshot_sha256": "770dda071e6619ce0244a8dfc583834a6006959c94dc36cd09ef5f345cc4b912"
+  },
+  "libero_object_swap_4_5/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_4_5/arm-6/attempt-0001/cell",
+    "run_id": "834a4025-6f39-4aaf-b865-2603b8eeed3a",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 25,
+    "snapshot_sha256": "770dda071e6619ce0244a8dfc583834a6006959c94dc36cd09ef5f345cc4b912"
+  },
+  "libero_object_task_5_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_5_5/arm-6/attempt-0001/cell",
+    "run_id": "eaab6189-e5cb-47c5-b4d4-2ad53cd118e4",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 26,
+    "snapshot_sha256": "250c76aafadfaa9d5b45885b2210bee2c9b18220c6588643ba9b2b26f1fdc865"
+  },
+  "libero_object_swap_5_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_5_5/arm-6/attempt-0001/cell",
+    "run_id": "f591c67d-ca3b-4b53-906d-82021ea73708",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 26,
+    "snapshot_sha256": "250c76aafadfaa9d5b45885b2210bee2c9b18220c6588643ba9b2b26f1fdc865"
+  },
+  "libero_object_task_6_5/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_6_5/arm-6/attempt-0001/cell",
+    "run_id": "2c058db6-12eb-4c59-9459-1f92f9c86f04",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 27,
+    "snapshot_sha256": "0172c23291e7e51a43f700b13aa2e81e81cd1d1c109d63158047d9c634905ac4"
+  },
+  "libero_object_swap_6_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_6_5/arm-6/attempt-0001/cell",
+    "run_id": "372bc8b0-3ec9-48e0-a1c9-1ebd55afaf47",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 27,
+    "snapshot_sha256": "0172c23291e7e51a43f700b13aa2e81e81cd1d1c109d63158047d9c634905ac4"
+  },
+  "libero_object_task_7_5/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_7_5/arm-6/attempt-0001/cell",
+    "run_id": "ed369a67-5d4f-46fd-aff1-941833424f84",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 28,
+    "snapshot_sha256": "6d01732bc799b29063cd1cb4671875e4fc8cc9506b3189485bc157384732913b"
+  },
+  "libero_object_swap_7_5/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_7_5/arm-6/attempt-0001/cell",
+    "run_id": "7538ca40-e850-406e-99f3-87e1abd4df2a",
+    "gpu": {
+      "uuid": "GPU-516068c7-9ebe-bd68-e6ec-002fc63ac742",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 28,
+    "snapshot_sha256": "6d01732bc799b29063cd1cb4671875e4fc8cc9506b3189485bc157384732913b"
+  },
+  "libero_object_task_8_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_8_5/arm-6/attempt-0001/cell",
+    "run_id": "9cee563a-48d9-478e-8bec-690b0d3588e4",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 29,
+    "snapshot_sha256": "6d01732bc799b29063cd1cb4671875e4fc8cc9506b3189485bc157384732913b"
+  },
+  "libero_object_swap_8_5/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_8_5/arm-6/attempt-0001/cell",
+    "run_id": "f87f245e-020f-421f-accb-fa110282e1de",
+    "gpu": {
+      "uuid": "GPU-516068c7-9ebe-bd68-e6ec-002fc63ac742",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 29,
+    "snapshot_sha256": "6d01732bc799b29063cd1cb4671875e4fc8cc9506b3189485bc157384732913b"
+  },
+  "libero_object_task_9_5/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_9_5/arm-6/attempt-0001/cell",
+    "run_id": "cd4b498e-3bcc-4605-bae2-53ba0f9da146",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 30,
+    "snapshot_sha256": "9402fe969983b93ebcf3961fb9b8e849ef6d216708ba1d912bd1dbae75970c18"
+  },
+  "libero_object_swap_9_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_9_5/arm-6/attempt-0001/cell",
+    "run_id": "4c5d6b31-2079-435d-b6c2-cc6672de9c39",
+    "gpu": {
+      "uuid": "GPU-516068c7-9ebe-bd68-e6ec-002fc63ac742",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 30,
+    "snapshot_sha256": "9402fe969983b93ebcf3961fb9b8e849ef6d216708ba1d912bd1dbae75970c18"
+  },
+  "libero_object_task_0_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_0_6/arm-6/attempt-0001/cell",
+    "run_id": "d2c4c7bb-d5d1-4dde-8a88-af851f5ecba2",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 31,
+    "snapshot_sha256": "cf5d9a650ca78ef7e4bfd8da90c49e5fcf7690e4a5b03532cb3e99754f028281"
+  },
+  "libero_object_swap_0_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_0_6/arm-6/attempt-0001/cell",
+    "run_id": "0908d915-17d4-427e-8090-e6dc4a2aa6e7",
+    "gpu": {
+      "uuid": "GPU-516068c7-9ebe-bd68-e6ec-002fc63ac742",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 31,
+    "snapshot_sha256": "cf5d9a650ca78ef7e4bfd8da90c49e5fcf7690e4a5b03532cb3e99754f028281"
+  },
+  "libero_object_task_1_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_1_6/arm-6/attempt-0001/cell",
+    "run_id": "2114cdac-3e35-402d-9cba-6ecbcc4e717c",
+    "gpu": {
+      "uuid": "GPU-6d4c0ab9-4326-4dbb-c7b8-7f112f29ab68",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 32,
+    "snapshot_sha256": "d03378363f7c55a1c96af0c4a9c344283daef8be3066f59edac46c442efabe8a"
+  },
+  "libero_object_swap_1_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_1_6/arm-6/attempt-0001/cell",
+    "run_id": "0558ab7d-f538-445d-9089-12bb1330d794",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 32,
+    "snapshot_sha256": "d03378363f7c55a1c96af0c4a9c344283daef8be3066f59edac46c442efabe8a"
+  },
+  "libero_object_task_2_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_2_6/arm-6/attempt-0001/cell",
+    "run_id": "734c7a36-05bd-48da-829e-b203ec2188e6",
+    "gpu": {
+      "uuid": "GPU-6d4c0ab9-4326-4dbb-c7b8-7f112f29ab68",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 33,
+    "snapshot_sha256": "c3e566baee3cc77e98403e1baf7eafcec26995de20daeac797a901ff8daa96d1"
+  },
+  "libero_object_swap_2_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_2_6/arm-6/attempt-0001/cell",
+    "run_id": "6ed2c4b5-1b05-4fd9-a5ba-32ddf557141b",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 33,
+    "snapshot_sha256": "c3e566baee3cc77e98403e1baf7eafcec26995de20daeac797a901ff8daa96d1"
+  },
+  "libero_object_task_3_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_3_6/arm-6/attempt-0001/cell",
+    "run_id": "95506399-1802-4a4c-a8b1-374c76c82f32",
+    "gpu": {
+      "uuid": "GPU-6d4c0ab9-4326-4dbb-c7b8-7f112f29ab68",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 34,
+    "snapshot_sha256": "d922f19d8ca24961aac60c777fe2faf63f242c04e149e65c745a2599cb666e58"
+  },
+  "libero_object_swap_3_6/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_3_6/arm-6/attempt-0001/cell",
+    "run_id": "5ef0779f-12e3-4812-a51f-75499e6bb521",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 34,
+    "snapshot_sha256": "d922f19d8ca24961aac60c777fe2faf63f242c04e149e65c745a2599cb666e58"
+  },
+  "libero_object_task_4_6/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_4_6/arm-6/attempt-0002/cell",
+    "run_id": "67b7ff36-8938-4053-a9a9-c8fb2fb59b8e",
+    "gpu": {
+      "uuid": "GPU-6d4c0ab9-4326-4dbb-c7b8-7f112f29ab68",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 35,
+    "snapshot_sha256": "445745797ea0acbd960c66433ad5fd014aa43789194de22334e5d44cae89d2a5"
+  },
+  "libero_object_swap_4_6/arm-6": {
+    "verdict": "failure",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_4_6/arm-6/attempt-0002/cell",
+    "run_id": "c5acde64-8871-4e96-8dad-a0d5b44d2181",
+    "gpu": {
+      "uuid": "GPU-4b1e3505-03ab-fa25-ac27-0b5eed35341a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 35,
+    "snapshot_sha256": "445745797ea0acbd960c66433ad5fd014aa43789194de22334e5d44cae89d2a5"
+  },
+  "libero_object_task_5_6/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "infrastructure_attempts_exhausted",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_5_6/arm-6/attempt-0002/cell",
+    "attempts": 2,
+    "verified": false,
+    "wave": 36,
+    "snapshot_sha256": "7dbb1908ce07befb8978718d658e5424e44ccf0467a8d656b550aa1c0f237d38"
+  },
+  "libero_object_swap_5_6/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_5_6/arm-6/attempt-0001/cell",
+    "run_id": "9a67239e-f7e5-48bb-ba92-16546ae22a38",
+    "gpu": {
+      "uuid": "GPU-516068c7-9ebe-bd68-e6ec-002fc63ac742",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 36,
+    "snapshot_sha256": "7dbb1908ce07befb8978718d658e5424e44ccf0467a8d656b550aa1c0f237d38"
+  },
+  "libero_object_task_6_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_6_6/arm-6/attempt-0002/cell",
+    "run_id": "c36ce743-bbe1-4985-9423-350bebc9e039",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 37,
+    "snapshot_sha256": "7dbb1908ce07befb8978718d658e5424e44ccf0467a8d656b550aa1c0f237d38"
+  },
+  "libero_object_swap_6_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_6_6/arm-6/attempt-0001/cell",
+    "run_id": "e89630b0-4500-4be9-9d25-c054366fa0cd",
+    "gpu": {
+      "uuid": "GPU-516068c7-9ebe-bd68-e6ec-002fc63ac742",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 37,
+    "snapshot_sha256": "7dbb1908ce07befb8978718d658e5424e44ccf0467a8d656b550aa1c0f237d38"
+  },
+  "libero_object_task_7_6/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_7_6/arm-6/attempt-0001/cell",
+    "run_id": "0c747c44-0791-4c88-b232-3fcef95ab17d",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 38,
+    "snapshot_sha256": "29aeb5634a9888ef7fb67ada8440dc4348a5a2777259db83a61ef7a3c4fce57a"
+  },
+  "libero_object_swap_7_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_7_6/arm-6/attempt-0002/cell",
+    "run_id": "731e9ddf-643d-4882-ac46-bfa92f4e6f64",
+    "gpu": {
+      "uuid": "GPU-516068c7-9ebe-bd68-e6ec-002fc63ac742",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 38,
+    "snapshot_sha256": "29aeb5634a9888ef7fb67ada8440dc4348a5a2777259db83a61ef7a3c4fce57a"
+  },
+  "libero_object_task_8_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_8_6/arm-6/attempt-0001/cell",
+    "run_id": "771c7ddf-beb8-4f5c-898e-3c3ec0fbede7",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 39,
+    "snapshot_sha256": "4350716c20a67882d88aa43f7ebcb5803e90c148b30f26503e4ba4ce56e2c23a"
+  },
+  "libero_object_swap_8_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_8_6/arm-6/attempt-0002/cell",
+    "run_id": "ea05da9d-6648-43a0-8bf6-fc1d8816f094",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 39,
+    "snapshot_sha256": "4350716c20a67882d88aa43f7ebcb5803e90c148b30f26503e4ba4ce56e2c23a"
+  },
+  "libero_object_task_9_6/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_9_6/arm-6/attempt-0001/cell",
+    "run_id": "8baaf2da-e62a-4578-8635-8694b6b85715",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 40,
+    "snapshot_sha256": "78d9cd1d9c56a0d6e8031a576acc567a8a1d1326a6c41ddf86e42add09327a04"
+  },
+  "libero_object_swap_9_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_9_6/arm-6/attempt-0001/cell",
+    "run_id": "c67ad0d6-5d51-4910-a1d9-6bf2d1f3ad43",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 40,
+    "snapshot_sha256": "78d9cd1d9c56a0d6e8031a576acc567a8a1d1326a6c41ddf86e42add09327a04"
+  },
+  "libero_object_task_0_7/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "infrastructure_attempts_exhausted",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_0_7/arm-6/attempt-0002/cell",
+    "attempts": 2,
+    "verified": false,
+    "wave": 41,
+    "snapshot_sha256": "3322dab89d511ad7d594b30f6a5d64de4a5bcf107cbdb0d7ba8dffe3813e9896"
+  },
+  "libero_object_swap_0_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_0_7/arm-6/attempt-0002/cell",
+    "run_id": "4f1fa67b-43d0-4fc2-803b-990b5dd3cbad",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 41,
+    "snapshot_sha256": "3322dab89d511ad7d594b30f6a5d64de4a5bcf107cbdb0d7ba8dffe3813e9896"
+  },
+  "libero_object_task_1_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_1_7/arm-6/attempt-0001/cell",
+    "run_id": "c5d7ccae-d5b6-42f4-858f-1b049b7d1a9c",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 42,
+    "snapshot_sha256": "81b277a1a9052669a288695ea935f84a2cc87a4637eb3cb03797b48adf8f23e3"
+  },
+  "libero_object_swap_1_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_1_7/arm-6/attempt-0001/cell",
+    "run_id": "cfe35b5d-a471-4009-a431-0a6fd7df8519",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 42,
+    "snapshot_sha256": "81b277a1a9052669a288695ea935f84a2cc87a4637eb3cb03797b48adf8f23e3"
+  },
+  "libero_object_task_2_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_2_7/arm-6/attempt-0001/cell",
+    "run_id": "6281b118-ea2c-47a0-a896-c8dcd0b66bd8",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 43,
+    "snapshot_sha256": "6ac68b0b20f0d651d664f5ad89b2cded75c455aa40d33fca6b458b485be649eb"
+  },
+  "libero_object_swap_2_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_2_7/arm-6/attempt-0001/cell",
+    "run_id": "8bfceb82-8fd4-4c72-9396-22e4ef021dbd",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 43,
+    "snapshot_sha256": "6ac68b0b20f0d651d664f5ad89b2cded75c455aa40d33fca6b458b485be649eb"
+  },
+  "libero_object_task_3_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_3_7/arm-6/attempt-0001/cell",
+    "run_id": "d00143df-4d32-4fe1-9402-7a711986dde4",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 44,
+    "snapshot_sha256": "691a6abdb947e9c95c08dd1bec6e6f23551aca91ae9d461b9145a1e33b308b92"
+  },
+  "libero_object_swap_3_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_3_7/arm-6/attempt-0001/cell",
+    "run_id": "048f9224-ec7a-4e8a-a417-d28dbe42b7e0",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 44,
+    "snapshot_sha256": "691a6abdb947e9c95c08dd1bec6e6f23551aca91ae9d461b9145a1e33b308b92"
+  },
+  "libero_object_task_4_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_4_7/arm-6/attempt-0001/cell",
+    "run_id": "dde47a73-a8d7-4a09-a5ec-9d94feda2e74",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 45,
+    "snapshot_sha256": "983594d5e2c948892b2eefa49172c879be4086605da7633bde223b08317b0393"
+  },
+  "libero_object_swap_4_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_4_7/arm-6/attempt-0001/cell",
+    "run_id": "ff7afdbe-86ae-4774-8efb-003b2ee9048f",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 45,
+    "snapshot_sha256": "983594d5e2c948892b2eefa49172c879be4086605da7633bde223b08317b0393"
+  },
+  "libero_object_task_5_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_5_7/arm-6/attempt-0002/cell",
+    "run_id": "2abe291c-f5d1-49ab-b834-bca9c3045235",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 46,
+    "snapshot_sha256": "1485716799a18c6a89f58267720ead1f2f252204e157b5440ef0146193037061"
+  },
+  "libero_object_swap_5_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_5_7/arm-6/attempt-0001/cell",
+    "run_id": "1dff7583-6d1b-4065-aa5e-ddac7c81b238",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 46,
+    "snapshot_sha256": "1485716799a18c6a89f58267720ead1f2f252204e157b5440ef0146193037061"
+  },
+  "libero_object_task_6_7/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "infrastructure_attempts_exhausted",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_6_7/arm-6/attempt-0004/cell",
+    "attempts": 2,
+    "verified": false,
+    "wave": 47,
+    "snapshot_sha256": "106f7543588c82f9b3859ada7f29f09af62bb5f286fbce3af23d9d0660505b3d"
+  },
+  "libero_object_swap_6_7/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "infrastructure_attempts_exhausted",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_6_7/arm-6/attempt-0002/cell",
+    "attempts": 2,
+    "verified": false,
+    "wave": 47,
+    "snapshot_sha256": "106f7543588c82f9b3859ada7f29f09af62bb5f286fbce3af23d9d0660505b3d"
+  },
+  "libero_object_task_7_7/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "infrastructure_attempts_exhausted",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_7_7/arm-6/attempt-0002/cell",
+    "attempts": 2,
+    "verified": false,
+    "wave": 48,
+    "snapshot_sha256": "106f7543588c82f9b3859ada7f29f09af62bb5f286fbce3af23d9d0660505b3d"
+  },
+  "libero_object_swap_7_7/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_7_7/arm-6/attempt-0001/cell",
+    "run_id": "218c0dd9-0093-480f-be88-822ca15b884f",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 48,
+    "snapshot_sha256": "106f7543588c82f9b3859ada7f29f09af62bb5f286fbce3af23d9d0660505b3d"
+  },
+  "libero_object_task_8_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_8_7/arm-6/attempt-0001/cell",
+    "run_id": "373f18c6-b72c-4a3d-9fbc-8bb0b3794949",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 49,
+    "snapshot_sha256": "106f7543588c82f9b3859ada7f29f09af62bb5f286fbce3af23d9d0660505b3d"
+  },
+  "libero_object_swap_8_7/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_8_7/arm-6/attempt-0002/cell",
+    "run_id": "38e12d72-11b2-4151-a0f9-692835a4c221",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 49,
+    "snapshot_sha256": "106f7543588c82f9b3859ada7f29f09af62bb5f286fbce3af23d9d0660505b3d"
+  },
+  "libero_object_swap_9_7/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "infrastructure_attempts_exhausted",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_9_7/arm-6/attempt-0002/cell",
+    "attempts": 2,
+    "verified": false,
+    "wave": 50,
+    "snapshot_sha256": "cf1b1d2e8ab96fb9cd8973e19e858c5466456c3ced99fae70d8ae89b40063422"
+  },
+  "libero_object_task_9_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_9_7/arm-6/attempt-0001/cell",
+    "run_id": "8a6d95c2-e4f4-44d3-9f22-d8975ce573c7",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 50,
+    "snapshot_sha256": "cf1b1d2e8ab96fb9cd8973e19e858c5466456c3ced99fae70d8ae89b40063422"
+  },
+  "libero_object_object_0_3/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "infrastructure_attempts_exhausted",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_0_3/arm-6/attempt-0002/cell",
+    "attempts": 2,
+    "verified": false,
+    "wave": 51,
+    "snapshot_sha256": "812758ce91ebe02a22f88aa5b423fdf455c6ca7f2ea155b75af2514a4c045b4a"
+  },
+  "libero_object_lan_0_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_0_3/arm-6/attempt-0001/cell",
+    "run_id": "41f82d6e-988b-49eb-afdc-35725fc3eb57",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 51,
+    "snapshot_sha256": "812758ce91ebe02a22f88aa5b423fdf455c6ca7f2ea155b75af2514a4c045b4a"
+  },
+  "libero_object_lan_1_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_1_3/arm-6/attempt-0001/cell",
+    "run_id": "45d09f04-e61c-4270-b2ae-7dc61fa14317",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 52,
+    "snapshot_sha256": "f6e0b92bcb53911399cc6ddc07ac7a7954f6ab4e31769d244feda1eb7c45dc13"
+  },
+  "libero_object_object_1_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_1_3/arm-6/attempt-0002/cell",
+    "run_id": "0038fab5-08db-4ca1-9938-2c6eeb9f740a",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 52,
+    "snapshot_sha256": "f6e0b92bcb53911399cc6ddc07ac7a7954f6ab4e31769d244feda1eb7c45dc13"
+  },
+  "libero_object_lan_2_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_2_3/arm-6/attempt-0001/cell",
+    "run_id": "269c291a-527d-41cb-8f53-578dcd0c55bd",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 53,
+    "snapshot_sha256": "1c18deaea487ca86aaec1f3f966a93a227e405a09790f0afddf656010983fca7"
+  },
+  "libero_object_object_2_3/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "infrastructure_attempts_exhausted",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_2_3/arm-6/attempt-0002/cell",
+    "attempts": 2,
+    "verified": false,
+    "wave": 53,
+    "snapshot_sha256": "1c18deaea487ca86aaec1f3f966a93a227e405a09790f0afddf656010983fca7"
+  },
+  "libero_object_lan_3_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_3_3/arm-6/attempt-0001/cell",
+    "run_id": "22f2a048-89fd-491e-b839-2c82fa827604",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 54,
+    "snapshot_sha256": "7161b95adaa60f9ed61c5b48f68931e028bf756655209f3734274275c9d29490"
+  },
+  "libero_object_object_3_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_3_3/arm-6/attempt-0001/cell",
+    "run_id": "6c2a5c37-d842-4bd0-9768-41b0270965e2",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 54,
+    "snapshot_sha256": "7161b95adaa60f9ed61c5b48f68931e028bf756655209f3734274275c9d29490"
+  },
+  "libero_object_lan_4_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_4_3/arm-6/attempt-0001/cell",
+    "run_id": "d68893a2-16d1-4367-89ce-ce0d89bf7af5",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 55,
+    "snapshot_sha256": "292d2a683ad94811db266556005a9b7781af1cd837588f92fc470208c2dde8d0"
+  },
+  "libero_object_object_4_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_4_3/arm-6/attempt-0001/cell",
+    "run_id": "63e715c0-8570-4a77-a51b-da492c13d96c",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 55,
+    "snapshot_sha256": "292d2a683ad94811db266556005a9b7781af1cd837588f92fc470208c2dde8d0"
+  },
+  "libero_object_object_5_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_5_3/arm-6/attempt-0002/cell",
+    "run_id": "6f9d0e4e-caf2-4c57-b743-787e205649bd",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 56,
+    "snapshot_sha256": "afa402fc8aa2a023e6c92fab2c5a6926c70e3de701f8331505741729fb274754"
+  },
+  "libero_object_lan_5_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_5_3/arm-6/attempt-0001/cell",
+    "run_id": "621b54bd-bb78-49e0-8b8b-dbb9212f5625",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 56,
+    "snapshot_sha256": "afa402fc8aa2a023e6c92fab2c5a6926c70e3de701f8331505741729fb274754"
+  },
+  "libero_object_lan_6_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_6_3/arm-6/attempt-0001/cell",
+    "run_id": "474cf868-2938-429c-9bce-bc717f64f3f5",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 57,
+    "snapshot_sha256": "ce26b38f2d3b47a5926f40c3567a9e5e8771ac4738d550d78be47cbcb8daec70"
+  },
+  "libero_object_object_6_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_6_3/arm-6/attempt-0001/cell",
+    "run_id": "8866924c-4faf-46f9-8ef8-9fdd725481c8",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 57,
+    "snapshot_sha256": "ce26b38f2d3b47a5926f40c3567a9e5e8771ac4738d550d78be47cbcb8daec70"
+  },
+  "libero_object_lan_7_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_7_3/arm-6/attempt-0002/cell",
+    "run_id": "e738fdaa-e677-41fa-9051-9ec0c7867e50",
+    "gpu": {
+      "uuid": "GPU-516068c7-9ebe-bd68-e6ec-002fc63ac742",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 58,
+    "snapshot_sha256": "ff98deb91948b9c9be08020c660da0871dd4c58ed57bd804d0d316f42885807b"
+  },
+  "libero_object_object_7_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_7_3/arm-6/attempt-0001/cell",
+    "run_id": "34f75261-eb7a-41e0-b527-9905d150c0c2",
+    "gpu": {
+      "uuid": "GPU-516068c7-9ebe-bd68-e6ec-002fc63ac742",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 58,
+    "snapshot_sha256": "ff98deb91948b9c9be08020c660da0871dd4c58ed57bd804d0d316f42885807b"
+  },
+  "libero_object_lan_8_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_8_3/arm-6/attempt-0002/cell",
+    "run_id": "8e42beeb-ff84-4912-9d14-f7843bf00930",
+    "gpu": {
+      "uuid": "GPU-516068c7-9ebe-bd68-e6ec-002fc63ac742",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 59,
+    "snapshot_sha256": "43b89cfb7523352dc3e473136b4cb867945a6a807a782971540c6b0d0a9f41d5"
+  },
+  "libero_object_object_8_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_8_3/arm-6/attempt-0002/cell",
+    "run_id": "02c8fa12-60f9-4eba-972a-7665d9b49f6d",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 59,
+    "snapshot_sha256": "43b89cfb7523352dc3e473136b4cb867945a6a807a782971540c6b0d0a9f41d5"
+  },
+  "libero_object_lan_9_3/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_9_3/arm-6/attempt-0001/cell",
+    "run_id": "9c3e65a5-5f95-4b15-8ee5-aa3255a91993",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 60,
+    "snapshot_sha256": "7cb36140076dd33080c4391f5baab27432d9048c6ddc443219ef14cfa565aba7"
+  },
+  "libero_object_object_9_3/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_9_3/arm-6/attempt-0001/cell",
+    "run_id": "907f242c-c2c0-476f-bf26-4e777791e155",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 60,
+    "snapshot_sha256": "7cb36140076dd33080c4391f5baab27432d9048c6ddc443219ef14cfa565aba7"
+  },
+  "libero_object_lan_0_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_0_4/arm-6/attempt-0001/cell",
+    "run_id": "6ffbb594-cd3f-427e-bd62-4f9546c8c89f",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 61,
+    "snapshot_sha256": "ba9e506524b812a16303d440af75065c7e4caac644570746bef01435de8ae64d"
+  },
+  "libero_object_object_0_4/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_0_4/arm-6/attempt-0001/cell",
+    "run_id": "24bb0991-81c6-49ad-bd0c-0352e41eedcb",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 61,
+    "snapshot_sha256": "ba9e506524b812a16303d440af75065c7e4caac644570746bef01435de8ae64d"
+  },
+  "libero_object_object_1_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_1_4/arm-6/attempt-0002/cell",
+    "run_id": "55b35bb6-a652-44f8-8c33-32a3ad8ecdbf",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 62,
+    "snapshot_sha256": "a48d2020e3221a96f615f39350bd3c544fd747dacc6ba077940c9a01b9d0c81c"
+  },
+  "libero_object_lan_1_4/arm-6": {
+    "verdict": "failure",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_1_4/arm-6/attempt-0001/cell",
+    "run_id": "2c667ea3-866b-43db-a1a1-20363321c43a",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 62,
+    "snapshot_sha256": "a48d2020e3221a96f615f39350bd3c544fd747dacc6ba077940c9a01b9d0c81c"
+  },
+  "libero_object_lan_2_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_2_4/arm-6/attempt-0001/cell",
+    "run_id": "02c8d435-0a35-43d6-af31-bb73ba6d7671",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 63,
+    "snapshot_sha256": "6d8ce25c78902153e44ea84e96d079c6140e5662a52d8961812638d4d82224f1"
+  },
+  "libero_object_object_2_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_2_4/arm-6/attempt-0001/cell",
+    "run_id": "41f9ba00-855e-421f-8250-45327b7e5275",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 63,
+    "snapshot_sha256": "6d8ce25c78902153e44ea84e96d079c6140e5662a52d8961812638d4d82224f1"
+  },
+  "libero_object_lan_3_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_3_4/arm-6/attempt-0001/cell",
+    "run_id": "ff5280cc-9f0b-42fa-b05b-33e5c892319f",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 64,
+    "snapshot_sha256": "f88fe0bd11729a898f91962274090a7534d065e316644122fe6b0ad9e1807299"
+  },
+  "libero_object_object_3_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_3_4/arm-6/attempt-0001/cell",
+    "run_id": "9480d932-6675-4505-aee7-c99d179f2789",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 64,
+    "snapshot_sha256": "f88fe0bd11729a898f91962274090a7534d065e316644122fe6b0ad9e1807299"
+  },
+  "libero_object_object_4_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_4_4/arm-6/attempt-0001/cell",
+    "run_id": "33503227-e864-4a43-990b-cd2e3e3ed5bc",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 65,
+    "snapshot_sha256": "54ef7e8b819168fd3d4bfa668948ace1fafbba10c6676a4585765ce8bff779d0"
+  },
+  "libero_object_lan_4_4/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_4_4/arm-6/attempt-0001/cell",
+    "run_id": "c0f3c579-bd5d-4a54-9970-ff746671d5b3",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 65,
+    "snapshot_sha256": "54ef7e8b819168fd3d4bfa668948ace1fafbba10c6676a4585765ce8bff779d0"
+  },
+  "libero_object_lan_5_4/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_5_4/arm-6/attempt-0001/cell",
+    "run_id": "3d9353ec-8281-4a53-b022-958473fe2639",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 66,
+    "snapshot_sha256": "833f4fcd8614cd08d6161f3a26dc5ca49b1f990f59398c6bd3931819841b17cd"
+  },
+  "libero_object_object_5_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_5_4/arm-6/attempt-0001/cell",
+    "run_id": "3fddda2b-0f91-48cc-85a4-014c4ab2e599",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 66,
+    "snapshot_sha256": "833f4fcd8614cd08d6161f3a26dc5ca49b1f990f59398c6bd3931819841b17cd"
+  },
+  "libero_object_lan_6_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_6_4/arm-6/attempt-0001/cell",
+    "run_id": "a584c6d2-c37a-4600-bc2b-6c8103abd5c0",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 67,
+    "snapshot_sha256": "42401edb0952453561cde229529f56083b7c2afd998cb406bccce034854e4c7c"
+  },
+  "libero_object_object_6_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_6_4/arm-6/attempt-0001/cell",
+    "run_id": "a3d298ac-b775-4418-9eb0-efe03f24c34c",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 67,
+    "snapshot_sha256": "42401edb0952453561cde229529f56083b7c2afd998cb406bccce034854e4c7c"
+  },
+  "libero_object_lan_7_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_7_4/arm-6/attempt-0001/cell",
+    "run_id": "e08f3424-5baf-477d-b45b-b91c6204e680",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 68,
+    "snapshot_sha256": "6ec2a8467449368b7b0e3c77e83762b05fe86c42030ad47bf8cfe83b28cabe3f"
+  },
+  "libero_object_object_7_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_7_4/arm-6/attempt-0002/cell",
+    "run_id": "42390464-12f4-44fc-8df6-dcf93eecbd42",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 68,
+    "snapshot_sha256": "6ec2a8467449368b7b0e3c77e83762b05fe86c42030ad47bf8cfe83b28cabe3f"
+  },
+  "libero_object_lan_8_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_8_4/arm-6/attempt-0001/cell",
+    "run_id": "939944e6-de25-4e60-ad69-8f8eb670e862",
+    "gpu": {
+      "uuid": "GPU-cc2d1809-c1e7-15ca-b48e-5a832227b5f8",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 69,
+    "snapshot_sha256": "216ed15e46427673384ccee807e46164018071b80426e2c5130bb8c2fbe1f423"
+  },
+  "libero_object_object_8_4/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_8_4/arm-6/attempt-0001/cell",
+    "run_id": "1ef2f357-d5e1-4bef-9522-5643084ab5e0",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 69,
+    "snapshot_sha256": "216ed15e46427673384ccee807e46164018071b80426e2c5130bb8c2fbe1f423"
+  },
+  "libero_object_lan_9_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_9_4/arm-6/attempt-0001/cell",
+    "run_id": "e4ee4d72-318f-4fa0-8824-fdd0e8673b0b",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 70,
+    "snapshot_sha256": "a8ab8f188325f67d1517f0858ae24d555deab852dc38dfb78114a344fb01eb69"
+  },
+  "libero_object_object_9_4/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_9_4/arm-6/attempt-0001/cell",
+    "run_id": "bb7a3ea6-f48e-45a3-a3ab-806dd0edba5f",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 70,
+    "snapshot_sha256": "a8ab8f188325f67d1517f0858ae24d555deab852dc38dfb78114a344fb01eb69"
+  },
+  "libero_object_lan_0_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_0_5/arm-6/attempt-0001/cell",
+    "run_id": "c7b51a7a-f89d-4ae6-b7b6-5376ed26b4a5",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 71,
+    "snapshot_sha256": "9a30290982836b3a50b2181a88ca028d5e4a69be08050d876bed4f2021c78f21"
+  },
+  "libero_object_object_0_5/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_0_5/arm-6/attempt-0002/cell",
+    "run_id": "dad4b50f-20a7-4e1d-8a15-7df3721be1b6",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 71,
+    "snapshot_sha256": "9a30290982836b3a50b2181a88ca028d5e4a69be08050d876bed4f2021c78f21"
+  },
+  "libero_object_lan_1_5/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_1_5/arm-6/attempt-0001/cell",
+    "run_id": "ccd033a5-a9e9-49dd-b579-b4fff1f4c731",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 72,
+    "snapshot_sha256": "d390fd232dc846ea21b501569aa41af6608cd0c7901e6b85f319a4d6c8d14af1"
+  },
+  "libero_object_object_1_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_1_5/arm-6/attempt-0001/cell",
+    "run_id": "ce1f1e0e-256f-4d14-920f-d21e1e87faf8",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 72,
+    "snapshot_sha256": "d390fd232dc846ea21b501569aa41af6608cd0c7901e6b85f319a4d6c8d14af1"
+  },
+  "libero_object_object_2_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_2_5/arm-6/attempt-0001/cell",
+    "run_id": "4184c4c8-923d-4a3c-9cc3-19bfbb80612a",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 73,
+    "snapshot_sha256": "b1fb54abab1f926c4c8604b917a456fffe403c8d8a46374146ef74cbe26258e4"
+  },
+  "libero_object_lan_2_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_2_5/arm-6/attempt-0001/cell",
+    "run_id": "6404b381-507c-4d6f-ac26-6be86aa04649",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 73,
+    "snapshot_sha256": "b1fb54abab1f926c4c8604b917a456fffe403c8d8a46374146ef74cbe26258e4"
+  },
+  "libero_object_lan_3_5/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_3_5/arm-6/attempt-0001/cell",
+    "run_id": "cc02bbe6-9d0e-4589-9577-43a5299b71b5",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 74,
+    "snapshot_sha256": "f33536b71b741a236fa160cc895578d3b9b7eb64aeceace767dcd7c9f837d9f9"
+  },
+  "libero_object_object_3_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_3_5/arm-6/attempt-0001/cell",
+    "run_id": "e63918bc-f20b-47e4-ac09-8794637c1407",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 74,
+    "snapshot_sha256": "f33536b71b741a236fa160cc895578d3b9b7eb64aeceace767dcd7c9f837d9f9"
+  },
+  "libero_object_lan_4_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_4_5/arm-6/attempt-0001/cell",
+    "run_id": "8a018013-9523-4ac0-a14f-e204ffe36650",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 75,
+    "snapshot_sha256": "b1c5f27eabdc2b9338d0e3c6e586c32549359a1ea19edf86bef7cbec35fea3ee"
+  },
+  "libero_object_object_4_5/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_4_5/arm-6/attempt-0001/cell",
+    "run_id": "e0d61aeb-6bec-4e69-b774-e41a8713b0c7",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 75,
+    "snapshot_sha256": "b1c5f27eabdc2b9338d0e3c6e586c32549359a1ea19edf86bef7cbec35fea3ee"
+  },
+  "libero_object_lan_5_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_5_5/arm-6/attempt-0001/cell",
+    "run_id": "bf65ce18-b23c-4f95-814f-633eb5d30645",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 76,
+    "snapshot_sha256": "c568ea60b5daf7e13d7369a77b33b8f271e46eea766342e0ef9d673746a72d26"
+  },
+  "libero_object_object_5_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_5_5/arm-6/attempt-0001/cell",
+    "run_id": "55f88388-a22a-4722-9c28-6cd52ce4ea3d",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 76,
+    "snapshot_sha256": "c568ea60b5daf7e13d7369a77b33b8f271e46eea766342e0ef9d673746a72d26"
+  },
+  "libero_object_lan_6_5/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_6_5/arm-6/attempt-0001/cell",
+    "run_id": "0141ebfc-113c-4ec0-9ec7-7c96f9e2693a",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 77,
+    "snapshot_sha256": "c08a1d635c4319cc33cf20379f214e31bc44db288c8736b27d592a3af49e7b9b"
+  },
+  "libero_object_object_6_5/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_6_5/arm-6/attempt-0001/cell",
+    "run_id": "7f45fc2a-1480-4d8c-948a-d4d50c4d9351",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 77,
+    "snapshot_sha256": "c08a1d635c4319cc33cf20379f214e31bc44db288c8736b27d592a3af49e7b9b"
+  },
+  "libero_object_lan_7_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_7_5/arm-6/attempt-0001/cell",
+    "run_id": "949c6587-1eb8-4689-bbe2-e50c28c9b751",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 78,
+    "snapshot_sha256": "c08a1d635c4319cc33cf20379f214e31bc44db288c8736b27d592a3af49e7b9b"
+  },
+  "libero_object_object_7_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_7_5/arm-6/attempt-0001/cell",
+    "run_id": "7783dd30-c713-456d-9e30-3235179faf77",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 78,
+    "snapshot_sha256": "c08a1d635c4319cc33cf20379f214e31bc44db288c8736b27d592a3af49e7b9b"
+  },
+  "libero_object_lan_8_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_8_5/arm-6/attempt-0001/cell",
+    "run_id": "fe031445-7722-42bb-821f-d27245ad3a92",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 79,
+    "snapshot_sha256": "18ff7021ec0d7a11de882f3ed8341776b997ce73a4f1ef4d2399389cf4b75137"
+  },
+  "libero_object_object_8_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_8_5/arm-6/attempt-0002/cell",
+    "run_id": "d939dde2-c6f3-4255-9c06-0d1b3448df9b",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 79,
+    "snapshot_sha256": "18ff7021ec0d7a11de882f3ed8341776b997ce73a4f1ef4d2399389cf4b75137"
+  },
+  "libero_object_lan_9_5/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_9_5/arm-6/attempt-0001/cell",
+    "run_id": "07725c0c-5ede-4215-b738-a7f5b2822d73",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 80,
+    "snapshot_sha256": "c606ae992a3d963bb3de53e6546d98656f6650a2f2f4edd950d93575a9f386ce"
+  },
+  "libero_object_object_9_5/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_9_5/arm-6/attempt-0001/cell",
+    "run_id": "3e631e03-b66e-4248-ab74-024a2b3ab637",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 80,
+    "snapshot_sha256": "c606ae992a3d963bb3de53e6546d98656f6650a2f2f4edd950d93575a9f386ce"
+  },
+  "libero_object_lan_0_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_0_6/arm-6/attempt-0001/cell",
+    "run_id": "d636a106-3dc5-43a4-88ca-39712db97611",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 81,
+    "snapshot_sha256": "848f45630477650098040c0ce2d3ac539d7cd6158d5011eff7c3281745af0d30"
+  },
+  "libero_object_object_0_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_0_6/arm-6/attempt-0001/cell",
+    "run_id": "db2d5f1a-4096-4fa6-b5f9-f2fc2e0d6160",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 81,
+    "snapshot_sha256": "848f45630477650098040c0ce2d3ac539d7cd6158d5011eff7c3281745af0d30"
+  },
+  "libero_object_object_1_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_1_6/arm-6/attempt-0001/cell",
+    "run_id": "ec5f431c-5511-4224-966a-bb1d62bacbf0",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 82,
+    "snapshot_sha256": "3d0d47532f77f88d8cb7a328c71f6048f1a1f9eae347df2e37dd18a083049170"
+  },
+  "libero_object_lan_1_6/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_1_6/arm-6/attempt-0001/cell",
+    "run_id": "792f973c-2117-44ef-a170-c54b00e0e513",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 82,
+    "snapshot_sha256": "3d0d47532f77f88d8cb7a328c71f6048f1a1f9eae347df2e37dd18a083049170"
+  },
+  "libero_object_lan_2_6/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_2_6/arm-6/attempt-0001/cell",
+    "run_id": "2e259c71-116b-4f27-a34e-b01d3363324c",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 83,
+    "snapshot_sha256": "ba4c2ea16ba0d14af43ddf388ee7fd768a9fb795a2dd16943a538fe50b2f9144"
+  },
+  "libero_object_object_2_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_2_6/arm-6/attempt-0001/cell",
+    "run_id": "46952744-9ab7-43eb-bf31-5fa2d45b5fc2",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 83,
+    "snapshot_sha256": "ba4c2ea16ba0d14af43ddf388ee7fd768a9fb795a2dd16943a538fe50b2f9144"
+  },
+  "libero_object_lan_3_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_3_6/arm-6/attempt-0001/cell",
+    "run_id": "73012e20-de48-4088-93b8-abff9f71268c",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 84,
+    "snapshot_sha256": "b205adedf0c956efa3af4b25bfad152008d54436ff3a04c53e6dfa18e8820a37"
+  },
+  "libero_object_object_3_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_3_6/arm-6/attempt-0001/cell",
+    "run_id": "ffced543-c34e-41f1-858e-e72fe1a33c0b",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 84,
+    "snapshot_sha256": "b205adedf0c956efa3af4b25bfad152008d54436ff3a04c53e6dfa18e8820a37"
+  },
+  "libero_object_lan_4_6/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_4_6/arm-6/attempt-0001/cell",
+    "run_id": "5237df1d-d3d0-4535-a4b3-ff348d817ffc",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 85,
+    "snapshot_sha256": "b3ac77daf974d0c61461e5cfe1f53c11b2b8f55c2608acadf671e451689dbe87"
+  },
+  "libero_object_object_4_6/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_4_6/arm-6/attempt-0001/cell",
+    "run_id": "7c5924f8-891a-42e1-8f42-4d65cf0dcc9c",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 85,
+    "snapshot_sha256": "b3ac77daf974d0c61461e5cfe1f53c11b2b8f55c2608acadf671e451689dbe87"
+  },
+  "libero_object_lan_5_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_5_6/arm-6/attempt-0001/cell",
+    "run_id": "b3f89a2f-4da9-4d04-99f5-61e7cba6dc30",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 86,
+    "snapshot_sha256": "b3ac77daf974d0c61461e5cfe1f53c11b2b8f55c2608acadf671e451689dbe87"
+  },
+  "libero_object_object_5_6/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_5_6/arm-6/attempt-0001/cell",
+    "run_id": "b92f3ffa-e7dc-4d32-b3f4-8d14cb08455f",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 86,
+    "snapshot_sha256": "b3ac77daf974d0c61461e5cfe1f53c11b2b8f55c2608acadf671e451689dbe87"
+  },
+  "libero_object_lan_6_6/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_6_6/arm-6/attempt-0001/cell",
+    "run_id": "70dbb0b7-8c4e-424e-8ee6-f5cc72e61b8e",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 87,
+    "snapshot_sha256": "4f8ff29f6536343bf6473f2ca197f67c2c1a1a1e4f52e94cd7bf21091ab3783e"
+  },
+  "libero_object_object_6_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_6_6/arm-6/attempt-0001/cell",
+    "run_id": "5ef71029-ac78-4d55-bd63-7c6aa55830da",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 87,
+    "snapshot_sha256": "4f8ff29f6536343bf6473f2ca197f67c2c1a1a1e4f52e94cd7bf21091ab3783e"
+  },
+  "libero_object_lan_7_6/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "infrastructure_attempts_exhausted",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_7_6/arm-6/attempt-0002/cell",
+    "attempts": 2,
+    "verified": false,
+    "wave": 88,
+    "snapshot_sha256": "c36f2be1a52d2d2198ebabc5bbee77c4487bfc909e78a23a5e88c1d3c97f904a"
+  },
+  "libero_object_object_7_6/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_7_6/arm-6/attempt-0001/cell",
+    "run_id": "2908e642-a73a-45b7-a64c-14146335cda9",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 88,
+    "snapshot_sha256": "c36f2be1a52d2d2198ebabc5bbee77c4487bfc909e78a23a5e88c1d3c97f904a"
+  },
+  "libero_object_lan_8_6/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_8_6/arm-6/attempt-0001/cell",
+    "run_id": "7c43bf35-c022-4ac1-921c-5023c4723128",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 89,
+    "snapshot_sha256": "6c1f57c24f694e87f8286e2bbddc0dd1abb6255c2d296c7513f0260f9b0a8bb7"
+  },
+  "libero_object_object_8_6/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_8_6/arm-6/attempt-0001/cell",
+    "run_id": "4ab88f03-72a9-402a-880b-551826dac747",
+    "gpu": {
+      "uuid": "GPU-6d4c0ab9-4326-4dbb-c7b8-7f112f29ab68",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 89,
+    "snapshot_sha256": "6c1f57c24f694e87f8286e2bbddc0dd1abb6255c2d296c7513f0260f9b0a8bb7"
+  },
+  "libero_object_lan_9_6/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "infrastructure_attempts_exhausted",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_9_6/arm-6/attempt-0002/cell",
+    "attempts": 2,
+    "verified": false,
+    "wave": 90,
+    "snapshot_sha256": "6c1f57c24f694e87f8286e2bbddc0dd1abb6255c2d296c7513f0260f9b0a8bb7"
+  },
+  "libero_object_object_9_6/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "infrastructure_attempts_exhausted",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_9_6/arm-6/attempt-0002/cell",
+    "attempts": 2,
+    "verified": false,
+    "wave": 90,
+    "snapshot_sha256": "6c1f57c24f694e87f8286e2bbddc0dd1abb6255c2d296c7513f0260f9b0a8bb7"
+  },
+  "libero_object_lan_0_7/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_0_7/arm-6/attempt-0002/cell",
+    "run_id": "a003bf99-aa75-4479-8804-41d2099f8be0",
+    "gpu": {
+      "uuid": "GPU-0c3034cd-17c0-1792-045f-7575be9e3a5a",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 91,
+    "snapshot_sha256": "6c1f57c24f694e87f8286e2bbddc0dd1abb6255c2d296c7513f0260f9b0a8bb7"
+  },
+  "libero_object_object_0_7/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "infrastructure_attempts_exhausted",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_0_7/arm-6/attempt-0003/cell",
+    "attempts": 2,
+    "verified": false,
+    "wave": 91,
+    "snapshot_sha256": "6c1f57c24f694e87f8286e2bbddc0dd1abb6255c2d296c7513f0260f9b0a8bb7"
+  },
+  "libero_object_lan_1_7/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "infrastructure_attempts_exhausted",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_1_7/arm-6/attempt-0002/cell",
+    "attempts": 2,
+    "verified": false,
+    "wave": 92,
+    "snapshot_sha256": "6c1f57c24f694e87f8286e2bbddc0dd1abb6255c2d296c7513f0260f9b0a8bb7"
+  },
+  "libero_object_object_1_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_1_7/arm-6/attempt-0002/cell",
+    "run_id": "06390d06-ae98-44e9-86d7-a6cd540f7170",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 92,
+    "snapshot_sha256": "6c1f57c24f694e87f8286e2bbddc0dd1abb6255c2d296c7513f0260f9b0a8bb7"
+  },
+  "libero_object_lan_2_7/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "infrastructure_attempts_exhausted",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_2_7/arm-6/attempt-0002/cell",
+    "attempts": 2,
+    "verified": false,
+    "wave": 93,
+    "snapshot_sha256": "8e452648fd3e56c8aaf02fc3eb5d7ed4c0757835b4e297d74cb275feb4eaac13"
+  },
+  "libero_object_object_2_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_2_7/arm-6/attempt-0002/cell",
+    "run_id": "644e1b78-09e7-4b4a-86ee-10d121f5e754",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 93,
+    "snapshot_sha256": "8e452648fd3e56c8aaf02fc3eb5d7ed4c0757835b4e297d74cb275feb4eaac13"
+  },
+  "libero_object_lan_3_7/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "infrastructure_attempts_exhausted",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_3_7/arm-6/attempt-0002/cell",
+    "attempts": 2,
+    "verified": false,
+    "wave": 94,
+    "snapshot_sha256": "36dc6ef0c1879533deed426019f2b56f072ac95fe7481d4e278cacada630e340"
+  },
+  "libero_object_object_3_7/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "infrastructure_attempts_exhausted",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_3_7/arm-6/attempt-0002/cell",
+    "attempts": 2,
+    "verified": false,
+    "wave": 94,
+    "snapshot_sha256": "36dc6ef0c1879533deed426019f2b56f072ac95fe7481d4e278cacada630e340"
+  },
+  "libero_object_lan_4_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_4_7/arm-6/attempt-0002/cell",
+    "run_id": "1fda0722-620a-4af2-b8e2-2ea6c62125ba",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 95,
+    "snapshot_sha256": "36dc6ef0c1879533deed426019f2b56f072ac95fe7481d4e278cacada630e340"
+  },
+  "libero_object_object_4_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_4_7/arm-6/attempt-0002/cell",
+    "run_id": "eb4cba49-096b-4e86-bec2-0a3fa29e3a02",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 95,
+    "snapshot_sha256": "36dc6ef0c1879533deed426019f2b56f072ac95fe7481d4e278cacada630e340"
+  },
+  "libero_object_lan_5_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_5_7/arm-6/attempt-0001/cell",
+    "run_id": "6fd44512-e589-4125-8927-60ebdeddd8eb",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 96,
+    "snapshot_sha256": "b00c378135f7ca59048f02db0f4ea429d0d14e4f9d392ade24d886aaf6174189"
+  },
+  "libero_object_object_5_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_5_7/arm-6/attempt-0002/cell",
+    "run_id": "3cf7d7e0-73f1-4edd-ab69-14cd60e128fc",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 96,
+    "snapshot_sha256": "b00c378135f7ca59048f02db0f4ea429d0d14e4f9d392ade24d886aaf6174189"
+  },
+  "libero_object_lan_6_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_6_7/arm-6/attempt-0001/cell",
+    "run_id": "6b03d5c8-02d8-4c9c-b107-9b0b492f06f1",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 97,
+    "snapshot_sha256": "ec229118abd07edc246deb713055199dbc734b491d3b3ef89e3d12dea67621b1"
+  },
+  "libero_object_object_6_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_6_7/arm-6/attempt-0001/cell",
+    "run_id": "0a283791-119c-4ba2-98c0-2541953b16a8",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 97,
+    "snapshot_sha256": "ec229118abd07edc246deb713055199dbc734b491d3b3ef89e3d12dea67621b1"
+  },
+  "libero_object_lan_7_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_7_7/arm-6/attempt-0001/cell",
+    "run_id": "b0fb04ce-83e5-46a4-920c-ebbbcf2304cf",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 98,
+    "snapshot_sha256": "99ecbf792f8331872c0ec7cb91fd06ce343360722b30e8ffa784a8a0689c37b0"
+  },
+  "libero_object_object_7_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_7_7/arm-6/attempt-0002/cell",
+    "run_id": "9a0cadb3-83d3-4cba-b464-6a434577e5eb",
+    "gpu": {
+      "uuid": "GPU-689ca6f6-aac3-1efd-13ad-b2cf2d4f996b",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 98,
+    "snapshot_sha256": "99ecbf792f8331872c0ec7cb91fd06ce343360722b30e8ffa784a8a0689c37b0"
+  },
+  "libero_object_object_8_7/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "infrastructure_attempts_exhausted",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_8_7/arm-6/attempt-0002/cell",
+    "attempts": 2,
+    "verified": false,
+    "wave": 99,
+    "snapshot_sha256": "4b1819ebab62b6e9e2177dd70754906b42b9897760334c24079953f9499d300f"
+  },
+  "libero_object_lan_8_7/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "planner_watchdog",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_8_7/arm-6/attempt-0002/cell",
+    "run_id": "9855b2e8-ca3d-47e6-b852-5353a48f93cb",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "verified": false,
+    "wave": 99,
+    "snapshot_sha256": "4b1819ebab62b6e9e2177dd70754906b42b9897760334c24079953f9499d300f"
+  },
+  "libero_object_lan_9_7/arm-6": {
+    "verdict": "inconclusive",
+    "reason": "infrastructure_attempts_exhausted",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_9_7/arm-6/attempt-0003/cell",
+    "attempts": 2,
+    "verified": false,
+    "wave": 100,
+    "snapshot_sha256": "4b1819ebab62b6e9e2177dd70754906b42b9897760334c24079953f9499d300f"
+  },
+  "libero_object_object_9_7/arm-6": {
+    "verdict": "success",
+    "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_9_7/arm-6/attempt-0002/cell",
+    "run_id": "0cc67333-dd57-42fc-bd84-ffd6169b8ebe",
+    "gpu": {
+      "uuid": "GPU-2cab144a-22f4-142d-07a7-f69e0d95aef2",
+      "name": "NVIDIA A100-SXM4-80GB",
+      "driver_version": "570.124.06",
+      "compute_cap": "8.0",
+      "memory.total": "81920"
+    },
+    "independent_runs": 1,
+    "verified": false,
+    "wave": 100,
+    "snapshot_sha256": "4b1819ebab62b6e9e2177dd70754906b42b9897760334c24079953f9499d300f"
+  }
+}

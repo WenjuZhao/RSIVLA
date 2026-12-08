@@ -1,0 +1,44 @@
+{
+  "wave": 65,
+  "arm": 3,
+  "input_sha256": "9c41a54e9bb6e8784cd137dd57fc8f351d8ea04c14f3414322f1cb12adf09d78",
+  "prior_count": 95,
+  "sources": [
+    {
+      "cell": "libero_object_lan_4_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_4_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "2d7c77c2-1432-465e-8a59-3ac2f16c23aa",
+      "status": "ok",
+      "reflection_sha256": "e26667c33adc801d7b99a7590641dba9c951be6aa7344b2513896f189ac95381",
+      "request_sha256": "b34244eec36033bf9c2b948d110de2480ec0a2de6172474342cf34afa11b17a9",
+      "response_sha256": "fc88e27bce0c79f8c0d83f91e88a91676033c1898dd41cf13805c82d3d9c05f9",
+      "seed": 2143938565
+    },
+    {
+      "cell": "libero_object_object_4_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_4_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "4e06a5e8-25e4-4531-b5ae-cc942429f205",
+      "status": "ok",
+      "reflection_sha256": "d8f7819dc5e3904935d64b0a9faaf4215cc8891c5f4c8fa34e8525ba6756a4aa",
+      "request_sha256": "f8a9d5f31624393bdea23a5b2c5abea2c36c600f4601db4f203e6d1e4e1ea72b",
+      "response_sha256": "cdf502bd57c366596a0fe093e34b2d1a88459b086baf20ea034a3c154c9a73a4",
+      "seed": 318829471
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization attempts before a single grasp attempt can support successful execution when the initial scene inspection is insufficient.",
+      "next_check": "Observe whether the number of localization calls decreases in subsequent episodes with similar initial visibility."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Interleaving reference review with camera localization before the final grasp helped maintain situational awareness without stalling the task.",
+      "next_check": "Observe whether the agent transitions to a physical action only after a recent localization phase confirms the target is visible."
+    }
+  ]
+}

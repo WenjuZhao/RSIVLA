@@ -1,0 +1,35 @@
+{
+  "wave": 61,
+  "arm": 4,
+  "input_sha256": "76ae34e7f50ef43dfe673f80e7c64dec85270263c0c16a26dfeffbf10a9bbf0e",
+  "prior_count": 92,
+  "sources": [
+    {
+      "cell": "libero_object_lan_0_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_0_4/arm-4/attempt-0002/cell",
+      "verdict": "inconclusive",
+      "run_id": null,
+      "status": "skipped",
+      "reason": "infrastructure_attempts_exhausted"
+    },
+    {
+      "cell": "libero_object_object_0_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_0_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "18f577d4-b700-4243-95f0-857137209620",
+      "status": "ok",
+      "reflection_sha256": "54d174ce038544072c15bc5b96d9937e5ab54cf27591eb8464e9c8d03e5900b9",
+      "request_sha256": "216163a1c9aa6f6be4fec51560f7f9296100d61351ebb36e46c1a1906277eff8",
+      "response_sha256": "3247625a0ba654dbdc1f6e70793750cec053f02c806480dad5129d882065d694",
+      "seed": 1643780304
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "Repeated grasp attempts that report failure despite significant lift height indicate the object was not securely held, requiring a re-evaluation of grip stability before proceeding.",
+      "next_check": "Verify that the object remains attached to the end-effector during the initial lift phase before committing to a transport move."
+    }
+  ]
+}

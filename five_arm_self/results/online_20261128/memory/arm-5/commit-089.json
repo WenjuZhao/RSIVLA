@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 89,
+  "input_sha256": "f1399326ebd7ceaf0f56dcba17d6b8c69fbb39119b9fc6e5e915803f027b3976",
+  "prior_count": {
+    "task": 127,
+    "action": 127
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_8_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_8_6/arm-5/attempt-0001/cell",
+      "run_id": "2043f6f6-6704-4b47-993e-4714c48f2860",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "1697e760d7f1a9ade50518479c8146f08298fc3d983f4a6ab1ee76875b99a9ea",
+          "index": 1,
+          "seed": 1562893746,
+          "request_sha256": "ceab6823bef4ac4623d0c29de2eb4d7db0590cef46c111ac0a0dbc93506d1c1e",
+          "response_sha256": "8c9b25a3d45a19bcd0d9ecc79ff2dd879139e64b426da489c8c20bed0b7bb4f5",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "25c2cf1c9e6b9150dc42ec052b3ee9d2f10d030feb8ccbd60271f9e819b4f47b",
+          "index": 2,
+          "seed": 503648134,
+          "request_sha256": "97528ce33157e3ddc944e5e16821f84a613220aa5bef97a42bd2a53971e8c30f",
+          "response_sha256": "effb5a54b909be198c300e7f57cb19c89357d3eee7104365be03ee5d0d6b30fc",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_8_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_8_6/arm-5/attempt-0002/cell",
+      "run_id": null,
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and repeated camera localization before the first grasp attempt supported successful execution.",
+        "next_check": "Observe whether the agent completes a stable localization phase before initiating the first physical interaction."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a movement primitive exhausts its maximum step budget without reaching the target distance, the subsequent action should verify the current position before attempting another move.",
+        "next_check": "Check if the final distance from the target is within the acceptable tolerance before proceeding to the next step."
+      }
+    ]
+  }
+}

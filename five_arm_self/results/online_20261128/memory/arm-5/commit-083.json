@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 83,
+  "input_sha256": "00ea8560fdb757a935064b4e257af561230ee48fffb211675e8f14c1f9769263",
+  "prior_count": {
+    "task": 120,
+    "action": 120
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_2_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_2_6/arm-5/attempt-0002/cell",
+      "run_id": "58155af1-aad9-4151-b327-e90b40a4c3c4",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "63e52212cf97fc43dc6cff9ea0a4c52cef18cb51ba5c33a57a6fa99e2a2de908",
+          "index": 1,
+          "seed": 368246181,
+          "request_sha256": "05e88967a4bba4787469f1f27907e6864e031b49a5487b5139510f0fa5deaa2b",
+          "response_sha256": "2ab2b671214e8ed02f8fd9694d7ec9bf29c744b5e428361ea7e8385e34cf1226",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "0b14e2f8d10959274054da888cc02d58f6af8806474c9223e8297ec3f1be1c37",
+          "index": 2,
+          "seed": 2081030885,
+          "request_sha256": "c8331437aec61dadfafe74781ca6b74c00f269fd4a6df1d31c1ee278084b86a7",
+          "response_sha256": "9c4b0aaf51547fb06619985b77ce13d589f4f9787d0c5ca476f6138b0e71545f",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_2_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_2_6/arm-5/attempt-0002/cell",
+      "run_id": "1a349e50-c197-4fa8-9c2f-a293bbe65c6e",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "2d75e3cbf3e83c531467c313d7701875d6ccd7011cf3ccdc213145bf65162ca5",
+          "index": 1,
+          "seed": 675716935,
+          "request_sha256": "182c3aa78bc5247aa9a80238866028e08e4c21f6658f2d9408a892470872cba5",
+          "response_sha256": "ffd71bcf9587b6f7d8698f1e541ee5889c9a15139b95c3aa76d05894551f55bd",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "3b45c57cb98f4106154df934b555c5785dab22be6a22c80b9dfda18cfef359af",
+          "index": 2,
+          "seed": 55759585,
+          "request_sha256": "bda7800c736eee86dabff33088801b6fff3bc94b36f6fffb9bff6abd42db019e",
+          "response_sha256": "37c6e86d919643c73d12a0b1cde23759a67672dcc6f8e5aa12adf69b8b7f0442",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly consulting reference records before localizing the target can delay the transition to physical action.",
+        "next_check": "Observe whether the agent proceeds to scene inspection or localization after the second reference review."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick-and-place sequence.",
+        "next_check": "Verify that the object remains visible and tracked during the transition from localization to grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp is only confirmed as successful when the primitive reports success and the object is lifted above the threshold, not just when the gripper closes.",
+        "next_check": "Verify the primitive success flag and lift height before proceeding to the next step."
+      },
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "A move command that exhausts its maximum step budget without reaching the commanded tolerance indicates a localization or path-planning failure that should be flagged before proceeding to release.",
+        "next_check": "Verify that the final distance to the target is within the commanded tolerance before initiating the release action."
+      }
+    ]
+  }
+}

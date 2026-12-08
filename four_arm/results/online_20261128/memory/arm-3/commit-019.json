@@ -1,0 +1,35 @@
+{
+  "wave": 19,
+  "arm": 3,
+  "input_sha256": "e4a690016d5b49660bcb95a8351ba08364afb8eaac4f57a18758655572247e3e",
+  "prior_count": 28,
+  "sources": [
+    {
+      "cell": "libero_object_task_8_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_8_4/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "76b41020-e54d-45a4-b24e-01d8ab11faba",
+      "status": "ok",
+      "reflection_sha256": "e3004310e47916b16578646406b292f5bb62ee2af76460533eda63b328d02ec5",
+      "request_sha256": "c6211738a7e5a7a36015c5fc23313b65338bcf2e4871846fd2b4bc96c8a67ba1",
+      "response_sha256": "75474797f46d6ff84d0563bc3b8fae97da3a897c3a5a8f232357a9ec2ec83ec2",
+      "seed": 1522458539
+    },
+    {
+      "cell": "libero_object_swap_8_4/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_8_4/arm-3/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "f0dcd167-2e78-4892-8c5e-6873df8ccdaf",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extending the reference review phase before localizing the target helped ensure the correct object was identified prior to the grasp attempt.",
+      "next_check": "Verify that the object identified during the reference review matches the target description before initiating localization."
+    }
+  ]
+}

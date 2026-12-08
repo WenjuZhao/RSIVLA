@@ -1,0 +1,44 @@
+{
+  "wave": 74,
+  "arm": 3,
+  "input_sha256": "315ee9c224a8dee7801b79ff71621b53a61edd3cab82f3381de2ee0a07cfb292",
+  "prior_count": 106,
+  "sources": [
+    {
+      "cell": "libero_object_lan_3_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_3_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "441223f9-50af-4de5-866c-a5d736d83dff",
+      "status": "ok",
+      "reflection_sha256": "4d7c81a5f28194cb44e967a62c47a127aea778332f20cf755499bb5b084a8a61",
+      "request_sha256": "10077eac981907a3971f7c213350c9084a19acfca7a32d8dcdfaa2e9b5fb5dbb",
+      "response_sha256": "5b260dd5ff3c18406957655dd4f012d0103a1cbd15896755807fbd30c6a49273",
+      "seed": 743018721
+    },
+    {
+      "cell": "libero_object_object_3_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_3_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "b0066ea4-7884-4512-85c6-c5b9cea77c8c",
+      "status": "ok",
+      "reflection_sha256": "101a9b89120bb2a84bbaafa7139c1fbe99644b8e202abe0da541bcd353731b17",
+      "request_sha256": "d9bce23e4393148ebae37e625710d93c784f148cee810962159ecf9cbc3360a8",
+      "response_sha256": "5d2da8f62bc8f70b3954a7aff67b5bbc9ac80b68c9a4a524dcbf9c9535a58490",
+      "seed": 2056538369
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick-and-place sequence.",
+      "next_check": "Verify that the object remains visible and tracked during the transition from localization to grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial grasp attempts fail, alternating between repositioning and re-grasping is an effective recovery strategy.",
+      "next_check": "Observe if the robot successfully secures the object after the second or third repositioning cycle."
+    }
+  ]
+}

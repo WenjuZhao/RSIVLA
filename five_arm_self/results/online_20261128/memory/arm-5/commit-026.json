@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 26,
+  "input_sha256": "c2d53fde462f0848a2ae4efe3bd9c177ffa4ef6c43818fa1b0da45c983a85525",
+  "prior_count": {
+    "task": 38,
+    "action": 38
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_5_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_5_5/arm-5/attempt-0001/cell",
+      "run_id": "4a6af454-5c78-462c-92b0-f9d1c8b891af",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "6023e3dab990011dbd6e44f0b9f6df445876a41ba1b1c7a29a6bf78d40cd8cb2",
+          "index": 1,
+          "seed": 1778347544,
+          "request_sha256": "49c9fa61c0312301d87ad1eab0202f5ef72e8bd69d410244f9d9398ace689070",
+          "response_sha256": "4dfe6b31da21fcf872a29a3ad819d1e26609a07afb8054916cb972b37701c0a6",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "2de18f88a0db14482d016a721df32c64d8a78cb1c1033f660e6b0db8b3bc79d0",
+          "index": 2,
+          "seed": 861897447,
+          "request_sha256": "b1737d25eeaeeb533d0cdcdce993ce4366ab04bdb9881664d9f60160eacb6ae5",
+          "response_sha256": "dcd7ccb0e15443d4708c984f5e3df9066c0d7a705ad1682e657dcddb3e26b28c",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_5_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_5_5/arm-5/attempt-0001/cell",
+      "run_id": "b303e99a-a390-4c12-b9ee-dd8fe2fda43c",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "2683c2ddb85d718d89db7bde333e802b8207d343a8a20b892472e100b61c3c50",
+          "index": 1,
+          "seed": 368098211,
+          "request_sha256": "b9043e47ed007aa0b965c8520f960c9e9924dd95a5f7a3c033be30c8167ff02c",
+          "response_sha256": "91bc49bd55123eee5dfba68954c207f5ea4e6ca2c62457d244c4a74fd9c5c21e",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "d8817d9bfccff9258752ed22f1259f92aac83cd891dff1e2d1278a2bf7aab919",
+          "index": 2,
+          "seed": 532302161,
+          "request_sha256": "ab47d9b1e30de8747936e58c84d8d037a77c05072aa46377574bbacb6f02bed1",
+          "response_sha256": "645b203b8756fc96507fd2e5a5efcf2189a0a4780f5dcfae28c19798a86f704b",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When a release attempt fails to secure the object in the target, immediately re-localize the object's position before attempting another grasp rather than repeating the release motion.",
+        "next_check": "Verify that the object is no longer in the gripper and has settled in the target location after each release attempt."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When an initial grasp attempt is followed by grip adjustment and a second attempt, the strategy of re-localizing and repositioning between attempts supports successful object acquisition.",
+        "next_check": "Observe whether the object is securely held after the second grasp attempt before proceeding to release."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a move command exhausts its step budget without reaching the commanded tolerance, the end-effector is likely misaligned or obstructed, requiring a re-localization or approach adjustment before proceeding.",
+        "next_check": "Verify the final distance to the target is within the commanded tolerance before initiating a grasp."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that fails to close the gripper sufficiently before lifting indicates a missed contact or unstable approach, requiring a re-localization and re-approach rather than proceeding to release.",
+        "next_check": "Verify that the gripper opening decreases below the closure threshold before initiating the lift phase."
+      }
+    ]
+  }
+}

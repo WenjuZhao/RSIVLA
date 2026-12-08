@@ -1,0 +1,44 @@
+{
+  "wave": 23,
+  "arm": 4,
+  "input_sha256": "658d6b98a62077603519227f5c03fad0e29ad715de61fa23353d881e2a6d4eb5",
+  "prior_count": 36,
+  "sources": [
+    {
+      "cell": "libero_object_task_2_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_2_5/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "bdb68aef-cf03-45e8-a8a2-23f18ef76e3b",
+      "status": "ok",
+      "reflection_sha256": "567fa349729fed15664199c9ba5c91e98aea19db52ce62743bd5271f65b9c9ef",
+      "request_sha256": "e88214e331d9076115957054d6b52a30f7b837345309bca300249382c46dd9f6",
+      "response_sha256": "894c4a7704115d316f4671c80eeed26295e27722b9c6e3f667e9a36543d21ea7",
+      "seed": 529588454
+    },
+    {
+      "cell": "libero_object_swap_2_5/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_2_5/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "341c74d0-3da0-4f34-ac87-29ed05df61a3",
+      "status": "ok",
+      "reflection_sha256": "9709b27ca4a950077370267163f70efd677634165621d0759d500829050cc340",
+      "request_sha256": "913f8eab46f2f9fb2722b99bdb46171f6ba14edcea56868073d9f12ac4bbc630",
+      "response_sha256": "eab1f2e8d1f92cbeb6b58fe39dba8aae3b4ef34b2e95340835323ded31160775",
+      "seed": 956956956
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive reporting success with a lift above the threshold and stable gripper closure indicates the object was likely secured.",
+      "next_check": "Verify that the end-effector ascends with the object before initiating transport moves."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive failure report with high post-min ascent does not confirm possession if descent completion is unobserved.",
+      "next_check": "Verify that the descent phase completed before evaluating lift height as evidence of grasp success."
+    }
+  ]
+}

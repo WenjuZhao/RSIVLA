@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 11,
+  "input_sha256": "4665ffedcbd6e9b6b8eae7fa4d2ee7b5cf2ab92811322bafaf80efd0ebf28a2a",
+  "prior_count": {
+    "task": 17,
+    "action": 17
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_0_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_0_4/arm-5/attempt-0001/cell",
+      "run_id": "a6fd40f3-6c04-4f03-99c7-27d9a0a07df0",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "2760ac912e5e12987d1a3663685d2b79bfab8f1aad94c3fa449c0dfc706177b4",
+          "index": 1,
+          "seed": 1775721210,
+          "request_sha256": "ede07e8e76461587699d405db6953b146b77fa2fa391500af3136357fde28bb1",
+          "response_sha256": "8c8283bea8a15629e89e305e22c41f1a63cdb55451de80db9aabfeffb85bb133",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "f923c81f527588d1cfef676a39e8bff8a6223dd0eb8982c2b45d138b89ff8ad0",
+          "index": 2,
+          "seed": 1384185692,
+          "request_sha256": "237c2786962bf26d0fde373626f97be1e86a6ef4c71c7425ef981fef30cceae1",
+          "response_sha256": "67447972e9b7e19d1959135a08f3897a7220d4b317662b4a6f0d31e5eb3bb268",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_0_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_0_4/arm-5/attempt-0001/cell",
+      "run_id": "da2482ff-b65a-41b7-9fc7-0ce74376a078",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "7d745a689414714c4adeb9da7f1cffa453c14ddbdf619aaae5b7a6eba93f1160",
+          "index": 1,
+          "seed": 2049208766,
+          "request_sha256": "bc1bc84ffce761a0411a8e483118420b8b0d5e4a8cea563566bc4f3d30358adb",
+          "response_sha256": "fe1810aa36da8a167cf03b94f1c23ce89451e04376152226d1639bbb093ffea5",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "d608e8ecf4e829b56d291418374b3a471800e6df523137005cec4c1bc07dad6f",
+          "index": 2,
+          "seed": 1957179189,
+          "request_sha256": "9254315d798e555ad93e89a63158631be9dc449e3267abb4ce878b6212be772b",
+          "response_sha256": "7b90beb228ac0002c5484e9a863697fe6c983102a50bc95b17123b070df53c43",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive reference review before camera-based localization can delay the transition to active scene inspection.",
+        "next_check": "Observe whether the agent initiates camera localization after a limited number of reference reviews rather than after prolonged review."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before the first grasp attempt helped establish a stable reference for subsequent manipulation.",
+        "next_check": "Observe whether the robot performs multiple localization steps before initiating the first grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "When initial segmentation fails, retrying the localization step can recover a valid mask and enable subsequent actions.",
+        "next_check": "Verify that a successful segmentation mask is obtained before proceeding to back-projection."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive that terminates with descent incomplete and high chunk usage may indicate a failed or unstable contact despite a success flag.",
+        "next_check": "Verify that the end-effector completed its descent phase and that the object's vertical position changed relative to the table before accepting the grasp as successful."
+      }
+    ]
+  }
+}

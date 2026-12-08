@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 19,
+  "input_sha256": "8c0d3b137c4f8b991c611f0045543a9ec813dde01f1c81108b52c6c9c40e0c7a",
+  "prior_count": {
+    "task": 28,
+    "action": 28
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_8_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_8_4/arm-6/attempt-0001/cell",
+      "run_id": "aba8a46c-039d-4682-87af-9cfeb4b68456",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "8b303692789d86624abfbdcb1d898c301ff142dbfe4cfabfab0e81d5eb231989",
+          "index": 1,
+          "seed": 1522458539,
+          "request_sha256": "ba63c8458a1e6f237d517eb02dfc017553638edc5024791e46680e40415fedd8",
+          "response_sha256": "6e2873a65db129e787e6731a312aad6449bcfc2673e31840afd6e049150b8fa2",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "73ebdb4cbfabcf5699f6e58486583fb0295e096bc179ef90542d4736ac25308e",
+          "index": 2,
+          "seed": 685817089,
+          "request_sha256": "811b57708e3499c2429e248ddefb817cdaa2c9f9879444e5eca5fbc9800a70cc",
+          "response_sha256": "76072947de8c2fff061ce155b5a0b7c2959ef744b4d5616da5a1b1a99ec3576f",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_8_4/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_8_4/arm-6/attempt-0001/cell",
+      "run_id": "f97afb33-fdaf-4db7-8ae3-17426622ee38",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "623ce5c4f5888e663263c7a54371f65fae721a8c1be328f5d2a84e6424acc6e8",
+          "index": 1,
+          "seed": 2059152075,
+          "request_sha256": "1dbcf5edbf38a3cec47d30e9ca7c60c9b58e0f034c6af4cd33d6248561f46430",
+          "response_sha256": "2556a45dc6eb3da2f8f8dbcb5539b4764afafd07f6c53e0e2aa57985cf9804f8",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "360a94d55c12e1813817dd84d61f673d095b63cb814a5a02b0c63a81d2ae73e0",
+          "index": 2,
+          "seed": 724542345,
+          "request_sha256": "4c9dfa03611650f8abd0db9d302cb4fd9d328f95fec968fb3a72d4790af1916d",
+          "response_sha256": "5a6249d2765548b8274d6c71aa56eecf4869ddff8d2ef5d1992a97e38f0e7c75",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When a grasp is secured but the release fails, prioritize repositioning the arm relative to the target container over re-grasping the object.",
+        "next_check": "Observe whether the arm moves to align with the container opening before attempting a second release."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, persisting with repeated repositioning and localization cycles can eventually lead to a successful grasp.",
+        "next_check": "Observe if the robot successfully grasps the object after multiple repositioning attempts."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "Exhausting the maximum step budget without reducing distance indicates a navigation or control failure that should trigger a recovery strategy rather than continuing the same motion.",
+        "next_check": "Verify if the end-effector distance to the target decreased during the final steps of the move."
+      },
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a move command exhausts its step limit without reaching the commanded tolerance, the end-effector is likely obstructed or the target pose is unreachable, requiring a re-localization or path adjustment rather than continued blind movement.",
+        "next_check": "Verify if the end-effector is in collision or if the target pose is physically accessible before issuing further move commands."
+      }
+    ]
+  }
+}

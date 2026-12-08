@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 2,
+  "input_sha256": "58057d10d576754bcfe6baaeff89287f110f6ede46236a7f9ab8141f2360e45e",
+  "prior_count": {
+    "task": 2,
+    "action": 2
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_1_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_1_3/arm-6/attempt-0001/cell",
+      "run_id": "0d5bb9d6-fa00-4fe5-854f-b9bd0bfa8319",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_1_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_1_3/arm-6/attempt-0001/cell",
+      "run_id": "151bc3ec-738f-4b71-9b16-2e7743a20c2e",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "c2d605e0a9019e514596df3c0769e71d105e21d200e374a2d2190b3b81b3277a",
+          "index": 1,
+          "seed": 157496100,
+          "request_sha256": "07752cfa571d647a74717394bd1dcf9fbbca59e0b8f5c2fe18756e648575780d",
+          "response_sha256": "cfa50f97b215ead05840b76c8fbdfc5c18c38b33d9518cbc2b42fc541b4b30b1",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "d490a8f1e779b77df6d6c95e3df1ddf2a663ecb721c52266cf3db5577a1588d7",
+          "index": 2,
+          "seed": 101102021,
+          "request_sha256": "ba148608a34887203d9dd8db239e416c3a7632dfa0d65fc537620d1c3d5ad9fa",
+          "response_sha256": "9b50226aa1a855bf5e70633859a435ca468ac613f973ab41c27e78b81b348a94",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization attempts preceding a single grasp attempt allowed the system to recover from initial misalignment through repositioning rather than repeated grasping.",
+        "next_check": "Observe whether the robot adjusts its pose after a failed grasp before attempting another grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "When an initial segmentation attempt fails with a low confidence score, retrying the localization operation can yield a valid mask and enable subsequent planning.",
+        "next_check": "Verify that a retry of a failed segmentation produces a mask with a confidence score sufficient to support back-projection."
+      }
+    ]
+  }
+}

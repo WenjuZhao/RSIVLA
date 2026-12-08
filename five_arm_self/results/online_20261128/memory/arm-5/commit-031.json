@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 31,
+  "input_sha256": "25134338a85d333766d25bf8cf8e0e7c13a5712a4a16598bd3d7bced1e251a9f",
+  "prior_count": {
+    "task": 47,
+    "action": 47
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_0_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_0_6/arm-5/attempt-0001/cell",
+      "run_id": "e4850ecd-bd36-466d-8fe4-268937f5459a",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_0_6/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_0_6/arm-5/attempt-0001/cell",
+      "run_id": "5829af45-67b3-45fb-b1b3-f9a6b0d87c69",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "cd1ffc97f7bc5782ef5e3dfe87efabf62f5167285812a7fc5d1569d79fc78bd7",
+          "index": 1,
+          "seed": 1020610075,
+          "request_sha256": "6578914312ec6bd891910ed4e8e78ae4c6bf411e6e075ea0dae5bc301ac2348c",
+          "response_sha256": "c7c5f3878bb10da310d8dce7b549dda0425833b64a0b9573d155f52a24593f26",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "7254e6e4512106597a6496cb11f5acc10e07dd2d0efadeb478b6993195102e84",
+          "index": 2,
+          "seed": 1797280388,
+          "request_sha256": "f99531911ed878414f90f196f860fc81ef0e77d97968dd463ba17427fd8dc6b8",
+          "response_sha256": "31ea58121ebc20514fd700ba89109948c369f8c77109eb7f9efa7a4f990478ea",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before and after the initial grasp attempt supported successful recovery and completion.",
+        "next_check": "Verify that repeated localization calls occur both before the first grasp and immediately after a failed or partial grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A primitive grasp report of failure combined with significant post-min ascent does not confirm object possession, requiring independent verification before proceeding.",
+        "next_check": "Check if the object's visual segment remains attached to the end-effector during the ascent phase."
+      }
+    ]
+  }
+}

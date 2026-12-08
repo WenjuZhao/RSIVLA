@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 56,
+  "input_sha256": "e43c237951ed929fdb38e7f13f281308227b1c2e9cac182bd7d7ff5fd11fa9f3",
+  "prior_count": {
+    "task": 82,
+    "action": 82
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_5_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_5_3/arm-5/attempt-0001/cell",
+      "run_id": "0f77cf63-d63d-4104-9adc-afd7ca73a676",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_5_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_5_3/arm-5/attempt-0001/cell",
+      "run_id": "2ea0cb9c-5c54-48e4-b557-5b146b8b7468",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "b654107c29feb68476ba03a573f034955f2ae664883224054155ae9a51aebf01",
+          "index": 1,
+          "seed": 301694833,
+          "request_sha256": "7a3398056589334a3be6d6ec8352a44e36fbcbebd3476894941c9a21b24114fa",
+          "response_sha256": "6fad2dac6d17746879d1f37ef820c923c4912b20d06ebd699f1cf58a15e641bc",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "f9cf5f24287720f8123a7354c33b130dab6da91a354073d4c912f0e247161477",
+          "index": 2,
+          "seed": 1613038806,
+          "request_sha256": "4f80590085c2f26419288b3a062170337b09d005766ace5619cbf222feb2f557",
+          "response_sha256": "f06105a6a61c9b073661c33cf5432c3ade98da19b377c55a16858996a291f9f1",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When repeated grasp attempts fail, shifting to a contact-based manipulation strategy can resolve the task.",
+        "next_check": "Observe if the object moves or changes position after a contact skill is applied following failed grasps."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp primitive that reports failure and indicates descent was not completed should trigger an immediate re-localization and approach adjustment rather than proceeding to transport.",
+        "next_check": "Verify that the descent phase of the grasp primitive completes successfully before attempting to lift the object."
+      }
+    ]
+  }
+}

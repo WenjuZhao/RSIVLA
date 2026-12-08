@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 22,
+  "input_sha256": "1f85d37eccd1278bd74df0b9564149921134f63b722faec0b0cfb98ce90c5abe",
+  "prior_count": {
+    "task": 33,
+    "action": 33
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_1_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_1_5/arm-5/attempt-0001/cell",
+      "run_id": "993080bb-c4ae-41fa-8404-eaad066ad412",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "8fa4a3a278237654c36183620bc6e4f55424966d2b640787c556b5ef7a3d6af6",
+          "index": 1,
+          "seed": 1456629650,
+          "request_sha256": "55c40252b2ef675099650232ec002d7ab2dc5ba1066f187c5e9ce27bdc131580",
+          "response_sha256": "27a34baab76745052fa729822ecbd5e7c57c110a12cbb4e6600700bb46890ae9",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "a3d8e743bcfe6c40e8ad6f5247eb11b15bd360be6a495158cf9f3c51ef2a5fbf",
+          "index": 2,
+          "seed": 1159642715,
+          "request_sha256": "d332662a28b1c725c0baebe7e84e6570c999534ea38260c8280064c88be882b5",
+          "response_sha256": "c8f8bc62f8ddcc70e374c72c6ba55edd167ce06e9a0507d6857828f349c43790",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_1_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_1_5/arm-5/attempt-0001/cell",
+      "run_id": "4d6dfcb7-f293-4af1-8a49-684cfc287c0e",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "82d6b840daa22f8bd366e3d126daa6582874ee2ef31acec9538b2115a30b4bfb",
+          "index": 1,
+          "seed": 1249812231,
+          "request_sha256": "9a8df7b18c208f0d75a4d50d9943b92fb85cc86c2eaa5bab30eded2fe33464f0",
+          "response_sha256": "e377366d97cc830d0fe5435189a1f53c6016cc0d76de51a2e61f5edddff16596",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "7f9ba7ff83bfefb19f664242165cb0f222d64f061b0843119dd6485b83a8bdf9",
+          "index": 2,
+          "seed": 1335873684,
+          "request_sha256": "fc71cb1a80e0fb49fd72661ed914d612e543c40587f53df80a5053d0cd154f78",
+          "response_sha256": "b1f67350cf31e2d7c5cdb0da4fe1a89e03bc15366c8b097007e85c326ee1e156",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive initial reference review and scene inspection before the first grasp attempt supported successful localization and execution.",
+        "next_check": "Verify that the object is clearly identified and localized before initiating the first physical approach."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Persisting with repositioning after a successful grasp attempt can be necessary to stabilize the object before transport.",
+        "next_check": "Verify if the object remains securely held during the subsequent movement phase."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A grasp primitive that reports failure despite significant end-effector ascent may still result in object possession, so ascent alone is insufficient to confirm a secure hold.",
+        "next_check": "Verify object possession by checking for a change in the object's position relative to the gripper after the lift, rather than relying solely on the primitive's success flag or lift height."
+      },
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "Iterative segmentation with increasing confidence scores can successfully refine target localization before grasping.",
+        "next_check": "Verify that the final segmentation mask score is significantly higher than the initial score before proceeding to grasp."
+      }
+    ]
+  }
+}

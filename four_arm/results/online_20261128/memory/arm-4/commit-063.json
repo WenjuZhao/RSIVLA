@@ -1,0 +1,44 @@
+{
+  "wave": 63,
+  "arm": 4,
+  "input_sha256": "058852da291ed0b64dbd5646f2fe8e55312bdd97c2728abb84b289f5623a308c",
+  "prior_count": 95,
+  "sources": [
+    {
+      "cell": "libero_object_lan_2_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_2_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "ff8df6bd-10b0-45e1-bb5d-cc0b5719d5b4",
+      "status": "ok",
+      "reflection_sha256": "ffd29ebe74e6fe29e91ed3aaa0881c89f1398afcc9aef222c922f168a6464d56",
+      "request_sha256": "84b1572198e637fcad494f1d4170f861617b5b9e14eba96348744b4c835d7a2d",
+      "response_sha256": "7787d9b467f7f537a609c43e16a174e9f8605ed59081880563dd5c428ebe405b",
+      "seed": 924357714
+    },
+    {
+      "cell": "libero_object_object_2_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_2_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "a053ab7c-2d15-48f2-ad88-02311f8ec92e",
+      "status": "ok",
+      "reflection_sha256": "522bf89279926ab638d23a5c773ffeb497f732de83dd5a25ec847b778a22fb3b",
+      "request_sha256": "ac43266e02d5a2a08ed2e0ba5f5671e9f3317875843f23957d35f213b6a49f03",
+      "response_sha256": "d4253a8f8d9ee9f4976c0caaf16bc2e73698aea830c2d77686521e98531898d1",
+      "seed": 331775701
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "When segmentation fails to provide a target mask, immediately switch to back-projection to maintain localization capability.",
+      "next_check": "Verify that a valid localization source is available after a segmentation failure."
+    },
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move action exhausts its step limit without reaching the commanded tolerance, the subsequent release or grasp is likely to fail or be ineffective.",
+      "next_check": "Verify that the end-effector distance to the target is within the commanded tolerance before initiating a release or grasp."
+    }
+  ]
+}

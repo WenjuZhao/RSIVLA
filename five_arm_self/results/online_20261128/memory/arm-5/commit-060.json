@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 60,
+  "input_sha256": "ee8ff3950d0cd5985264b8c25e8ea4e325a2e8d3230eddf1e1bfffa5e617a645",
+  "prior_count": {
+    "task": 87,
+    "action": 87
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_9_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_9_3/arm-5/attempt-0001/cell",
+      "run_id": "dd1a721a-ea70-410c-b779-18710a871c01",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "440f15e2e1e2c41a62752123cdb42e4b31bb29423c0650f6f783146b4fd9b621",
+          "index": 1,
+          "seed": 1722160333,
+          "request_sha256": "0db262d0324381a6b591137d3ef0c9e9126334863874ce99f83618f075a23d2c",
+          "response_sha256": "00fce8ee15dc0099640e1d21b5db109fd1e64a5038933908ac0b77739fd4c928",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "e4e49f7ffbd167f61e6538ad4f432a88065cc1a6006cc2e5c1de95570cebef71",
+          "index": 2,
+          "seed": 176669975,
+          "request_sha256": "204632e1d6e44686cbb8f7b30686d5e8227850fd5d92f36c0a97e0b8b2c01c2a",
+          "response_sha256": "edf18adeb80967bd44265b545fa606dbd34d4716234fc3042380deea9de80fbc",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_9_3/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_9_3/arm-5/attempt-0002/cell",
+      "run_id": "721a9db3-5e65-4a05-abaf-c95f8022aca8",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "7d5a2b2915f6e73f93a1144ce7b276525ff8ab42d04e9b0c3cc6b385f48f3b81",
+          "index": 1,
+          "seed": 1333195103,
+          "request_sha256": "0339c1169e8921bca80a7c77c66cf4a2873befe372e9f64e6ec2a079221d4318",
+          "response_sha256": "f6b70b6de0b83a842b66fae17b712fd77e392695e48545cb4a08e07a738af894",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "d6ce38787bb2d52a832c407f4fa41d5368469618762e884fef63b1ba8333091c",
+          "index": 2,
+          "seed": 1998573484,
+          "request_sha256": "16664a81fa7db60046749486a2c988b121da3f23eb5ec96c4ac53fbe2224de06",
+          "response_sha256": "8d9170904f2ef15e7f85ec903458e830292b2254020f09a91c4e3870eaaf7f46",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly reviewing reference records before localizing the target can delay the transition to active scene inspection.",
+        "next_check": "Observe whether the agent proceeds to camera-based localization after the first reference review without additional record checks."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before physical repositioning and grasping supported successful completion of the pick-and-place task.",
+        "next_check": "Verify that the object remains visible and stable in the camera feed before initiating the grasp attempt."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A primitive success report and end-effector ascent do not confirm object possession if the descent phase was not completed.",
+        "next_check": "Verify that the gripper fully closed around the target before initiating the lift."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A reported grasp success with high lift and closed gripper does not confirm object possession if the descent phase was not completed.",
+        "next_check": "Verify that the gripper fully descended to the target surface before closing to ensure contact was made."
+      }
+    ]
+  }
+}

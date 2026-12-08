@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "detail": "",
+  "planned": 200,
+  "assessed": 200,
+  "scored": 135,
+  "by_arm": {
+    "6": {
+      "success": 133,
+      "failure": 2,
+      "inconclusive": 65
+    }
+  },
+  "memory": {
+    "task": 135,
+    "action": 135
+  },
+  "committed_waves": 100,
+  "session_started_at": "2026-12-01T11:27:44+00:00",
+  "updated_at": "2026-12-02T12:01:59+00:00",
+  "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes",
+  "gpu_schedule": "shared_idle",
+  "gpu_predecessor": null,
+  "active": {}
+}

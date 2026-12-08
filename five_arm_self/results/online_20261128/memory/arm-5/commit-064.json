@@ -1,0 +1,89 @@
+{
+  "arm": 5,
+  "wave": 64,
+  "input_sha256": "3a0920a7d39ddb13b34eabd7e497d37a6702c898fca945cea5f6b3ae634bddf1",
+  "prior_count": {
+    "task": 95,
+    "action": 95
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_3_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_3_4/arm-5/attempt-0001/cell",
+      "run_id": "918d5bcf-4d85-40cb-b43b-81d0798242f1",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "81a02e1c28b867492edfd842adb1fa5c7e6f0adc4d7772b87ef6880bc797ef98",
+          "index": 1,
+          "seed": 2129873531,
+          "request_sha256": "16ec953e2cde6c03394fdbdb299bf608792e0f53cf1c573cc0e8a19a6ed2d9ce",
+          "response_sha256": "350c92a76ee4b33b4c239b7d40e90c5e6e2a75e57288f432554fa6259d617bf4",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "a7a6c37a3b1a4a9194b9ccc5046f5557281cf0ae089d1d6987898060920aa22a",
+          "index": 2,
+          "seed": 322507267,
+          "request_sha256": "d1eb59fa864c9872a37ad779bc3918c5f64c7638bf8637b86323c9a55b682f62",
+          "response_sha256": "e957fd912e150b5fa3c388657dbe850dd590101b0c538dd17771793eee8049e7",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_3_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_3_4/arm-5/attempt-0002/cell",
+      "run_id": "724331e6-fc9f-4029-b389-eea31b94b2df",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "ac581fc5c8795c4f530fa73556b4757ba0c474e2ae5b198705007d51015f76ae",
+          "index": 1,
+          "seed": 1068898928,
+          "request_sha256": "4eff03d9304ceab779bfa8f664dc6415697d1ec5ec960474c47b1ef0df76094b",
+          "response_sha256": "1a83fa51987053eeda3f3c7fdb0d9aeecd685bebddf2f4b9b13f52499656d914",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "3692e25ca686b9e921cbaa7296d0415f7213a9898dcc48e995fb4807c53faf26",
+          "index": 2,
+          "seed": 504279228,
+          "request_sha256": "ae18df5e463fba1c2b43feab73955c4c376052d16235ff6a9430a28abe2044d9",
+          "response_sha256": "85ab470d7bf864841a8ad6757ee5719debd8812df095ff47dcd8b1532f3d9343",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When a grasp is secured but placement fails, prioritize repositioning for the target over re-grasping the object.",
+        "next_check": "Observe if the robot moves toward the target location after securing the object rather than releasing and re-grasping."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick-and-place sequence.",
+        "next_check": "Verify that the object remains visually tracked and stable in the camera feed immediately before initiating the grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp primitive reporting success with sufficient lift height and closed gripper indicates the object was likely secured for transport.",
+        "next_check": "Verify the object remains in the gripper during the subsequent move by checking for unexpected drops or changes in end-effector load."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp primitive reporting success with sufficient lift and closed gripper indicates a stable hold, but independent verification of object possession is still required before transport.",
+        "next_check": "Confirm the object remains attached to the end-effector during the initial ascent phase after the grasp primitive completes."
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 87,
+  "input_sha256": "4f8ff29f6536343bf6473f2ca197f67c2c1a1a1e4f52e94cd7bf21091ab3783e",
+  "prior_count": {
+    "task": 122,
+    "action": 122
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_6_6/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_6_6/arm-6/attempt-0001/cell",
+      "run_id": "70dbb0b7-8c4e-424e-8ee6-f5cc72e61b8e",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_6_6/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_6_6/arm-6/attempt-0001/cell",
+      "run_id": "5ef71029-ac78-4d55-bd63-7c6aa55830da",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "d3da2923e04b6f46293fac681d500641b755675713402e61652f542f925e4f8d",
+          "index": 1,
+          "seed": 851960453,
+          "request_sha256": "4b399f40ee4cc510bbc61ff0aa2d5158a35ff14985d145fe581d07a1afe7dce8",
+          "response_sha256": "094b1eb677cd85ce5a55d2260fefa0c4c41799bc3fb333e788261a9cbfd095e0",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "8e3290e9ed74bfba26a468c15ce008b3c5c03959932fdaed95fbff54197ace76",
+          "index": 2,
+          "seed": 1789567826,
+          "request_sha256": "4c9b0a1594e285f46b14e70eab68c0895fe27846e664ed2b124fe424590ebf78",
+          "response_sha256": "60b24d7cc0ac4267698d1b8295a03be51a337b2bb0e18c62741fc128c1f6ac02",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When a grasp attempt fails, prioritize repositioning and re-localizing the target before attempting another grasp rather than immediately retrying the same grasp pose.",
+        "next_check": "Observe if the robot changes its approach angle or distance after a failed grasp before the next attempt."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that reports success but shows zero peak lift and no descent completion indicates the object was not secured, requiring a re-localization and re-approach rather than proceeding to transport.",
+        "next_check": "Verify that the end-effector ascends above the lift threshold and that the descent phase is marked complete before initiating a transport move."
+      }
+    ]
+  }
+}

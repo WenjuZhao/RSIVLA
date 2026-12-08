@@ -1,0 +1,35 @@
+{
+  "wave": 92,
+  "arm": 3,
+  "input_sha256": "9c1627d2bf1dfa08046af1b390e34a153030f30d86be00431abbb2806846a641",
+  "prior_count": 135,
+  "sources": [
+    {
+      "cell": "libero_object_lan_1_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_1_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "6231f2dd-bd08-4ff0-b0ed-e63d30ab8af1",
+      "status": "ok",
+      "reflection_sha256": "ee28534051143f6e0215de3fdaabdfc5d4a4292fb16d459b5a8d66975dddfdf9",
+      "request_sha256": "1fd6b1cd27588434c7bd57a4381dadb330ce39ac682b24cebfbed7064380a610",
+      "response_sha256": "f051b267742934f70022571c4d8a521e945186485c6b320c0b8a65b9cda8e90b",
+      "seed": 669071298
+    },
+    {
+      "cell": "libero_object_object_1_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_1_7/arm-3/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "afa21295-b517-4b9e-bd42-a41623cdd86a",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization phases were necessary to recover from repeated grasp and repositioning cycles before the goal was met.",
+      "next_check": "Observe whether the robot returns to a localization phase after each failed grasp or repositioning attempt."
+    }
+  ]
+}

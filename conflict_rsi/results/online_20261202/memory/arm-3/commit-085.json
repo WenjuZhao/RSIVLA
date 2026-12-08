@@ -1,0 +1,377 @@
+{
+  "arm": 3,
+  "wave": 85,
+  "input_sha256": "31f3fe3d6a366a96aa8f98946cff806756239f5c3f45d76bc309bd1632c9c911",
+  "prior_active_count": 6,
+  "prior_raw_count": 93,
+  "sources": [
+    {
+      "cell": "libero_object_lan_4_6/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_lan_4_6/arm-3/attempt-0001/cell",
+      "run_id": "abd19e60-a158-427e-a42f-76dae7293277",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "4e2703320d6fc51b9f7f94a1a2dcef05ae7397ba5d1feb5a1e14322fd2de3630",
+      "request_sha256": "2b42dbcac0b6420204de8fa1649d88c7a851f08c5b21225e414d8d2e66920850",
+      "response_sha256": "08bc4bfc39820a3108e9eb107561eb451c61f76d7d5c883c03ef61014294d80b",
+      "seed": 2058607410,
+      "raw_id": 94
+    },
+    {
+      "cell": "libero_object_object_4_6/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/conflict_rsi_20261202_seed20261128/episodes/libero_object_object_4_6/arm-3/attempt-0001/cell",
+      "run_id": "e3cd7c09-a4ac-4ae4-b4dd-f3e7168255f4",
+      "verdict": "success",
+      "status": "ok",
+      "reflection_sha256": "7187658e7b2e93aa16701fa36709bfe74f1973afafb5cc4445307b03b551821f",
+      "request_sha256": "c13e2c8d69125f01522453979701ffa8375cad385986be62598d9b6f0a10b4ca",
+      "response_sha256": "dfb62e95e3589b7e9c119954a2d02550d7d69765596b0d11fdb41e416e9ec16c",
+      "seed": 1684109095,
+      "raw_id": 95
+    }
+  ],
+  "raw_lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Localizing the target immediately before the first grasp attempt, followed by a single grip adjustment, supported a successful lift without requiring repeated re-localization.",
+      "next_check": "Observe whether the object remains stably grasped after the initial grip adjustment before proceeding to repositioning."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extending reference review before camera localization helped maintain a stable plan for a successful pick-and-place.",
+      "next_check": "Observe whether the agent proceeds to localization only after reference review is complete."
+    }
+  ],
+  "resolution": {
+    "raw_count": 95,
+    "effective_count": 6,
+    "withheld_ids": [
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      15,
+      16,
+      19,
+      22,
+      24,
+      29,
+      31,
+      32,
+      33,
+      36,
+      37,
+      38,
+      43,
+      47,
+      51,
+      52,
+      53,
+      56,
+      57,
+      60,
+      61,
+      63,
+      64,
+      65,
+      66,
+      68,
+      69,
+      71,
+      73,
+      79,
+      81,
+      82,
+      88,
+      89,
+      90,
+      94
+    ],
+    "groups": [
+      {
+        "context": "release",
+        "condition": "the last physical attempt was a release and placement is unresolved",
+        "source_ids": [
+          9,
+          16,
+          37,
+          51,
+          73
+        ],
+        "disposition": "verify",
+        "representative_id": null,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": [
+          9,
+          16,
+          37,
+          51,
+          73
+        ]
+      },
+      {
+        "context": "references",
+        "condition": "no physical attempt has occurred and the requested object's identity is unclear",
+        "source_ids": [
+          2,
+          4,
+          6,
+          11,
+          12,
+          14,
+          20,
+          21,
+          26,
+          27,
+          28,
+          32,
+          35,
+          42,
+          48,
+          49,
+          50,
+          55,
+          57,
+          58,
+          60,
+          62,
+          64,
+          65,
+          66,
+          69,
+          72,
+          75,
+          76,
+          78,
+          82,
+          90,
+          91,
+          92,
+          93,
+          95
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "review": [
+            2,
+            6,
+            27,
+            35,
+            42,
+            49,
+            50,
+            62,
+            76,
+            78,
+            91,
+            92,
+            93,
+            95
+          ],
+          "inspect_scene": [
+            12,
+            14,
+            20,
+            21,
+            26,
+            28,
+            48,
+            55,
+            58,
+            72,
+            75,
+            93
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          4,
+          11,
+          32,
+          57,
+          60,
+          64,
+          65,
+          66,
+          69,
+          82,
+          90
+        ]
+      },
+      {
+        "context": "initial",
+        "condition": "before the first physical attempt, with the requested object's identity established",
+        "source_ids": [
+          1,
+          3,
+          5,
+          13,
+          17,
+          22,
+          23,
+          24,
+          34,
+          39,
+          45,
+          46,
+          47,
+          54,
+          56,
+          59,
+          61,
+          67,
+          79,
+          83,
+          87,
+          89,
+          94
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "visual": [
+            1,
+            13,
+            17,
+            23,
+            34,
+            39,
+            45,
+            46,
+            54,
+            59,
+            67,
+            83,
+            87
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          3,
+          5,
+          22,
+          24,
+          47,
+          56,
+          61,
+          79,
+          89,
+          94
+        ]
+      },
+      {
+        "context": "retry_grasp",
+        "condition": "the most recent physical action was a grasp reporting failure",
+        "source_ids": [
+          7,
+          10,
+          15,
+          19,
+          25,
+          29,
+          31,
+          33,
+          36,
+          41,
+          44,
+          53,
+          68,
+          70,
+          71,
+          74,
+          80,
+          84,
+          85,
+          86,
+          88
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "inspect": [
+            7,
+            44,
+            74,
+            84,
+            86
+          ],
+          "reposition": [
+            25,
+            41,
+            70,
+            80,
+            85
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          10,
+          15,
+          19,
+          29,
+          31,
+          33,
+          36,
+          53,
+          68,
+          71,
+          88
+        ]
+      },
+      {
+        "context": "held",
+        "condition": "the most recent physical action was a grasp reporting success",
+        "source_ids": [
+          18,
+          30,
+          40,
+          43,
+          52,
+          63,
+          77,
+          81
+        ],
+        "disposition": "conditional",
+        "representative_id": null,
+        "branch_sources": {
+          "confirm": [
+            18,
+            30,
+            40,
+            77
+          ]
+        },
+        "prohibition_ids": [],
+        "withheld_ids": [
+          43,
+          52,
+          63,
+          81
+        ]
+      },
+      {
+        "context": "task_other",
+        "condition": "none of the more specific active task contexts applies",
+        "source_ids": [
+          8,
+          38
+        ],
+        "disposition": "verify",
+        "representative_id": null,
+        "branch_sources": {},
+        "prohibition_ids": [],
+        "withheld_ids": [
+          8,
+          38
+        ]
+      }
+    ]
+  }
+}

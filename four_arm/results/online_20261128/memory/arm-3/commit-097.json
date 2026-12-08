@@ -1,0 +1,44 @@
+{
+  "wave": 97,
+  "arm": 3,
+  "input_sha256": "521dc9b0e5792f9afa14a9503020b9dda47ff522cab2f909e8c7a7c0759af541",
+  "prior_count": 142,
+  "sources": [
+    {
+      "cell": "libero_object_lan_6_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_6_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "ebd77645-354c-484d-97d3-326cde6f2b4e",
+      "status": "ok",
+      "reflection_sha256": "15ddd11d12e27304630a1b3490f1fae3c376020bb4be4b2e50340126c46c39ba",
+      "request_sha256": "5f12592207375dec39c939a19e1a2aa1512babb5133bc1868d3f8b12e3aa1fd4",
+      "response_sha256": "106acc759cc07919c656668c42bf0594e996ade793cc9993f7f5449875c01465",
+      "seed": 13103467
+    },
+    {
+      "cell": "libero_object_object_6_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_6_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "81be8969-22b0-4786-8428-383f24df6854",
+      "status": "ok",
+      "reflection_sha256": "15190f712376d7128deb3e91b752552a0f2f70f147da152410d023cdad762c35",
+      "request_sha256": "d2da69ed401c72739b920b62916d7422ab6ace76ce585b0ed6ebe4b2279aadff",
+      "response_sha256": "44794049f4350f4e81a3de169c9feb541b7ca7c9bf33f1132918c91952c846e6",
+      "seed": 1671928243
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt provided the necessary spatial context to execute a successful manipulation sequence.",
+      "next_check": "Verify that the object's position is confirmed via visual feedback before initiating the first physical interaction."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained localization followed by iterative grasp repositioning is a viable strategy when initial attempts fail.",
+      "next_check": "Observe whether the robot continues to adjust its position after a failed grasp before attempting again."
+    }
+  ]
+}

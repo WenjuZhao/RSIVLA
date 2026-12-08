@@ -1,0 +1,44 @@
+{
+  "wave": 91,
+  "arm": 4,
+  "input_sha256": "0e3b298888c5fb35cfa1699a5a64935ae7549fbfacc60571a364ee56fac7da5f",
+  "prior_count": 132,
+  "sources": [
+    {
+      "cell": "libero_object_lan_0_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_0_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "e4a603f9-d2fe-4af3-8369-980fa7ab8caf",
+      "status": "ok",
+      "reflection_sha256": "11f435b6d356e59f25126f1f73962ed30b30431862bc340599193c440e51e624",
+      "request_sha256": "57a47f9540b51744192ac5cd35aa8104a077acd6def738bac704f1a005c55dec",
+      "response_sha256": "8786f31c27786d7e5cff29f5bf6221856c99a8d8933d8571eb2b8fcb79a725be",
+      "seed": 249118841
+    },
+    {
+      "cell": "libero_object_object_0_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_0_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "c1f3c12a-eb6e-4e35-870f-4c04cbb460b0",
+      "status": "ok",
+      "reflection_sha256": "d0d9328699dcb4d431c7eb5e5bcb5cd20625d6c95338aa918b6e17e3f14a9e29",
+      "request_sha256": "5002f2b4b5ce38d11c80c04a48020f2311000106f479e29391ce5c439b0d4f7e",
+      "response_sha256": "8f0fc0d6c8bbed6e66821048ac54273fd04a94cf49bc017a68d10c8955e23309",
+      "seed": 985740397
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A primitive failure report during grasping does not necessarily indicate a failed lift if the object is subsequently released successfully.",
+      "next_check": "Verify object possession by checking if the object moves with the end-effector during ascent before concluding grasp failure."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure and shows no descent completion may still be part of a successful episode if subsequent actions achieve the goal, but this does not validate the grasp execution itself.",
+      "next_check": "Verify whether the object was actually lifted and held during the grasp by checking for sustained end-effector ascent with reduced gripper opening before the next move."
+    }
+  ]
+}

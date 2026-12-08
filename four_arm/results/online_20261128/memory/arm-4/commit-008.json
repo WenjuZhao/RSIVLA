@@ -1,0 +1,44 @@
+{
+  "wave": 8,
+  "arm": 4,
+  "input_sha256": "ef742b90855dc98e168ee57b901b91665a5e5e2c97a6b16499169799d8f165b3",
+  "prior_count": 11,
+  "sources": [
+    {
+      "cell": "libero_object_task_7_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_7_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "98293d18-4afa-4838-9c16-6c1c481cce37",
+      "status": "ok",
+      "reflection_sha256": "2c07d3d5e56ebbe5e2c6c16c6e20177be8c789cbdae467f09b816817fcbea856",
+      "request_sha256": "a0203cc3e8397f1bc6b3e105b4633b3e2499ed6e4b5518633d6ad9947c43c3d0",
+      "response_sha256": "3432abbc7bbf9baaec006e7d3e060f96d3c8387c62b817093ffb7b4b0c32f14f",
+      "seed": 1801074498
+    },
+    {
+      "cell": "libero_object_swap_7_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_7_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "d42d888f-64eb-491f-8a8b-e5b65dff6428",
+      "status": "ok",
+      "reflection_sha256": "34852cc811c1a0632514e57716bac954b68e9900cb309e4aee9e4d935d1691e0",
+      "request_sha256": "ff100b0aa650af5a6ee4ff9c30012c79efffecd01101e87f894adfad8c6944a4",
+      "response_sha256": "f8f1c25e6c9d581ad934238e528c36f394f3ef9e5f3fd57bd1718b4d80cec0e4",
+      "seed": 178122831
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A high peak lift combined with a final gripper opening wider than the minimum indicates the object was released during the ascent phase.",
+      "next_check": "Verify that the gripper remains closed throughout the entire ascent trajectory after the initial lift."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A reported grasp success with minimal post-ascent lift does not confirm the object is securely held.",
+      "next_check": "Verify the object moves with the end-effector during the first transport step."
+    }
+  ]
+}

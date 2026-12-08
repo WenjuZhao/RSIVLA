@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 93,
+  "input_sha256": "17388644bdfdde79456705814a306bae038e2a62504968c0d08d39429e30f9ae",
+  "prior_count": {
+    "task": 131,
+    "action": 131
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_2_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_lan_2_7/arm-5/attempt-0001/cell",
+      "run_id": "86284a5a-412d-4354-b9ee-c2441a7b3e70",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "ae59d1a17955d1fc1eb6c30e4a8593e542a5871ee1935b84c8af9aaec6f995ed",
+          "index": 1,
+          "seed": 128479716,
+          "request_sha256": "64f9260fd67f6948bb0e697cb693e3e4bf790f5b91566ef6c993448d430c2ca7",
+          "response_sha256": "de6dfeccdbb3f8263aeafbc41ab11b22c59faeea9582c85213b856684692b0c5",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "e9aa34e2e737973ad5d9356d83155910bd40c2784556e9f95e3ed98e84acd9db",
+          "index": 2,
+          "seed": 1581879935,
+          "request_sha256": "6944ca3cc6b896ef5b3f936e253524bbe8c9879e54dceab5297ec3c28b6c0426",
+          "response_sha256": "bfa469237fba946a6fc6be13ea0729e275e4dff05bdebe4b16d76c3341b212b5",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_2_7/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_object_2_7/arm-5/attempt-0002/cell",
+      "run_id": "e60912ff-7049-429e-80a3-07891f57ec6f",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Extensive reference review before localization can be efficient if it leads directly to a successful grasp without replanning.",
+        "next_check": "Observe whether the transition from reference review to localization occurs without returning to earlier inspection phases."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A high peak lift and closed gripper state confirm a successful grasp execution, but do not independently verify that the correct object was retrieved.",
+        "next_check": "Verify the identity of the lifted object against the goal before proceeding to placement."
+      }
+    ]
+  }
+}

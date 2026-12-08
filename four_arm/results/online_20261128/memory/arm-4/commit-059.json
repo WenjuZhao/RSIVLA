@@ -1,0 +1,35 @@
+{
+  "wave": 59,
+  "arm": 4,
+  "input_sha256": "e00ebd24a7a92fd5b78a27df10f88073f09d5380035f732dd899c94b4b444df6",
+  "prior_count": 89,
+  "sources": [
+    {
+      "cell": "libero_object_lan_8_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_8_3/arm-4/attempt-0002/cell",
+      "verdict": "success",
+      "run_id": "90054a2d-6f69-4bf7-adae-13ed2e644419",
+      "status": "ok",
+      "reflection_sha256": "c6af185eb6a5046a81bdfcb92f3c93371217d4aefda7a87ac5945a7d39a18a00",
+      "request_sha256": "2e8d24aa96bd87ae3918f0304a5293a209efb4cc10c7c8ad7362c7a8341e0002",
+      "response_sha256": "03b584ad4e6bae41b4056fc2afec94a07bd02af2a60eee9c47b0256873d56eb9",
+      "seed": 712385278
+    },
+    {
+      "cell": "libero_object_object_8_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_8_3/arm-4/attempt-0002/cell",
+      "verdict": "inconclusive",
+      "run_id": null,
+      "status": "skipped",
+      "reason": "infrastructure_attempts_exhausted"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "When segmentation fails, retrying the operation can eventually yield a valid mask, but persistent failures should trigger a fallback to alternative localization methods.",
+      "next_check": "Verify if the object is still visible and accessible after segmentation failures."
+    }
+  ]
+}

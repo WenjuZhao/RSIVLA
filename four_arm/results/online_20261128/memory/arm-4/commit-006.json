@@ -1,0 +1,44 @@
+{
+  "wave": 6,
+  "arm": 4,
+  "input_sha256": "3fbd6c75a30653930c8893625da2fe89c67b7e7b6f22833d73063ae561472017",
+  "prior_count": 8,
+  "sources": [
+    {
+      "cell": "libero_object_task_5_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_5_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "6f063277-6014-4e1b-932b-661097d3e953",
+      "status": "ok",
+      "reflection_sha256": "ab1c5d6d96f5ac9c7fa90f4bd8872f18171923e11f0ca62c2a5997bc6cb1d702",
+      "request_sha256": "dbce9b0610b389ba697b1f12a4c50e900296929d81e1779a16cb8128c4d509ed",
+      "response_sha256": "ba8e8a5d4322c99bc19087d41023c2ef87e8153dda4da5ad8ecf9efd2f66ad46",
+      "seed": 673710553
+    },
+    {
+      "cell": "libero_object_swap_5_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_5_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "5b41b7e8-9e27-4220-a884-510deb257cba",
+      "status": "ok",
+      "reflection_sha256": "1911cab684a93ef69bff9f823dc0319ddd341882f243a3f1e7f4f5d81302bae2",
+      "request_sha256": "7fc1c55df503ab52087874e486c5e8b4743fbe0bdbe8ba8475bc7a4bf7c2b578",
+      "response_sha256": "f072c7c86f43080df7cb1d424bf8b305da78a97f0b27361978b6306ec6d133d0",
+      "seed": 248458029
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move command exhausts its step budget without reaching the commanded tolerance, the robot should re-localize the target before attempting further motion rather than proceeding to release.",
+      "next_check": "Verify that the final distance after a truncated move exceeds the commanded tolerance and that a new localization step follows before the next action."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp primitive that reports failure with a wide final gripper opening indicates the object was not secured, requiring a re-localization and re-grasp attempt rather than proceeding to release.",
+      "next_check": "Verify the gripper opening remains below the closure threshold after the lift phase before initiating any transport or release motion."
+    }
+  ]
+}

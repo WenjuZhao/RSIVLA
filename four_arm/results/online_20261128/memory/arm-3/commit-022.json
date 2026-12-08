@@ -1,0 +1,35 @@
+{
+  "wave": 22,
+  "arm": 3,
+  "input_sha256": "ab2a8c073dea13efcda4f229772d98b144f9fa667ee0ccd72c90a7a98f07bdf0",
+  "prior_count": 33,
+  "sources": [
+    {
+      "cell": "libero_object_task_1_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_1_5/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "97f5dcbe-7a7a-4134-b06d-a69117f578ab",
+      "status": "ok",
+      "reflection_sha256": "699b00ad9f4b1813e5f6267f80d3576f95e4ae4a2662cc354a0a94d39fcf4511",
+      "request_sha256": "7ac943109ff72db3da63f5801fb09bedae586465fc9dc991b04f0d6db359117e",
+      "response_sha256": "0a1b3d0f8317313e6af5ac2bcc2e5165eb91af7f904ce5bc48e2e791a4d8edad",
+      "seed": 1456629650
+    },
+    {
+      "cell": "libero_object_swap_1_5/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_1_5/arm-3/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "f07f8898-df65-46ab-bf22-5668ed92c476",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "When initial localization is followed by a grasp attempt and subsequent repositioning, verify that the repositioning is driven by observed grasp failure rather than assumed misalignment.",
+      "next_check": "Confirm whether the repositioning phase was triggered by a visible grasp failure or a pre-emptive adjustment."
+    }
+  ]
+}

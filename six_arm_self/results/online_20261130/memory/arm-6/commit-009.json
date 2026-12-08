@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 9,
+  "input_sha256": "b9617e2ba9d0ac74cd8e2c62082d48a6c886767e6dc7192752d727a75c07caca",
+  "prior_count": {
+    "task": 11,
+    "action": 11
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_8_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_8_3/arm-6/attempt-0001/cell",
+      "run_id": "bda0dc77-e140-4717-b8c2-86e5decdc248",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "a5b8a6af8e9f5f8e343006a0b5efe64af09400c822cc421ae1d6d18505796c8a",
+          "index": 1,
+          "seed": 1018876706,
+          "request_sha256": "848c31d508c79f3bd2f19f44409e38a150c52077ad18e01477706b412f81e4fa",
+          "response_sha256": "c6327e18e410a01fe15f8badb1076e4abe37c18d38ef6e5f7e8dd6eac99b1f73",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "99fbd906f48b157cffe7e20aa2fac9417adc31b9384bb99c4ae229d00a9866ee",
+          "index": 2,
+          "seed": 304498348,
+          "request_sha256": "cac008eb38ef74f8ed5ab426998fd78ed189f7352e40420d0d78c8fc9601669a",
+          "response_sha256": "54640041775083b3e9c13485f2f7962e7eec87fad0b56f26fe813c14cd0a8a9c",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_8_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_8_3/arm-6/attempt-0001/cell",
+      "run_id": "e7d5aeeb-bc00-452d-a029-a6880f2fb1cb",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "e438f372599fb145ed780788970f654389da5ecc25ed69623cc2ecd133c28e02",
+          "index": 1,
+          "seed": 1649148279,
+          "request_sha256": "80d2deed586b0051a17a5184d66e1ef4cb4b6fc3c94c35336c2351b25c1fd778",
+          "response_sha256": "f18e38086c5b48321f90fa238923b71dcf2b759081b30299f4f869fed02e0ed5",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "165355247ccf1b9774749d9e89b44cdd4ddc637ead203ed8dd1462b6c00b5f30",
+          "index": 2,
+          "seed": 2043219949,
+          "request_sha256": "12c49ea5a8a9e86f9a6af99d8929f72c6aa38f68b779940bb8b913ca93b85db3",
+          "response_sha256": "c210f91a88c7c3064800b1abf8e9ef74da14d34a0bccd077f6c3df700004c70c",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly alternating between searching for a reference and reviewing records before inspecting the scene can delay progress if the target is not immediately visible.",
+        "next_check": "Observe whether the agent transitions to direct scene inspection after two failed reference checks."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization followed by repositioning before release indicates that verifying target alignment after grasp is critical for successful placement.",
+        "next_check": "Confirm that the object remains centered in the camera view immediately before executing the release action."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A high peak lift and closed gripper state can indicate successful possession even if the descent flag is false, provided the primitive reports success.",
+        "next_check": "Verify that the object remains attached during the subsequent transport phase."
+      },
+      {
+        "action_class": "localize",
+        "assessment": "uncertain",
+        "lesson": "A drop in segmentation confidence after grasping may indicate the target is occluded or no longer visible, requiring verification before proceeding.",
+        "next_check": "Confirm the target is still visible or switch to a different localization method if confidence drops significantly."
+      }
+    ]
+  }
+}

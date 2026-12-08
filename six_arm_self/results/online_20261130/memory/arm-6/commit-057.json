@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 57,
+  "input_sha256": "ce26b38f2d3b47a5926f40c3567a9e5e8771ac4738d550d78be47cbcb8daec70",
+  "prior_count": {
+    "task": 79,
+    "action": 79
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_6_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_6_3/arm-6/attempt-0001/cell",
+      "run_id": "474cf868-2938-429c-9bce-bc717f64f3f5",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "cf9c1c3ec8762457cc89674ac24ff2119f6e4f28fdab13d7cae1c5dc7c40d900",
+          "index": 1,
+          "seed": 1036784175,
+          "request_sha256": "5138f4c593f3d06857b4d29a0e1f06eb352f053138d493ae85b9261ce1503024",
+          "response_sha256": "ddb5c2f88b60e7395884ef983ef5a18ccc0630426de1b0ffa71930cafbfa7384",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "4d489e0f741f92de48807d8b394c0f6f22d80f685d640be0b99f87d3b691b07a",
+          "index": 2,
+          "seed": 1906167606,
+          "request_sha256": "830107eb9ab57b332237d766fb65600eabe687a26694fb815482fd3b6dcbdee6",
+          "response_sha256": "d5ce7b6a45cc0a7b017a872c060bc4fbdc7f703ffd0e50caf41cdf91b68eafee",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_6_3/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_6_3/arm-6/attempt-0001/cell",
+      "run_id": "8866924c-4faf-46f9-8ef8-9fdd725481c8",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "74cb4329be2589d193b4dde2a203cc95e76bebb916978a7d2fe97863765b90a9",
+          "index": 1,
+          "seed": 1657860267,
+          "request_sha256": "3a45d98d9f1c5a68caa7cfafde8c4bc5dd1bb2cb6c9517fb70c5eb8e636ce679",
+          "response_sha256": "67741387edc8d7f8fe80de4eacdf1b6b59714586475599f4a97586e24433aff5",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "1fcce7057470a174dba447257b126fcb8c775dd95318a5b4b9782bce3844bc3d",
+          "index": 2,
+          "seed": 1525605497,
+          "request_sha256": "08ddc384bf2b2a10b433079050852f971fc680de42955e407b582c0b8e4aa1db",
+          "response_sha256": "cf240ce56931e66f2709e15767b06ea01e08f9024a450391737373316221d5c5",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained localization efforts preceding a grasp attempt can lead to successful manipulation even if post-grasp repositioning is required.",
+        "next_check": "Observe whether the object remains securely held after the initial grasp attempt before proceeding to the next step."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly reviewing reference records before localizing the target can delay the transition to active scene inspection.",
+        "next_check": "Observe whether the agent proceeds to inspect the scene after a limited number of reference reviews."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "localize",
+        "assessment": "success",
+        "lesson": "When segmentation fails to provide a mask, switching to back-projection can successfully establish localization for subsequent actions.",
+        "next_check": "Verify that back-projection yields a valid localization coordinate when segmentation returns no mask."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "success",
+        "lesson": "A grasp primitive that reports success with a post-min ascent above the lift threshold indicates the object was likely secured, but this should be verified by observing the object's position relative to the gripper before proceeding.",
+        "next_check": "After a successful grasp report, visually confirm the object is held in the gripper before moving to the next location."
+      }
+    ]
+  }
+}

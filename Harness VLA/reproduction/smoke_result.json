@@ -1,0 +1,51 @@
+{
+  "run_directory": "/disk1/wjzh/LLMDM/runs/harness-vla/libero_object_swap_t0_s1_run02",
+  "verdict": "success",
+  "video": {
+    "file": "episode.mp4",
+    "bytes": 110749,
+    "width": 256,
+    "height": 256,
+    "duration": "14.000000",
+    "nb_frames": "280"
+  },
+  "transcript_file": "transcript_object_swap_t0_s1.json",
+  "task": {
+    "suite": "libero_object_swap",
+    "task": 0,
+    "seed": 1,
+    "model": "gpt-6-astra"
+  },
+  "planner": {
+    "finish": {
+      "_finish": true,
+      "status": "success",
+      "summary": "Alphabet soup placed in basket in one episode without reset; terminated=true. Audit saved."
+    },
+    "elapsed_s": 256.8,
+    "backend": "codex_sdk",
+    "turns_used": 16,
+    "tool_calls": 38,
+    "total_input_tokens": 898091,
+    "total_cached_input_tokens": 826240,
+    "total_output_tokens": 2893
+  },
+  "native": {
+    "file": "states.json",
+    "step_idx": 9,
+    "terminated": true,
+    "truncated": false,
+    "task_language": "Pick the alphabet soup and place it in the basket"
+  },
+  "recorded_actions": {
+    "total": 9,
+    "by_name": {
+      "move_to": 7,
+      "pi0_pick": 1,
+      "release": 1
+    },
+    "vla_primitive_calls": 1,
+    "vla_chunks_reported": 8
+  },
+  "reason": "Final native LIBERO termination predicate is true."
+}

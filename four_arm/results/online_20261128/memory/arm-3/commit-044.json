@@ -1,0 +1,44 @@
+{
+  "wave": 44,
+  "arm": 3,
+  "input_sha256": "45670203b6046edcf6d8784a6e405bcce6294b14775d5fa7d916ab67d62b9c83",
+  "prior_count": 65,
+  "sources": [
+    {
+      "cell": "libero_object_task_3_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_3_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "6f3983cc-ac47-460b-ad0c-a585868364df",
+      "status": "ok",
+      "reflection_sha256": "7baabc8e2faff27f8604c87626aef6d6d00bcd306fe56403719f190bf88129e0",
+      "request_sha256": "c4db10b7a36e1767f814e4632abdd1fd01ab1149a4e456d5fcaa6df1b440c010",
+      "response_sha256": "04b683f39aea45f23b4b958e9584c25cfeb7dacb0cec2c22d6a82024c7e360dd",
+      "seed": 1353095800
+    },
+    {
+      "cell": "libero_object_swap_3_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_3_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "53dd4238-6544-4ed6-a9bf-f30f4be74f1e",
+      "status": "ok",
+      "reflection_sha256": "768436d8ff4d6ba2dfdb09b251e8f452fefdf57368f3b2be81623afb636395e2",
+      "request_sha256": "ea8329160a456fff056a5ca18f3343a42a8c52870d8cc17cadce92ebc5adb789",
+      "response_sha256": "3b39ba314488d86422daa0acd2a64eb4b310e42cb96a0c332bf4b34bbb91c995",
+      "seed": 87747829
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Sustained camera-based localization before the first grasp attempt supported a successful pick-and-place sequence.",
+      "next_check": "Verify that the object remains visible and stable in the camera feed immediately before initiating the grasp."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Repeatedly returning to camera-based localization between repositioning steps indicates that visual confirmation is a necessary checkpoint before committing to a new approach angle.",
+      "next_check": "Observe whether the agent pauses to verify target visibility after each repositioning move before attempting contact."
+    }
+  ]
+}

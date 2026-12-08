@@ -1,0 +1,35 @@
+{
+  "wave": 100,
+  "arm": 4,
+  "input_sha256": "bd98d95059b68dce6f79691cd1af52fc0347c92d70f24c0627d4e1a6efe77d09",
+  "prior_count": 145,
+  "sources": [
+    {
+      "cell": "libero_object_lan_9_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_9_7/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "1b1ba592-7f9d-43fa-82e7-8dc4955417a5",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    },
+    {
+      "cell": "libero_object_object_9_7/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_9_7/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "d7be23eb-9142-4c9b-ab12-ef7176ef84da",
+      "status": "ok",
+      "reflection_sha256": "c189d436f5788cb52d7942a58027403896d3cc45fb77aff0dc5b35fa68a06dd1",
+      "request_sha256": "4f15ca15a7d4499db2ce6c0219bf8700fd62a638b2ff3cec7a45ea3dfb58c30d",
+      "response_sha256": "cc0c01a9cdc0ac5d75afe5607701f742c2728be6d91e1092b307ccc7c2955ee2",
+      "seed": 1113202692
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp is only confirmed as successful when the primitive reports success and the object is lifted above the threshold, not merely when the gripper closes.",
+      "next_check": "Verify that the primitive report indicates success and the lift height exceeds the threshold before proceeding."
+    }
+  ]
+}

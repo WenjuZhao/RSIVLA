@@ -1,0 +1,35 @@
+{
+  "wave": 93,
+  "arm": 3,
+  "input_sha256": "1cd4b8f26d9a400d905021ca74497efa62df8c6b33e8da16132b9b37878119f2",
+  "prior_count": 136,
+  "sources": [
+    {
+      "cell": "libero_object_lan_2_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_2_7/arm-3/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "b9924ec8-c912-4d6e-a1a9-7abb4c413762",
+      "status": "ok",
+      "reflection_sha256": "567a943696a4352cbcf24a5fe3a1507c0b6da87a6621f92d0d1f502c557db8ec",
+      "request_sha256": "34f28a0df0254bc08679c7fb1984074dd9bcc772a94afe553b67f29d3118b92e",
+      "response_sha256": "ffef4cebd814cd42110e53dac0614421d21c8a922420bf970e4089345c36c57e",
+      "seed": 128479716
+    },
+    {
+      "cell": "libero_object_object_2_7/arm-3",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_2_7/arm-3/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "a66c4a3f-18e7-4707-93f1-d9d0edbd4af9",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Extensive reference review before localization can be effective if it precedes a successful grasp without replanning.",
+      "next_check": "Observe whether the robot proceeds directly to localization and grasp after the review phase without returning to inspection."
+    }
+  ]
+}

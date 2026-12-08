@@ -1,0 +1,17 @@
+{
+  "task": [
+    {
+      "action_class": "episode",
+      "assessment": "success",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: no physical attempt has occurred and the requested object's identity is unclear. Extensive initial reference review and scene inspection before physical interaction supports successful localization and grasp planning.",
+      "next_check": "Verify that the object is clearly identified and its location confirmed before initiating the first approach."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: before the first physical attempt, with the requested object's identity established. Apply the first matching branch. If the target location needs confirmation, use the current camera observation. Otherwise, use the observation check before acting.",
+      "next_check": "Check whether the latest view locates the intended object well enough for the first approach."
+    }
+  ],
+  "action": []
+}

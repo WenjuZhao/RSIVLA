@@ -1,0 +1,44 @@
+{
+  "wave": 89,
+  "arm": 4,
+  "input_sha256": "2a006e10f415fda21680c0bca0110e8df4c99b932d57c57d458ad1b80a3a77f5",
+  "prior_count": 128,
+  "sources": [
+    {
+      "cell": "libero_object_lan_8_6/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_8_6/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "1e6329f5-d303-4eec-ad12-acd0681f9a3d",
+      "status": "ok",
+      "reflection_sha256": "49c2ade860de96be5dd93aeb201cf109eb36887788f28879433dc4d3ddaf451c",
+      "request_sha256": "ca470f2963bcee1065044f425a2a396cc3450f2559020ad4b0253e96f285e853",
+      "response_sha256": "e35823975fb1cde17c31d703c7f22f4d43359d6856ef67d96f22d917a905fd2f",
+      "seed": 1562893746
+    },
+    {
+      "cell": "libero_object_object_8_6/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_8_6/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "8ed08f41-5059-408a-9a69-dc5b45a0e0af",
+      "status": "ok",
+      "reflection_sha256": "9146b9e18534521078c9eb520fe75999c5bcb31368a5fa152e4efb67788bfe3e",
+      "request_sha256": "8fe2d3c481c82bf2382426b1c6288e623a0085482d37ae1a3198785bb988b75b",
+      "response_sha256": "d2f47378941bac33a606c35c01e8f96eb92248e6b8c32989bd4ab134bcc3eaf5",
+      "seed": 619130339
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "move",
+      "assessment": "uncertain",
+      "lesson": "A move action that consumes nearly all available steps without terminating may indicate a convergence failure or overly conservative stopping criteria.",
+      "next_check": "Verify if the end-effector reached the intended target position or if the step limit was hit before convergence."
+    },
+    {
+      "action_class": "contact",
+      "assessment": "failure",
+      "lesson": "When a contact primitive reports failure, verify the object's actual position before attempting a new grasp, as the object may have shifted or fallen.",
+      "next_check": "After a failed contact primitive, re-localize the target object to confirm its current position and orientation before proceeding."
+    }
+  ]
+}

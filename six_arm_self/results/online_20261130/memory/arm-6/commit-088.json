@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 88,
+  "input_sha256": "c36f2be1a52d2d2198ebabc5bbee77c4487bfc909e78a23a5e88c1d3c97f904a",
+  "prior_count": {
+    "task": 123,
+    "action": 123
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_7_6/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_7_6/arm-6/attempt-0002/cell",
+      "run_id": null,
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "infrastructure_attempts_exhausted"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_7_6/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_7_6/arm-6/attempt-0001/cell",
+      "run_id": "2908e642-a73a-45b7-a64c-14146335cda9",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "77de0e0b36f65d33157508979f8b7392cc7c91c2a7fd5b3d9eeb3be6b93b910e",
+          "index": 1,
+          "seed": 63249375,
+          "request_sha256": "6ed7f1157d6a234efbd8bf6fc7752ffb3fee7b3d40abaf9846d5808797296759",
+          "response_sha256": "16941176f1dfa8bbfe7a1d12ddea0535981637c06938126064cb9d45cf7391c5",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "6f4e5a43bbdc924ff4169b236700adc783b4f92e51edc7c3158829a91073f33d",
+          "index": 2,
+          "seed": 420861852,
+          "request_sha256": "ee3c1d98b5856803ac5626f9c625e27bf992dfc6f66416eb60f41a1d5cebe001",
+          "response_sha256": "93c47e27fe08c84251f4c954174ed5fd0ebc4f563b4e73a22577f532e64f23ef",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Sustained camera-based localization before the first grasp attempt provided the necessary spatial context to execute a successful pick despite subsequent repositioning.",
+        "next_check": "Verify that the object's position is confirmed via visual feedback before initiating the first grasp motion."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a move command exhausts its step budget without reaching the commanded tolerance, the subsequent action should be re-localized or aborted rather than proceeding to release.",
+        "next_check": "Verify that the final distance is within the commanded tolerance before initiating a release or placement action."
+      }
+    ]
+  }
+}

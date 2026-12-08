@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 30,
+  "input_sha256": "9402fe969983b93ebcf3961fb9b8e849ef6d216708ba1d912bd1dbae75970c18",
+  "prior_count": {
+    "task": 41,
+    "action": 41
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_9_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_9_5/arm-6/attempt-0001/cell",
+      "run_id": "cd4b498e-3bcc-4605-bae2-53ba0f9da146",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_9_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_9_5/arm-6/attempt-0001/cell",
+      "run_id": "4c5d6b31-2079-435d-b6c2-cc6672de9c39",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "09f4c3ed525787b50195e6d62996ab73311336650516dbb9db412993a7c1a049",
+          "index": 1,
+          "seed": 806096964,
+          "request_sha256": "cab5848d2aad41c83f3bb9a68c93294bf58139a9629655b1f252e2195d19d35d",
+          "response_sha256": "9c096ee8863dfe12deec256808dd28846e6f5f2df164b2441783f8c7e8768677",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "1938030c4e5cd3d611d65d8cfe8cbf5c591077a8933ebeeff6f7ebef002d91f2",
+          "index": 2,
+          "seed": 622999606,
+          "request_sha256": "0b2fa76430d992f61513bbb8e1d13593d09b05fb10a22e4860637aa7d796c27c",
+          "response_sha256": "c99e0afe997ae23545118b361e6e12e1b19cc989651902cff20233e0af685226",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly reviewing reference records before localizing the target can delay the transition to active scene inspection.",
+        "next_check": "Observe whether the agent proceeds to camera-based localization after a single reference review cycle."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a positioning move exhausts its step budget without meeting the commanded tolerance, the subsequent release may occur from an imprecise location, risking a drop or misplacement.",
+        "next_check": "Verify that the end-effector position error is within the commanded tolerance before initiating a release action."
+      }
+    ]
+  }
+}

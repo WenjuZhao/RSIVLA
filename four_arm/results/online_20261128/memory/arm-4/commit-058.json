@@ -1,0 +1,35 @@
+{
+  "wave": 58,
+  "arm": 4,
+  "input_sha256": "cfc1b35459b3602347191a2a56f95baa2ae19cb8f767af741e5baec33017011d",
+  "prior_count": 88,
+  "sources": [
+    {
+      "cell": "libero_object_lan_7_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_lan_7_3/arm-4/attempt-0001/cell",
+      "verdict": "inconclusive",
+      "run_id": "5a93d25e-319b-40a4-bad1-ed28a2132bb3",
+      "status": "skipped",
+      "reason": "planner_watchdog"
+    },
+    {
+      "cell": "libero_object_object_7_3/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_object_7_3/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "33e381a2-7309-4e96-a5e6-ae004cbb4285",
+      "status": "ok",
+      "reflection_sha256": "4a8713579b1362686d66f248513c5318a72939cde7fc017f430bebc82edc8a03",
+      "request_sha256": "c655597548fe8a2066b27d3521778a09db9781a888bc70356461779988af9891",
+      "response_sha256": "22c4040571e158ac53542778cf9b46436c4e5a02f1b180c11f0f32a9e6f97c8a",
+      "seed": 581142789
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "move",
+      "assessment": "failure",
+      "lesson": "When a move primitive exhausts its step budget without reaching the commanded tolerance, the subsequent release may occur at an incorrect location, risking task failure despite a reported success.",
+      "next_check": "Verify that the final distance of the last move primitive before release is within the commanded tolerance."
+    }
+  ]
+}

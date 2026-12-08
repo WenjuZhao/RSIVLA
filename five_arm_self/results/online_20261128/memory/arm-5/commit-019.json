@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 19,
+  "input_sha256": "91b78d6f1183cb6b2df589852b2f6438d0468e069ac2bef2a5a405ea456373a2",
+  "prior_count": {
+    "task": 28,
+    "action": 28
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_8_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_8_4/arm-5/attempt-0001/cell",
+      "run_id": "cf8bd26b-e76f-44a8-ad30-32fb1d6ecc36",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "0ebd223b3d1791c320f7b83097abd62a716920e6eff0f2a2df6f6556110bea7d",
+          "index": 1,
+          "seed": 1522458539,
+          "request_sha256": "8a6651d1ed65fb0241ca23df6e13e341fab65863287d6fd0199ff80637bf9cdf",
+          "response_sha256": "d2ca7dfa6c98b8c29b9f56ae0795ae8c756305a5f9eeb8d4758214ccdfcb4cbd",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "258b607851b24cae45d3d6aea9a9fd8a1290f8379f808641f25ead179fa10978",
+          "index": 2,
+          "seed": 685817089,
+          "request_sha256": "8f8c39238e6f8b6bcfca61b6f4b31cf2d80c3aa7268fb3d810317917400c44f4",
+          "response_sha256": "9c6abdd52a5e2b02a374346b71d1b90c101b8ac9ea5bc5375dc7fdbd4444a1fa",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_8_4/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_8_4/arm-5/attempt-0001/cell",
+      "run_id": "8137e123-44d0-4f59-8f6c-60e0cb188501",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial release attempts fail, alternate between repositioning and grip adjustments rather than repeating the same release motion.",
+        "next_check": "Observe if the object remains attached after the first release attempt to trigger a repositioning phase."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a move action exhausts its maximum step budget without reaching the target distance, the subsequent action should verify position or adjust the approach rather than continuing the same trajectory.",
+        "next_check": "Check if the final distance after a maxed-out move step is significantly larger than the target tolerance before proceeding to the next action."
+      }
+    ]
+  }
+}

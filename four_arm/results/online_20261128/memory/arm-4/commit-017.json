@@ -1,0 +1,44 @@
+{
+  "wave": 17,
+  "arm": 4,
+  "input_sha256": "dd65b581c2f9609c503e8e9fd26d84faecf73fe07e46ebd6177f75492430d1fd",
+  "prior_count": 27,
+  "sources": [
+    {
+      "cell": "libero_object_task_6_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_task_6_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "e8413f43-5b66-459d-9b0a-70cacccc0d55",
+      "status": "ok",
+      "reflection_sha256": "6eae5b1dc6a3b090ad2c322817f3d1be57d72f3fa8a352ae17419f7719a556a4",
+      "request_sha256": "d4735c2e0d5be515ac7885b968a6f5066b2d435c4671a4eaad5ac75cf7615f3e",
+      "response_sha256": "af33807677a1019995f67f2eb05a10e768fc585f1570a846ab1595d28cbad7ed",
+      "seed": 397357356
+    },
+    {
+      "cell": "libero_object_swap_6_4/arm-4",
+      "archive": "/shared/ssd/wjzh/RSIVLA/online_20261128_seed20261128/episodes/libero_object_swap_6_4/arm-4/attempt-0001/cell",
+      "verdict": "success",
+      "run_id": "ad77311a-2128-49b7-8b10-1d7e3c49f0b6",
+      "status": "ok",
+      "reflection_sha256": "5882a4435c8c943b3bbf920c77f21a28995e0f6c7d1e090ce272dda683d16da5",
+      "request_sha256": "70c2f477ce110336472152d4ae25c76884cce137432f984bb939094d88cda3ab",
+      "response_sha256": "54d011314ed269db4883fd29cfc8fc1c6ad9927c24e2174a4951e318c16c1cb2",
+      "seed": 2064741621
+    }
+  ],
+  "lessons_added": [
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive can report success with a stable, non-zero finger separation, but this alone does not confirm the object is securely held.",
+      "next_check": "Verify that the end-effector's vertical position rises significantly above the initial contact point while maintaining a consistent, non-zero finger separation."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "success",
+      "lesson": "A grasp primitive that reports success with a stable post-lift height and closed gripper indicates the object was likely secured, but visual confirmation is still required to rule out slippage.",
+      "next_check": "Verify the object remains attached to the end-effector during the first movement after lifting."
+    }
+  ]
+}

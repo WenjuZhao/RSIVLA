@@ -1,0 +1,50 @@
+{
+  "run_directory": "/disk1/wjzh/LLMDM/runs/harness-vla/qwen_object_swap_t0_s1_run01",
+  "verdict": "success",
+  "video": {
+    "file": "episode.mp4",
+    "bytes": 57593,
+    "width": 256,
+    "height": 256,
+    "duration": "6.950000",
+    "nb_frames": "139"
+  },
+  "transcript_file": "transcript_object_swap_t0_s1.json",
+  "task": {
+    "suite": "libero_object_swap",
+    "task": 0,
+    "seed": 1,
+    "model": "Qwen3.8-27B"
+  },
+  "planner": {
+    "finish": {
+      "_finish": true,
+      "status": "success",
+      "summary": "Solved in one continuous attempt. Localized the alphabet_soup can via point-segmentation on the BACK Campbell's-labeled can at world (-0.211, -0.085, top_z=0.073) — the initial text-prompt segment locked onto the FRONT tomato_sauce can, so the point-prompt was needed to disambiguate the swap-perturbed layout. Basket cavity at (-0.061, 0.263, z=0.104). Pre-positioned above the soup can, pi0_pick with full task language grasped in 7 chunks (peak_lift=0.102). Carried via 2 waypoints (Δy split), descended to z=0.21 over the basket, released → terminated=true."
+    },
+    "elapsed_s": 365.5,
+    "turns_used": 25,
+    "tool_calls": 25,
+    "total_input_tokens": 684927,
+    "total_output_tokens": 5021
+  },
+  "native": {
+    "file": "states.json",
+    "step_idx": 8,
+    "terminated": true,
+    "truncated": false,
+    "task_language": "Pick the alphabet soup and place it in the basket"
+  },
+  "recorded_actions": {
+    "total": 8,
+    "by_name": {
+      "move_to": 5,
+      "pi0_pick": 1,
+      "release": 1,
+      "set_gripper": 1
+    },
+    "vla_primitive_calls": 1,
+    "vla_chunks_reported": 7
+  },
+  "reason": "Final native LIBERO termination predicate is true."
+}

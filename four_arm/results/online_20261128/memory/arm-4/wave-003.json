@@ -1,0 +1,23 @@
+{
+  "task": [],
+  "action": [
+    {
+      "action_class": "grasp",
+      "assessment": "failure",
+      "lesson": "A grasp attempt that exhausts its maximum chunk budget without closing the gripper below the threshold indicates a failed contact or slip, not a successful hold.",
+      "next_check": "Verify that the gripper opening decreases significantly during the descent phase before attempting lift."
+    },
+    {
+      "action_class": "grasp",
+      "assessment": "uncertain",
+      "lesson": "A grasp primitive that reports failure despite significant end-effector ascent may still result in successful object transport if the object remains attached during subsequent motion.",
+      "next_check": "Verify object presence in the gripper via visual segmentation or weight sensing immediately after the ascent phase of a failed grasp report."
+    },
+    {
+      "action_class": "localize",
+      "assessment": "success",
+      "lesson": "Retrying segmentation after an initial failure with a low mask score can yield a usable localization for subsequent actions.",
+      "next_check": "Verify that a retry produces a mask score sufficient to enable localization before proceeding to grasp."
+    }
+  ]
+}

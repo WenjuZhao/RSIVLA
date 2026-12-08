@@ -1,0 +1,89 @@
+{
+  "arm": 6,
+  "wave": 26,
+  "input_sha256": "250c76aafadfaa9d5b45885b2210bee2c9b18220c6588643ba9b2b26f1fdc865",
+  "prior_count": {
+    "task": 37,
+    "action": 37
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_5_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_task_5_5/arm-6/attempt-0001/cell",
+      "run_id": "eaab6189-e5cb-47c5-b4d4-2ad53cd118e4",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "e6457016241d7032f2394c174755abdbc6d8137f86cdb2e5f4c8006b789c8e89",
+          "index": 1,
+          "seed": 1778347544,
+          "request_sha256": "a2a693df722e392e9b0e32e0fcc5098bb52e349dfe3635507d7f9a1bc6c7417a",
+          "response_sha256": "bdefaeaab4486ea6fb8a52fb50c4e4a310e3d7661c1fdf28492c52f2ed57197c",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "12fffe4374c43429e1ad504ecec8a1a4d42a8054d558bd3b9712a51e46276773",
+          "index": 2,
+          "seed": 861897447,
+          "request_sha256": "07c74de668ef54d8bd4f18c3a863b4223489920fd762b9b38814c2bde8e94d98",
+          "response_sha256": "bace1945b9b2de44917a17be53a4d43d6c99c12fa518afa027ab808431a48113",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_5_5/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_swap_5_5/arm-6/attempt-0001/cell",
+      "run_id": "f591c67d-ca3b-4b53-906d-82021ea73708",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "f93136411cf8a97be59ea69e0ee95b410b2bfa05bf40cdb0926c18736c3dc8bf",
+          "index": 1,
+          "seed": 368098211,
+          "request_sha256": "c175e9be748c74d5556f227d390b6cdf211fcd177f8428c9da4b80d6dc9621dc",
+          "response_sha256": "7f9eb117b845847386be78f6815276779bdb9bd6968527f86287c5dbd90ecd2d",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "2e44fa5158b7b5b885da67d6ad5b0698e811c9ccaaeae0cb6f9d79788701456a",
+          "index": 2,
+          "seed": 532302161,
+          "request_sha256": "ce5b484fbacda1e491fac1e27d1aaa4ed2b3d8df9a0c3b889d2ae4f10798a21a",
+          "response_sha256": "18e5bdb867e4f03d0034f80a090ad0573a24b895bf971a0860ff6cc195221e6e",
+          "status": "ok"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "Repeatedly reviewing references before inspecting the scene can delay localization without adding necessary context if the goal object is already visible.",
+        "next_check": "Observe whether the planner proceeds to scene inspection after the first reference review if the target is not yet localized."
+      },
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, alternating between repositioning and re-localizing before retrying the grasp is an effective recovery strategy.",
+        "next_check": "Observe if the agent re-localizes the target after a failed grasp before attempting another grasp."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "uncertain",
+        "lesson": "A primitive success report and end-effector ascent do not confirm object possession if the gripper remains open and descent is incomplete.",
+        "next_check": "Verify the gripper opening is below the closure threshold and the object is detected in the gripper frame before moving."
+      },
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that exhausts its maximum chunk budget without achieving the lift threshold indicates a failed acquisition, requiring a re-localization and retry rather than proceeding to transport.",
+        "next_check": "Verify that the end-effector has lifted the object above the defined lift threshold before initiating any transport movement."
+      }
+    ]
+  }
+}

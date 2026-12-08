@@ -1,0 +1,41 @@
+{
+  "task": [
+    {
+      "action_class": "episode",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the last physical attempt was a release and placement is unresolved. The accumulated descriptions do not establish a single reliable next action. Use the observation check.",
+      "next_check": "Check the requested object's present location relative to the gripper and the destination; compare with the previous view."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: no physical attempt has occurred and the requested object's identity is unclear. Apply the first matching branch. If reference information is needed to resolve the target's identity, consult the relevant reference. If the reference already identifies the target, proceed to current scene inspection. Otherwise, use the observation check before acting.",
+      "next_check": "Check what information about the requested object's identity is still missing."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: before the first physical attempt, with the requested object's identity established. Apply the first matching branch. If the target location needs confirmation, use the current camera observation. Otherwise, use the observation check before acting.",
+      "next_check": "Check whether the latest view locates the intended object well enough for the first approach."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the most recent physical action was a grasp reporting failure. Apply the first matching branch. If the target is visibly free and the previous approach was misaligned, correct the approach before retrying. If the object's current location or possession is unclear, localize it before the next attempt. Otherwise, use the observation check before acting.",
+      "next_check": "Check whether the object moved, whether it is held, and what changed since the last attempt."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: the most recent physical action was a grasp reporting success. Apply the first matching branch. If possession is unclear, verify that the intended object moves with the gripper. Otherwise, use the observation check before acting.",
+      "next_check": "Check the requested object's position relative to the gripper before the next move."
+    },
+    {
+      "action_class": "episode",
+      "assessment": "uncertain",
+      "lesson": "Use only the first matching memory item in the listed order. Condition: none of the more specific active task contexts applies. The accumulated descriptions do not establish a single reliable next action. Use the observation check.",
+      "next_check": "Check the present task state and the outcome of the previous approach."
+    }
+  ],
+  "action": []
+}

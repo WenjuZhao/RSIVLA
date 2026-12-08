@@ -1,0 +1,69 @@
+{
+  "arm": 6,
+  "wave": 86,
+  "input_sha256": "b3ac77daf974d0c61461e5cfe1f53c11b2b8f55c2608acadf671e451689dbe87",
+  "prior_count": {
+    "task": 121,
+    "action": 121
+  },
+  "sources": [
+    {
+      "cell": "libero_object_lan_5_6/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_lan_5_6/arm-6/attempt-0001/cell",
+      "run_id": "b3f89a2f-4da9-4d04-99f5-61e7cba6dc30",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "1ef252edeb8987f4fa6d72be72bb79ae6d3ac67478dc3c627d362c7b199203cd",
+          "index": 1,
+          "seed": 756016491,
+          "request_sha256": "c165e32d94ba75ea9bc25f0036942ae19a1255cafb4d2166627876204e0bd20c",
+          "response_sha256": "68ef8edfd5a3ec8d744288b9522f0fac78fa4da7624503925b86d9f0cc54f1af",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "6a2cd57ddc57ac6e4da61e9a0b967f2ba6cd4178e8b9390b976813e01ec1d464",
+          "index": 2,
+          "seed": 841514353,
+          "request_sha256": "6b738c10e64c3d680e5e0cf5802a4d3ef7370a0959587341e30b2849e23521a1",
+          "response_sha256": "a14a17f0f804915bc49ec62cb22206b9d224f00897ce918137c01576ec6ed63e",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_object_5_6/arm-6",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm6_online_20261130_seed20261128/episodes/libero_object_object_5_6/arm-6/attempt-0001/cell",
+      "run_id": "b92f3ffa-e7dc-4d32-b3f4-8d14cb08455f",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When an initial grasp attempt is followed by repositioning and a subsequent grasp attempt, the planner should verify if the repositioning changed the approach angle or distance before committing to the second grasp.",
+        "next_check": "Observe whether the second grasp attempt occurs from a different spatial relationship to the target than the first."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "move",
+        "assessment": "failure",
+        "lesson": "When a move command exhausts its step budget without reaching the commanded tolerance, the robot should verify its current position relative to the target before attempting a grasp or release.",
+        "next_check": "Check if the final distance from the target exceeds the commanded tolerance after a move command that used all available steps."
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "arm": 5,
+  "wave": 28,
+  "input_sha256": "6c552e25b43831ddcacf59e59ba2414398d345f968d008ccc6603ce50b886692",
+  "prior_count": {
+    "task": 42,
+    "action": 42
+  },
+  "sources": [
+    {
+      "cell": "libero_object_task_7_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_task_7_5/arm-5/attempt-0001/cell",
+      "run_id": "0c87d10c-f201-4dbd-afd3-ce7d8170e7a5",
+      "verdict": "success",
+      "reflections": {
+        "task": {
+          "reflection_sha256": "c35b1b25edf95de0152f0c46467e50badeb467718cd46af6d157e866a2f3dbbd",
+          "index": 1,
+          "seed": 1974249653,
+          "request_sha256": "8fd031ce33120f0862ca38ce05c5524ca4dc9b6a683306b951d406598728582e",
+          "response_sha256": "8ba23b07dcc1a32f67469b607d420554f63c47f2c4854e505d9055377afce2f6",
+          "status": "ok"
+        },
+        "action": {
+          "reflection_sha256": "4645aefc1e7980749b49534696d09700e2191dd7fc6b96b3dea90ccd3962104a",
+          "index": 2,
+          "seed": 619652137,
+          "request_sha256": "c237cd560df691dae7698ef072caa5dfddc27049d7e972b77f0bb16754107af4",
+          "response_sha256": "87084c05e6d472c8d17cd61369ee4cf02550b531085f39380c2c9a8ed2d464f4",
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "cell": "libero_object_swap_7_5/arm-5",
+      "archive": "/shared/ssd/wjzh/RSIVLA/arm5_online_20261128_seed20261128/episodes/libero_object_swap_7_5/arm-5/attempt-0001/cell",
+      "run_id": "eab4cb81-5a73-4a6c-a3c7-ae007eb19b2a",
+      "verdict": "inconclusive",
+      "reflections": {
+        "task": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        },
+        "action": {
+          "status": "skipped",
+          "reason": "planner_watchdog"
+        }
+      }
+    }
+  ],
+  "lessons_added": {
+    "task": [
+      {
+        "action_class": "episode",
+        "assessment": "success",
+        "lesson": "When initial grasp attempts fail, persisting with repeated repositioning and grasp cycles rather than switching to a different manipulation strategy can eventually succeed if the object remains accessible.",
+        "next_check": "Observe whether the object is still visible and reachable after multiple failed grasp attempts before deciding to continue or switch strategies."
+      }
+    ],
+    "action": [
+      {
+        "action_class": "grasp",
+        "assessment": "failure",
+        "lesson": "A grasp attempt that fails to lift the object above the threshold should trigger a re-localization or approach adjustment rather than an immediate retry from the same pose.",
+        "next_check": "Verify if the end-effector re-approached the target from a different angle or distance after a failed lift."
+      }
+    ]
+  }
+}
